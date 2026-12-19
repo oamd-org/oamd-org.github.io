@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A reader’s guide · OAMD</title>
+<meta name="description" content="Check an elementary proof, plan a private investigation or report a mathematical error.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD Research" href="rss.xml">
+</head><body>
+<header><a class="logo" href="index.html">OAMD</a>
+<nav aria-label="Main"><a href="research.html">Research</a> <a href="domains.html">Domains</a> <a href="library.html">Library</a> <a href="methodology.html">Methodology</a> <a href="statistics.html">Statistics</a> <a href="about.html">About</a></nav></header>
+<main class="text guide">
+<h1>A reader’s guide</h1>
+<p class="lead">Start with a small proof. You can check it by hand, then decide whether you want to investigate a question of your own.</p>
+<nav aria-label="Guide sections"><a href="#read">Example</a><a href="#check">Verification</a><a href="#investigate">Private research</a><a href="#contribute">Contribute</a></nav>
+<h2 id="read">When does a system lose energy?</h2>
+<p>Take two real numbers, a state <i>x</i> and a multiplier <i>a</i>. The next state is <i>ax</i>. If we measure energy by the square of the state, how much energy is lost in one step?</p>
+<p class="equation"><i>x</i>² − (<i>ax</i>)² = <i>x</i>² − <i>a</i>²<i>x</i>² = (1 − <i>a</i>²)<i>x</i>²</p>
+<p>We expanded the square and factored out <i>x</i>². For a nonzero state, <i>x</i>² is positive. The energy therefore decreases strictly exactly when |<i>a</i>| &lt; 1. At zero, the state stays at zero for every multiplier.</p>
+<p>Try <i>x</i> = 2. With <i>a</i> = ½ the state moves to 1 and the energy drops from 4 to 1. With <i>a</i> = −1 the state changes sign but its energy stays at 4. That boundary case rules out replacing &lt; with ≤ in the condition for strict decrease.</p>
+<p><em>This familiar identity illustrates our method. It is excluded from the research catalogue.</em></p>
+<h2 id="check">Which statement does Lean check?</h2>
+<p>Compare the derivation with this Lean statement. The symbol ∀ means “for every”. Both variables range over all real numbers.</p>
+<pre><code>∀ a x : ℝ, x^2 - (a*x)^2 = (1-a^2)*x^2</code></pre>
+<p>The statement covers the identity. The conclusion about strict decrease requires the sign argument above. A reader looking for a formal proof of strict decrease would need a second theorem with the relevant hypotheses.</p>
+<p>For a research record, check the revision and theorem map first. Compare all definitions and quantifiers. Then replay the proof in isolation with the pinned versions, inspect its axiom dependencies and compare the logs. A successful replay cannot establish originality. Read the <a href="methodology.html">full methodology</a>.</p>
+<h2 id="investigate">Plan a private investigation</h2>
+<p>The OAMD framework is in development. You’ll be able to start with one AI coding agent as your principal investigator. No public submission is required. You can already try this prompt with your own agent.</p>
+<blockquote>Find the weakest assumptions that make this claim true. Test the boundary cases, look for earlier work and record what is still uncertain. Keep my work private.</blockquote>
+<p>For this example you might let the multiplier change at every step. Does a strict decrease at every step guarantee that the energy tends to zero? Separate that new question from the identity already proved.</p>
+<h2 id="contribute">How to help</h2>
+<p>For a correction, identify the version and exact claim. One counterexample such as <i>a</i> = −1 above can be enough. For earlier work, include the theorem number, a source and an explanation of how the assumptions correspond.</p>
+<p>For a new result, prepare a readable proof, a comparison with prior work and a reproducible Lean project. For a software issue, give the version, a small example, what you expected and what happened.</p>
+<p>Research submissions and framework contributions are not open yet. You can <a href="https://github.com/oamd-org/oamd-org.github.io/issues">report a problem with this website</a> now. Please keep private documents and credentials out of public reports.</p>
+</main>
+<footer><span>Open Autonomous Mathematical Discovery</span><div><a href="catalogue.json">JSON</a><a href="rss.xml">RSS</a><a href="https://github.com/oamd-org/oamd-org.github.io">Site source</a></div></footer>
+</body></html>

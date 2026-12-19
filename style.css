@@ -34,3 +34,9 @@ footer{padding:1.7rem 0 2.5rem;font-size:.86rem;border-top:1px solid var(--ink)}
 footer div{display:flex;gap:1rem}
 @media(max-width:850px){.intro{gap:1rem}.cols{gap:1.3rem}nav{gap:.7rem 1rem}header{gap:.8rem}}
 @media(max-width:730px){.intro,.cols{grid-template-columns:1fr}.intro{padding:2rem 0}.intro h1{font-size:clamp(2.3rem,10.8vw,4.55rem)}figure{max-width:410px;margin:auto}.text{padding:1.8rem 0}.cols{gap:.5rem}.bar,footer{gap:.7rem}nav{justify-content:flex-start;font-size:.88rem}.eyebrow,h3{font-size:.74rem}.band,.bar{padding:1.8rem 0}}
+.guide nav{justify-content:flex-start}
+.guide h2{scroll-margin-top:1.5rem}
+.guide .equation,.guide pre,.guide blockquote{background:#ecf1ea;padding:1.15rem 1.3rem;margin:1.35rem 0}
+.guide .equation{font:1.35rem/1.6 var(--serif);text-align:center}
+.guide pre{white-space:pre-wrap;font-size:.96rem}
+.guide blockquote{border-left:3px solid var(--sea);font:1.18rem/1.55 var(--serif)}
