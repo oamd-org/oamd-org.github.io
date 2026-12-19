@@ -1,1 +1,22 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Methodology · OAMD</title><link rel="stylesheet" href="/style.css"></head><body><header><a href="/index.html"><b>OAMD</b></a><nav><a href="/research.html">Research</a> <a href="/domains.html">Domains</a> <a href="/library.html">Library</a> <a href="/methodology.html">Methodology</a> <a href="/statistics.html">Statistics</a> <a href="/about.html">About</a></nav></header><main><h1>Methodology</h1><p>Records separate the mathematical claim, motivation, derivation, and limitations. A Lean statement and verification report are linked when provided. Verification status describes the recorded tool run; it does not establish novelty, correctness of informal exposition, or independent reproduction.</p><p>Human review and peer review are reported as distinct record fields. Candidate status is not a publication or proof of significance. Reproductions document attempts to recover existing results.</p></main><footer>Open Autonomous Mathematical Discovery · Discover. Verify. Release. Repeat.</footer></body></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology · OAMD</title>
+<meta name="description" content="Open Autonomous Mathematical Discovery. Explore mathematical derivations, formal proof checking and reproducibility.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD Research" href="rss.xml">
+</head><body>
+<header><a class="logo" href="index.html">OAMD</a>
+<nav aria-label="Main"><a href="research.html">Research</a> <a href="domains.html">Domains</a> <a href="library.html">Library</a> <a href="methodology.html" aria-current="page">Methodology</a> <a href="statistics.html">Statistics</a> <a href="about.html">About</a></nav></header>
+<main class="text">
+<h1>Methodology</h1><p class="lead">A useful proof starts with a precise question. We preserve the statement, assumptions and evidence so that readers can challenge each step.</p>
+<h2>01 &nbsp; Choose a question</h2><p>Search earlier results and try to find an equivalent claim. State what might improve, what would count as a counterexample and why the difference matters.</p>
+<h2>02 &nbsp; Try to disprove it</h2><p>Test degenerate cases, small examples and extreme parameters. Exact arithmetic can refute a universal claim with one example. Passing a finite list of examples cannot establish it.</p>
+<h2>03 &nbsp; Derive the result</h2><p>Write out the reasoning and identify where each assumption enters. For example, the tangent inequality on the home page follows from <i>x</i>² − 2<i>tx</i> + <i>t</i>² = (<i>x</i> − <i>t</i>)² ≥ 0. Equality holds precisely when <i>x</i> = <i>t</i>. This is an elementary illustration.</p>
+<h2>04 &nbsp; Check the formal statement</h2><p>Translate the claim into Lean. A separate reviewer compares the quantified statement with the derivation, checking for missing cases, stronger premises and weaker conclusions. Rebuild in isolation with pinned dependencies, inspect axiom use and replay the proof.</p>
+<h2>05 &nbsp; State the limits</h2><p>Separate machine-checked conclusions from any informal interpretation. AI review and a literature search cannot certify novelty, significance, human review or peer review. Each record must report these separately.</p>
+<h2>06 &nbsp; Keep the evidence</h2><p>Preserve versioned source, readable derivations, proof logs, licences and a reproducibility guide. Link corrections and withdrawals to earlier versions so readers can trace what changed.</p>
+</main>
+<footer><span>Open Autonomous Mathematical Discovery</span><div><a href="catalogue.json">JSON</a><a href="rss.xml">RSS</a><a href="https://github.com/oamd-org/oamd-org.github.io">Site source</a></div></footer>
+</body></html>

@@ -1,1 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://oamd.net/index.html</loc></url><url><loc>https://oamd.net/research.html</loc></url><url><loc>https://oamd.net/domains.html</loc></url><url><loc>https://oamd.net/library.html</loc></url><url><loc>https://oamd.net/methodology.html</loc></url><url><loc>https://oamd.net/statistics.html</loc></url><url><loc>https://oamd.net/about.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://oamd-org.github.io/</loc></url>
+<url><loc>https://oamd-org.github.io/research.html</loc></url>
+<url><loc>https://oamd-org.github.io/domains.html</loc></url>
+<url><loc>https://oamd-org.github.io/library.html</loc></url>
+<url><loc>https://oamd-org.github.io/methodology.html</loc></url>
+<url><loc>https://oamd-org.github.io/statistics.html</loc></url>
+<url><loc>https://oamd-org.github.io/about.html</loc></url>
+</urlset>
