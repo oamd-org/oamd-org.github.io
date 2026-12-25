@@ -1,0 +1,36 @@
+{
+  "id": "OAMD-2026-0069",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The random-order bound for permanents is not the best row-by-row bound",
+  "field": "Matrix inequalities",
+  "one_line": "For table rows (1,t,t) with 0<t≤1/20, the random-order entropy bound on the permanent is not the smallest possible row-by-row bound.",
+  "summary": "The permanent of a nonnegative matrix is hard to compute, so one bounds it by a product of one number per row. In December 2026 T. Nguyen asked whether the numbers from a random-order entropy argument are the smallest possible. No: for rows (1,t,t) with 0 < t ≤ 1/20 an explicit rule gives less. For rows with two nonzero entries no rule gives less. A written proof, not checked by Lean, covers all rows: only rows with at most two nonzero entries, or equal nonzero entries, allow no improvement.",
+  "topics": [
+    "permanents",
+    "entropy-method",
+    "matrix-inequalities",
+    "row-bounds"
+  ],
+  "targets": [
+    "OAMD.RowFactor.not_minimal",
+    "OAMD.RowFactor.per_le",
+    "OAMD.RowFactor.minimal_two"
+  ],
+  "origin": {
+    "text": "T. Nguyen, Random-order entropy bounds for permanents and two conjectures of Gurvits and Samorodnitsky, arXiv:2612.40351v1, Section 11, open problem 5",
+    "url": "https://arxiv.org/abs/2612.40351v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "be7b1a52a7382b36"
+}

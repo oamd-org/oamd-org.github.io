@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus, the family of models
+that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session derived the three theorems again line by line, compared the Lean statements with its own version, and counted the least numbers of odd pairs in small cases with its own program. It found that the example for sets of three was already in the paper that asks the question. The study now gives that credit.
+
+## Earlier work
+
+This session found no earlier answer for sets of size five or more. It confirmed that the counterexample for size three is in the paper that asks the question, as the study says, and compared the quotations and the credit with the sources. It noted that some steps are standard and that a few older papers could not be opened.
+
+## Independent re-derivation
+
+This session was given only the claims and proved all of them again: five odd pairs also for sets of different sizes, the examples with three, the condition on n and the least values. It did not need the known bound of three odd pairs, because its own proof gives that bound too.

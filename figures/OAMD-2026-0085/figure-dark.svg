@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0085-figure-dark" role="img" aria-label="Three pictures of the same five points, four in a square and one in the middle; each picture shows two clubs of three points, one blue and one orange, that share only the middle point." font-family="Inter, system-ui, sans-serif">
+<path d="M78 84L170 176L262 84Z" fill="#338ced" stroke="#338ced" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M262 268L170 176L78 268Z" fill="#e76624" stroke="#e76624" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<circle cx="78" cy="84" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="92" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<circle cx="262" cy="84" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="92" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">2</text>
+<circle cx="262" cy="268" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="276" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">3</text>
+<circle cx="78" cy="268" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="276" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">4</text>
+<circle cx="170" cy="176" r="20" fill="#eceef0" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="184" font-size="23" font-weight="700" text-anchor="middle" fill="#101317" xml:space="preserve">5</text>
+<path d="M388 84L480 176L572 268Z" fill="#338ced" stroke="#338ced" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M572 84L480 176L388 268Z" fill="#e76624" stroke="#e76624" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<circle cx="388" cy="84" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="388" y="92" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<circle cx="572" cy="84" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="572" y="92" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">2</text>
+<circle cx="572" cy="268" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="572" y="276" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">3</text>
+<circle cx="388" cy="268" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="388" y="276" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">4</text>
+<circle cx="480" cy="176" r="20" fill="#eceef0" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="184" font-size="23" font-weight="700" text-anchor="middle" fill="#101317" xml:space="preserve">5</text>
+<path d="M698 84L790 176L698 268Z" fill="#338ced" stroke="#338ced" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M882 84L790 176L882 268Z" fill="#e76624" stroke="#e76624" stroke-width="62" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<circle cx="698" cy="84" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="698" y="92" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<circle cx="882" cy="84" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="882" y="92" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">2</text>
+<circle cx="882" cy="268" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="882" y="276" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">3</text>
+<circle cx="698" cy="268" r="20" fill="#101317" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="698" y="276" font-size="23" font-weight="700" text-anchor="middle" fill="#eceef0" xml:space="preserve">4</text>
+<circle cx="790" cy="176" r="20" fill="#eceef0" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="790" y="184" font-size="23" font-weight="700" text-anchor="middle" fill="#101317" xml:space="preserve">5</text>
+<text x="480" y="372" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">In each picture two clubs share one member.</text>
+<text x="480" y="418" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">Clubs from different pictures share two.</text>
+<text x="480" y="484" font-size="24" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">5 people, 6 clubs, only 3 pairs with an odd number in common</text>
+</svg>

@@ -1,0 +1,17 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'question' depends on axioms: [propext, Classical.choice, Quot.sound]
+'printed_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+'three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'six_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'five' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

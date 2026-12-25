@@ -1,0 +1,23 @@
+six triples: k=3 n=5 sets=6 odd pairs=3
+Theorem B: k=7 n=13 sets=14 odd pairs=3
+Theorem B: k=11 n=21 sets=22 odd pairs=3
+Theorem B: k=15 n=29 sets=30 odd pairs=3
+Theorem B: k=19 n=37 sets=38 odd pairs=3
+Theorem B: k=23 n=45 sets=46 odd pairs=3
+Theorem B: k=27 n=53 sets=54 odd pairs=3
+Theorem B: k=31 n=61 sets=62 odd pairs=3
+Theorem B: k=35 n=69 sets=70 odd pairs=3
+O'Neill: k=5 n=12 sets=13 odd pairs=5
+O'Neill: k=7 n=16 sets=17 odd pairs=5
+O'Neill: k=9 n=20 sets=21 odd pairs=5
+O'Neill: k=11 n=24 sets=25 odd pairs=5
+O'Neill: k=13 n=28 sets=29 odd pairs=5
+O'Neill: k=15 n=32 sets=33 odd pairs=5
+O'Neill: k=17 n=36 sets=37 odd pairs=5
+O'Neill: k=19 n=40 sets=41 odd pairs=5
+O'Neill: k=21 n=44 sets=45 odd pairs=5
+five singletons and the whole set: n=5 sets=6 odd pairs=5
+exhaustive: k=3 n=5 sets=6 least number of odd pairs=3
+exhaustive: k=3 n=6 sets=7 least number of odd pairs=6
+exhaustive: k=3 n=7 sets=8 least number of odd pairs=9
+exhaustive: k=5 n=7 sets=8 least number of odd pairs=8

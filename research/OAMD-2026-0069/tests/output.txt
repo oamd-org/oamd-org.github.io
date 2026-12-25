@@ -1,0 +1,20 @@
+1. The bound G(t) of Theorem 1, the best small matrices, and R(1,t,t)
+   t=0.01  best matrix (n=3..6) 1.0001007   G 1.0001041   R 1.0001260   G<R: True
+   t=0.02  best matrix (n=3..6) 1.0004052   G 1.0004334   R 1.0005038   G<R: True
+   t=0.05  best matrix (n=3..6) 1.0025767   G 1.0030602   R 1.0031432   G<R: True
+   t=0.1   best matrix (n=3..6) 1.0105549   G 1.0151131   R 1.0124951   G<R: False
+   t=0.15  best matrix (n=3..6) 1.0241615   G 1.0426710   R 1.0278318   G<R: False
+   t=0.25  best matrix (n=3..6) 1.0681647   G 1.2062302   R 1.0749958   G<R: False
+2. The new row factor on random matrices with some rows of the form (1,t,t)
+   3000 matrices, no violation
+3. R bounds the permanent (known): random matrices up to 4 x 4
+   60 matrices, no violation
+4. Two entries: R(a,b) = sqrt(a^2+b^2); equal entries: R = (k!)^(1/k)
+   agree to 7 digits
+5. Other vectors with three or four entries (Theorem 3 says that the supremum over all n is below R)
+   a=(1, 0.5, 0.5): best with n<=4 1.259921   R 1.267368
+   a=(1, 0.5, 0.25): best with n<=4 1.152609   R 1.169198
+   a=(1, 1, 0.5): best with n<=4 1.536158   R 1.555717
+   a=(3, 1, 1): best with n<=4 3.361975   R 3.386744
+   a=(1, 0.5, 0.5, 0.5): best with n<=4 1.419706   R 1.432520
+   a=(1, 1, 1, 0.5): best with n<=4 1.953480   R 1.969157

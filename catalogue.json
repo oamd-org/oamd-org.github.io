@@ -1228,5 +1228,48 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0068/",
     "sha256sums": "8e26ef9d1cb68bd568789cfbeaf8688ae614b70ab62e3bff1f37f93b2269a4b9"
+  },
+  {
+    "id": "OAMD-2026-0069",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The random-order bound for permanents is not the best row-by-row bound",
+    "field": "Matrix inequalities",
+    "one_line": "For table rows (1,t,t) with 0<t≤1/20, the random-order entropy bound on the permanent is not the smallest possible row-by-row bound.",
+    "topics": [
+      "permanents",
+      "entropy-method",
+      "matrix-inequalities",
+      "row-bounds"
+    ],
+    "lean_theorems": 29,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0069/",
+    "sha256sums": "c1d497f1a399b5eba390502181a1bb97464da6b63008722e91a530399be5ea9d"
+  },
+  {
+    "id": "OAMD-2026-0085",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "When more than n sets of odd size k force five odd intersections",
+    "field": "Extremal combinatorics",
+    "one_line": "More than n sets of odd size k on n points force, for every n, five odd intersections exactly when k ≡ 1 (mod 4).",
+    "topics": [
+      "oddtown",
+      "set-systems",
+      "supersaturation",
+      "uniform-families",
+      "gauss-sums"
+    ],
+    "lean_theorems": 60,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0085/",
+    "sha256sums": "e3d5f2fa54c22281e5a622f748b6fe1271133bd714575ee6050b1a02863befdb"
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0085",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "When more than n sets of odd size k force five odd intersections",
+  "field": "Extremal combinatorics",
+  "one_line": "More than n sets of odd size k on n points force, for every n, five odd intersections exactly when k ≡ 1 (mod 4).",
+  "summary": "A town with n people has more than n different clubs, all with k members, where k is odd. J. O'Neill proved that at least three pairs of clubs share an odd number of members. The same paper asks whether there are at least four such pairs for k = 3 and at least five for larger k. If k ≡ 1 (mod 4), five are forced for every n. If k ≡ 3 (mod 4), three can be enough. For k = 3 O'Neill's paper contains an example.",
+  "topics": [
+    "oddtown",
+    "set-systems",
+    "supersaturation",
+    "uniform-families",
+    "gauss-sums"
+  ],
+  "targets": [
+    "OAMD.Oddtown.uniform_iff",
+    "OAMD.Oddtown.five_le_op",
+    "OAMD.Oddtown.three_odd_pairs_large",
+    "OAMD.Oddtown.small_spec"
+  ],
+  "origin": {
+    "text": "J. O'Neill, A short note on supersaturation for oddtown and eventown, Discrete Applied Mathematics 334 (2023) 63-67; Problem 3 on p. 7 of arXiv:2109.09925v2",
+    "url": "https://arxiv.org/abs/2109.09925v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "f41f112e7457e582"
+}

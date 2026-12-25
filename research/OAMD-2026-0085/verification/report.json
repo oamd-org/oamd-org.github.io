@@ -1,0 +1,350 @@
+{
+ "id": "OAMD-2026-0085",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "815f96592e2e928f22b6ea56963beb6cb021e05c437615860bd02b246e20efe0",
+  "Audit.lean": "1e90a88c045b05be76dd9523e540a811e15decb7ad5e3b0697a5a6352b3e1f92"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 60,
+ "checked": 81,
+ "axioms": {
+  "OAMD.Oddtown.GI.mul_re": [],
+  "OAMD.Oddtown.wt.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.op_image": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.I_im": [],
+  "OAMD.Oddtown.addBlock_spec": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.Orth.insert": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.heavy": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.match_1.congr_eq_4": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.match_1.congr_eq_2": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.match_1.congr_eq_3": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.eq_5": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.one_im": [],
+  "OAMD.Oddtown.three_odd_pairs_large": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.card_pairs_image": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.match_1.congr_eq_5": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.ext": [],
+  "OAMD.Oddtown.Js.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.fam.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.pairs_congr": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.mul_im": [],
+  "OAMD.Oddtown.count": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.card_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.eq_4": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.wt_insert": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.perp_eq_empty": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.zero_im": [],
+  "OAMD.Oddtown.five_le_op": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.mem_pairs": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.comb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.im_pow_nonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st_inter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.mk.sizeOf_spec": [],
+  "OAMD.Oddtown.pair_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.compl_inter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.one_re": [],
+  "OAMD.Oddtown.wt.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.zero_re": [],
+  "OAMD.Oddtown.gauss_base": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.prod_sign": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.neg_im": [],
+  "OAMD.Oddtown.wt_perp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.inter_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.wt_nonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.pow_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.mk_inter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.ext_iff": [],
+  "OAMD.Oddtown.GI.neg_re": [],
+  "OAMD.Oddtown.st_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.gauss": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.wt_not": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.exists_next": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.six": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.op_fam": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.I_pow_congr": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.addBlock.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.Orth.sub": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.uniform_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.mk.inj": [],
+  "OAMD.Oddtown.extend": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.two_pow_mul_im": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.small_spec": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.compl_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.match_1.congr_eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.I_pow_four": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.I_sq": [
+   "propext"
+  ],
+  "OAMD.Oddtown.fam_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.three_odd_pairs": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.add_re": [],
+  "OAMD.Oddtown.st_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.card_mk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.mk.injEq": [
+   "propext"
+  ],
+  "OAMD.Oddtown.disjSum_inter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.card_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.add_im": [],
+  "OAMD.Oddtown.total": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.cover": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.GI.I_re": [],
+  "OAMD.Oddtown.mk.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Oddtown.st.eq_3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 6.4,
+  "audit": 1.0,
+  "axioms": 2.1,
+  "replay": 203.8
+ }
+}
