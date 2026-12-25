@@ -1,0 +1,328 @@
+{
+ "id": "OAMD-2026-0005",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "c84d05ea281a2c6ef097e3733ff8a008400ad89752f83e362c91e0c7486a7b7b",
+  "Audit.lean": "bff11c7a55664830892139e3aa301ac3d5a334645a418ee9bfc169b6549e75b1"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 35,
+ "checked": 61,
+ "axioms": {
+  "OAMD.Split.hom.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.base.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.sharpCriticalSix": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.hom.match_1.congr_eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.Radial.right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.ofRows": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Sextic.divided": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.repeated": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Sextic.qpos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.horner.match_1.congr_eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.eulerSum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.tally.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.criticalSix": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.mark.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.tally.eq_def": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.tally.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.sexticDescent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.horner.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.dotZero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Sextic.interpolateSix": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.Radial.unit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.formalD.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.zeroRigidity": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.balances": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.upperHalf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.formalD.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Sextic.mass.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Sextic.signFactor": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.line.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.zeroLine": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.term.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.hom.eq_def": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.outerGapSix": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.equalitySix": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.forced": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.sameTerm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.dotStep": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.hom.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.peelD": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.multiplierPos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.radialLaw": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.peel": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.stationaryIff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.formalD.eq_def": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.horner.eq_def": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.descent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.hom.match_1.congr_eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.horner.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.insertSum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.distinctTerm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.dotV.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.Radial.left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.probe": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.horner.match_1.congr_eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.rootSlopes": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Sextic.smallMean": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.swapH": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.velocity": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.Radial.mid": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.start": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Split.project": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 12.3,
+  "audit": 2.1,
+  "axioms": 1.9,
+  "replay": 317.7
+ }
+}

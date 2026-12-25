@@ -1,0 +1,21 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Sextic.interpolateSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Split.sharpCriticalSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Split.equalitySix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Split.sexticDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Split.multiplierPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Split.stationaryIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Split.criticalSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeSix.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeSix.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

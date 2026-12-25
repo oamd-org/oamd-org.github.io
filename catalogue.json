@@ -41,5 +41,70 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0002/",
     "sha256sums": "64891c3ecb48b52e896c83647a79a8f7987515662403eff9d0f8473c94af2b16"
+  },
+  {
+    "id": "OAMD-2026-0005",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "A sharp residue bound for three-value critical points in degree six",
+    "field": "Symmetric polynomial inequalities",
+    "one_line": "At three-value critical points of h6 with a single middle entry, the scaled sum of three reciprocal slopes is never below -1/2, as predicted.",
+    "topics": [
+      "symmetric-polynomials",
+      "critical-points",
+      "sharp-constants",
+      "spherical-optimization",
+      "hunter-conjecture"
+    ],
+    "lean_theorems": 35,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0005/",
+    "sha256sums": "956977d27fe7a1e3ec0230dd1ce215e95ef382f8281f94eb6fab428f1c020bb2"
+  },
+  {
+    "id": "OAMD-2026-0008",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "One multiplicity suffices for a quartic stability inequality",
+    "field": "Symmetric polynomial inequalities",
+    "one_line": "A family of degree-four inequalities for n real numbers can be decided by testing lists with two values in one fixed pair of group sizes.",
+    "topics": [
+      "symmetric-polynomials",
+      "polynomial-inequalities",
+      "sharp-constants",
+      "stability"
+    ],
+    "lean_theorems": 64,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0008/",
+    "sha256sums": "893e54f22fa8cbdbf518168b5f4b5f1a76800f99caa3cd5722a1f5be4e4c785b"
+  },
+  {
+    "id": "OAMD-2026-0009",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Equal-power planar frames under burst erasures",
+    "field": "Signal processing",
+    "one_line": "The smallest worst-case error when L consecutive of n equal-strength planar measurements are replaced by zero, exactly, with directions and an order that attain it.",
+    "topics": [
+      "frames",
+      "burst-erasures",
+      "minimax",
+      "fourier-analysis",
+      "signal-processing"
+    ],
+    "lean_theorems": 53,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0009/",
+    "sha256sums": "e6184a7cb8a303e7d236b2142c51ae4f518299a365ca26c64d5660be212668b3"
   }
 ]

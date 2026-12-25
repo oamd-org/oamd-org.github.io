@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived the proof and compared it with the Lean statement. It restated the theorem with ordinary vectors and matrix norms and proved the link to the study's Lean code. It found one piece of informal advice that was false (good orderings do not always take large steps) and three descriptions that were too loose. All were corrected.
+
+## Earlier work
+
+This session searched for earlier work and agreed that the result is a set of short deductions from known theorems, mainly from Singh's dissertation of 2012 and a theorem on planar spin systems. It asked for a journal reference and for credit to the authors who introduced the worst-case measure, and both were added. Two related papers could not be read in full.
+
+## Independent re-derivation
+
+This session was given only the statement, not our proof. It proved the exact optimum independently and checked the formula for all n up to 300. It also showed that the assumption of equal power is essential: without it, five vectors with bursts of two can do better.

@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0008",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "One multiplicity suffices for a quartic stability inequality",
+  "field": "Symmetric polynomial inequalities",
+  "one_line": "A family of degree-four inequalities for n real numbers can be decided by testing lists with two values in one fixed pair of group sizes.",
+  "summary": "Add up all products of four of n real numbers, where a number may be used more than once. This total is at least a fixed multiple of the square of the sum of their squares. Which weights allow two extra terms in this bound? It suffices to test lists with two different values in one fixed pair of group sizes, using at most one square root. We give sharp weights. Much of the method is known and an unpublished 1980 manuscript was unavailable, so no discovery is claimed.",
+  "topics": [
+    "symmetric-polynomials",
+    "polynomial-inequalities",
+    "sharp-constants",
+    "stability"
+  ],
+  "targets": [
+    "OAMD.Quartic.fixedOriginal",
+    "OAMD.Quartic.originalCriterion",
+    "OAMD.Quartic.tightWeights",
+    "OAMD.Quartic.four",
+    "OAMD.Quartic.five"
+  ],
+  "origin": {
+    "text": "Hunter's problem on the smallest value of complete homogeneous symmetric polynomials, solved in even dimensions by Brazitikos and Pandis. The question here is how much can be added to the bound in degree four.",
+    "url": "https://arxiv.org/abs/2512.12254"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "8938e77d0ccb2f7b"
+}

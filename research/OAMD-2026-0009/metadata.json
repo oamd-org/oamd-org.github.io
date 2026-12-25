@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0009",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Equal-power planar frames under burst erasures",
+  "field": "Signal processing",
+  "one_line": "The smallest worst-case error when L consecutive of n equal-strength planar measurements are replaced by zero, exactly, with directions and an order that attain it.",
+  "summary": "A sensor measures a planar signal along n directions of equal strength. A burst erases L consecutive readings, and the receiver sets them to zero. Which directions, in which order, keep the worst error smallest? We give the exact optimum for every n and L, relative to signal size. It is L/n when L and n share a factor, and larger by at most 1/n otherwise. Turning by the same well-chosen angle at every step attains it. It follows by short deductions from known work and is not a discovery.",
+  "topics": [
+    "frames",
+    "burst-erasures",
+    "minimax",
+    "fourier-analysis",
+    "signal-processing"
+  ],
+  "targets": [
+    "OAMD.Burst.full_value",
+    "OAMD.Burst.optimum",
+    "OAMD.Burst.shared_factor",
+    "OAMD.Burst.endpoint",
+    "OAMD.Burst.strict_cost"
+  ],
+  "origin": {
+    "text": "The burst-erasure model in Chapter 2 of P. K. Singh, Frames as Codes for Structured Erasures (University of Houston, 2012), which treats the mean-square error.",
+    "url": "https://www.math.uh.edu/analysis/Theses/2012-Pankaj-Singh.pdf"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "f7ef8223adc4f325"
+}

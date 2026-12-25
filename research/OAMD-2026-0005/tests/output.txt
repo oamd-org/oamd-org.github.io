@@ -1,0 +1,36 @@
+1. recursion equals the sum over monomials in 120 exact cases
+2. symmetric points, exact arithmetic
+   outer sizes (1,1): L=3, slopes=['6', '-2', '6'], LR=-1/2, factor=3/4
+   outer sizes (2,2): L=6, slopes=['8', '-3', '8'], LR=-1/2, factor=1
+   outer sizes (3,3): L=10, slopes=['10', '-4', '10'], LR=-1/2, factor=5/4
+   LR = -1/2 and factor = (m+2)/4 for m = 1..8
+3. sizes (2,1,1), exact: H5-sH4 changes sign, 308/729 > 0 > -74827/98304
+4. search with c = 1 (columns: sizes, a, b, LR, determinant factor, tangent index)
+   (1,1,1)  a=-1.0000000000  b=+0.0000000000  LR=-0.500000000000  factor=0.75000000  index=1
+   (2,1,2)  a=-1.0000000000  b=+0.0000000000  LR=-0.500000000000  factor=1.00000000  index=1
+   (3,1,3)  a=-1.0000000000  b=+0.0000000000  LR=-0.500000000000  factor=1.25000000  index=1
+   (7,1,7)  a=-1.0000000000  b=+0.0000000000  LR=-0.500000000000  factor=2.25000000  index=-
+   (1,1,2)  a=-1.4750006771  b=+0.1284537423  LR=-0.493218618637  factor=0.90279843  index=1
+   (2,1,1)  a=-0.6779657905  b=-0.0870872430  LR=-0.493218618637  factor=0.90279843  index=1
+   (1,1,3)  a=-1.9623820931  b=+0.2706442662  LR=-0.483823884715  factor=1.12959526  index=1
+   (1,1,6)  a=-3.5059688453  b=+0.7818853404  LR=-0.466591824308  factor=4.21934454  index=1
+   (1,1,7)  a=-4.0463674556  b=+0.9790950144  LR=-0.463596593089  factor=45.36298591  index=1
+   (2,1,3)  a=-1.3235369813  b=+0.0913325047  LR=-0.497431883868  factor=1.14784205  index=1
+   (2,1,5)  a=-1.9805575407  b=+0.2891956718  LR=-0.488625076693  factor=1.61126660  index=1
+   (3,1,2)  a=-0.7555512344  b=-0.0690063867  LR=-0.497431883868  factor=1.14784205  index=1
+   (2,1,10)  a=-3.6757864890  b=+0.8583364039  LR=-0.474998790851  factor=9.98683983  index=1
+   (4,1,9)  a=-1.9920312299  b=+0.3056501777  LR=-0.492906782121  factor=2.57700856  index=1
+   (10,1,40)  a=-3.7282951932  b=+0.9002183418  LR=-0.492009721506  factor=52.60866549  index=-
+   15 points: equations hold to 40 digits, slopes have signs +,-,+,
+   LR >= -1/2 with equality only in the symmetric cases
+   LR + 1/2 = T(T+E)/(4 Pi) and 1 + LR = s_(2,2,2)/(Q(a)Q(b)Q(c)) hold to 40 digits
+5. pairs for which the same search finds no critical triple
+   (1,1,8): none found
+   (1,1,10): none found
+   (2,1,20): none found
+   (10,1,60): none found
+6. near equality, sizes (m,1,m+d): ratio of LR+1/2 to d^2/(9(m+1)^3)
+   d=1: m=10: 0.888367, m=40: 0.970377, m=160: 0.992520
+   d=2: m=10: 0.784535, m=40: 0.936431, m=160: 0.983380
+   d=5: m=10: 0.561996, m=40: 0.844812, m=160: 0.956730
+ALL CHECKS PASSED

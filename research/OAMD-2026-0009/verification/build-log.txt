@@ -1,0 +1,19 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Burst.full_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Burst.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Burst.sharp_planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Burst.shared_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Burst.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Burst.strict_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Burst.real_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

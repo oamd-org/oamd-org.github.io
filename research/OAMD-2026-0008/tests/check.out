@@ -1,0 +1,8 @@
+power sum formula for the gap: 120 exact comparisons
+criterion for n = 3 to 10: 3681 pairs accepted, 38138 vectors, no violation
+                           2151 pairs rejected, each with an explicit counterexample
+sharp weights: equality and failure after any increase in 60 cases
+example n = 4: alpha = 180/43, beta = 66/43, K = 3, t = 1.000000
+  both sides of the test: 1.883721 and 1.883721
+  gap at (-2,1,1,1): 0, gap at (-4,-4,3,3,3): -1647/43
+all checks passed

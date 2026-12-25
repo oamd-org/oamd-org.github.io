@@ -1,0 +1,15 @@
+# A sharp residue bound for three-value critical points in degree six
+
+**Candidate discovery** · Symmetric polynomial inequalities · OAMD-2026-0005 · version 1 · 2026-12-25
+
+Where is the degree-six complete homogeneous polynomial smallest on the unit sphere? Critical points with three different values are the hard case. When the middle value occurs once, such a point is a saddle if one number is positive, and the uncertain part of that number is a sum of three reciprocal slopes. We prove Eriksson's numerically predicted bound of -1/2 for that sum. The saddle property itself was announced earlier by Zixuan He. The candidate contribution is the proof of the bound and that only symmetric points attain it.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0005/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [L. Eriksson, preprint ARR-2026-378GWFZM8589MAZB, version 1 (9 December 2026), Section 7: the residue-sum prediction stated after Conjecture 7.1, in degree six.](https://airr.science/papers/ARR-2026-378GWFZM8589MAZB/versions/v1/).
+
+AI-generated. No human or peer review. Novelty is not established.

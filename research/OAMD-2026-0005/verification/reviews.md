@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived the written proof line by line, confirmed the algebraic identities with computer algebra, and compared the statement with the Lean code. It wrote its own version of the theorem in basic terms and proved it from the study's Lean code; a false version with a different constant was rejected. It asked for three corrections to the text, which were made. For a specialist it judged the result small and clean.
+
+## Earlier work
+
+This session searched for earlier proofs. It found that another author, Zixuan He, announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain. The study therefore claims only the sharp constant in degree six and the case of equality, which the abstract of that preprint does not mention. If its full text contains them, this study will become a verified note. The session also corrected two credits to Eriksson.
+
+## Independent re-derivation
+
+This session was given only the statement, not our proof. It confirmed the bound, the equality case and the determinant factor with its own proof, which is shorter than ours and is now used in the text with an explanation of how it relates to the Lean proof.
