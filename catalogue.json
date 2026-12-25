@@ -1,5 +1,27 @@
 [
   {
+    "id": "OAMD-2026-0001",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "A growth bound for switched systems, attained by equiangular lines",
+    "field": "Control theory",
+    "one_line": "An upper bound on switched-system growth when energies are bounded and only cyclic switches avoid a loss. Ten equiangular lines in five dimensions attain it.",
+    "topics": [
+      "switched-systems",
+      "joint-spectral-radius",
+      "equiangular-lines",
+      "welch-bound",
+      "quadratic-forms"
+    ],
+    "lean_theorems": 77,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0001/",
+    "sha256sums": "8e426b13091bf07bf185194029866d1b86324a1a1086530b69cf7cb243b60510"
+  },
+  {
     "id": "OAMD-2026-0002",
     "version": 1,
     "date": "2026-12-25",

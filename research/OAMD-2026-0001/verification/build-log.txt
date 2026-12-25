@@ -1,0 +1,19 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Gram.frameCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Gram.frameSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Gram.frameExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Gram.exactRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Gram.tenCeiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Gram.tenAttain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Gram.tenExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0
