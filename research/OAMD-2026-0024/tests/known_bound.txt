@@ -1,0 +1,3 @@
+6500 cases with 2 <= b <= 14, b <= l <= 33, 1 <= k < l:
+the known bound equals bk exactly when b <= 3 or k <= l-b+2
+b = l = 4, k = 1, 2, 3: [4, 8, 11] while bk = [4, 8, 12]

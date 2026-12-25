@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived the proofs of Theorems 1, 2 and 3 and found no gaps. Its own brute-force computation of the zero forcing number agreed in 150 cases, and it checked the matrices in 95 small cases. It confirmed that Lean covers Theorems 1 and 2 and the corollary but not Theorem 3, as the text says. It asked for no changes.
+
+## Earlier work
+
+This session found that the printed conjecture had already been refuted publicly in October 2026, which the text now credits, and that two known routes give part of the lower bound. It found no earlier proof of the corrected conjecture and kept the label "candidate discovery". Several databases and one preprint text could not be consulted.
+
+## Independent re-derivation
+
+This session was first given only Theorem 1 and its corollary, not our proof, and proved both independently. It was then asked for the larger powers and for the matrix question without being told our answers. It found the same formula, after 477 exact computations, and proved it.

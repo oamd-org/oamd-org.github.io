@@ -1,0 +1,19 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'audit_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_fano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SlowFair.slowest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SlowFair.maxTime_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

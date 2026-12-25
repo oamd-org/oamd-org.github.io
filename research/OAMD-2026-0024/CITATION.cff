@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The zero forcing number of every power of a rectangular grid"
+abstract: "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails when one side is longer than the other in the wrong direction. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results."
+version: "OAMD-2026-0024-v1"
+date-released: "2026-12-25"
+keywords:
+  - "zero-forcing"
+  - "graph-powers"
+  - "grid-graphs"
+  - "minimum-rank"
+  - "orthogonal-polynomials"
+url: "https://oamd-org.github.io/research/OAMD-2026-0024/"

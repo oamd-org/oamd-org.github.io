@@ -1,0 +1,46 @@
+{
+  "id": "OAMD-2026-0022",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The slowest fair coupon collector: a Lean check of a known theorem",
+  "field": "Probability",
+  "one_line": "Lean-checked proof of a known theorem: the slowest fair coupon schemes are those whose missing sets form a Steiner system of pairs, if one exists.",
+  "summary": "Every box holds the same number of coupons, and each coupon is in equally many allowed boxes. Which boxes make a collector wait longest? Barak-Pelleg and Berend asked this in 2026. An anonymous paper of 25 November 2026 answered it whenever sets of at least two missing coupons can form a Steiner system of pairs: exactly these families are slowest. We found the same theorem and proof a month later and claim no discovery. We add a Lean check of the theorem for fair families.",
+  "topics": [
+    "coupon-collector",
+    "steiner-systems",
+    "block-designs",
+    "extremal-probability",
+    "coverage"
+  ],
+  "targets": [
+    "OAMD.SlowFair.tail_le",
+    "OAMD.SlowFair.coSteiner_of_eq_two",
+    "OAMD.SlowFair.tail_eq_of_coSteiner",
+    "OAMD.SlowFair.expTime_le",
+    "OAMD.SlowFair.expTime_eq_iff",
+    "OAMD.SlowFair.slowest",
+    "OAMD.SlowFair.full_slowest_two",
+    "OAMD.SlowFair.full_lt_steiner",
+    "OAMD.SlowFair.lintegral_coverTime",
+    "OAMD.SlowFair.fano_value",
+    "OAMD.SlowFair.full_lt_fano",
+    "OAMD.SlowFair.maxTime_projective"
+  ],
+  "origin": {
+    "text": "Anonymous, Extremal laws for coupon collection with group drawings, Zenodo, 25 November 2026, Theorem 3.1. It answers a question of Barak-Pelleg and Berend, arXiv:2606.28216v1, Introduction, page 2",
+    "url": "https://doi.org/10.5281/zenodo.24534721"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "2be28eaab699c178"
+}

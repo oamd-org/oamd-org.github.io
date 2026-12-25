@@ -1,0 +1,35 @@
+1. Every fair family with n <= 5
+   n=2 l=1: 1 families, max E[T] = 3, bound = 3
+   n=3 l=1: 1 families, max E[T] = 11/2, bound = 11/2
+   n=3 l=2: 1 families, max E[T] = 5/2, bound = 5/2
+   n=4 l=1: 1 families, max E[T] = 25/3, bound = 9
+   n=4 l=2: 7 families, max E[T] = 19/5, bound = 19/5
+   n=4 l=3: 1 families, max E[T] = 7/3, bound = 7/3
+   n=5 l=1: 1 families, max E[T] = 137/12, bound = 27/2
+   n=5 l=2: 13 families, max E[T] = 671/126, bound = 79/14
+   n=5 l=3: 13 families, max E[T] = 29/9, bound = 29/9
+   n=5 l=4: 1 families, max E[T] = 9/4, bound = 9/4
+2. Complements of Steiner systems attain the bound
+   Fano plane: n=7 l=4  E[T] = 47/12 = 3.9167, all l-subsets 257/68 3.7794
+   affine plane of order 3: n=9 l=6  E[T] = 73/22 = 3.3182, all l-subsets 5915/1826 3.2393
+   projective plane of order 3: n=13 l=9  E[T] = 127/36 = 3.5278, all l-subsets  3.3331
+3. The Fano lines themselves (l=3), example of Barak-Pelleg and Berend
+   E[T] = 163/30 = 5.4333, all 3-subsets 85691/15810 = 5.4201, bound 92/15 = 6.1333
+4. Random nonuniform laws with equal marginals (n=6)
+   l=1: smallest slack in 25 laws 4.3000
+   l=2: smallest slack in 25 laws 1.0976
+   l=3: smallest slack in 25 laws 0.1609
+   l=4: smallest slack in 25 laws 0.0200
+   l=5: smallest slack in 25 laws 0.0000
+5. Complements of projective planes against all l-subsets
+   q= 2: 3.9167 - 3.7794 = 0.1373
+   q= 3: 3.5278 - 3.3331 = 0.1947
+   q= 4: 3.3625 - 3.1341 = 0.2284
+   q= 5: 3.2733 - 3.0224 = 0.2509
+   q= 7: 3.1811 - 2.9018 = 0.2793
+   q= 8: 3.1545 - 2.8657 = 0.2889
+   q= 9: 3.1346 - 2.8380 = 0.2966
+   q=16: 3.0701 - 2.7447 = 0.3254
+   q=32: 3.0332 - 2.6874 = 0.3458
+   limit 1/e = 0.3679
+all checks passed

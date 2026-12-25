@@ -347,5 +347,49 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0019/",
     "sha256sums": "2db208786d3d2053239bd069b4eddceb405d15b78b3ef54384a819b7e0fda7c1"
+  },
+  {
+    "id": "OAMD-2026-0022",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The slowest fair coupon collector: a Lean check of a known theorem",
+    "field": "Probability",
+    "one_line": "Lean-checked proof of a known theorem: the slowest fair coupon schemes are those whose missing sets form a Steiner system of pairs, if one exists.",
+    "topics": [
+      "coupon-collector",
+      "steiner-systems",
+      "block-designs",
+      "extremal-probability",
+      "coverage"
+    ],
+    "lean_theorems": 45,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0022/",
+    "sha256sums": "e49f17bf15fcc0d2fca98bd0e66f23dbd7f94241d44bedb508b55d826661019b"
+  },
+  {
+    "id": "OAMD-2026-0024",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The zero forcing number of every power of a rectangular grid",
+    "field": "Graph theory",
+    "one_line": "Proof of a corrected conjecture: for 1 ≤ k < max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l).",
+    "topics": [
+      "zero-forcing",
+      "graph-powers",
+      "grid-graphs",
+      "minimum-rank",
+      "orthogonal-polynomials"
+    ],
+    "lean_theorems": 63,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
+    "sha256sums": "c3bab5f26bd1b71e669902917abcfffd4dad0e8137db00ab20ed05bfc01ad8bb"
   }
 ]

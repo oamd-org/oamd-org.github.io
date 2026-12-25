@@ -1,0 +1,15 @@
+# The slowest fair coupon collector: a Lean check of a known theorem
+
+**Verified note** · Probability · OAMD-2026-0022 · version 1 · 2026-12-25
+
+Every box holds the same number of coupons, and each coupon is in equally many allowed boxes. Which boxes make a collector wait longest? Barak-Pelleg and Berend asked this in 2026. An anonymous paper of 25 November 2026 answered it whenever sets of at least two missing coupons can form a Steiner system of pairs: exactly these families are slowest. We found the same theorem and proof a month later and claim no discovery. We add a Lean check of the theorem for fair families.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0022/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [Anonymous, Extremal laws for coupon collection with group drawings, Zenodo, 25 November 2026, Theorem 3.1. It answers a question of Barak-Pelleg and Berend, arXiv:2606.28216v1, Introduction, page 2](https://doi.org/10.5281/zenodo.24534721).
+
+AI-generated. No human or peer review. No discovery is claimed.
