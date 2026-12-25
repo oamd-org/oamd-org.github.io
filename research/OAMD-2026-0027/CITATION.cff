@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The first free coefficient of alpha-convex functions for nonpositive alpha"
 abstract: "Alpha-convex functions are analytic functions on the unit disk, on a scale that includes starlike and convex functions. Suppose that such a function begins z + a zⁿ⁺¹. Which values can a take? For every real alpha at most 0 and every n at least 1, the answer is a closed disk about zero with an explicit radius. Each boundary value belongs to exactly one function, given by a formula. For n = 2 and alpha below −1 this confirms that a bound proved by Kazantsev in 2018 is sharp."
-version: "OAMD-2026-0027-v2"
+version: "OAMD-2026-0027-v3"
 date-released: "2026-12-25"
 keywords:
   - "geometric-function-theory"

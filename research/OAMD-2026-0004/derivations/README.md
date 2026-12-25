@@ -289,7 +289,7 @@ Inequality (1), the question answered here and the wider Question 4 are due to F
 Holmsen [1]. We used version 1 of 20 August 2026, the only version listed on 25 December 2026.
 Two of their results already cover part of the ground.
 
-* Their Theorem 2 proves (1) when the clique complex of $G$ is 2-Leray: the complex formed by all
+* Their Theorem 2 proves (1) when $G$ has no induced four-cycle and its clique complex is 2-Leray: the complex formed by all
   cliques, and each of its induced subcomplexes, has no homology in dimension two or higher, with
   coefficients in a fixed field.
   Adding a universal vertex turns the complex into a cone. Its induced subcomplexes are cones or

@@ -9,7 +9,7 @@ This session re-derived the theorems on negative parameters, the example with a 
 
 ## Earlier work
 
-This session read Dziok's papers of 2013 and 2014, which already state one of the estimates and wrongly claim that it is always sharp. It added two credits to Elin, Jacobzon and Tuneski and one to a public Lean file. It found no earlier source for the main cases. Two older papers could not be read, and the study names them.
+This session read Dziok's papers of 2013 and 2014, which already state one of the estimates and wrongly claim that it is always sharp. For version 3 it checked in the sources that two statements first presented as new are short consequences of classical theorems. The study says so now. Two older papers could not be read.
 
 ## Independent re-derivation
 

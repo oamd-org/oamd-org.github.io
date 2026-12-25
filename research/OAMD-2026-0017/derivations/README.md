@@ -255,7 +255,7 @@ bound for $\ell_1^2$ and the strict inequality for $\ell_1^3$.
 
 A specialist would find the ingredients familiar. Step 1 is contained in formula (2) of [1], which is proved there by the same alignment argument, and Step 4 is elementary
 algebra. The step that makes the proof short is the interpolation in Step 3, which reduces a problem with several free
-parameters to three numbers $P$, $R$ and $r$.
+parameters to three numbers $P$, $R$ and $r$. This step is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex Grothendieck constant for $2\times2$ matrices is $1$ [5]. Applied to the matrix with rows $u$ and $rv$, this gives the inequality $\sqrt{1-ks^2}+rsR\le M(r)$ that Case B uses. Our proof does not use it.
 
 We found no earlier determination of this value. Novelty is not established. The question was two
 days old at the time of writing, so there may be parallel work that we cannot see.
@@ -281,3 +281,7 @@ days old at the time of writing, so there may be parallel work that we cannot se
 
 [4] J. Alonso and P. Martín. *Some results on the Dunkl–Williams constant.*
 [arXiv:2604.02918v2](https://arxiv.org/abs/2604.02918v2), 2026.
+
+[5] A. Tonge. *The complex Grothendieck inequality for $2\times2$ matrices.* Bulletin de la Société Mathématique de Grèce (N.S.) 27 (1986), 133–136.
+We read the version in [report TR/04/85 of Brunel University](https://bura.brunel.ac.uk/bitstream/2438/2310/1/TR_04_85.pdf) (1985).
+That Davie and Haagerup proved it independently is said in G. Pisier, [arXiv:1101.4195](https://arxiv.org/abs/1101.4195).

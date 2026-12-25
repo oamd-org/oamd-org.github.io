@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0017, version 4\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0017, version 5\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -299,8 +299,7 @@ $\ell_1^2$ and the strict inequality for $\ell_1^3$.
 
 A specialist would find the ingredients familiar. Step 1 is contained in formula (2) of [1],
 which is proved there by the same alignment argument, and Step 4 is elementary algebra. The step that makes the proof short is the
-interpolation in Step 3, which reduces a problem with several free parameters to three numbers $P$,
-$R$ and $r$.
+interpolation in Step 3, which reduces a problem with several free parameters to three numbers $P$, $R$ and $r$. This step is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex Grothendieck constant for $2\times2$ matrices is $1$ [5]. Applied to the matrix with rows $u$ and $rv$, this gives the inequality $\sqrt{1-ks^2}+rsR\le M(r)$ that Case B uses. Our proof does not use it.
 
 We found no earlier determination of this value. Novelty is not established. The question was two
 days old at the time of writing, so there may be parallel work that we cannot see.
@@ -329,6 +328,10 @@ Mathematical Monthly 71 (1964), 890--891.
 
 [4] J. Alonso and P. Mart\'{\i}n. \emph{Some results on the Dunkl--Williams constant}.
 arXiv:2604.02918v2, 2026.
+
+[5] A. Tonge. \emph{The complex Grothendieck inequality for $2\times2$ matrices}. Bulletin de la
+Soci\'et\'e Math\'ematique de Gr\`ece (N.S.) 27 (1986), 133--136. We read the version in report TR/04/85 of Brunel
+University (1985). That Davie and Haagerup proved it independently is said in G. Pisier, arXiv:1101.4195.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements listed in

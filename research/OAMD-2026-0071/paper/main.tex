@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0071\hfill EXTREMAL COMBINATORICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0071, version 2\hfill EXTREMAL COMBINATORICS\qquad \thepage}
 \def\@listi{\leftmargin1.4em\topsep2pt\itemsep2pt\parsep0pt}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
@@ -27,7 +27,7 @@
 \begin{document}
 {\LARGE\bfseries The set-tuple inequality of O'Neill and Verstra\"ete\\[2pt] is not tight beyond $t=2$\par}
 
-{\large\itshape For $t\ge3$ the bound 1 can be replaced by $1/2$, and six permutations reach $1/2$\par}
+{\large\itshape For $t\ge3$ the bound 1 can be replaced by $1/2$, and six permutations reach $1/2$ for $t=3$\par}
 \medskip\hrule\medskip
 
 \textbf{Summary.} In 1965 Bollob\'as proved an inequality for pairs of finite sets that is now a standard tool. J. O'Neill and J. Verstra\"ete generalised it in 2021 from pairs to tuples, with a parameter $t$. The case $t=2$ contains the old inequality, and there the bound 1 is reached. The authors had no example that reaches it for any $t>2$, and asked whether their inequality is tight in general. It is not. For every $t\ge3$ the sum is at most $1/2$, and it tends to 0 when the number of indices grows. The value $1/2$ is reached for $t=3$, by the six permutations of $1,2,3$. The bound and this example are checked in Lean. That no other example reaches $1/2$ has a written proof only.

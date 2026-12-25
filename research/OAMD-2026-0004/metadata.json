@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0004",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Several sentences about the paper of Fløystad and Holmsen left out a condition. Their Theorem 2 and Proposition 19 are for graphs without an induced four-cycle. The text now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "Adding universal vertices preserves a triangle-density bound",
@@ -40,5 +51,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "66913949e7a2d633"
+  "content_digest": "ca3b9076740b2186"
 }

@@ -8,7 +8,7 @@ reports, as numerical evidence only, that $LR\ge-(k-2)/(k-1)$ in degree $2k$. On
 the newest release of the repository was 1.0.1 of 9 December 2026. We found no later version that settles either statement.
 
 **An earlier announcement of the conjecture.** Zixuan He's preprint *Finite-dimensional minima of signed exponential moments*,
-dated 13 December 2026, announces $\Delta>\frac12$ for every even degree, hence Conjecture 7.1, and the minimum on the sphere for every odd
+dated 13 December 2026, announces $\Delta>\frac12$ for every even degree from four on, hence Conjecture 7.1, and the minimum on the sphere for every odd
 number of variables. Zenodo removed the record on 18 December 2026. The removal notice gives a moderation reason and names no mathematical error. We read the [abstract kept by DataCite](https://api.datacite.org/dois/10.5281/zenodo.25147961)
 and could not obtain the proof. This announcement is earlier than our work. We therefore claim nothing new about the sign of $\Delta$, the saddle
 property, or the consequence that local minima have at most two values. For that consequence, Eriksson's Theorem 1.4(3) already excludes a repeated middle value.
@@ -22,6 +22,8 @@ The abstract does not mention $LR\ge-\frac12$ in degree six, an equality case, o
 - the proof that equality holds only when the middle value is zero, and that the point is then symmetric,
 - the resulting bound $\Delta\ge\frac34$, with equality only at $(-1,0,1)/\sqrt2$ up to order,
 - a written argument that $-\frac12$ cannot be improved for unequal outer multiplicities if the dimension is free.
+
+Part 1 of the theorem is not new. Eriksson's Theorem 1.4 states that $L$ is positive at every critical point, and that the three slopes have the signs $+,-,+$ if there are three distinct values.
 
 That symmetric points attain both constants is not new. Eriksson's Theorem 1.4(4) gives $LR=-(k-2)/(k-1)$ and $\Delta=\frac12+\frac r{2k-2}$ at every point with multiplicities $(r,1,r)$. In degree six these are $-\frac12$, and $\frac34$ for $r=1$.
 

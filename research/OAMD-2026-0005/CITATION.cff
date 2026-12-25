@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "A sharp residue bound for three-value critical points in degree six"
 abstract: "Where is the degree-six complete homogeneous polynomial smallest on the unit sphere? Critical points with three different values are the hard case. When the middle value occurs once, such a point is a saddle if one number is positive, and the uncertain part of that number is a scaled sum of three reciprocal slopes. We prove Eriksson's numerically predicted bound of -1/2 for that sum. The saddle property was announced earlier by Zixuan He. The candidate contribution is the proof of the bound and that only symmetric points attain it."
-version: "OAMD-2026-0005-v3"
+version: "OAMD-2026-0005-v4"
 date-released: "2026-12-25"
 keywords:
   - "symmetric-polynomials"

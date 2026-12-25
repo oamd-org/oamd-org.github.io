@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session first proved all claims itself, then checked every proof in the text, including the second derivation and the remark on the minimisation problem, and restated the theorems in Lean in its own words; they follow from the study's theorems. It found no error in the proofs. One computed number in the section on open points disagreed with the program's output and is corrected.
+
+## Earlier work
+
+This session found no earlier statement of the exact range, but two papers that are closer than those cited before: one from 2016 uses the same method for positive parameters, and one from 2024 contains the same bound in another form. Both are now credited. It also noticed that the study settles the case α = −1 completely, which the text now says. Two papers from 1978 and 1979 could not be read. The study is a note.
+
+## Independent re-derivation
+
+This session was given only the claims and proved them all again: the exact range of the parameter for every gap length, the maximum of the first coefficient, the sufficient bound for it, and the function that shows where such a bound cannot exist. No extra assumption is needed. It could not open the page with the original question. The remark on a second problem in the same paper was not in its list.

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0017",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -29,6 +29,14 @@
       "changes": [
         "The page on Lean said that \"we\" compared the formal definition with the source. AI systems did this, and no human. The page now says so.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "One step of the proof is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex Grothendieck constant for 2×2 matrices is 1. The text now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -65,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "cc0db2313c4f0165"
+  "content_digest": "aacbb0962b297edc"
 }

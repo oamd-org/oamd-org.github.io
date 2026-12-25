@@ -99,9 +99,10 @@ factor $2$ is real for short sums and small for long ones.
 
 **What is new and what is not.** The factor $2$, and the fact that it is best possible for general
 sequences and for stationary Markov chains when all $n$ are taken together, were known [1, 2]. The
-bound in Theorem 1 is one short step beyond the proof in [1]. The sharpness for each $n$, the
-strictness and the constant in Theorem 3 are short consequences of classical prediction theory
-once the link to it is made, as Section 10 explains. What we have not found elsewhere is this link to
+bound in Theorem 1 is one short step beyond the proof in [1]. Once the link to prediction theory is
+made, the sharpness for each $n$ and the strictness are short consequences of classical results, and the
+constant in Theorem 3 follows from a formula of Bénéteau, Manolaki and Seco [7], as Section 10
+explains. What we have not found elsewhere is this link to
 tangent copies, the resulting exact factors, and the finite Markov chains that approach or attain them.
 
 ## 3. A worked example with two terms
@@ -326,12 +327,22 @@ closely tied to classical prediction theory. If forecasts are linear in past inn
 factor is $1+\sqrt{1-R/n}$, where $R$ is the error variance when the moving sum
 $W_t=Z_t+\dots+Z_{t-n+1}$, with innovations of variance one, is predicted linearly from its own
 past. For the whole past $R=1$ by the formula of Kolmogorov and Szegő, see Theorem 3 in Bingham [4],
-because the zeros of $1+z+\dots+z^{n-1}$ lie on the unit circle. For memory $m$ the number $R$ is the
-prediction error from $m$ past values, a ratio of two Toeplitz determinants with entries
-$\max(n-|i-j|,0)$. Matrices of this form were inverted by Rehnqvist [5], whose paper we know only
-through the survey of Dow [6]. The closed form in Theorem 3 may therefore be known in that setting.
+because the zeros of $1+z+\dots+z^{n-1}$ lie on the unit circle.
 
-We found no earlier proof. Novelty is not established.
+For memory $m$ the number $R$ is the prediction error from $m$ past values. It is the smallest sum of
+squared coefficients of $p(z)\,(1+z+\dots+z^{n-1})$ over all polynomials $p$ of degree at most $m$ with
+$p(0)=1$. This number follows from a known formula. For any polynomial $f$ with simple nonzero zeros,
+Bénéteau, Manolaki and Seco [7, Corollary 1.2] give the multiple of $f$ by a polynomial of degree at most
+$m$ that is closest to $1$, and its squared distance $D$ from $1$, by solving a linear system with one
+unknown for each zero. One has $R=1/(1-D)$. For $f=1+z+\dots+z^{n-1}$ the zeros are the $n$-th roots of unity
+other than $1$, and sorting the indices $0,\dots,n+m-1$ by their residue modulo $n$ solves the system. The
+result is $D=H/(1+(L_n+1)H)$, which gives the value of $R$ in Section 6, and the closest multiple of $f$, divided by its
+constant term, has the coefficients $e_j$. For $n=2$ this is Example 2.3 of [7], with $-z$ in place of $z$. The authors of [7] say that this case was already in a paper of Bénéteau, Khavinson, Liaw, Seco and Sola from 2016, which we have not opened. So the constant in Theorem 3
+and its residual vector are not new as facts about polynomials. The number $R$ is also a ratio of two Toeplitz determinants with
+entries $\max(n-|i-j|,0)$. Matrices of this form were inverted by Rehnqvist [5], whose paper we know only
+through the survey of Dow [6].
+
+We found no earlier statement of these results for tangent copies. But the constants are short consequences of the known results above. Novelty is not established.
 
 ## 11. Limits
 
@@ -369,3 +380,8 @@ Academic Press, 1989, 237–265. Cited from the reference list of [1].
 
 [6] M. Dow. *Explicit inverses of Toeplitz and associated matrices.* ANZIAM J. 44(E) (2003),
 E185–E215. [Article page](https://journal.austms.org.au/ojs/index.php/ANZIAMJ/article/view/493).
+
+[7] C. Bénéteau, M. Manolaki and D. Seco. *Boundary behavior of optimal polynomial approximants.*
+Constructive Approximation 54 (2021), 157–183,
+[doi:10.1007/s00365-020-09508-z](https://doi.org/10.1007/s00365-020-09508-z). We used the preprint
+[arXiv:1901.00694v2](https://arxiv.org/abs/1901.00694v2), Corollary 1.2 and Example 2.3.

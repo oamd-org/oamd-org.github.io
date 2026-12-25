@@ -1,8 +1,6 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery, and a close call. We found no earlier statement of the sharp factor
-at a fixed length, but the constants follow in a few lines from classical prediction theory.
-Novelty is not established.
+**Status.** A verified note. We claim no discovery. We found no earlier statement of the sharp factor at a fixed length, but the constants follow in a few lines from known results on prediction and on polynomial approximation. Earlier versions of this study called it a candidate discovery. Novelty is not established.
 
 ## Closest earlier work
 
@@ -30,7 +28,9 @@ data of the journal article from Crossref and did not compare its text with the 
   Woyczyński.
 - The exact constants can be read off from classical prediction theory. The best factor is $1+\sqrt{1-R/n}$, where $R$ is the error of the best
   linear prediction of a moving sum of $n$ innovations from its own past. For the whole past $R=1$ by the formula of Kolmogorov and Szegő
-  ([Bingham](https://arxiv.org/abs/1108.0368), Theorem 3). For finite memory $R$ is a ratio of determinants of a band matrix whose inverse was given by
+  ([Bingham](https://arxiv.org/abs/1108.0368), Theorem 3). For finite memory $R$ and the residual vector follow in a few lines from a formula of
+  [Bénéteau, Manolaki and Seco](https://arxiv.org/abs/1901.00694v2) (Constructive Approximation 54, 2021), Corollary 1.2, applied to the polynomial $1+z+\dots+z^{n-1}$.
+  For $n=2$ this is their Example 2.3, with $-z$ in place of $z$. They say that this case was already in a paper of [Bénéteau, Khavinson, Liaw, Seco and Sola](https://doi.org/10.1112/jlms/jdw057) from 2016, which we have not opened. The same $R$ is a ratio of determinants of a band matrix whose inverse was given by
   [Rehnqvist, 1972](https://doi.org/10.1007/BF01932677), which we know only through a
   [survey by Dow](https://journal.austms.org.au/ojs/index.php/ANZIAMJ/article/view/493). What we add is the link to tangent copies and the finite chains.
 
@@ -38,7 +38,7 @@ The upper bound of Theorem 1 is a short step beyond the first paper. The last in
 uncorrelated with all forecasts in the window, and the Cauchy–Schwarz inequality does the rest.
 We do not present the bound alone as a contribution.
 
-## The candidate contribution
+## What this study adds
 
 - The link between tangent copies and prediction theory, which we have not found elsewhere.
 - Through it, the exact factor 1+√(1−1/n) for each fixed length n under stationarity, the fact that
@@ -54,7 +54,8 @@ variances. On 25 December 2026 we searched again for the constant, for improveme
 for sums of conditional means of stationary sequences. Neither search found an earlier statement.
 
 The project's notes of 21 December 2026 already name the connection to prediction theory described above. A review on 25 December 2026 also searched
-the literature on linear prediction. It confirmed the connection and did not find the factor for tangent copies stated there. We
+the literature on linear prediction. It confirmed the connection and did not find the factor for tangent copies stated there. A later check on the
+same day looked at polynomial approximation and found the formula of Bénéteau, Manolaki and Seco named above. We
 did not open Rehnqvist's paper, did not search theses in depth, and have not contacted the authors. An anonymous preprint of 12 December 2026,
 [doi:10.5281/zenodo.25130960](https://doi.org/10.5281/zenodo.25130960), treats decoupling for martingales. We read its
 first two pages and searched the full text. It treats Lᵖ constants in Banach spaces and does not consider stationary processes.

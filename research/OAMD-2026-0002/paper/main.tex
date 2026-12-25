@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0002, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0002, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 
@@ -179,7 +179,9 @@ choices $u=1$ and $u=0,x=1$ in the respective tests cannot occur.
 \topic{What must still be proved}
 When $\alpha<-2$ the coefficient obstruction disappears. For $\alpha\ge0$ every eligible
 input is known to occur [4, p. 39, citing 13]. Following the image question
-in [6], we show that the same holds here. We then compute the
+in [6], we show that the same holds here. This is a short consequence of classical
+theorems, as the section on sources explains. We give a direct proof, which is
+the one that Lean checks. We then compute the
 determinant in its Schur parameters, optimize over the complex disks,
 and give a maximizing input. The image assertion here concerns only this strict range.
 
@@ -219,6 +221,11 @@ Schwarz's lemma gives $\Re V(s)\le s$ for $0<s<1$. Hence
  2\lambda=V'(1)=\lim_{s\uparrow1}\frac{1-\Re V(s)}{1-s}\ge1 ,
 \]
 a contradiction. It follows that $\Re Q>0$ everywhere.
+
+This step is a case of a known theorem of Miller and Mocanu [15, Theorem 2.3b], with
+$\psi(q,s;z)=s-\lambda Y(z)q+\lambda$ and the comparison function $(1+z)/(1-z)$. At its boundary value
+$i\rho$ the theorem asks that $\psi\ne0$ for $s=-m(1+\rho^2)/2$ and every $m\ge1$. For $\rho\ne0$ the imaginary
+part of $\psi$ is $-\lambda\rho\,\Re Y(z)\ne0$. For $\rho=0$ we have $\psi=\lambda-m/2<0$, since $\lambda<1/2$.
 
 \topic{Reconstruction}
 Set $P=1/Q$ and
@@ -380,10 +387,23 @@ Lobachevskii J. Math. 39 (2018), 1367--1369.
 Inclusion and the starlike estimate are classical [2,3]. Miller and Mocanu
 [4, pp. 35--36] already use the Koebe rotations in $M_\alpha$ for $-2\le\alpha\le0$, and record that
 functions in $M_\alpha$ are bounded when $|\alpha|>2$. These facts give the central maximum directly.
-For the phase calculation compare [5, Lemmas 3.2 and 3.3 and
-Proposition 3.7]. The final optimization over the radius is separate.
+The maximum over $x$ and $y$ at a fixed radius is not new. In the notation of [5] it is
+$\Omega(0,j,a,-e,d/2)$, and [5, Theorem 3.1] gives its value. For $0<r<1$ this is $M(u)$ if $K\le0$ or $d(e-a)\ge4ae$,
+and at most $V(u)$ otherwise. The final optimization over the radius is separate.
 The outer value was proposed in [1]. We prove the global bound and
-analytic attainment. The classical bounds in [7] may give a shorter
+analytic attainment.
+
+The existence of the maximizing function below $-2$ is a short consequence of a theorem of
+Marx and Strohh\"acker, quoted in [14, p. 14]: if $\Re(zk'/k)>\frac12$ on the disk, then
+$\Re(k/z)>\frac12$. Let $h$ be normalized with $zh'/h=Y$ and put $k=z(h/z)^{1/2}$. Then
+$zk'/k=(1+Y)/2$, so $|(h/z)^{-1/2}-1|<1$. Now $e^{-B_0}=(h/z)^{-\lambda}$ is the power
+$2\lambda<1$ of $(h/z)^{-1/2}$. The binomial series gives $|e^{-B_0}-1|<1$, and Schwarz's lemma
+improves this to $|e^{-B_0}-1|\le|z|$. Since
+$R(z)-1=-\lambda\int_0^1t^{-\lambda-1}(e^{-B_0(tz)}-1)\,dt$, it follows that
+$|R-1|\le\frac{\lambda}{1-\lambda}|z|<1$. So $R$ and $Q$ have no zeros, which is all that the
+reconstruction needs. We found no earlier statement of this consequence.
+
+The classical bounds in [7] may give a shorter
 route to the upper estimate, as discussed below. Priority remains uncertain.
 
 AI-generated research. No human or peer review. Lean checks
@@ -468,4 +488,12 @@ cercle unit\'e, Arkiv f\"or Matematik, Astronomi och Fysik 27A(1) (1940), 1--8.
 
 [13] S. S. Miller, P. T. Mocanu and M. O. Reade, Bazilevi{\v c} functions and generalized convexity,
 Revue Roumaine de Math\'ematiques Pures et Appliqu\'ees 19 (1974), 213--224.
+
+[14] M. Elin, F. Jacobzon and N. Tuneski, The Fekete--Szeg\"o problem and filtration of generators,
+arXiv:2111.04176v1 (2021). It cites A. Marx, Math. Ann. 107 (1932), 40--67, and E. Strohh\"acker,
+Math. Z. 37 (1933), 356--380, which we have not read.
+
+[15] S. S. Miller and P. T. Mocanu, Differential Subordinations: Theory and Applications, Marcel Dekker,
+New York, 2000, Theorem 2.3b, p.\ 28. We read the theorem as restated in S. Anand, S. Kumar and V. Ravichandran,
+arXiv:1904.00194, Theorem 2.1, not in the book.
 \end{document}

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0029",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,15 @@
         "The text said that two steps of the proof \"only\" give an upper bound of 1 in a range that this study leaves open. They give a little more in part of it. The word is gone.",
         "A proof step is now explained more precisely. The proof that certain coefficients are not zero now gives the reason.",
         "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The study presented the end point alpha = -2 of Theorem 1 and the case beta < 0 of Theorem 5 as new. A later check showed that both follow quickly from classical theorems, one of Marx and Strohhäcker and one of Suffridge. We found neither result in print, but the main step for beta < 0 is a lemma of Ruscheweyh (1977) in another form. The text now says so and gives the arguments. It also no longer calls new the maximum of |γ₂| in Theorem 3 and the existence of extremal functions in part (a) of Theorem 4, because both follow quickly from Theorem 1 and classical facts.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -58,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "8880025abc2e3bb9"
+  "content_digest": "673bf90d61729887"
 }

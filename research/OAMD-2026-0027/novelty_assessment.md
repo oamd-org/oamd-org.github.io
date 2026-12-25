@@ -2,8 +2,7 @@
 
 **No discovery is claimed. This is a verified note.** For $\alpha<-1$, functions that reach Kazantsev's bound follow quickly from the study
 [OAMD-2026-0002](https://oamd-org.github.io/research/OAMD-2026-0002/). It proves that for $\alpha<-2$ every analytic function with positive real
-part and value 1 at the origin occurs as the expression $J$ of an $\alpha$-convex function. Use it with $n\alpha$ in place of $\alpha$ and replace $z$ with $z^n$. An
-expert would find this step, and the proof as a whole, routine.
+part and value 1 at the origin occurs as the expression $J$ of an $\alpha$-convex function. Use it with $n\alpha$ in place of $\alpha$ and replace $z$ with $z^n$. An expert would find this step, and the proof as a whole, routine. The statement taken from that study is itself a short consequence of a classical theorem of Marx (1932) and Strohhäcker (1933), as version 3 of the study explains.
 
 **The question.** [Kazantsev (2018)](https://doi.org/10.1134/S199508021809041X), Section 2, p. 1368, states as a hypothesis that the
 bound $|a_3|\le1/|2\alpha+1|$ is sharp for $\alpha<-1$ among $\alpha$-convex functions with $a_2=0$. We read the

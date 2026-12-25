@@ -38,7 +38,7 @@ the arXiv listed only version 1. We read the definition, Theorem 5.1 with its pr
   the value for L₁ spaces of dimension three or more.
 
 The proof is short and uses standard tools: the duality formula (2) of the source, a one-parameter
-family of phases, and elementary algebra. A specialist could have found it. Its value is that it settles the
+family of phases, and elementary algebra. The step with the family of phases also follows from a theorem of Davie, Haagerup and Tonge, that the complex Grothendieck constant for 2×2 matrices is 1. A specialist could have found the proof. Its value is that it settles the
 question as asked.
 
 ## The search and its limits

@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0098",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Alpha-convex functions with a gap: when every expression occurs",
+  "field": "Complex analysis",
+  "one_line": "For negative α, every analytic 1+O(z^p) with positive real part on the disk comes from an α-convex function exactly when p ≥ 2/|α|.",
+  "summary": "Alpha-convex functions are defined by an expression that must have positive real part on the unit disk. In 2018 Kazantsev asked which such expressions occur. Our study OAMD-2026-0029 showed that all occur exactly when α ≤ −2 or α ≥ 0. This note extends that result: all expressions 1+O(z^p) occur exactly when α ≤ −2/p or α ≥ 0. Between −2/p and −2/(p+1), a small first coefficient is enough and a large one is impossible. The proof is a short application of a known lemma.",
+  "topics": [
+    "geometric-function-theory",
+    "alpha-convex-functions",
+    "caratheodory-class",
+    "differential-subordination"
+  ],
+  "targets": [
+    "OAMD.Gap.gapImage",
+    "OAMD.Gap.gapInside",
+    "OAMD.Gap.gapEasy",
+    "OAMD.Gap.maxLead",
+    "OAMD.Gap.small",
+    "OAMD.Gap.noBall",
+    "OAMD.Gap.notReached"
+  ],
+  "origin": {
+    "text": "A. V. Kazantsev, On some “collateral” effects in the alpha-convex theory, Lobachevskii J. Math. 39 (2018), Open problem, p. 1367",
+    "url": "https://doi.org/10.1134/S199508021809041X"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "3d58b1ae7a089fd5"
+}

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0027",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,15 @@
       "date": "2026-12-25",
       "changes": [
         "Two sentences used \"he\" for the author of a cited paper, whose pronouns we do not know. They now use the name or speak of the paper.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "This note uses a statement of OAMD-2026-0002 on which expressions occur for alpha < -2. The text credited it to that study alone. It is a short consequence of a classical theorem of Marx and Strohhäcker, and the text now says so.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -44,5 +53,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "757810fe75d4c979"
+  "content_digest": "faf4c1506c5ee4f4"
 }

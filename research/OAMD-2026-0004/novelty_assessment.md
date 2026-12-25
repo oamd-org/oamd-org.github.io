@@ -9,8 +9,7 @@ the source of the bound and of the question. On 25 December 2026 arXiv listed no
 read these parts of version 1.
 
 * **Inequality (6).** The upper bound for the triangle density in terms of edge density and clique
-  number. Our (1) is the same inequality. Their Theorem 2 proves it when the clique complex is
-  2-Leray, which means that no induced subcomplex has homology in dimension two or higher, with
+  number. Our (1) is the same inequality. Their Theorem 2 proves it for graphs without an induced four-cycle whose clique complex is 2-Leray, which means that no induced subcomplex has homology in dimension two or higher, with
   coefficients in a fixed field.
 * **Question 4.** Does (6) hold for every graph without an induced four-cycle? This study does
   not decide it. The companion study OAMD-2026-0015 answers it in the negative.
@@ -22,8 +21,7 @@ read these parts of version 1.
 ## What was already covered
 
 If the clique complex of $G$ is 2-Leray, it stays so after a universal vertex is added. Every
-induced subcomplex is then either an old one or a cone. So Theorem 2 of the source gives the
-weak inequality for these graphs at once. The source does not state this deduction, though it uses
+induced subcomplex is then either an old one or a cone. A universal vertex also creates no induced four-cycle. So Theorem 2 of the source gives the weak inequality at once when $G$ has no induced four-cycle and its clique complex is 2-Leray. The source does not state this deduction, though it uses
 joins of this kind as examples after Proposition 19. Credit for the 2-Leray case belongs to
 Fløystad and Holmsen. Theorem 20 reaches universal vertices only when $G$ is complete.
 
@@ -52,7 +50,7 @@ $2\mu\ge h$, which is of order $h^2/8$. We found no earlier statement of the lem
 perhaps in the language of complements, where it concerns graphs with no two edges forming an
 induced matching.
 
-For 2-Leray graphs with an edge, Proposition 19 of Fløystad and Holmsen with $g=4$ states an estimate
+For 2-Leray graphs with an edge and no induced four-cycle, Proposition 19 of Fløystad and Holmsen with $g=4$ states an estimate
 that reads $4m\ge(h+1)(h+2)$ in our notation. This is stronger where it applies. As printed in
 version 1, the first inequality of (28) needs a further condition for small $h$. The path on three vertices
 meets the stated hypotheses, with $n=3$, $\omega=2$ and one missing edge. The left side of (28)
@@ -60,8 +58,7 @@ is then $\frac13$ and the middle term is $\frac12$. The clique bound (29) that t
 authors draw from (28) appears to be unaffected. Nothing in this study uses Proposition 19.
 
 Since $4m\le2(1-\varepsilon)n^2$, the lemma gives $\kappa\ge1-\sqrt{2(1-\varepsilon)}$ for every graph
-without an induced four-cycle. Fløystad and Holmsen state this bound, (29) with $g=4$, for 2-Leray
-graphs. It is larger than Holmsen's general bound ([Theorem 1.1](https://arxiv.org/abs/1903.00245), quoted as (2) in the source)
+without an induced four-cycle. Fløystad and Holmsen state this bound, (29) with $g=4$, for the 2-Leray graphs among them. It is larger than Holmsen's general bound ([Theorem 1.1](https://arxiv.org/abs/1903.00245), quoted as (2) in the source)
 when $4\sqrt2-5<\varepsilon<1$, where $4\sqrt2-5\approx0.657$. This deduction from the lemma is a written argument that Lean
 does not check. A short
 search found no earlier statement for all such graphs, but it may be known.

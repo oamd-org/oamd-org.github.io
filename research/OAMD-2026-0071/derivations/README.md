@@ -1,6 +1,6 @@
 # The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2
 
-*For t ≥ 3 the bound 1 can be replaced by 1/2, and six permutations reach 1/2*
+*For t ≥ 3 the bound 1 can be replaced by 1/2, and six permutations reach 1/2 for t = 3*
 
 **Summary.** In 1965 Bollobás proved an inequality for pairs of finite sets that is now a standard tool. J. O'Neill and J. Verstraëte generalised it in 2021 from pairs to tuples, with a parameter $t$. The case $t=2$ contains the old inequality, and there the bound 1 is reached. The authors had no example that reaches it for any $t>2$, and asked whether their inequality is tight in general. It is not. For every $t\ge3$ the sum is at most $1/2$, and it tends to 0 when the number of indices grows. The value $1/2$ is reached for $t=3$, by the six permutations of $1,2,3$. The bound and this example are checked in Lean. That no other example reaches $1/2$ has a written proof only.
 

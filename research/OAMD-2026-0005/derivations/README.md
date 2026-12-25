@@ -14,7 +14,7 @@ We write $h_j(z,x)$ for the value on the list with one extra entry $z$, and $h_j
 
 Hunter [2] proved in 1977 that $h_{2k}$ is positive away from the origin, and conjectured its minimum on the unit sphere for even $n$. Brazitikos and Pandis [3] proved that conjecture. The proof of their Proposition 3.3 shows that a critical point has at most three distinct values. With odd $n$ in mind, Eriksson [1] studied the critical points further. Theorem 1.4 of [1] proves the same fact in another way. It also computes the second-order behaviour at such a point. If the middle value occurs once, the second derivative is negative in some direction along the sphere exactly when a certain number $\Delta$, the *determinant factor* defined below, is positive. Such a point is a saddle.
 
-Eriksson proves $\Delta>0$ in degree four, and in every even degree when the smallest and largest values occur equally often. In that symmetric case, with multiplicities $(r,1,r)$, Theorem 1.4(4) of [1] gives the exact values $-(k-2)/(k-1)$ for the scaled sum of reciprocal slopes and $\frac12+\frac r{2k-2}$ for $\Delta$ in degree $2k$. Conjecture 7.1 of [1] asserts $\Delta>0$ for all degrees $2k\ge6$, all $n\ge4$ and unequal outer multiplicities. The text after the conjecture reports two stronger patterns seen in numerical tests. The second one says that the scaled sum $LR$ defined below is at least $-(k-2)/(k-1)$. In degree six, where $k=3$, this value is $-1/2$. This study proves that second pattern in degree six, and shows that only symmetric points attain the value.
+Eriksson proves $\Delta>0$ in degree four, and in every even degree when the smallest and largest values occur equally often. Here and below, even degrees are at least four. In that symmetric case, with multiplicities $(r,1,r)$, Theorem 1.4(4) of [1] gives the exact values $-(k-2)/(k-1)$ for the scaled sum of reciprocal slopes and $\frac12+\frac r{2k-2}$ for $\Delta$ in degree $2k$. Conjecture 7.1 of [1] asserts $\Delta>0$ for all degrees $2k\ge6$, all $n\ge4$ and unequal outer multiplicities. The text after the conjecture reports two stronger patterns seen in numerical tests. The second one says that the scaled sum $LR$ defined below is at least $-(k-2)/(k-1)$. In degree six, where $k=3$, this value is $-1/2$. This study proves that second pattern in degree six, and shows that only symmetric points attain the value.
 
 ## The theorem
 
@@ -36,7 +36,7 @@ $$
 
 **About the hypotheses.**
 
-- The *multiplier* $L$ is positive automatically. It is a conclusion here, not an assumption.
+- The *multiplier* $L$ is positive automatically. It is a conclusion here, not an assumption. On the unit sphere this is Hunter's theorem [2], because $L=6h_6(x)$.
 - The unit length is a normalization. Parts 1 to 3 hold for every list of the stated shape and every real $L$ for which $h_5(z,x)=Lz$ at $z=a,b,c$, with the equality point in part 3 taken up to a positive factor. Under scaling by $r>0$ both $L$ and $\delta$ are multiplied by $r^4$, so $LR$ and $\Delta$ do not change.
 - The middle value occurs exactly once. The written proof of parts 1 and 2 also works when it occurs $M\ge1$ times, see the remark after Step 7. That extension is not checked in Lean.
 - We do not claim that $A=C$ forces equality. For a middle value occurring once, Eriksson's Theorem 1.4(4) states this. We neither use nor check it. If the middle value occurs more often it can fail: for multiplicities $(1,9,1)$ we found numerically a critical list proportional to $(-0.273191,\,-0.193692,\,1)$ with $LR\approx-0.459788$.
@@ -75,7 +75,7 @@ Applying the difference formula three times, with $\Phi(a)=0$, $h_4(b,a,x)=L$ an
 $$
 \Phi(t)=F(t)\,Q(t).
 $$
-Let $P$ be the sum of the squares of the entries of $y$. Then $P>0$ and $2v=P+u^2$, so $2Q(t)=P+t^2+(t+u)^2>0$ for all real $t$. Hence $\delta(z)=F'(z)Q(z)$ at the three roots, with signs $+,-,+$ at $a,b,c$. This proves the statements about slopes in part 1.
+Let $P$ be the sum of the squares of the entries of $y$. Then $P>0$ and $2v=P+u^2$, so $2Q(t)=P+t^2+(t+u)^2>0$ for all real $t$. Hence $\delta(z)=F'(z)Q(z)$ at the three roots, with signs $+,-,+$ at $a,b,c$. This proves the statements about slopes in part 1. They are not new. Theorem 1.4(1) of [1] states the same signs, in every even degree, for critical points with three distinct values.
 
 ## Step 3. Weighted sums over the three values
 
@@ -220,7 +220,7 @@ The written proof and the Lean proof use the same key identity. Lean proves it i
 
 ## Prior work and credit
 
-**Eriksson [1].** The question, the block form of the second derivative, the determinant factor, the case of equal outer multiplicities, the comparison of $\frac{A}{A+1}$ with $\frac12$ and the predicted value $-(k-2)/(k-1)$ all come from [1]. Theorem 1.4(4) of [1] also shows that symmetric points attain this value, and that $\Delta=\frac12+\frac r{2k-2}$ there. In degree six these are $-\frac12$, and $\frac34$ for multiplicities $(1,1,1)$. Our part is the lower bounds and the proof that no other points attain them. We compared with version 1 of the preprint and release 1.0.1 of its repository, both dated 9 December 2026. On 25 December 2026 neither had a newer version, and Conjecture 7.1 and the two numerical patterns are stated there as unproved.
+**Eriksson [1].** The question, the block form of the second derivative, the determinant factor, the case of equal outer multiplicities, the comparison of $\frac{A}{A+1}$ with $\frac12$ and the predicted value $-(k-2)/(k-1)$ all come from [1]. Part 1 of the theorem is also in [1], as Theorem 1.4(1) and the sentence before it. Theorem 1.4(4) of [1] also shows that symmetric points attain this value, and that $\Delta=\frac12+\frac r{2k-2}$ there. In degree six these are $-\frac12$, and $\frac34$ for multiplicities $(1,1,1)$. Our part is the lower bounds and the proof that no other points attain them. We compared with version 1 of the preprint and release 1.0.1 of its repository, both dated 9 December 2026. On 25 December 2026 neither had a newer version, and Conjecture 7.1 and the two numerical patterns are stated there as unproved.
 
 **He [4].** A preprint of Zixuan He, dated 13 December 2026, announces a proof of Conjecture 7.1 in every even degree with $\Delta>\frac12$, and the minimum of $h_{2k}$ on the sphere for every odd $n$. Zenodo removed the record on 18 December 2026. The removal notice gives a moderation reason and names no mathematical error. We could read only the abstract, which DataCite still holds, and not the proof. The abstract gives the identity
 $$

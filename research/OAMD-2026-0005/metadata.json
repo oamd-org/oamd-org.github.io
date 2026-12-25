@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0005",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,15 @@
         "The summary left out a factor. The bound -1/2 is for the scaled sum of three reciprocal slopes, not for the plain sum. The paper itself was right.",
         "Two credits went to later papers. That a critical point has at most three different values, and the method with which Step 2 begins, were already in a paper of S. Brazitikos and C. Pandis of 2025. The text and the page on earlier work now say so.",
         "The page on Lean said that only one statement allows weights that are not integers. This is true only among the main statements.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Part 1 of the theorem, that L is positive and the signs of the three slopes, is already in Eriksson's Theorem 1.4. On the unit sphere, that L is positive is Hunter's theorem. The text now says so.",
+        "The text spoke of every even degree where the cited theorems need degree four or more. It now says that even degrees are at least four.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -58,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "2033903fe2706d01"
+  "content_digest": "534673b05c915383"
 }

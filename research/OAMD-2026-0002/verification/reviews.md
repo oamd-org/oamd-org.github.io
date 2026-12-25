@@ -9,7 +9,7 @@ This session re-derived every step of the written proof and compared it with the
 
 ## Earlier work
 
-This session searched for earlier proofs of the same results. It found that the value 1 between −2 and 0 follows quickly from known theorems, that Miller and Mocanu already used the extremal function there in 1975, and that the coefficient inequality is due to Carlson. It found no earlier proof of the conjectured value below −2. All its corrections to credit were made. It could not open several older papers, including Miller, Mocanu and Reade (1973), and did not search MathSciNet or zbMATH.
+This session searched for earlier proofs. It found that the value 1 between −2 and 0 follows quickly from known theorems. For version 3 it checked in the sources that one more step, the existence of a function reaching the value below −2, is a short consequence of classical theorems. It found no earlier proof of that value.
 
 ## Independent re-derivation
 

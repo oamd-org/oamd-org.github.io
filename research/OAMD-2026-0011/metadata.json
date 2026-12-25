@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0011",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,14 +12,22 @@
         "The page on earlier work said that we had read only the abstract of a preprint of December 2026 on decoupling. We have since read its first pages and searched its full text, and the page says what we found.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The study called its results a candidate discovery. The constant for the full past follows from classical prediction theory. The constant for finite memory follows from a formula of Bénéteau, Manolaki and Seco (2021) on polynomial approximation, which we had missed. The text now says so, and the study is now called a note.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "The sharp variance factor for tangent copies of a stationary process",
   "field": "Probability theory",
   "one_line": "With full past known, n-term sums of a stationary process have variance at most 1+√(1−1/n) times that of the tangent copies' sum; this is optimal.",
-  "summary": "Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow closely from classical prediction theory. We found no earlier link to tangent copies.",
+  "summary": "Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow from known results on prediction and polynomials. We found no earlier link to tangent copies.",
   "topics": [
     "decoupling",
     "stationary-processes",
@@ -50,6 +58,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "e7dfa8cb50867e3e"
+  "novelty": "no discovery claimed",
+  "content_digest": "aa34119e3f4c4554"
 }

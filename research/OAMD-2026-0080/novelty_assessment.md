@@ -26,13 +26,18 @@ We read the relevant sections of both texts. The conjecture has no number in eit
 - Comparing two means by repeating the arguments until both lists have the same length is used in the source, in the proof of Proposition 2.4.
 - Sorting the sequence (Step 4) and writing every term twice (Step 2 with p = 2) are in the proof of Proposition 3.2 of Zs. Páles and P. Pasteczka,
   Math. Inequal. Appl. 19 (2016), 1141–1158, preprint [arXiv:1512.07265v1](https://arxiv.org/abs/1512.07265v1). The source refers to that proposition for the sorting.
+- The inequality at the end of Step 3 follows in a few lines from the extension to rational weights and Lemma 5.1 in Zs. Páles and P. Pasteczka, Banach J. Math. Anal. 13 (2019), 217–233,
+  preprint [arXiv:1711.09019v1](https://arxiv.org/abs/1711.09019v1). That paper does not mention weak Hardy means.
+- For increasing concave f with a finite limit at 0 the conjecture follows from known results on Cesàro–Orlicz spaces: T. Kiwerski and P. Kolwicz, Results Math. 73 (2018), article 76,
+  preprint [arXiv:1701.08794v1](https://arxiv.org/abs/1701.08794v1), Corollary 5, Lemma 12 and Proposition 8. The review Zbl 1210.46015 says that A. Kamińska and D. Kubiak, J. Math. Anal. Appl. 372 (2010), 574–584,
+  give equivalent conditions for sequences. We have not read that paper.
 - Building one bad sequence from many is a classical idea, known from the uniform boundedness principle.
 - The description of Hardy quasi-arithmetic means is due to P. Mulholland (1932). We know it through the source.
 
 ## The candidate contribution
 
 - The open direction of the conjecture, for all symmetric, nondecreasing, repetition-invariant means.
-- With the known direction, the full conjecture for quasi-arithmetic means.
+- With the known direction, the full conjecture for quasi-arithmetic means. For increasing concave f with a finite limit at 0 it was implied by known results, see above.
 
 For homogeneous means of this kind the two properties agree without concavity (Corollary 3). We do not count this as new: a standard argument of three lines,
 given at the end of Section 6 of the paper, proves it even without symmetry and repetition invariance.
@@ -51,6 +56,9 @@ All searches were made on 25 December 2026 by AI systems.
 - GitHub: a search of issues for the author, for "weak-Hardy" and for the arXiv number, and a search of code for the arXiv number, found nothing on the
   conjecture. We looked through the list of results of one public collection that contains other questions by the same author, and it is not there.
 - Zenodo, the alphaXiv page of the preprint and the site isitsolved.com: nothing.
+- A later check by another AI session looked for the same property in other words: uniform boundedness on cones, weighted means, and averaging in Cesàro–Orlicz spaces. It found
+  the two known parts that are credited above, and nothing that implies the whole conjecture. Mulholland's paper of 1932 was not read. We do not know whether its
+  proof can be adapted to weak Hardy means.
 
 The separate AI session also searched zbMATH Open and made one general web search, and found no proof of the conjecture. A phrase search of code on GitHub was not
 possible. We did not search MathSciNet or Google Scholar.

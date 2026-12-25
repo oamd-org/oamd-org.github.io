@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0080, version 2\hfill REAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0080, version 3\hfill REAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -266,9 +266,21 @@ the same length is also used there, in the proof of Proposition 2.4. The later p
 proves Corollary 3 for Jensen concave means by another method. Its preprint does not mention the conjecture.
 
 Step 6 is a version of a classical idea, known from the uniform boundedness principle: if no constant works,
-put worse and worse examples together into one. An expert will find this part routine. The specific part is Steps 1 to 5. The mean need not be homogeneous, so bad examples cannot simply be multiplied by a small
+put worse and worse examples together into one. An expert will find this part routine. Steps 1 to 5 deal with the difficulty that is specific to this problem. The mean need not be homogeneous, so bad examples cannot simply be multiplied by a small
 number. Repeating and leaving out terms replaces the multiplication. Two of the tools are known: Páles and Pasteczka sort the
 sequence and write every term twice in the proof of Proposition 3.2 of [3], and [1] refers to that proposition for the sorting.
+
+The inequality at the end of Step 3 also follows in a few lines from a later paper of the same authors [4]. They extend a symmetric,
+nondecreasing, repetition-invariant mean to rational weights. So the mean has a value $F(u)$ for a step function on $[0,u)$, and if the step function
+is nonincreasing, then $F(u)$ does not increase with $u$ (Lemma 5.1 there). Let $h(t)=b_{\lfloor t\rfloor}$ and $c=p/L$. The sequence with the terms $h(i/c)$, $i\ge0$, has a
+sum of at most $b_0+c\sum b_i$. Its $n$-th mean is at least $F(n/c)$, so its means have a sum of at least $c\sum_mM_m(b)-b_0$. The paper [4]
+compares the constants for different weights. It does not mention weak Hardy means. What we add is the combination with Step 6.
+
+\textbf{A special case that was known in other words.} Let $f$ be increasing and concave with a finite limit at $0$. We may take the limit to be $0$.
+Then $\varphi=f^{-1}$ is convex with $\varphi(0)=0$, and $A^{[f]}$ is a weak Hardy mean exactly when $\sum\varphi(b_n)<\infty$ always implies
+$\sum\varphi\bigl(\frac{b_1+\dots+b_n}n\bigr)<\infty$. The theory of Cesàro--Orlicz spaces studies this property. In this case the conjecture follows from
+results of Kiwerski and Kolwicz on functions on a half-line ([5], Corollary 5, Lemma 12 and Proposition 8 of the preprint). For sequences, Kami\'nska and Kubiak [6] give three
+conditions that are equivalent to this property, as the review Zbl 1210.46015 says. We have not read [6]. A generator with the limit $-\infty$ at $0$, such as $f=\ln$, is not covered.
 
 \textbf{Combination with Mulholland's theorem.} Mulholland proved in 1932 that $A^{[f]}$ is a Hardy mean
 if and only if there are $\alpha<1$ and $C>0$ with $A^{[f]}\le C\,P_\alpha$, where $P_\alpha$ is the
@@ -301,6 +313,18 @@ preprint \mbox{arXiv:2112.10216v1}.
 [3] Zs. Páles and P. Pasteczka, \emph{Characterization of the Hardy property of means and the best Hardy constants},
 Math. Inequal. Appl. 19 (2016), 1141--1158. We read the
 preprint \mbox{arXiv:1512.07265v1}.
+
+[4] Zs. Páles and P. Pasteczka, \emph{On Hardy-type inequalities for weighted means}, Banach Journal of
+Mathematical Analysis 13 (2019), 217--233. doi:10.1215/17358787-2018-0023. We read the
+preprint \mbox{arXiv:1711.09019v1}.
+
+[5] T. Kiwerski and P. Kolwicz, \emph{Isometric copies of $l^\infty$ in Cesàro--Orlicz function spaces},
+Results in Mathematics 73 (2018), article 76. doi:10.1007/s00025-018-0834-5. We read the
+preprint \mbox{arXiv:1701.08794v1}.
+
+[6] A. Kami\'nska and D. Kubiak, \emph{On isometric copies of $\ell_\infty$ and James constants in Cesàro--Orlicz
+sequence spaces}, Journal of Mathematical Analysis and Applications 372 (2010), 574--584.
+doi:10.1016/j.jmaa.2010.07.011. Not read, known through its review.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements described in

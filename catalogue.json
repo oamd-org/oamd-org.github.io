@@ -23,7 +23,7 @@
   },
   {
     "id": "OAMD-2026-0002",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -40,7 +40,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0002/",
-    "sha256sums": "15caf471883e00b426fe7cdc51b9baf4bc787fadb9f7c92d7c528698453d0191"
+    "sha256sums": "3205f01695d6ba6a63fdb36818954ea60cac119362b2ac54a3f26a458b611a52"
   },
   {
     "id": "OAMD-2026-0003",
@@ -65,7 +65,7 @@
   },
   {
     "id": "OAMD-2026-0004",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -83,11 +83,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0004/",
-    "sha256sums": "86f2263d8c5cedbfe78792f598de24c69554f941bf64ad581214aeb592e16ab7"
+    "sha256sums": "123b996dad13e9285e8e3936fbac0f822cc0ea42622e438e91924220e2bd5a26"
   },
   {
     "id": "OAMD-2026-0005",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -105,7 +105,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0005/",
-    "sha256sums": "42d36184c2d7a3131304e2e738d887174be376f5b2207c2ec6ab7e28d74ebf01"
+    "sha256sums": "2656258be3b1671998e1de080cfa34bbd0cf97b9314adb351dac04eff22c22ef"
   },
   {
     "id": "OAMD-2026-0006",
@@ -218,10 +218,10 @@
   },
   {
     "id": "OAMD-2026-0011",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "The sharp variance factor for tangent copies of a stationary process",
     "field": "Probability theory",
     "one_line": "With full past known, n-term sums of a stationary process have variance at most 1+√(1−1/n) times that of the tangent copies' sum; this is optimal.",
@@ -236,7 +236,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0011/",
-    "sha256sums": "41e232eaeffdcf7e7af85c728d85479413ae570f6c209ace197c02f06f026561"
+    "sha256sums": "ba924cb030c17799c8f657743a788a99392d8dcfb9eded72cefd70487af87221"
   },
   {
     "id": "OAMD-2026-0013",
@@ -306,7 +306,7 @@
   },
   {
     "id": "OAMD-2026-0017",
-    "version": 4,
+    "version": 5,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -324,7 +324,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
-    "sha256sums": "f9df385f89dd455ed70452030c66acc73533dac39fc13f4209e630cba34a2b9c"
+    "sha256sums": "edccf3b811aa67cf64f09632a041cea5e5ec5448e717205fcf00c9ed5622bdde"
   },
   {
     "id": "OAMD-2026-0018",
@@ -504,7 +504,7 @@
   },
   {
     "id": "OAMD-2026-0027",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -521,7 +521,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0027/",
-    "sha256sums": "663164651aaa7194f04015c3096b96f7efbfa94f8d2f521746a6098976de3f8d"
+    "sha256sums": "9c94dac58fbad40fc628cc9d6373ed2321eea6eb47740cc7dce4f86673fe2b2b"
   },
   {
     "id": "OAMD-2026-0028",
@@ -546,7 +546,7 @@
   },
   {
     "id": "OAMD-2026-0029",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -564,7 +564,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0029/",
-    "sha256sums": "0df46eae6239464d1ae782cd1ad408388830ae5c3e49ec38f443e0fc3e55e766"
+    "sha256sums": "1012d7b132f6b77c0f137816e025016ea5eb55ce6fa423030d9146a2eb7757bd"
   },
   {
     "id": "OAMD-2026-0030",
@@ -1274,13 +1274,13 @@
   },
   {
     "id": "OAMD-2026-0071",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2",
     "field": "Extremal combinatorics",
-    "one_line": "In O'Neill and Verstraëte's set-tuple inequality with t ≥ 3, the sum is at most 1/2, not only 1, and six permutations attain 1/2.",
+    "one_line": "For t ≥ 3, the sum in O'Neill and Verstraëte's set-tuple inequality is at most 1/2, which six permutations reach for t = 3.",
     "topics": [
       "bollobas-set-pairs",
       "set-tuples",
@@ -1292,7 +1292,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0071/",
-    "sha256sums": "685d793a5e91747170a14cd8a8691e152921afef6fca4f193589c0e4bf270b2c"
+    "sha256sums": "b5b882a22fcedc636efe148ee360838d218f559840c730e414635f7d011fce5e"
   },
   {
     "id": "OAMD-2026-0072",
@@ -1451,7 +1451,7 @@
   },
   {
     "id": "OAMD-2026-0080",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1469,7 +1469,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0080/",
-    "sha256sums": "f0fe3a297266b3d7c7ddcd58094678383c8736d5b3e46d0811e8cb0e2a7fbae2"
+    "sha256sums": "60ae15e10aa411ab88766b7ad044699dbb8fe78d6bdd2572c42ba0f34b497cfd"
   },
   {
     "id": "OAMD-2026-0081",
@@ -1736,6 +1736,27 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0097/",
     "sha256sums": "9a4d740b89e0b3e3d5a6508251797af57b0d0a7a114598cd5ba27043bc880bc6"
+  },
+  {
+    "id": "OAMD-2026-0098",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Alpha-convex functions with a gap: when every expression occurs",
+    "field": "Complex analysis",
+    "one_line": "For negative α, every analytic 1+O(z^p) with positive real part on the disk comes from an α-convex function exactly when p ≥ 2/|α|.",
+    "topics": [
+      "geometric-function-theory",
+      "alpha-convex-functions",
+      "caratheodory-class",
+      "differential-subordination"
+    ],
+    "lean_theorems": 76,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0098/",
+    "sha256sums": "91bed05be0c6ac6d302cd6e5da5c82794eea54b9b94c905fe16b7e47fbd97f90"
   },
   {
     "id": "OAMD-2026-0099",
