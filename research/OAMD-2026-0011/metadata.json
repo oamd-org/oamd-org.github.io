@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0011",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -18,6 +18,15 @@
       "date": "2026-12-25",
       "changes": [
         "The study called its results a candidate discovery. The constant for the full past follows from classical prediction theory. The constant for finite memory follows from a formula of Bénéteau, Manolaki and Seco (2021) on polynomial approximation, which we had missed. The text now says so, and the study is now called a note.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said that the example of the source is not stationary because its two terms have different innovation variances. The two terms are equal. What is not stationary is the terms together with the information about them, because nothing is known at the start. The text now says this.",
+        "Section 1 used this example a second time without naming its source. It now does.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -59,5 +68,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "aa34119e3f4c4554"
+  "content_digest": "f8b8063bd4b3c82f"
 }

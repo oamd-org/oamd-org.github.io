@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The sharp variance factor for tangent copies of a stationary process"
 abstract: "Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow from known results on prediction and polynomials. We found no earlier link to tangent copies."
-version: "OAMD-2026-0011-v3"
+version: "OAMD-2026-0011-v4"
 date-released: "2026-12-25"
 keywords:
   - "decoupling"

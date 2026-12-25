@@ -45,11 +45,11 @@ $$
 $$
 V. H. de la Peña, Yao, Alemayehu and V. K. de la Peña [1] proved
 $\operatorname{Var}X\le2\operatorname{Var}Y$ for all square-integrable sequences, and they show
-that $2$ is optimal in that generality. Their example has two terms with different innovation variances, so it is not stationary. What is
+that $2$ is optimal in that generality. Their example has two equal terms and starts with no information. The two innovation variances differ, so the terms and their information are not stationary together. What is
 the best factor for stationary processes?
 
-**The past matters.** Assumption (S) needs the information of the whole past. Suppose instead
-that we start at time $1$ knowing nothing, and that $X_1=X_2=\zeta$ with variance one. Then
+**The past matters.** Assumption (S) needs the information of the whole past. In the example of [1], Remark 3.5,
+we start at time $1$ knowing nothing, and $X_1=X_2=\zeta$ with variance one. Then
 $Y_1$ is a fresh copy of $\zeta$ and $Y_2=\zeta$. So $\operatorname{Var}X=4$ and
 $\operatorname{Var}Y=2$, and the ratio is $2$. Here $Z_1=\zeta$ and $Z_2=0$, which violates (S).
 With the whole past of the constant process known, both innovations vanish and the ratio is $1$.

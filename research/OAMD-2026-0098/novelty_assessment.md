@@ -17,7 +17,7 @@ positive real part and value 1 at the origin.
   [Alavi, Shams and Aghalary (2024)](https://doi.org/10.24193/subbmath.2024.2.05) on given functions f. That theorem does not show that f exists.
 - **The value α = −1.** That exactly the expressions with F_1 = 0 occur can also be seen directly from a classical fact on meromorphic convex functions. The paper gives the argument.
 - **The substitution of z^p for z** is Theorem 1 of [Coonce and Miller (1974)](https://doi.org/10.1090/S0002-9939-1974-0344440-2). For functions of z^p, Theorem A follows from the case p = 1.
-- **The functions z(1−z^p)^(−2/p)** and their range −2/p ≤ α ≤ 0 are in Kazantsev's paper, p. 1368.
+- **The functions z(1−z^p)^(−2/p)** and their range −2/p ≤ α ≤ 0 are in Kazantsev's paper, p. 1368. The maximum of the first coefficient for p = 2 (Theorem B (a)) follows at once from Proposition 1 and a formula in that paper.
 - **Starlikeness** of alpha-convex functions for every real α is due to [Miller, Mocanu and Reade (1973)](https://doi.org/10.1090/S0002-9939-1973-0313490-3).
 
 ## What this note adds
@@ -27,7 +27,7 @@ positive real part and value 1 at the origin.
 3. For α = −1 the full answer to Kazantsev's first question, as a consequence of 1 and 2.
 4. A Lean proof of 1 and 2.
 
-We found no earlier statement of 1 for α < 0, of 2 or of 3. An expert would find the proofs routine once the question is asked.
+We found no earlier statement of 1 for α < 0, of 2 or of 3, apart from the maximum in 2 for p = 2, which follows at once from Kazantsev's paper. An expert would find the proofs routine once the question is asked.
 
 ## Limits of the search
 
