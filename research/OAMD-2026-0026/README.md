@@ -1,6 +1,6 @@
 # Four random points and three moments
 
-**Verified note** · Probability · OAMD-2026-0026 · version 1 · 2026-12-25
+**Verified note** · Probability · OAMD-2026-0026 · version 2 · 2026-12-25
 
 Pick four points independently and uniformly from [−1,1]. How likely are their averages of x, x² and x³ all to lie within ε/2 of the true values 0, 1/3 and 0? Peled (2010) asked in general how such probabilities scale as ε tends to 0. This note works out one case, where an extra factor log(1/ε) appears beside ε³. The expansion follows in a few lines from a density published in 1933. We add two-sided bounds for every ε up to 1/100, an elementary proof and a machine check.
 
@@ -13,3 +13,12 @@ Pick four points independently and uniformly from [−1,1]. How likely are their
 Motivated by: [Ron Peled, Simple universal bounds for Chebyshev-type quadratures, arXiv:0903.4625v2, Section 1.2 (p. 9), a general request of which this is one case](https://arxiv.org/abs/0903.4625v2).
 
 AI-generated. No human or peer review. No discovery is claimed.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0026-v1/research/OAMD-2026-0026)

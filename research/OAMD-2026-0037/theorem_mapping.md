@@ -42,7 +42,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal definitions match the wording of the source. We compared them by hand.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - Theorem 3 and all of Section 8: the largest size q and the families of that size for n = 2, and the counts for q = 3. They are written proofs. `tests/check.py` confirms them for q = 2, 3, 5, 7.
 - The number 21 of largest families through 1 in Step 8. `tests/check.py` confirms it.
 - The entries "up to scalars" for n = 2 in the table of Section 3.

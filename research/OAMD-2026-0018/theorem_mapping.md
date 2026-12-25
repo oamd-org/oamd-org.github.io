@@ -45,8 +45,7 @@ were known before this note. See `novelty_assessment.md`.
 
 ## What Lean does not check
 
-- That the formal definitions match the wording of the source, and which reading of Φ is intended. We
-  compared them by hand.
+- That the formal definitions match the wording of the source, and which reading of Φ is intended. AI systems compared them by reading both. No human has.
 - The formula for the difference in Section 6. Lean proves the inequality and, for γ = 3, the equality.
 - The table in Section 2. The program `tests/check.py` recomputes it.
 - That the picture in Section 3 shows the graph B(3,6,4). It was drawn by a program from the list of edges.

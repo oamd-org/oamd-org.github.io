@@ -38,5 +38,5 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That the elements `a` and `x` in Theorem 1 are nonunits. This follows from part (c) if there is a nontrivial character, and it is clear from the construction.
 - The remark on other fields, and the list of elements of I_χ in the worked example. The program `tests/check.py` checks that list.
 - The 14-element example of issue 45195. The program checks it.
-- That the formal definitions match the wording of the source. We compared them by hand.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - Novelty, credit and the text itself.

@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "Sharp constants for an operator Wielandt inequality, with a golden-ratio threshold"
+abstract: "For a positive matrix with spectrum in [m, M], Lin (2013) conjectured a norm form of Wielandt's inequality with constant ((M−m)/(M+m))². The trureturing project refuted it with an example where M/m = 325. For isometries X, Y and unital 2-positive maps we find the best constant for every ratio M/m. Lin's constant is right exactly when (M+m)/(2√(Mm)) is at most the golden ratio. For the real part the limit is 2. For partial isometries, the original wording, no constant depending only on m and M works."
+version: "OAMD-2026-0056-v1"
+date-released: "2026-12-25"
+keywords:
+  - "matrix-inequalities"
+  - "wielandt-inequality"
+  - "sharp-constants"
+  - "positive-linear-maps"
+  - "golden-ratio"
+url: "https://oamd-org.github.io/research/OAMD-2026-0056/"

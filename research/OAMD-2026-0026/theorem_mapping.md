@@ -42,5 +42,5 @@ Each row gives a claim of the text and the Lean declaration that states or prove
 - The formula for the third power sum as a displayed identity in Section 2. It is a step inside the proof of `opposite_pairs`. The remaining condition u² + v² = 2/3 is written only.
 - The decimal numbers in the worked example, and both numerical checks in `tests/`.
 - Everything in Section 8: the comparison with the known density, the short derivation from it and the remark on saddle points.
-- That the formal definitions match the wording of the source. We compared them by hand.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - Novelty, credit and the text itself.

@@ -13,4 +13,4 @@ This session compared the study with work on joint spectral radii and on compari
 
 ## Independent re-derivation
 
-This session was given only the claim, not our proof. It confirmed all five values with its own argument. One inequality in that argument was checked by computer in exact rational arithmetic, and the rest by hand.
+This session was given only the claim, not our proof. It confirmed all five values with its own argument. One inequality in that argument was checked by computer in exact rational arithmetic. For the rest the session gave a written argument.

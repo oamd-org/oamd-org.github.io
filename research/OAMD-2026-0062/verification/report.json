@@ -1,0 +1,78 @@
+{
+ "id": "OAMD-2026-0062",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "ebb91b63365c4b73d919a231c9aebd8ae9faaf37e2e769f0d12b6cac601444a4",
+  "Audit.lean": "f7226790f630c82e04378e312e66d4a90ecfc3af8ea1c724bbac30239f5e947e"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 9,
+ "checked": 11,
+ "axioms": {
+  "OAMD.SSPGLM.midA.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.mid_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.mid_entry": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.jump": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.rk_ssp_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.midM.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.core": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.glm_ssp_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.nonneg_of_super": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.exists_potential": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SSPGLM.midpoint_sharp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 10.2,
+  "audit": 4.1,
+  "axioms": 4.0,
+  "replay": 468.7
+ }
+}

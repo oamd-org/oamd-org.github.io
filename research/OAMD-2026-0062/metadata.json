@@ -1,0 +1,37 @@
+{
+  "id": "OAMD-2026-0062",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "General linear methods of order two: the SSP coefficient is at most twice the number of stages",
+  "field": "Numerical analysis",
+  "one_line": "General linear methods with s function evaluations per step and order ≥2, without post-processing, have strong-stability-preserving (SSP) coefficient at most 2s, which is attained.",
+  "summary": "Time-stepping methods can inherit the stability of small forward Euler steps. The SSP coefficient says how much larger their steps may be. In 2009 Ketcheson called it an open problem to prove that general linear methods with s stages and order two have coefficient at most 2s. For Runge–Kutta methods others proved this in 2026. We give a direct, Lean-checked proof for general linear methods. Every new function evaluation counts as a stage, and no finishing procedure is allowed. It also follows from the Runge–Kutta theorem in half a page.",
+  "topics": [
+    "numerical-analysis",
+    "general-linear-methods",
+    "strong-stability-preserving",
+    "runge-kutta",
+    "multistep-methods"
+  ],
+  "targets": [
+    "OAMD.SSPGLM.glm_ssp_bound",
+    "OAMD.SSPGLM.rk_ssp_bound",
+    "OAMD.SSPGLM.midpoint_sharp"
+  ],
+  "origin": {
+    "text": "D. I. Ketcheson, PhD thesis, University of Washington, 2009, Section 6.5, p. 102: the extension of the bound C ≤ 2s from Runge–Kutta to general linear methods is part of an open problem. Gottlieb et al., arXiv:2611.07981v1, Section 2.2, report it as a numerical observation",
+    "url": "https://faculty.washington.edu/rjl/students/ketcheson/thesis.pdf"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "25172334146705fb"
+}

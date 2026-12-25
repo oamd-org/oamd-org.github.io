@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "General linear methods of order two: the SSP coefficient is at most twice the number of stages"
+abstract: "Time-stepping methods can inherit the stability of small forward Euler steps. The SSP coefficient says how much larger their steps may be. In 2009 Ketcheson called it an open problem to prove that general linear methods with s stages and order two have coefficient at most 2s. For Runge–Kutta methods others proved this in 2026. We give a direct, Lean-checked proof for general linear methods. Every new function evaluation counts as a stage, and no finishing procedure is allowed. It also follows from the Runge–Kutta theorem in half a page."
+version: "OAMD-2026-0062-v1"
+date-released: "2026-12-25"
+keywords:
+  - "numerical-analysis"
+  - "general-linear-methods"
+  - "strong-stability-preserving"
+  - "runge-kutta"
+  - "multistep-methods"
+url: "https://oamd-org.github.io/research/OAMD-2026-0062/"

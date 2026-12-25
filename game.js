@@ -64,7 +64,7 @@ export function play(figure) {
 
   const actions = {
     play: run,
-    reset: () => { k = 2; steps.value = "2"; begin(first(), "11 squares are filled at the start."); },
+    reset: () => { k = 2; steps.value = "2"; begin(first(), "11 squares are filled. Press Play, or choose squares to change the start."); },
     solve: () => begin(solution(), `${squares(k * rows)}, the fewest possible. Press Play.`),
     clear: () => begin(new Set(), "Choose squares for your own start, then press Play."),
   };

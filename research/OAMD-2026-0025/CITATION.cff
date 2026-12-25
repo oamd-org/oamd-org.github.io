@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Which eigenvalues can fill the eccentricity spectrum of a graph?"
 abstract: "The eccentricity matrix of a graph keeps only the largest distances. Zhao and You conjectured that in large connected graphs only −2, −1 and 0 can have multiplicity n−i, for i up to about n/2. For each fixed i we prove this, for all n > (i+1)⁴. If i may grow with n, as the stated range suggests, it is false. This follows quickly from published spectra, such as that of the rook's graph. In fact every integer a with |a| ≥ 2 can fill almost the whole spectrum."
-version: "OAMD-2026-0025-v1"
+version: "OAMD-2026-0025-v2"
 date-released: "2026-12-25"
 keywords:
   - "eccentricity-matrix"

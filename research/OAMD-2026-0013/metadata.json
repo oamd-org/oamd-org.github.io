@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0013",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.",
+        "The description of the review that had not seen our proof used the same words. It now says that this AI session gave a written argument.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Five growth rates for planar switched systems with omitted comparisons",
@@ -33,5 +45,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "5aac0bbe2e64ec99"
+  "content_digest": "242c97e506e7d1f8"
 }

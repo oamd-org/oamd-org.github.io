@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: General linear methods of order two: the SSP coefficient is at most twice the number of stages · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “General linear methods of order two: the SSP coefficient is at most twice the number of stages”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0062/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: General linear methods of order two: the SSP coefficient is at most twice the number of stages"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “General linear methods of order two: the SSP coefficient is at most twice the number of stages”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0062/statements.html"><meta property="og:image" content="https://oamd-org.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: General linear methods of order two: the SSP coefficient is at most twice the number of stages"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0062</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">How large can guaranteed safe time steps get?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General linear method, row sums one (Section 1)</td>
+<td><a href="audit.html#L14">OAMD.SSPGLMAudit.GLM</a> (line 14)</td>
+</tr>
+<tr>
+<td>SSP at r, with N = 1 + rA (Section 1)</td>
+<td><a href="audit.html#L27">OAMD.SSPGLMAudit.GLM.Admissible</a> (line 27)</td>
+</tr>
+<tr>
+<td>Stage times c = UT + A1 and the two order equations (Section 4)</td>
+<td><a href="audit.html#L35">OAMD.SSPGLMAudit.GLM.stageTime</a> (line 35), <a href="audit.html#L41">OAMD.SSPGLMAudit.GLM.OrderTwo</a> (line 41)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, bound: order two and SSP at r &gt; 0 give r ≤ 2s</td>
+<td><a href="audit.html#L47">OAMD.SSPGLMAudit.ssp_le_two_mul_stages</a> (line 47); proof in <a href="lean.html#L225">OAMD.SSPGLM.glm_ssp_bound</a> (line 225)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, the bound is attained for every s ≥ 1</td>
+<td><a href="audit.html#L65">OAMD.SSPGLMAudit.attained</a> (line 65); proof in <a href="lean.html#L426">OAMD.SSPGLM.midpoint_sharp</a> (line 426)</td>
+</tr>
+<tr>
+<td>The Runge–Kutta case k = 1 (known)</td>
+<td><a href="lean.html#L343">OAMD.SSPGLM.rk_ssp_bound</a> (line 343)</td>
+</tr>
+<tr>
+<td>The two-step method of Section 3 meets the order equations and is SSP at r = 1</td>
+<td><a href="audit.html#L93">OAMD.SSPGLMAudit.twoStep</a> (line 93), <a href="audit.html#L102">OAMD.SSPGLMAudit.twoStep_ok</a> (line 102)</td>
+</tr>
+<tr>
+<td>Passage to averages and units (Section 4, equations (1) to (3))</td>
+<td>inside <a href="lean.html#L225">OAMD.SSPGLM.glm_ssp_bound</a> (line 225)</td>
+</tr>
+<tr>
+<td>H ≤ s from equations (1) to (3) (Section 5, Steps 2 and 4)</td>
+<td><a href="lean.html#L145">OAMD.SSPGLM.core</a> (line 145)</td>
+</tr>
+<tr>
+<td>Step 1, the test function G</td>
+<td><a href="lean.html#L27">OAMD.SSPGLM.exists_potential</a> (line 27)</td>
+</tr>
+<tr>
+<td>Step 1, inequality (4)</td>
+<td><a href="lean.html#L106">OAMD.SSPGLM.jump</a> (line 106)</td>
+</tr>
+<tr>
+<td>Step 3, the minimum principle</td>
+<td><a href="lean.html#L115">OAMD.SSPGLM.nonneg_of_super</a> (line 115)</td>
+</tr>
+<tr>
+<td>The matrix N of the midpoint method and its inverse</td>
+<td><a href="lean.html#L378">OAMD.SSPGLM.midA</a> (line 378), <a href="lean.html#L382">OAMD.SSPGLM.midM</a> (line 382), <a href="lean.html#L385">OAMD.SSPGLM.mid_entry</a> (line 385), <a href="lean.html#L394">OAMD.SSPGLM.mid_mul</a> (line 394)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>Audit.<wbr>lean</code> defines the method by the matrices A, U, B, V and says “SSP at r” and “order two” from scratch. Its statements use no definition of <code>Main.<wbr>lean</code>, except that
+the proof of <code>attained</code> takes the midpoint coefficients from there.</li>
+<li><code>GLM.<wbr>OrderTwo</code> is the existence of real vectors T and σ that solve the two order equations. So every starting procedure of the form in Section 1 is allowed.</li>
+<li><code>ssp_<wbr>le_<wbr>two_<wbr>mul_<wbr>stages</code> holds for every k ≥ 1 and every s, also s = 0. For s = 0 it says that no such method exists.</li>
+<li>The bound is stated for each r &gt; 0 at which the method is SSP. The statement for the supremum C follows at once and is not a separate Lean statement.</li>
+<li>The hypotheses can be met: <code>attained</code> gives a method for every s ≥ 1, and <code>twoStep_<wbr>ok</code> gives one that uses two old solution values.</li>
+<li>Lean builds G by induction over the finite set of stage times. The paper uses the length of a set of intervals. The properties used are the same.</li>
+<li><code>rk_<wbr>ssp_<wbr>bound</code> has the hypotheses in the form used for Runge–Kutta methods. It is a special case of <code>glm_<wbr>ssp_<wbr>bound</code>.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That order at least two, as defined with smooth F and a starting procedure in Section 1, implies the two order equations. Section 4 gives a written proof.</li>
+<li>The argument in Section 8 that derives Theorem 1 from the Runge–Kutta theorem. The program checks one composite method in exact arithmetic.</li>
+<li>The two examples in Section 2 that show why the conventions matter, and the convention that every new evaluation of F counts as a stage. In Lean s is the size of A.</li>
+<li>That the four matrices of Section 1 write a step as averages of old values and Euler steps, and that this keeps a size of the solution from growing. Lean takes the signs of these matrices as the definition of SSP at r.</li>
+<li>Corollary 2 on multistep Runge–Kutta methods, and the translation of such methods into the matrices A, U, B, V.</li>
+<li>The remark on zero-stability in Section 5.</li>
+<li>That r = 1 is the largest possible value for the two-step method, and that this method has order three. The program <code>tests/check.<wbr>py</code> checks order three on monomials, and SSP at r = 1/2, 1 and 1.01.</li>
+<li>That the formal definitions match those of the literature. AI systems compared them. No human has.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

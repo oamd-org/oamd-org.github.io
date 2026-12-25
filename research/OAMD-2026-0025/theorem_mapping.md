@@ -42,8 +42,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal statements match the wording of the source, and which reading was meant. We
-  compared them by hand.
+- That the formal statements match the wording of the source, and which reading was meant. AI systems compared them by reading both. No human has.
 - That the multiplicity in Theorem 1 is exactly (m−1)², the other two eigenvalues of the rook's graph, and
   that the 3 by 3 board is not enough.
 - The board with 3 rows and 5 columns (Section 3), the triangular graphs and the rule for diameter 2

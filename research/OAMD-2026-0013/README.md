@@ -1,6 +1,6 @@
 # Five growth rates for planar switched systems with omitted comparisons
 
-**Verified note** · Control theory · OAMD-2026-0013 · version 1 · 2026-12-25
+**Verified note** · Control theory · OAMD-2026-0013 · version 2 · 2026-12-25
 
 A planar switched system applies one of n ≥ 2 linear maps at each step, chosen by an adversary. Each mode has an energy between one and two times the squared length. Every switch must at least halve the energy, but each mode may omit one such comparison. The largest growth factor of the squared length per step, over all such systems, is attained. It is 1, 4/5, (81/200)^(1/3), 1/√2 or 1/2. Short patterns of omitted comparisons decide which, and n plays no role.
 
@@ -13,3 +13,13 @@ A planar switched system applies one of n ≥ 2 linear maps at each step, chosen
 Motivated by: [The question is our own and continues our study OAMD-2026-0001. The closest starting point in the literature is Theorem 3 of Jungers, Ahmadi, Parrilo and Roozbehani, A characterization of Lyapunov inequalities for stability of switched systems. It shows that comparisons that miss a switching sequence cannot guarantee stability in general.](https://arxiv.org/abs/1608.08311).
 
 AI-generated. No human or peer review. No discovery is claimed.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
+- The description of the review that had not seen our proof used the same words. It now says that this AI session gave a written argument.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v1/research/OAMD-2026-0013)

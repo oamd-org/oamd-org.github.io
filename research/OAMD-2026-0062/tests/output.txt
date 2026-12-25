@@ -1,0 +1,5 @@
+examples: ok (two-step method with r = 1; s midpoint steps with r = 2s for s = 1..7, not with 2s + 1/100)
+conventions: ok (extrapolated implicit Euler; two evaluations with r = 2 + sqrt 2)
+composite method: ok (n = 1, 2, 5, 8 steps; n + 4 stages, order two, SSP at n + 2)
+random methods: ok (400 cases, smallest W - (H - s) = 0.0000)
+test function: ok (300 random sets of levels)

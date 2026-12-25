@@ -51,7 +51,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal definitions match the wording of the source. We compared them by hand.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - The existence of Steiner systems other than the Fano plane, and Wilson's theorem.
 - That the complements of a Steiner system always form a fair family (Section 5).
 - Uniqueness in Corollary 3(a) as a separate statement. It follows from `slowest` and a short written argument.

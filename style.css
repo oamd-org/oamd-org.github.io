@@ -85,7 +85,7 @@ main>section{margin-top:5.5rem}
 :is(.card,.row,.feature,.compact) h3 a:focus-visible{outline:none}:is(.card,.row,.feature,.compact) h3 a:focus-visible::after{outline:3px solid var(--accent);outline-offset:4px}
 .card h3+p{margin-top:.4rem;font-size:.95rem;color:var(--soft)}
 .feature{position:relative;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:3rem;align-items:center;margin-top:1.75rem}.feature .tile{margin:0}.feature h3{font:600 1.75rem/1.2 var(--display);letter-spacing:-.02em}.feature h3+p{margin-top:.8rem;font-size:1.1rem;line-height:1.55}.feature .formal,.feature .meta{margin-top:.9rem}
-.feature+.cards{margin-top:3rem}
+.feature+.cards{margin-top:3rem}.labels{margin-top:2rem;max-width:none}
 .compact{list-style:none;padding:0;margin-top:1.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:3rem;border-bottom:1px solid var(--line)}.compact li{position:relative;border-top:1px solid var(--line);padding:1.15rem 0 1.25rem}.compact p{color:var(--soft);font-size:.95rem;margin-top:.3rem}
 .onward{margin-top:1.5rem}.onward a{font-weight:500;text-decoration:none;display:inline-flex;align-items:center;gap:.45rem}.onward a:hover{text-decoration:underline}
 .trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;margin-top:1.75rem}.trust>div{border-top:2px solid var(--ink);padding-top:.8rem}.trust dt{font-weight:600}.trust dd{margin:.4rem 0 0;font-size:.94rem;line-height:1.55;color:var(--soft)}.trust strong{color:var(--ink);font-weight:500}
@@ -222,7 +222,7 @@ main>.group{margin-top:0}main>.group:last-child{padding-bottom:0}main>.group:fir
 @media (max-width:640px){
   .wrap{width:calc(100% - 2.25rem)}main{padding:2rem 0 4rem}main>section{margin-top:4rem}
   .lead{font-size:1.12rem}.compact,.trust{grid-template-columns:minmax(0,1fr)}.trust{gap:1.25rem}.feature h3{font-size:1.45rem}.origin{grid-template-columns:1fr}.tabs{gap:.6rem;justify-content:space-between}.tabs a{font-size:.875rem}
-  .main-figure.both>svg{display:none}.simplified{display:block;margin-bottom:.6rem}.main-figure .small{display:block;background:var(--panel);border-radius:10px;overflow:hidden}
+  .main-figure.both>svg{display:none}.simplified{display:block}.simplified summary{cursor:pointer}.simplified p{margin:.6rem 0}.caption{display:none}.play{display:inline-block;margin:.5rem 0 0}.play[hidden]{display:none}.main-figure .small{display:block;background:var(--panel);border-radius:10px;overflow:hidden}
   .body>section{margin-top:3rem}.body>section>h2{font-size:1.4rem}.story{font-size:1.05rem}.body>.full>.part-title{font-size:1.7rem}.kinds button span{display:none}
   .statements .paper :is(table,tbody,tr,td){display:block}.statements .paper thead{display:none}.statements .paper tr{border-bottom:1px solid var(--line);padding:.8rem 0}.statements .paper td{border:0;padding:.1rem 0}.statements .paper tbody tr:first-child{border-top:1px solid var(--ink)}
   .eq{--size:.96em}.key .eq{--size:1rem}.numbered::before{display:none}.numbered{gap:0 .6em}.numbered .number{flex:0 0 auto;margin-left:auto}.numbered.parts{gap:.3em 1em;flex-wrap:wrap}
@@ -236,7 +236,7 @@ main>.group{margin-top:0}main>.group:last-child{padding-bottom:0}main>.group:fir
 }
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media print{
-  :root{--page:#fff;--ink:#000;--soft:#444;--line:#ccc;--edge:#999;--panel:#fff;--accent:#1f5fd0;--wash:#fff;--code-comment:#66707b;--code-tactic:#00705f;--code-string:#9a4a0e}.main-figure .light{display:block!important}.main-figure .dark,.main-figure .small,.simplified,.main-figure .aside{display:none!important}
+  :root{--page:#fff;--ink:#000;--soft:#444;--line:#ccc;--edge:#999;--panel:#fff;--accent:#1f5fd0;--wash:#fff;--code-comment:#66707b;--code-tactic:#00705f;--code-string:#9a4a0e}.main-figure .light{display:block!important}.main-figure .dark,.main-figure .small,.simplified,.main-figure .aside{display:none!important}.caption{display:inline!important}
   .top .menu,.find,.drawer,.buttons,.tabs,.side,.toc-small,.try,.game,.around,.related,.foot,.copy,.skip,.anchor,.crumbs,.filters{display:none!important}
   body{font-size:10.5pt}.study{display:block}.paper{font-size:10.5pt;max-width:none}.eq,.katex-display,figure,pre,tr{break-inside:avoid}h2,h3{break-after:avoid}.src{font-size:7.5pt}.src span{white-space:pre-wrap}
   main{padding:1rem 0}.notice{background:none}.paper a[href^=http]::after{content:" (" attr(href) ")";font-size:.8em;overflow-wrap:anywhere}

@@ -63,7 +63,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The table of energies in the worked example. The family itself, its comparisons and its growth are checked.
 - That (7) holds with equality at $e=1/3$, $\tau=0$.
 - In the section on limits: the rate 1 along a directed cycle with at most $d$ arcs in $\mathbf R^d$.
-- That the formal definitions say what the text says. We compared them by hand.
+- That the formal definitions say what the text says. AI systems compared them by reading both. No human has.
 - Every statement about earlier work.
 
 The program [check.py](tests/check.py) checks the families of Step 10 numerically, searches over energies for larger rates, and checks the expansion in Step 7 in exact arithmetic. Its result is in [output.txt](tests/output.txt).

@@ -1,0 +1,18 @@
+# Which AI systems did what
+
+AI systems produced this work. No human has reviewed the mathematics and it has not been
+peer reviewed.
+
+- **Claude Opus 5.6**, working in Claude Code, did the work on this study on 25 December 2026, apart from the points below. One session found
+  the conjecture in the literature and learned from a search that the trureturing project had already refuted it. It then worked out the exact constants,
+  tested them numerically and proved them. The same session wrote the proofs, the Lean files, the numerical checks and this text, and searched for earlier work.
+- **Another Claude Opus 5.6 session** was given the main statements of Theorems 1, 2 and 3 without our proofs. It confirmed them with its own proofs. It asked that the text state clearly that the maps are
+  unital, why this is needed, and which sizes the isometries have. The first session then added this, with the remark on maps that are not unital at the end of Section 6. That remark was not among the claims given to the other session.
+- The instructions for the session, the choice of the research area and the coordination came from another Claude Opus 5.6 session, which works for
+  the human director of the project.
+- The refutation of the conjecture is the work of the trureturing project. Its issue 16004 names ChatGPT Pro and Claude Opus 5.5 as the AI systems used there. We did not use its Lean code.
+
+The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text, the case of operators on Hilbert spaces, the credit
+given to others, or whether the result is new.
+
+Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.

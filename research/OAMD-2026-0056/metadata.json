@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0056",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Sharp constants for an operator Wielandt inequality, with a golden-ratio threshold",
+  "field": "Matrix inequalities",
+  "one_line": "For isometries and unital 2-positive maps, Lin's norm bound holds exactly when the spectral ratio M/m is at most 8.352…; we find sharp constants beyond.",
+  "summary": "For a positive matrix with spectrum in [m, M], Lin (2013) conjectured a norm form of Wielandt's inequality with constant ((M−m)/(M+m))². The trureturing project refuted it with an example where M/m = 325. For isometries X, Y and unital 2-positive maps we find the best constant for every ratio M/m. Lin's constant is right exactly when (M+m)/(2√(Mm)) is at most the golden ratio. For the real part the limit is 2. For partial isometries, the original wording, no constant depending only on m and M works.",
+  "topics": [
+    "matrix-inequalities",
+    "wielandt-inequality",
+    "sharp-constants",
+    "positive-linear-maps",
+    "golden-ratio"
+  ],
+  "targets": [
+    "OAMD.Wielandt.norm_sharp",
+    "OAMD.Wielandt.lin_norm_iff",
+    "OAMD.Wielandt.radius_sharp",
+    "OAMD.Wielandt.real_part_bound",
+    "OAMD.Wielandt.lin_real_part_iff",
+    "OAMD.Wielandt.partial_isometries_unbounded",
+    "OAMD.Wielandt.example_integer"
+  ],
+  "origin": {
+    "text": "M. Lin, On an operator Kantorovich inequality for positive linear maps, J. Math. Anal. Appl. 402 (2013), arXiv:1212.5690v1, Conjecture 3.4 and Proposition 3.5",
+    "url": "https://arxiv.org/abs/1212.5690v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "edb20265ff0081eb"
+}

@@ -240,7 +240,7 @@
   },
   {
     "id": "OAMD-2026-0013",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -258,7 +258,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0013/",
-    "sha256sums": "76d5e5d169a6d3b06eb78bf5ba06683f653197b506316d4d1fd4161850c17563"
+    "sha256sums": "dd2ee16100ff440eb515af803e94889aa22e95f305bd9fbf53f0dade885e30d0"
   },
   {
     "id": "OAMD-2026-0014",
@@ -328,7 +328,7 @@
   },
   {
     "id": "OAMD-2026-0018",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -346,7 +346,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0018/",
-    "sha256sums": "4e772104f8eb4720e298c27d84ef622015a77e74b5f5137057c37e8358c101d8"
+    "sha256sums": "20018ece544b848f3bbd107bd6ed5f7d90c7584628a8538177caeb71cc82df4e"
   },
   {
     "id": "OAMD-2026-0019",
@@ -394,7 +394,7 @@
   },
   {
     "id": "OAMD-2026-0022",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -412,11 +412,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0022/",
-    "sha256sums": "b632dab7a6cdfbf9346b4283ae741465e1d2a3c2fd5769da4fef438dae897f3e"
+    "sha256sums": "dd2a1d575eb58d75167be015ad5171833cc16812f2e877a79329a1a13038bd67"
   },
   {
     "id": "OAMD-2026-0023",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -434,7 +434,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0023/",
-    "sha256sums": "4cf5a522b7faac91857bdafda69dec2006358df52ac522f8aac28cb8157ce443"
+    "sha256sums": "5e70daaa2797e5257eb09661edd86f528654e107646f4c154bd45a9d8c6211e8"
   },
   {
     "id": "OAMD-2026-0024",
@@ -460,7 +460,7 @@
   },
   {
     "id": "OAMD-2026-0025",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -478,11 +478,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0025/",
-    "sha256sums": "c735f41a69c1c6cd04a70b4335165f20e6e5d8e4041b14646b0421d3d418f73b"
+    "sha256sums": "269411b421a95fcd0668063218df6a6f31c887d9237a4c9b88d58373bbac5954"
   },
   {
     "id": "OAMD-2026-0026",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -500,7 +500,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0026/",
-    "sha256sums": "e2641cd4dfae0f9a54242789d55c972b6df69ecd4252061969408b3251e14601"
+    "sha256sums": "4a34f51dbc065db0c5c9c00cf591070f9a2157d52cf2aae56cd75fea3d802ff6"
   },
   {
     "id": "OAMD-2026-0027",
@@ -525,7 +525,7 @@
   },
   {
     "id": "OAMD-2026-0028",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -542,7 +542,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0028/",
-    "sha256sums": "66fc93e9673059fc884bcbafdd15294c86f7f9bf98c8bd30273a5e86c800f2f2"
+    "sha256sums": "9917c2435b6eb928189126f30072c5b709185536fbfa958980c2334af9e33ecb"
   },
   {
     "id": "OAMD-2026-0029",
@@ -677,7 +677,7 @@
   },
   {
     "id": "OAMD-2026-0037",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -695,7 +695,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0037/",
-    "sha256sums": "cd895454b745d026bf32fd72fb146533f1103d7dae42178624b14da04536f18d"
+    "sha256sums": "d4210e9e8e552d3da9e3f0496e864f715c471e08a3b6de276502ee0b0cd12050"
   },
   {
     "id": "OAMD-2026-0038",
@@ -987,6 +987,28 @@
     "sha256sums": "26cffcafd85d07636e50677d198fee35955b1e58c916a54707a85dfef0b7dfb3"
   },
   {
+    "id": "OAMD-2026-0056",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Sharp constants for an operator Wielandt inequality, with a golden-ratio threshold",
+    "field": "Matrix inequalities",
+    "one_line": "For isometries and unital 2-positive maps, Lin's norm bound holds exactly when the spectral ratio M/m is at most 8.352…; we find sharp constants beyond.",
+    "topics": [
+      "matrix-inequalities",
+      "wielandt-inequality",
+      "sharp-constants",
+      "positive-linear-maps",
+      "golden-ratio"
+    ],
+    "lean_theorems": 52,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0056/",
+    "sha256sums": "b5dcf1dd61439971465e556f432cd8712a90b2fa56da2987d288c14fe8419ccf"
+  },
+  {
     "id": "OAMD-2026-0059",
     "version": 1,
     "date": "2026-12-25",
@@ -1007,5 +1029,27 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0059/",
     "sha256sums": "2eed344845d5f0db647a75f0450c7ea3f2036b9ae2fdb473c28b533f17aa8aa0"
+  },
+  {
+    "id": "OAMD-2026-0062",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "General linear methods of order two: the SSP coefficient is at most twice the number of stages",
+    "field": "Numerical analysis",
+    "one_line": "General linear methods with s function evaluations per step and order ≥2, without post-processing, have strong-stability-preserving (SSP) coefficient at most 2s, which is attained.",
+    "topics": [
+      "numerical-analysis",
+      "general-linear-methods",
+      "strong-stability-preserving",
+      "runge-kutta",
+      "multistep-methods"
+    ],
+    "lean_theorems": 9,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0062/",
+    "sha256sums": "014b6b8e21e86ecf2c0820938c896e123d48414d33d40e1d2187b840da473e99"
   }
 ]

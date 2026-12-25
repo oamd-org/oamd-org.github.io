@@ -80,8 +80,8 @@ async function openSearch() {
   if (!box) {
     const { studies, pages } = await import("./search-index.js");
     const entries = [
-      ...studies.map((s) => ({ title: s.t, note: s.p, url: `research/${s.i}/index.html`, head: fold(`${s.t} ${s.i}`), text: fold(`${s.p} ${s.o} ${s.f} ${s.w} ${s.k}`) })),
-      ...studies.flatMap((s) => s.l.map(([name, line]) => ({ title: name, code: true, note: `Lean theorem in ${s.i}`, url: `research/${s.i}/${line}`, head: fold(name), text: fold(s.t), late: 1 }))),
+      ...studies.map((s) => ({ title: s.t, note: s.m || s.p, url: `research/${s.i}/index.html`, head: fold(`${s.t} ${s.m} ${s.i}`), text: fold(`${s.p} ${s.o} ${s.f} ${s.w} ${s.k}`) })),
+      ...studies.flatMap((s) => s.l.map(([name, line]) => ({ title: name, code: true, note: `Lean theorem in ${s.i}`, url: `research/${s.i}/${line}`, head: fold(name), text: fold(`${s.t} ${s.m}`), late: 1 }))),
       ...pages.map(([title, url]) => ({ title, note: "Page", url, head: fold(title), text: "", late: 1 })),
     ];
     const input = make("input", { type: "search", placeholder: "Search studies and Lean theorems", autocomplete: "off", spellcheck: false });
