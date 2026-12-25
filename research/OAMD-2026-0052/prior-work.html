@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Earlier work: The zero forcing number of every power of a cylinder · OAMD</title>
+<meta name="description" content="What was known before, what may be new, and how far our search went. Study: “The zero forcing number of every power of a cylinder”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0052/prior-work.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="Earlier work: The zero forcing number of every power of a cylinder"><meta property="og:description" content="What was known before, what may be new, and how far our search went. Study: “The zero forcing number of every power of a cylinder”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0052/prior-work.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0052/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earlier work: The zero forcing number of every power of a cylinder"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part prior-work">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0052</a><span>Earlier work</span></nav><p class="part-of"><a href="index.html">The zero forcing number of every power of a cylinder</a></p><h1>Earlier work</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html" aria-current="page">Earlier work</a></nav><p class="intro">What was known before, what may be new, and how far our search went.</p><article class="paper"><p><strong>Status.</strong> Verified note. We claim no discovery. We know no source that asks for the zero forcing number of powers of cylinders. The question is a natural continuation
+of our study OAMD-2026-0024 and of the paper it starts from, and the proof extends the proof given there. We found no earlier statement of the result, but
+novelty is not established.</p>
+<h2 id="the-starting-point">The starting point<a class="anchor" href="#the-starting-point" aria-label="Link to this section">#</a></h2>
+<p>A. Abiad, M. Flagg, S. Ghasemi Nezhad and S. Zeijlemaker, <a href="https://arxiv.org/abs/2610.03892v1">arXiv:2610.03892v1</a> (2 October 2026). Section 3 gives the zero forcing number for powers of paths
+(Proposition 7) and cycles (Proposition 8) and conjectures it for rectangular grids (Conjecture 12). The words cylinder and torus do not occur in its source text.
+OAMD-2026-0024 proves the corrected conjecture for grids and finds the number for all larger powers.</p>
+<h2 id="what-belongs-to-others">What belongs to others<a class="anchor" href="#what-belongs-to-others" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Zero forcing and the bound through the kernel of a matrix come from the AIM Minimum Rank – Special Graphs Work Group,
+<a href="https://doi.org/10.1016/j.laa.2007.10.009">Linear Algebra and its Applications 428 (2008), 1628–1648</a>. We did not open this paper. We know it through the works below.</li>
+<li><strong>The cylinder itself, k = 1.</strong> The value min(2b, ℓ) is quoted as Theorem 3.8 of that paper in <a href="https://arxiv.org/abs/2611.13244">arXiv:2611.13244</a>.</li>
+<li><strong>Powers of cycles, b = 1.</strong> The value 2k for ℓ ≥ 2k+1 is Proposition 8 of arXiv:2610.03892v1.</li>
+<li><strong>Tori, k = 1.</strong> K. F. Benson and others, <a href="https://arxiv.org/abs/1510.02421">arXiv:1510.02421</a>, Theorem 2.6. We prove nothing about tori ourselves.</li>
+<li><strong>Long circles.</strong> Y. H. Kim, Y. Kim and B. Lee, <a href="https://arxiv.org/abs/2611.13244">arXiv:2611.13244</a>, prove that the zero forcing number of quotients of a periodic graph becomes constant
+once the period is large, under a condition on the infinite graph. They find the value 2m for the product of any connected graph on m vertices with a cycle of length at least max(2m, 3).
+They do not mention graph powers, but their Theorem 4.8 gives our value 2kb for ℓ ≥ 2bk²−k+1, and the same value for powers of tori in that range. Section 8 of the paper names the steps.</li>
+<li><strong>A counting bound.</strong> The zero forcing number is at least the smallest number of outside neighbours of a set of m vertices, for each m. In 1233 of 1759 computed cases this already gives our value.
+Section 8 of the paper lists the ranges. It misses many cylinders with ℓ close to 2b.</li>
+<li><strong>From our own study OAMD-2026-0024.</strong> The plan of the lower bound, the orthogonal polynomials on the path side (Lemma 2), the product Φ, and about 600 lines of the Lean file.</li>
+</ul>
+<h2 id="what-this-note-adds">What this note adds<a class="anchor" href="#what-this-note-adds" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The value of Z for every power of every cylinder, with matching upper and lower bounds.</li>
+<li>Matrices on the cycle, built from roots of unity, that replace the cut-off polynomials used for grids. They include the case where ℓ is even and two
+vertices are exactly opposite, which needs a separate choice.</li>
+<li>The largest kernel dimension of a complex matrix with the same zeros, by a written proof. For real symmetric matrices we have no answer.</li>
+</ul>
+<p>A specialist would find the upper bounds, the kernel argument and the lower bound in the ranges of the counting bound routine.</p>
+<h2 id="the-search-and-its-limits">The search and its limits<a class="anchor" href="#the-search-and-its-limits" aria-label="Link to this section">#</a></h2>
+<p>On 25 December 2026 we made three web searches and looked on GitHub, Zenodo, alphaXiv and isitsolved.com for zero forcing on powers of cylinders and tori. Nothing on these
+powers appeared. On GitHub the source is mentioned in two issues of the project trureturing, both about its printed conjecture on grids. The last GitHub search was refused because of a request limit, and
+a listing of recent arXiv papers on zero forcing returned no entries, so neither was completed. We did not use MathSciNet, zbMATH or Google Scholar, and we have not contacted any
+authors. Work in other terminology, for example on circulant or banded matrices, may have been missed.</p>
+</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0052%2C%20version%201%3A%20">Tell us on GitHub</a>.</p>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0037-figure-dark" role="img" aria-label="Left: two families of three 2 by 2 matrices that differ only in the last one, which is multiplied by 2. Right: a table for matrix size n and field size q with the answers yes for q = 2 and n = 2 or 3, scaled for n = 2 and q at least 4, and no everywhere else." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="46" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Two families, <tspan font-style="italic">n</tspan> = 2, <tspan font-style="italic">q</tspan> = 3</text>
+<path d="M62 114L54 114L54 190L62 190" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 114L126 114L126 190L118 190" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="145" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="105" y="145" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="75" y="179" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="105" y="179" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<path d="M186 114L178 114L178 190L186 190" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 114L250 114L250 190L242 190" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="199" y="145" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="229" y="145" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="199" y="179" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="229" y="179" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<path d="M310 114L302 114L302 190L310 190" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 114L374 114L374 190L366 190" fill="none" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="323" y="145" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="353" y="145" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">2</text>
+<text x="323" y="179" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="353" y="179" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="40" y="240" font-size="25" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">the expected shape</text>
+<path d="M62 320L54 320L54 396L62 396" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 320L126 320L126 396L118 396" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="351" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="105" y="351" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="75" y="385" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="105" y="385" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<path d="M186 320L178 320L178 396L186 396" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M242 320L250 320L250 396L242 396" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="199" y="351" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="229" y="351" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="199" y="385" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="229" y="385" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<rect x="294" y="312" width="88" height="92" rx="10" fill="#e76624" fill-opacity="0.18"/>
+<path d="M310 320L302 320L302 396L310 396" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 320L374 320L374 396L366 396" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="323" y="351" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">2</text>
+<text x="353" y="351" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="323" y="385" font-size="27" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="353" y="385" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">2</text>
+<text x="40" y="446" font-size="25" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">as large, another shape</text>
+<text x="478" y="46" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Always the expected shape?</text>
+<rect x="556" y="116" width="86" height="98" rx="8" fill="#338ced"/>
+<text x="599" y="174" font-size="25" font-weight="600" text-anchor="middle" fill="#0b0e11" xml:space="preserve">yes</text>
+<rect x="648" y="116" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="691" y="174" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="740" y="116" width="86" height="98" rx="8" fill="#338ced" fill-opacity="0.35"/>
+<text x="783" y="174" font-size="22" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">scaled</text>
+<rect x="832" y="116" width="86" height="98" rx="8" fill="#338ced" fill-opacity="0.35"/>
+<text x="875" y="174" font-size="22" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">scaled</text>
+<rect x="556" y="220" width="86" height="98" rx="8" fill="#338ced"/>
+<text x="599" y="278" font-size="25" font-weight="600" text-anchor="middle" fill="#0b0e11" xml:space="preserve">yes</text>
+<rect x="648" y="220" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="691" y="278" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="740" y="220" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="783" y="278" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="832" y="220" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="875" y="278" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="556" y="324" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="599" y="382" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="648" y="324" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="691" y="382" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="740" y="324" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="783" y="382" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<rect x="832" y="324" width="86" height="98" rx="8" fill="#1d2228"/>
+<text x="875" y="382" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">no</text>
+<text x="540" y="174" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve"><tspan font-style="italic">n</tspan> = 2</text>
+<text x="540" y="278" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">3</text>
+<text x="540" y="382" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">4, …</text>
+<text x="599" y="100" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve"><tspan font-style="italic">q</tspan> = 2</text>
+<text x="691" y="100" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">3</text>
+<text x="783" y="100" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">4</text>
+<text x="875" y="100" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">5, …</text>
+<text x="556" y="470" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">scaled: only after</text>
+<text x="556" y="502" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">multiplying by numbers</text>
+</svg>

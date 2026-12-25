@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Drawing one resident at random: the exact loss when only one of two facilities can be built · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Drawing one resident at random: the exact loss when only one of two facilities can be built”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0055/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Drawing one resident at random: the exact loss when only one of two facilities can be built"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Drawing one resident at random: the exact loss when only one of two facilities can be built”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0055/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0055/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Drawing one resident at random: the exact loss when only one of two facilities can be built"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0055</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Drawing one resident at random: the exact loss when only one of two facilities can be built</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Utility and welfare (Section 1)</td>
+<td><a href="lean.html#L30">OAMD.RandomDictator.util</a> (line 30), <a href="lean.html#L34">OAMD.RandomDictator.welfare</a> (line 34)</td>
+</tr>
+<tr>
+<td>Random dictatorship with a tie-breaking rule, and its expected welfare (Section 1)</td>
+<td><a href="lean.html#L39">OAMD.RandomDictator.choice</a> (line 39), <a href="lean.html#L43">OAMD.RandomDictator.rdWelfare</a> (line 43)</td>
+</tr>
+<tr>
+<td>The proportional rule and p-RD (Section 1)</td>
+<td><a href="lean.html#L52">OAMD.RandomDictator.approvers</a> (line 52), <a href="lean.html#L56">OAMD.RandomDictator.propTie</a> (line 56), <a href="lean.html#L60">OAMD.RandomDictator.fixedTie</a> (line 60)</td>
+</tr>
+<tr>
+<td>Positions in [0,1], at least one approval per agent; “ratio at most ρ” (Section 1)</td>
+<td><a href="lean.html#L63">OAMD.RandomDictator.Valid</a> (line 63), <a href="lean.html#L67">OAMD.RandomDictator.Guarantee</a> (line 67)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>: the ratio of the proportional rule is exactly 3/2</td>
+<td><a href="lean.html#L503">OAMD.RandomDictator.proportional_ratio</a> (line 503)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>: no tie-breaking rule gives less than 3/2</td>
+<td><a href="lean.html#L495">OAMD.RandomDictator.any_tie_lower</a> (line 495)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: the ratio of p-RD is exactly ρ(p), for every p in [0,1]</td>
+<td><a href="lean.html#L616">OAMD.RandomDictator.fixed_ratio</a> (line 616)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: ρ(1/2) = 2(2+√11)/7, and no p gives less</td>
+<td><a href="lean.html#L621">OAMD.RandomDictator.fixed_half</a> (line 621), <a href="lean.html#L630">OAMD.RandomDictator.fixed_best</a> (line 630)</td>
+</tr>
+<tr>
+<td><strong>Proposition 3</strong>: the proportional rule is strategyproof</td>
+<td><a href="lean.html#L697">OAMD.RandomDictator.proportional_strategyproof</a> (line 697)</td>
+</tr>
+<tr>
+<td>Section 4, 1−</td>
+<td>a−b</td>
+</tr>
+<tr>
+<td>Section 4, counting agents by type and side; the formula for S_P</td>
+<td><a href="lean.html#L277">OAMD.RandomDictator.mA</a> (line 277), <a href="lean.html#L281">OAMD.RandomDictator.mC</a> (line 281), <a href="lean.html#L309">OAMD.RandomDictator.card_eq</a> (line 309), <a href="lean.html#L302">OAMD.RandomDictator.approvers_eq</a> (line 302), <a href="lean.html#L328">OAMD.RandomDictator.rd_two_sides</a> (line 328)</td>
+</tr>
+<tr>
+<td>Section 4, the reduction to two locations</td>
+<td><a href="lean.html#L365">OAMD.RandomDictator.master</a> (line 365)</td>
+</tr>
+<tr>
+<td>Section 5, nW ≤ ρ S_P for a fixed probability</td>
+<td><a href="lean.html#L183">OAMD.RandomDictator.poly_fixed</a> (line 183), <a href="lean.html#L521">OAMD.RandomDictator.fixed_upper</a> (line 521)</td>
+</tr>
+<tr>
+<td>Section 6, the instances with k and m agents, and the limit</td>
+<td><a href="lean.html#L544">OAMD.RandomDictator.fixed_instance</a> (line 544), <a href="lean.html#L576">OAMD.RandomDictator.fixed_lower</a> (line 576)</td>
+</tr>
+<tr>
+<td>Section 7, H ≥ 0 for d ≤ e and for d &gt; e</td>
+<td><a href="lean.html#L71">OAMD.RandomDictator.core_k3</a> (line 71), <a href="lean.html#L86">OAMD.RandomDictator.core_small</a> (line 86), <a href="lean.html#L122">OAMD.RandomDictator.core_large</a> (line 122)</td>
+</tr>
+<tr>
+<td>Section 7, L ≥ 0, and the upper bound 3/2</td>
+<td><a href="lean.html#L157">OAMD.RandomDictator.poly_prop</a> (line 157), <a href="lean.html#L452">OAMD.RandomDictator.proportional_upper</a> (line 452)</td>
+</tr>
+<tr>
+<td>Sections 3 and 7, the six agents with ratio 3/2</td>
+<td><a href="lean.html#L475">OAMD.RandomDictator.lower_instance</a> (line 475)</td>
+</tr>
+<tr>
+<td>Section 8, a lie cannot raise the probability of the wanted facility</td>
+<td><a href="lean.html#L662">OAMD.RandomDictator.propTie_update_le</a> (line 662)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The two facilities are the Booleans <code>true</code> and <code>false</code>. For p-RD, <code>true</code> is facility 1.</li>
+<li><code>Guarantee w ρ</code> says that on every finite set of agents the welfare of every facility at every point of [0,1] is at most ρ times the
+expected welfare. <code>IsLeast {ρ | Guarantee w ρ} c</code> says that c is the smallest such ρ. This is the approximation ratio.</li>
+<li><code>Valid</code> requires positions in [0,1] and at least one approved facility for every agent. Every theorem on ratios and on lies assumes it.</li>
+<li>An instance without agents is allowed in Lean. Both sides are then 0, so it has no influence.</li>
+<li>In <code>any_<wbr>tie_<wbr>lower</code> the probability used on ties may depend on the approvals of all agents. The theorem <code>no_<wbr>better_<wbr>ties</code> in the audit file allows
+it to depend on the positions as well. In both, all dictators who approve both facilities use the same probability.</li>
+<li>In <code>proportional_<wbr>strategyproof</code> one agent replaces position and approvals by any other position in [0,1] and any other approvals with at least one
+facility. The comparison uses the true position and the true approvals of that agent, and expected utility.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates the theorems with its own definitions (<code>conjecture_<wbr>7_<wbr>3</code>, <code>no_<wbr>better_<wbr>ties</code>, <code>ratio_<wbr>p_<wbr>RD</code>, <code>best_<wbr>p</code>, <code>truthful</code>) and derives them from
+the declarations above. It also prints the axioms used.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match those of the source. We compared them by reading both side by side.</li>
+<li>That p = 1/2 is the only best probability. This is proved in the text only.</li>
+<li>That the ratio for p = 1/2 is a supremum that no instance attains. This is proved in the text only.</li>
+<li>The remark in Section 8 about groups of agents who lie together. It is proved in the text only.</li>
+<li>The value of ρ(p) at p = 0 and p = 1, and the worked example with 50 agents. The program <code>tests/check.<wbr>py</code> recomputes the example.</li>
+<li>Anything about rules that are not random dictatorships.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

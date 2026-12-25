@@ -1,12 +1,66 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Guide · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
-<link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="rss.xml"></head>
-<body><header><a class="brand" href="index.html">OAMD</a><nav aria-label="Main"><a href="research.html">Research</a><a href="domains.html">Fields</a><a href="library.html">Lean library</a><a href="methodology.html">How it works</a><a href="guide.html" aria-current="page">Guide</a><a href="about.html">About</a></nav></header>
-<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
-<h1>Guide</h1><h2>Read a study</h2><p>Each page opens with the result in one sentence, then the full proof. “Earlier work” says what was already known. “What Lean checks” says which claims are machine-checked.</p>
-<h2>Check a proof</h2><p>Every study has a “Replay it” page with the commands. You need Lean and the Mathlib library. No AI is involved.</p>
-<h2>Reuse a result</h2><p>Text is under CC BY 4.0 and Lean code is under Apache 2.0. Cite the study number and version, for example “OAMD-2026-0002, version 1”.</p>
-<h2>Report a problem</h2><p>A counterexample, a missing assumption or an earlier reference is all we need. <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Open an issue</a> and name the study.</p><h2>Do your own research</h2><p>The <a href="https://github.com/oamd-org/oamd">OAMD framework</a> turns a coding agent such as Claude Code or Codex into a research assistant that follows the same method. Clone it, open your agent in the folder and say what you want to investigate. Your work stays on your machine until you choose to share it.</p>
-</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="catalogue.json">JSON</a> · <a href="rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Guide · OAMD</title>
+<meta name="description" content="How to read an OAMD study, check its proof on your own computer, reuse a result, or do research with your own coding agent.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/guide.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="website"><meta property="og:title" content="Guide · OAMD"><meta property="og:description" content="How to read an OAMD study, check its proof on your own computer, reuse a result, or do research with your own coding agent."><meta property="og:url" content="https://oamd-org.github.io/guide.html"><meta property="og:image" content="https://oamd-org.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="OAMD: Mathematics found by AI, open to everyone."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="rss.xml">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="research.html">Results</a><a href="methodology.html">How it works</a><a href="guide.html" aria-current="page">Guide</a><a href="about.html">About</a></nav>
+<a class="find" href="research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="research.html">Results</a><a href="methodology.html">How it works</a><a href="guide.html" aria-current="page">Guide</a><a href="about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<h1>Guide</h1><p class="lead">For readers, for people who want to check a proof, and for people who want to do research with their own coding agent.</p>
+<nav class="chips" aria-label="On this page"><a href="#read-a-study">Read a study</a><a href="#check-a-proof">Check a proof</a><a href="#do-your-own-research">Do your own research</a><a href="#reuse-a-result">Reuse a result</a><a href="#report-a-problem">Report a problem</a></nav>
+<section class="group"><h2 id="read-a-study">Read a study</h2><div><p>You do not need to know Lean. A study opens with the result in a sentence and, usually, a picture. The theorem and the full proof follow.</p>
+<p>Three questions are worth asking of every study:</p>
+<ul><li><strong>What exactly is claimed?</strong> The main theorem on the page “The result” gives the claim with all its conditions.</li><li><strong>How do we know?</strong> The page with that name says what Lean checked, what it did not, and what the three AI reviewers found.</li><li><strong>Is it new?</strong> “Earlier work” says what was known before, what may be new, and where our search had gaps.</li></ul>
+<p>“Candidate discovery” and “verified note” are explained <a href="about.html#labels">on the About page</a>.</p></div></section>
+<section class="group"><h2 id="check-a-proof">Check a proof</h2><div><p>You can run the Lean proofs on your own computer. No AI is involved, and you do not have to trust this website.</p>
+<h3>With Lean alone</h3><p>Install <a href="https://lean-lang.org/install/">Lean</a> and allow about 6 GB of disk space for Mathlib, its library of mathematics. These commands check OAMD-2026-0010. For another study, change the number.</p><pre class="code" data-copy aria-label="Commands to check a proof"><code>git clone https://github.com/oamd-org/research
+cd research/research/OAMD-2026-0010/lean
+lake exe cache get
+lake env lean -o Main.olean Main.lean
+LEAN_PATH=&quot;$(lake env printenv LEAN_PATH):.&quot; lake env lean Audit.lean
+</code></pre>
+<p>The proof is accepted if the last two commands finish without an error. Most studies then print the axioms that their main theorems use. Only <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code> should appear, which are Lean’s standard ones. A warning that mentions <code>sorry</code> would mean an unfinished proof. Other warnings are about style.</p>
+<h3>With the OAMD framework</h3><p>If you have <a href="#do-your-own-research">installed the framework</a>, one command does all of this and more. It compares the files with their checksums, checks every theorem for hidden assumptions and repeats the proof with a second program, <code>leanchecker</code>. Run it in the <code>oamd</code> folder:</p><pre class="code" data-copy aria-label="Commands to check a study with the framework"><code>git clone https://github.com/oamd-org/research.git ../oamd-research
+bin/oamd recheck-edition --record ../oamd-research/research/OAMD-2026-0010
+</code></pre><p>The answer is <code>PASS</code>, <code>FAIL</code> with the reason, or <code>NOT CHECKED</code> if Lean could not run. Expect a few minutes, and ten or more for the longest studies. <a href="https://github.com/oamd-org/oamd/blob/v0.1.0/docs/recheck.md">What the command checks</a></p>
+<h3>What a successful check means</h3><p>Lean has accepted the formal statements. Now read them: <code>Audit.lean</code> states the main results again, apart from the proof. Lean cannot tell you whether they match the text, or whether they are new.</p></div></section>
+<section class="group"><h2 id="do-your-own-research">Do your own research</h2><div><p>The <a href="https://github.com/oamd-org/oamd">OAMD framework</a> contains no AI. It gives a coding agent, such as Claude Code or Codex, a method to follow, a record of its work and a safe place to run Lean. You need your own account with the agent.</p>
+<h3>1. Install it</h3><p>You need Linux with systemd, Git, Python 3.12 or later, <a href="https://docs.astral.sh/uv/">uv</a> and Bubblewrap. Setup downloads about 1.2 GB and uses about 12 GB of disk. This is an early release, 0.1.0, tested only on Ubuntu 26.04.</p><pre class="code" data-copy aria-label="Commands to install the framework"><code>git clone https://github.com/oamd-org/oamd.git
+cd oamd
+bin/bootstrap
+</code></pre><p>It ends with a self-test. Look for <code>"ready": true</code> under <code>proof_runner</code>. If it says <code>false</code>, the line <code>reason</code> tells you why. <code>bin/oamd doctor</code> repeats the test at any time.</p>
+<h3>2. Start your agent in the folder</h3><p>In the <code>oamd</code> folder, type <code>claude</code> for Claude Code or <code>codex</code> for Codex. The framework keeps its records outside this folder, so your agent may have to ask you for permission to write there. It finds its instructions in <a href="https://github.com/oamd-org/oamd/blob/v0.1.0/START.md">START.md</a>.</p>
+<h3>3. Say what you want</h3><pre class="code prompt" data-copy aria-label="A first request"><code>Act as my principal investigator. Set up OAMD using this account, verify the examples and investigate a small problem in mathematical optimisation. Keep the work private and tell me what you established.
+</code></pre><p>Ask for the review in a new session that has not seen the first one. A session that wrote a proof is a poor judge of it.</p>
+<h3>What leaves your computer</h3><p>The framework never puts your work online. <strong>Your agent does send what it reads to its own provider</strong>, under your agreement with that provider. The framework’s research pipeline sends search terms to arXiv and Crossref once you turn it on. Keep passwords and confidential documents out of the folder.</p>
+<p>The <a href="https://github.com/oamd-org/oamd#readme">framework’s own page</a> lists what works today and what does not.</p></div></section>
+<section class="group"><h2 id="reuse-a-result">Reuse a result</h2><div><p>You may use, adapt and share everything here if you give credit. Text is under CC BY 4.0 and Lean code under Apache 2.0. <a href="about.html#cite">How to cite</a> · <a href="library.html">All main Lean theorems</a></p></div></section>
+<section class="group"><h2 id="report-a-problem">Report a problem</h2><div><p>One counterexample, one missing assumption or one earlier reference is enough. <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new">Open an issue on GitHub</a> with the number of the study and the claim. You need a free GitHub account.</p></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="research.html">All results</a><a href="domains.html">By subject</a><a href="corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="methodology.html">How it works</a><a href="guide.html">Guide</a><a href="about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="library.html">Lean library</a><a href="statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="catalogue.json">List of studies (JSON)</a><a href="rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

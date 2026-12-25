@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0011-figure-dark" role="img" aria-label="Left: a zigzag path of a random process, with one fresh copy drawn beside each point. Right: dots for the factor 1 + √(1 − 1/n) climbing from 1 at n = 1 towards a dashed line at 2 that they never reach." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="52" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Each copy: a fresh draw</text>
+<text x="40" y="84" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">from the same forecast</text>
+<line x1="56" y1="144" x2="120" y2="288" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+<line x1="120" y1="144" x2="184" y2="288" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+<line x1="184" y1="288" x2="248" y2="288" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+<line x1="248" y1="432" x2="312" y2="432" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+<line x1="312" y1="288" x2="376" y2="144" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+<line x1="376" y1="144" x2="440" y2="144" fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 7"/>
+<path d="M56 144L120 144L184 288L248 432L312 288L376 144L440 288" fill="none" stroke="#338ced" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="56" cy="144" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="288" r="8" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="144" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="184" cy="288" r="13" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="184" cy="288" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="248" cy="288" r="8" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="248" cy="432" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="312" cy="432" r="8" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="312" cy="288" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="376" cy="144" r="13" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="376" cy="144" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="144" r="8" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="288" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52" cy="500" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="508" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">process <tspan font-style="italic">X</tspan></text>
+<circle cx="232" cy="500" r="8" fill="#101317" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="252" y="508" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">copies <tspan font-style="italic">Y</tspan></text>
+<text x="520" y="52" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Var Σ<tspan font-style="italic">X</tspan> / Var Σ<tspan font-style="italic">Y</tspan> is at most</text>
+<line x1="558" y1="462" x2="920" y2="462" fill="none" stroke="#333940" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="558" y1="301" x2="920" y2="301" fill="none" stroke="#333940" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="558" y1="140" x2="920" y2="140" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="546" y="470" font-size="22" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">1</text>
+<text x="546" y="309" font-size="22" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">1.5</text>
+<text x="546" y="148" font-size="22" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">2</text>
+<text x="920" y="126" font-size="22" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">general sequences</text>
+<circle cx="572" cy="462" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="609.11" cy="234.31" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="646.22" cy="199.09" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="683.33" cy="183.14" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720.44" cy="173.99" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="757.56" cy="168.06" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="794.67" cy="163.89" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="831.78" cy="160.8" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="868.89" cy="158.42" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="906" cy="156.52" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="652.22" cy="366" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="674.22" y="376" font-size="28" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">1 + √(1 − 1/<tspan font-style="italic">n</tspan>)</text>
+<text x="674.22" y="410" font-size="22" font-weight="400" text-anchor="start" fill="#a3abb5" xml:space="preserve">stationary, full past</text>
+<text x="572" y="498" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">1</text>
+<text x="609.11" y="498" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">2</text>
+<text x="720.44" y="498" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">5</text>
+<text x="906" y="498" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">10</text>
+<text x="813.22" y="498" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve"><tspan font-style="italic">n</tspan> terms</text>
+</svg>

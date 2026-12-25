@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0042",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The best block coefficient for the average modulus of a sectorial matrix",
+  "field": "Matrix analysis",
+  "one_line": "For matrices whose numerical range lies in a sector of half-angle α < 90°, the best block-positivity coefficient for the averaged modulus is exactly √(1+sin²α).",
+  "summary": "How far must the average of |T| and |T*| be enlarged to control a matrix T in block form? For matrices with numerical range in a sector of half-angle α < 90°, Alakhrass gave factors for power means of order p ≥ 1. Others showed they are not optimal for α > 0. For p = 1, √(1+sin²α) is enough by Drury's theorem. We give a Lean-checked proof and a 2×2 matrix that needs this factor. The case p > 1 is not settled here. This is not a discovery.",
+  "topics": [
+    "matrix-inequalities",
+    "numerical-range",
+    "sectorial-matrices",
+    "block-matrices",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.SectorialModulus.sharp_coefficient",
+    "OAMD.SectorialModulus.least_coefficient",
+    "OAMD.SectorialModulus.upper",
+    "OAMD.SectorialModulus.quadratic_modulus",
+    "OAMD.SectorialModulus.below_earlier_value"
+  ],
+  "origin": {
+    "text": "M. Alakhrass, Triangle Inequalities for Sectorial Matrix Sums, arXiv:2612.03832v1, Remark 5.1: optimality of the finite-p coefficient",
+    "url": "https://arxiv.org/abs/2612.03832v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "5023ea21ceee78b3"
+}

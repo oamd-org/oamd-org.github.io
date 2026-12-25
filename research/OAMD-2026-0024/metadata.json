@@ -1,13 +1,27 @@
 {
   "id": "OAMD-2026-0024",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 1 stated the minimum rank problem without the condition that the other entries must not be zero. As written, the answer would have been 0. The condition is now there. Theorem 3 always had it.",
+        "We said that others had noticed that the printed conjecture fails for all grids with more rows than columns. They recorded one such grid, with three rows and two columns, and the text now says so.",
+        "Section 10 now credits the bound by the pathwidth to Aazami and to Barioli and coauthors, and it describes correctly which cases two known routes do not reach: the largest values of k, also on long grids.",
+        "Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "The zero forcing number of every power of a rectangular grid",
   "field": "Graph theory",
   "one_line": "Proof of a corrected conjecture: for 1 ≤ k < max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l).",
-  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails when one side is longer than the other in the wrong direction. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results.",
+  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails for the grid with three rows and two columns. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results.",
   "topics": [
     "zero-forcing",
     "graph-powers",
@@ -33,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "157da56526c8394a"
+  "content_digest": "930012b7b6bb8d51"
 }

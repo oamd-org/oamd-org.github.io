@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0039-thumb-dark" role="img" aria-label="Left: three rings of radius 1, 3 and 5 around the best candidate c, with b on the second and a on the third, joined by arrows from a to b to c. Right: for each odd number of candidates a blue dot at 4 − 3/m below an open circle at 4 − 1/m, both rising towards 4." font-family="Inter, system-ui, sans-serif">
+<circle cx="320" cy="180" r="160" fill="#338ced" stroke="#338ced" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.08"/>
+<circle cx="320" cy="180" r="96" fill="#338ced" stroke="#338ced" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.08"/>
+<circle cx="320" cy="180" r="32" fill="#338ced" stroke="#338ced" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.08"/>
+<line x1="260.77" y1="49.15" x2="380.74" y2="127.83" fill="none" stroke="#eceef0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M394.32 136.75L376.46 134.36L385.01 121.31Z" fill="#eceef0"/>
+<line x1="392.36" y1="153.66" x2="353.12" y2="167.94" fill="none" stroke="#eceef0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M337.85 173.5L350.46 160.61L355.79 175.27Z" fill="#eceef0"/>
+<circle cx="244.88" cy="38.73" r="16" fill="#eceef0" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="410.21" cy="147.17" r="16" fill="#eceef0" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="180" r="16" fill="#eceef0" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

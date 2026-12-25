@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0004"><title id="t0004">Left: an icosahedron with a new vertex at its centre joined to all twelve others. Right: as more such vertices are added, the amount the bound allows rises from 191 to 271 while the graph's own value stays at 160.</title>
+<path d="M299.5 239.5L405.3 107.1" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M299.5 239.5L234.7 86.7" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M234.7 86.7L405.3 107.1" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M299.5 239.5L445.3 265.0" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M299.5 239.5L169.3 232.1" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M445.3 265.0L405.3 107.1" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M299.5 239.5L299.5 342.2" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M234.7 86.7L169.3 232.1" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M340.5 17.8L405.3 107.1" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M234.7 86.7L340.5 17.8" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M405.3 107.1L470.7 127.9" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M445.3 265.0L299.5 342.2" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M169.3 232.1L299.5 342.2" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M234.7 86.7L194.7 95.0" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M445.3 265.0L470.7 127.9" stroke="#338ced" stroke-width="2.6" stroke-opacity="0.38" stroke-linecap="round"/>
+<path d="M320.0 180.0L299.5 239.5" stroke="#e76624" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round"/>
+<circle cx="299.5" cy="239.5" r="7.2" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M320.0 180.0L405.3 107.1" stroke="#e76624" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round"/>
+<circle cx="405.3" cy="107.1" r="7.2" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M320.0 180.0L234.7 86.7" stroke="#e76624" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round"/>
+<circle cx="234.7" cy="86.7" r="7.2" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M320.0 180.0L445.3 265.0" stroke="#e76624" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round"/>
+<circle cx="445.3" cy="265.0" r="7.2" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M320.0 180.0L169.3 232.1" stroke="#e76624" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round"/>
+<circle cx="169.3" cy="232.1" r="7.2" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M320.0 180.0L299.5 342.2" stroke="#e76624" stroke-width="2.6" stroke-opacity="0.55" stroke-linecap="round"/>
+<circle cx="299.5" cy="342.2" r="7.2" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M320.0 180.0L340.5 17.8" stroke="#e76624" stroke-width="2.6" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M320.0 180.0L234.7 252.9" stroke="#e76624" stroke-width="2.6" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M320.0 180.0L194.7 95.0" stroke="#e76624" stroke-width="2.6" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M320.0 180.0L340.5 120.5" stroke="#e76624" stroke-width="2.6" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M320.0 180.0L405.3 273.3" stroke="#e76624" stroke-width="2.6" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M320.0 180.0L470.7 127.9" stroke="#e76624" stroke-width="2.6" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M169.3 232.1L194.7 95.0" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M445.3 265.0L405.3 273.3" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M340.5 17.8L470.7 127.9" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M340.5 17.8L194.7 95.0" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M169.3 232.1L234.7 252.9" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M299.5 342.2L405.3 273.3" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M234.7 252.9L299.5 342.2" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M405.3 273.3L470.7 127.9" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M340.5 17.8L340.5 120.5" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M234.7 252.9L194.7 95.0" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M340.5 120.5L470.7 127.9" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M194.7 95.0L340.5 120.5" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M234.7 252.9L405.3 273.3" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M340.5 120.5L405.3 273.3" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M234.7 252.9L340.5 120.5" stroke="#338ced" stroke-width="3.64" stroke-opacity="1" stroke-linecap="round"/>
+<circle cx="340.5" cy="17.8" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="234.7" cy="252.9" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="194.7" cy="95.0" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="340.5" cy="120.5" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="405.3" cy="273.3" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="470.7" cy="127.9" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="320.0" cy="180.0" r="12.15" fill="#e76624" stroke="#101317" stroke-width="2"/>
+</svg>

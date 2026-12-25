@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0013-figure-dark" role="img" aria-label="Five small arrow diagrams above five bars. Two opposite arrows give growth 1, a triangle 0.8, two arrows in a row 0.74, a single arrow 0.71 and no arrow 0.5." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="48" font-size="26" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Omitted comparisons</text>
+<path d="M94.5 121.7Q122.0 96.0 139.2 112.2" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M149.46 121.74L134.65 117.07L143.84 107.26Z" fill="#e76624"/>
+<path d="M149.5 142.3Q122.0 168.0 104.8 151.8" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94.54 142.26L109.35 146.93L100.16 156.74Z" fill="#e76624"/>
+<circle cx="83.6" cy="132" r="10" fill="#eceef0"/>
+<circle cx="160.4" cy="132" r="10" fill="#eceef0"/>
+<path d="M110.0 478V245.0q0 -5 5 -5h14q5 0 5 5V478Z" fill="#338ced"/>
+<text x="122" y="226" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<line x1="266.93" y1="143.01" x2="286.5" y2="109.11" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M293.5 96.99L292.32 112.47L280.68 105.75Z" fill="#e76624"/>
+<line x1="308.5" y1="96.99" x2="328.07" y2="130.89" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M335.07 143.01L322.25 134.25L333.89 127.53Z" fill="#e76624"/>
+<line x1="327.57" y1="156" x2="288.43" y2="156" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M274.43 156L288.43 149.28L288.43 162.72Z" fill="#e76624"/>
+<circle cx="259.43" cy="156" r="10" fill="#eceef0"/>
+<circle cx="301" cy="84" r="10" fill="#eceef0"/>
+<circle cx="342.57" cy="156" r="10" fill="#eceef0"/>
+<path d="M289.0 478V292.6q0 -5 5 -5h14q5 0 5 5V478Z" fill="#338ced"/>
+<text x="301" y="273.6" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">0.8</text>
+<line x1="445.93" y1="143.01" x2="465.5" y2="109.11" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472.5 96.99L471.32 112.47L459.68 105.75Z" fill="#e76624"/>
+<line x1="487.5" y1="96.99" x2="507.07" y2="130.89" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514.07 143.01L501.25 134.25L512.89 127.53Z" fill="#e76624"/>
+<circle cx="438.43" cy="156" r="10" fill="#eceef0"/>
+<circle cx="480" cy="84" r="10" fill="#eceef0"/>
+<circle cx="521.57" cy="156" r="10" fill="#eceef0"/>
+<path d="M468.0 478V306.9q0 -5 5 -5h14q5 0 5 5V478Z" fill="#338ced"/>
+<text x="480" y="287.91" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">0.74</text>
+<line x1="635.6" y1="132" x2="668.4" y2="132" fill="none" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M682.4 132L668.4 138.72L668.4 125.28Z" fill="#e76624"/>
+<circle cx="620.6" cy="132" r="10" fill="#eceef0"/>
+<circle cx="697.4" cy="132" r="10" fill="#eceef0"/>
+<path d="M647.0 478V314.7q0 -5 5 -5h14q5 0 5 5V478Z" fill="#338ced"/>
+<text x="659" y="295.71" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">0.71</text>
+<circle cx="799.6" cy="132" r="10" fill="#eceef0"/>
+<circle cx="876.4" cy="132" r="10" fill="#eceef0"/>
+<path d="M826.0 478V364.0q0 -5 5 -5h14q5 0 5 5V478Z" fill="#338ced"/>
+<text x="838" y="345" font-size="27" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">0.5</text>
+<line x1="32.5" y1="478" x2="927.5" y2="478" fill="none" stroke="#69727d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="520" font-size="24" font-weight="400" text-anchor="start" fill="#a3abb5" xml:space="preserve">largest growth of the squared length per step</text>
+</svg>

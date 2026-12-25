@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0028-figure-light" role="img" aria-label="Three pairs of elements swapped by g on the left, and six elements fixed by g inside a blue region on the right. An orange arrow from a inside the region to s outside it shows the product x times a." font-family="Inter, system-ui, sans-serif">
+<rect x="494" y="196" width="412" height="318" rx="26" fill="#257de0" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.12"/>
+<line x1="208" y1="150" x2="241" y2="150" fill="none" stroke="#a9b0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254 150L241 156.24L241 143.76Z" fill="#a9b0b8"/>
+<line x1="208" y1="150" x2="175" y2="150" fill="none" stroke="#a9b0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162 150L175 143.76L175 156.24Z" fill="#a9b0b8"/>
+<line x1="208" y1="254" x2="241" y2="254" fill="none" stroke="#a9b0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254 254L241 260.24L241 247.76Z" fill="#a9b0b8"/>
+<line x1="208" y1="254" x2="175" y2="254" fill="none" stroke="#a9b0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162 254L175 247.76L175 260.24Z" fill="#a9b0b8"/>
+<line x1="208" y1="358" x2="241" y2="358" fill="none" stroke="#a9b0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254 358L241 364.24L241 351.76Z" fill="#a9b0b8"/>
+<line x1="208" y1="358" x2="175" y2="358" fill="none" stroke="#a9b0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162 358L175 351.76L175 364.24Z" fill="#a9b0b8"/>
+<path d="M538.2 277.2C490.0 312.0 318.0 296.0 173.0 325.0" fill="none" stroke="#f47230" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.88 336.12L162 318.91L171.64 333.25Z" fill="#f47230"/>
+<circle cx="128" cy="150" r="29" fill="#ffffff" stroke="#5b6470" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="159" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
+<circle cx="288" cy="150" r="29" fill="#ffffff" stroke="#5b6470" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="288" y="159" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">g</tspan></text>
+<circle cx="128" cy="254" r="29" fill="#ffffff" stroke="#5b6470" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="263" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<circle cx="288" cy="254" r="29" fill="#ffffff" stroke="#5b6470" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="288" y="263" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">gx</tspan></text>
+<circle cx="128" cy="358" r="29" fill="#ffffff" stroke="#f47230" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="367" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">s</tspan></text>
+<circle cx="288" cy="358" r="29" fill="#ffffff" stroke="#5b6470" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="288" y="367" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">gs</tspan></text>
+<circle cx="560" cy="254" r="29" fill="#ffffff" stroke="#f47230" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="263" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+<circle cx="700" cy="254" r="29" fill="#ffffff" stroke="#257de0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="263" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">ag</tspan></text>
+<circle cx="840" cy="254" r="29" fill="#ffffff" stroke="#257de0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840" y="263" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
+<circle cx="630" cy="358" r="29" fill="#ffffff" stroke="#257de0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="367" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">ay</tspan></text>
+<circle cx="770" cy="358" r="29" fill="#ffffff" stroke="#257de0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="770" y="367" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">yx</tspan></text>
+<circle cx="700" cy="462" r="29" fill="#ffffff" stroke="#257de0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="471" font-size="26" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">b</tspan></text>
+<text x="208" y="74" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">swapped by <tspan font-style="italic">g</tspan></text>
+<text x="700" y="74" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">fixed by <tspan font-style="italic">g</tspan> from the left:</text>
+<text x="700" y="110" font-size="25" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">the set <tspan font-style="italic">I</tspan><tspan font-size="17" dy="6">χ</tspan><tspan dy="-6">, without 0</tspan></text>
+<text x="388" y="292" font-size="27" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">x</tspan> · <tspan font-style="italic">a</tspan> = <tspan font-style="italic">s</tspan></text>
+<text x="208" y="450" font-size="25" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">The product leaves</text>
+<text x="208" y="482" font-size="25" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">the set: no ideal</text>
+</svg>

@@ -1,0 +1,16 @@
+1. Worked example (exact)
+   metric space, (Q) holds with gap 1/9, Ptolemy fails (25 > 71/3), Q_tau = 8/3
+   power 3/2: Q_tau = 0.8713 <= 2
+2. Step 3 (exact): ratios 4R/(R+2) and 2R/(R+2)
+   R = 1        1.333333 0.666667
+   R = 4        2.666667 1.333333
+   R = 100      3.921569 1.960784
+   R = 1000000  3.999992 1.999996
+3. Distances from Table 1 of arXiv:2609.02284 (exact)
+   metric space, (Q) holds in every order, Ptolemy fails (12 > 11)
+4. (Q) in every order: the ratio tends to 4(1-v)
+   v = 0.1    ratio 3.600000   4(1-v) = 3.600000
+   v = 0.01   ratio 3.960000   4(1-v) = 3.960000
+   v = 0.001  ratio 3.996000   4(1-v) = 3.996000
+5. Theorem 1 and the class bounds on random numbers that satisfy (1), critical order
+   largest ratios found: powers 1.998511 (bound 2), Huber 3.5331 (bound 4) and 1.5626 (bound 2)

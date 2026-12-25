@@ -1,0 +1,43 @@
+{
+  "id": "OAMD-2026-0030",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The accuracy factor of path-dependent quadratic Lyapunov functions is attained",
+  "field": "Control theory",
+  "one_line": "The known accuracy factor of path-dependent quadratic Lyapunov functions is attained in every dimension and for every path length, not only for common quadratic functions.",
+  "summary": "A freely switching linear system is stable when its joint spectral radius is below one. A standard estimate uses one quadratic function for each word of M modes. In dimension n it is too large by at most the factor n^(1/(2(M+1))). Gurvits and Samorodnitsky proved in 2005 that this is best possible for M = 0. For M = 1 the question was stated as open in 2014, and for all M in a thesis of 2017. Adding the identity to the 2005 matrices proves it for every M.",
+  "topics": [
+    "joint-spectral-radius",
+    "switched-systems",
+    "lyapunov-functions",
+    "semidefinite-programming",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.PathTight.transfer",
+    "OAMD.PathTight.tight",
+    "OAMD.PathTight.tight_one",
+    "OAMD.PathTight.tight_hadamard",
+    "OAMD.PathTight.tight_dual",
+    "OAMD.PathTight.tight_two",
+    "OAMD.PathTight.pair_exact",
+    "OAMD.PathTight.pair_jsr",
+    "OAMD.PathTight.pair_lower"
+  ],
+  "origin": {
+    "text": "Ahmadi, Jungers, Parrilo and Roozbehani, Joint spectral radius and path-complete graph Lyapunov functions, arXiv:1111.3427v2, page 20 (SIAM J. Control Optim. 52, 2014)",
+    "url": "https://arxiv.org/abs/1111.3427v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "4340ad3fd19b81f6"
+}

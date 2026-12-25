@@ -1,0 +1,18 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.SectorialQuadratic.sharp_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SectorialQuadratic.least_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SectorialQuadratic.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SectorialQuadratic.coeff_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SectorialQuadratic.coeff_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SectorialQuadratic.below_earlier_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

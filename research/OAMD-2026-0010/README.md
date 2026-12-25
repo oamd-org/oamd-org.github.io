@@ -1,8 +1,8 @@
 # A counterexample to a conjecture on tight saturated hypergraphs
 
-**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 1 · 2026-12-25
+**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 2 · 2026-12-25
 
-A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. Our smallest example joins two complete blocks of five vertices by one edge. What matters is how a bridge is split, not only whether one exists. For r ≥ 3 we do not settle the case k = r−1.
+A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. Our smallest example joins two complete blocks of five vertices by one edge. What matters is which splits occur among the bridges, not only whether a bridge exists. For r ≥ 3 we do not settle the case k = r−1.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0010/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -13,3 +13,15 @@ A hypergraph is saturated if it avoids a pattern but adding any missing edge cre
 Motivated by: [Cooper, Desai and Sahay, arXiv:2401.10344v1, Conjecture 1.11, published as Conjecture 1.36 in Electronic Journal of Linear Algebra 40 (2024)](https://arxiv.org/abs/2401.10344v1).
 
 AI-generated. No human or peer review. Novelty is not established.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- The summary said that what matters is how a bridge is split. That was misleading: in our example a bridge split three against one would not save the conjecture either. What matters is which splits occur among the bridges. The subtitle of the PDF and the page on earlier work are corrected in the same way.
+- Section 5 now says that the condition of Lemma 3 is necessary but not sufficient, and Section 10 says what our companion study OAMD-2026-0003 proves about it. The lists of what Lean does not check now name this remark.
+- We added a missing reference. For ordinary graphs Zsolt Tuza proved one direction of the conjecture in 1989, before the authors we credited.
+- The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)

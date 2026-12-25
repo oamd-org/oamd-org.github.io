@@ -5,11 +5,11 @@ that prepared this edition, so they may share blind spots with it. No human has 
 
 ## Mathematics and Lean statement
 
-This session checked the written proof line by line and compared it with the Lean statement. It found no gap in the mathematics. It asked for fuller credit to Cooper, Desai and Sahay, a clearer one-sentence summary, and two missing remarks in the lower bound. All were added and it then passed the final text.
+This session checked the written proof line by line and compared it with the Lean statement. It found no gap in the mathematics. It asked for fuller credit to Cooper, Desai and Sahay, a clearer one-sentence summary, and two missing remarks in the lower bound. All were added and it then passed the final text. Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed.
 
 ## Earlier work
 
-This session searched for earlier versions of the result. It found that parts of the main criterion were already known, that the number d appears in earlier work on partitions, and that a construction in Behague's thesis already gives disconnected saturated hosts for all larger orders. It asked for fuller credit in several places, all of which was added. It found no earlier source for the exact threshold, the saving just below it, or the general maximum. Google Scholar and MathSciNet were not searched.
+This session searched for earlier versions of the result. It found that parts of the main criterion were already known, that the number d appears in earlier work on partitions, and that a construction in Behague's thesis already gives disconnected saturated hosts for all larger orders. It asked for fuller credit in several places, all of which was added. It found no earlier source for the exact threshold, the saving just below it, or the general maximum. Google Scholar and MathSciNet were not searched. Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them.
 
 ## Independent re-derivation
 

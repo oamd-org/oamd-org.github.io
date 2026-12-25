@@ -127,6 +127,10 @@ minimum. The [cut-edge correspondence](https://arxiv.org/pdf/1504.04274)
 of Bahmanian and Šajna and [compatible partition trees](https://arxiv.org/pdf/1405.2225v1#page=9)
 of Huber and coauthors provide structural precedents.
 
+For ordinary graphs the crossing argument goes back at least to Tuza,
+[C4-saturated graphs of minimum size](http://dml.cz/dmlcz/701810) (1989), Proposition 2(b): a connected
+graph without a bridge has only connected saturated hosts.
+
 For ordinary graphs, disjoint cliques as saturated hosts for two cliques joined by an
 edge go back at least to Pikhurko, Results and open problems on minimum
 saturated hypergraphs, Ars Combinatoria 72 (2004), 111–127, Example 4. Behague's Theorem 3

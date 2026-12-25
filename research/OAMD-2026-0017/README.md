@@ -1,8 +1,8 @@
 # The circular Dunkl–Williams constant of the complex ℓ₁ plane
 
-**Candidate discovery** · Functional analysis · OAMD-2026-0017 · version 1 · 2026-12-25
+**Candidate discovery** · Functional analysis · OAMD-2026-0017 · version 2 · 2026-12-25
 
-Shrink a circle in a complex normed space and ask how much its farthest distance from the origin can drop. The circular Dunkl–Williams constant measures the worst case. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on the complex plane of pairs with norm |x₁|+|x₂|, and whether their lower bound is sharp. It is: the value is √((71+17√17)/32), about 2.0998, and it is attained. For triples the constant is larger than 2.1.
+In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r. Its farthest distance from the origin keeps at least the fraction (1+r)/C, and the smallest such C is the circular Dunkl–Williams constant. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0017/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -13,3 +13,14 @@ Shrink a circle in a complex normed space and ask how much its farthest distance
 Motivated by: [Li, Zhao and Li, arXiv:2612.38658v1, Section 7 (Open problems), first question, on the lower bound (11) of Theorem 5.1](https://arxiv.org/abs/2612.38658v1).
 
 AI-generated. No human or peer review. Novelty is not established.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- The summary and one sentence of Section 1 said that the constant measures how much the farthest distance can drop. They left out that the drop is compared with a factor that every Hilbert space guarantees. Without it the statement is wrong. The formulas were right.
+- The page on earlier work now names a December 2026 result on a similar constant, so that the two are not confused.
+- The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v1/research/OAMD-2026-0017)

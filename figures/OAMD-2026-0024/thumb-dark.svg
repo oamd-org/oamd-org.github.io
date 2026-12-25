@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0024"><title id="t0024">A grid of 9 by 17 squares whose first three columns are the starting squares; the filled region has spread to the right, and one square, whose diamond-shaped view of three steps contains exactly one open square, is about to fill it.</title>
+<rect x="37" y="37" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="94" y="37" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="151" y="37" width="50" height="50" rx="8.5" fill="#7dbcfa"/>
+<rect x="208" y="37" width="50" height="50" rx="8.5" fill="#659fd9"/>
+<rect x="265" y="37" width="50" height="50" rx="8.5" fill="#4d82b8"/>
+<rect x="322" y="37" width="50" height="50" rx="8.5" fill="#356497"/>
+<rect x="379" y="37" width="50" height="50" rx="8.5" fill="#1d4776"/>
+<rect x="436" y="37" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="493" y="37" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="550" y="37" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="37" y="94" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="94" y="94" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="151" y="94" width="50" height="50" rx="8.5" fill="#7dbcfa"/>
+<rect x="208" y="94" width="50" height="50" rx="8.5" fill="#659fd9"/>
+<rect x="265" y="94" width="50" height="50" rx="8.5" fill="#4d82b8"/>
+<rect x="322" y="94" width="50" height="50" rx="8.5" fill="#356497"/>
+<rect x="379" y="94" width="50" height="50" rx="8.5" fill="#1d4776"/>
+<rect x="436" y="94" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="493" y="94" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="550" y="94" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="37" y="151" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="94" y="151" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="151" y="151" width="50" height="50" rx="8.5" fill="#7dbcfa"/>
+<rect x="208" y="151" width="50" height="50" rx="8.5" fill="#659fd9"/>
+<rect x="265" y="151" width="50" height="50" rx="8.5" fill="#4d82b8"/>
+<rect x="322" y="151" width="50" height="50" rx="8.5" fill="#356497"/>
+<rect x="379" y="151" width="50" height="50" rx="8.5" fill="#e76624"/>
+<rect x="436" y="151" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="493" y="151" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="550" y="151" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="37" y="208" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="94" y="208" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="151" y="208" width="50" height="50" rx="8.5" fill="#7dbcfa"/>
+<rect x="208" y="208" width="50" height="50" rx="8.5" fill="#659fd9"/>
+<rect x="265" y="208" width="50" height="50" rx="8.5" fill="#4d82b8"/>
+<rect x="322" y="208" width="50" height="50" rx="8.5" fill="#356497"/>
+<rect x="379" y="208" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="436" y="208" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="493" y="208" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="550" y="208" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="37" y="265" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="94" y="265" width="50" height="50" rx="8.5" fill="#eceef0"/>
+<rect x="151" y="265" width="50" height="50" rx="8.5" fill="#7dbcfa"/>
+<rect x="208" y="265" width="50" height="50" rx="8.5" fill="#659fd9"/>
+<rect x="265" y="265" width="50" height="50" rx="8.5" fill="#4d82b8"/>
+<rect x="322" y="265" width="50" height="50" rx="8.5" fill="#356497"/>
+<rect x="379" y="265" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="436" y="265" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="493" y="265" width="50" height="50" rx="8.5" fill="#20262d"/>
+<rect x="550" y="265" width="50" height="50" rx="8.5" fill="#20262d"/>
+<path d="M147.5 147.5L204.5 147.5L204.5 90.5L261.5 90.5L261.5 33.5L318.5 33.5L318.5 90.5L375.5 90.5L375.5 147.5L432.5 147.5L432.5 204.5L375.5 204.5L375.5 261.5L318.5 261.5L318.5 318.5L261.5 318.5L261.5 261.5L204.5 261.5L204.5 204.5L147.5 204.5Z" fill="none" stroke="#101317" stroke-width="6.85" stroke-linejoin="round"/>
+<path d="M147.5 147.5L204.5 147.5L204.5 90.5L261.5 90.5L261.5 33.5L318.5 33.5L318.5 90.5L375.5 90.5L375.5 147.5L432.5 147.5L432.5 204.5L375.5 204.5L375.5 261.5L318.5 261.5L318.5 318.5L261.5 318.5L261.5 261.5L204.5 261.5L204.5 204.5L147.5 204.5Z" fill="none" stroke="#e76624" stroke-width="3.85" stroke-linejoin="round"/>
+<path d="M290 176H366.65" stroke="#ffffff" stroke-width="5.0" fill="none"/>
+<path d="M356.65 163L371.65 176L356.65 189Z" fill="#ffffff"/>
+<circle cx="290" cy="176" r="11.5" fill="#ffffff"/>
+</svg>

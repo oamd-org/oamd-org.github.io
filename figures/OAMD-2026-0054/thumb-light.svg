@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0054-thumb-light" role="img" aria-label="Left: four points in the plane with the two diagonals, two dashed sides and two thick sides marked. Right: many curves of the quotient against the power a between 0 and 1, all of which stay below the level 2." font-family="Inter, system-ui, sans-serif">
+<line x1="97.4" y1="48" x2="507" y2="296" fill="none" stroke="#257de0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="203" y1="296" x2="542.2" y2="128" fill="none" stroke="#257de0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="97.4" y1="48" x2="542.2" y2="128" fill="none" stroke="#f47230" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+<line x1="203" y1="296" x2="507" y2="296" fill="none" stroke="#f47230" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+<line x1="97.4" y1="48" x2="203" y2="296" fill="none" stroke="#00b894" stroke-width="11.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="507" y1="296" x2="542.2" y2="128" fill="none" stroke="#00b894" stroke-width="11.9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="97.4" cy="48" r="16.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="203" cy="296" r="16.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="507" cy="296" r="16.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="542.2" cy="128" r="16.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

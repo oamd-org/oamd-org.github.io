@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0030-thumb-light" role="img" aria-label="Left: a square with its inscribed and circumscribed circles; two matrices send the unit vectors to corners of the square. Right: the rates that ellipses can prove fall from √2 towards the true growth 1 as the path length grows, but never reach it." font-family="Inter, system-ui, sans-serif">
+<circle cx="320" cy="180" r="158.39" fill="#f47230" stroke="#f47230" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<rect x="208" y="68" width="224" height="224" rx="0" fill="#ffffff"/>
+<rect x="208" y="68" width="224" height="224" rx="0" fill="#257de0" stroke="#257de0" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.14"/>
+<circle cx="320" cy="180" r="112" fill="none" stroke="#f47230" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.6 10.4"/>
+<line x1="320" y1="180" x2="415.1" y2="180" fill="none" stroke="#a9b0b8" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 180L415.1 188.11L415.1 171.89Z" fill="#a9b0b8"/>
+<line x1="320" y1="180" x2="418.21" y2="81.79" fill="none" stroke="#14181d" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 68L424.83 88.41L411.59 75.17Z" fill="#14181d"/>
+<line x1="320" y1="180" x2="320" y2="84.9" fill="none" stroke="#a9b0b8" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 68L328.11 84.9L311.89 84.9Z" fill="#a9b0b8"/>
+<line x1="320" y1="180" x2="418.21" y2="278.21" fill="none" stroke="#14181d" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 292L411.59 284.83L424.83 271.59Z" fill="#14181d"/>
+</svg>

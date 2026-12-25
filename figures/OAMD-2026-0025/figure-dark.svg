@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0025"><title id="t0025">Left: a four by four board with plus and minus signs on the corners of a small square, and an outline around the nine squares at distance two from the top left corner, which contain a single plus. Right: the sixteen eigenvalues as dots, six at minus 6, nine at 2 and one at 18, with nothing in the band from minus 2 to 0.</title>
+<rect x="62" y="62" width="84" height="84" rx="12.6" fill="#338ced"/>
+<path d="M87.2 104.0H120.8M104.0 87.2V120.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
+<rect x="154" y="62" width="84" height="84" rx="12.6" fill="#e76624"/>
+<path d="M179.2 104.0H212.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
+<rect x="246" y="62" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="338" y="62" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="62" y="154" width="84" height="84" rx="12.6" fill="#e76624"/>
+<path d="M87.2 196.0H120.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
+<rect x="154" y="154" width="84" height="84" rx="12.6" fill="#338ced"/>
+<path d="M179.2 196.0H212.8M196.0 179.2V212.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
+<rect x="246" y="154" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="338" y="154" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="62" y="246" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="154" y="246" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="246" y="246" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="338" y="246" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="62" y="338" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="154" y="338" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="246" y="338" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="338" y="338" width="84" height="84" rx="12.6" fill="#20262d"/>
+<rect x="150" y="150" width="276" height="276" rx="16.8" fill="none" stroke="#eceef0" stroke-width="3.5"/>
+<text font-family="Inter, system-ui, sans-serif" x="62" y="474" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">At distance 2 from the corner</text>
+<text font-family="Inter, system-ui, sans-serif" x="62" y="506" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">there is one plus: factor 2</text>
+<rect x="606.925" y="106" width="39.15" height="304" rx="6" fill="#20262d"/>
+<path d="M532 410H910" stroke="#3a434d" stroke-width="1.5"/>
+<circle cx="559" cy="390" r="13" fill="#a3abb5"/>
+<circle cx="559" cy="357" r="13" fill="#a3abb5"/>
+<circle cx="559" cy="324" r="13" fill="#a3abb5"/>
+<circle cx="559" cy="291" r="13" fill="#a3abb5"/>
+<circle cx="559" cy="258" r="13" fill="#a3abb5"/>
+<circle cx="559" cy="225" r="13" fill="#a3abb5"/>
+<text font-family="Inter, system-ui, sans-serif" x="559" y="442" text-anchor="middle" font-size="24" font-weight="400" fill="#a3abb5">−6</text>
+<circle cx="667" cy="390" r="13" fill="#338ced"/>
+<circle cx="667" cy="357" r="13" fill="#338ced"/>
+<circle cx="667" cy="324" r="13" fill="#338ced"/>
+<circle cx="667" cy="291" r="13" fill="#338ced"/>
+<circle cx="667" cy="258" r="13" fill="#338ced"/>
+<circle cx="667" cy="225" r="13" fill="#338ced"/>
+<circle cx="667" cy="192" r="13" fill="#338ced"/>
+<circle cx="667" cy="159" r="13" fill="#338ced"/>
+<circle cx="667" cy="126" r="13" fill="#338ced"/>
+<text font-family="Inter, system-ui, sans-serif" x="667" y="442" text-anchor="middle" font-size="24" font-weight="600" fill="#eceef0">2</text>
+<circle cx="883" cy="390" r="13" fill="#a3abb5"/>
+<text font-family="Inter, system-ui, sans-serif" x="883" y="442" text-anchor="middle" font-size="24" font-weight="400" fill="#a3abb5">18</text>
+<text font-family="Inter, system-ui, sans-serif" x="695" y="134" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">9 of 16 eigenvalues</text>
+<path d="M626.5 80V104" stroke="#a3abb5" stroke-width="1.5"/>
+<text font-family="Inter, system-ui, sans-serif" x="626.5" y="68" text-anchor="middle" font-size="24" font-weight="500" fill="#eceef0">Conjecture: only −2, −1, 0</text>
+<text font-family="Inter, system-ui, sans-serif" x="721" y="490" text-anchor="middle" font-size="22" font-weight="400" fill="#a3abb5">eigenvalues</text>
+</svg>

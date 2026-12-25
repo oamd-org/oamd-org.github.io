@@ -6,7 +6,7 @@ AI-generated research · No human or peer review · Novelty not established
 neighbour, that neighbour turns black. The zero forcing number is the smallest number of starting
 vertices that turns the whole graph black. In October 2026 Abiad, Flagg, Ghasemi Nezhad and
 Zeijlemaker asked for this number when the graph is a power of a rectangular grid, and conjectured a
-simple formula. As printed, it fails for grids with more rows than columns, as others noticed
+simple formula. As printed, it fails for grids with more rows than columns. Others recorded the smallest such case
 within two weeks. We prove the corrected conjecture: the formula holds for all remaining grids. We also find
 the number for all larger powers.
 
@@ -24,9 +24,9 @@ For a cycle one vertex is not enough, because it has two white neighbours, but t
 are.
 
 **Why it is studied.** The game was introduced in [2] to answer a question about matrices. Fix
-which off-diagonal entries of a symmetric matrix are zero, and leave everything else free. How small can
-the rank be? The game gives a limit, which we explain in Section 4. The source [1] also mentions
-quantum networks, influence in social networks and power networks as motivation.
+which off-diagonal entries of a symmetric matrix are zero and which are not, and leave their values and the diagonal free.
+How small can the rank be? The game gives a limit, which we explain in Section 4. The source [1] also mentions
+quantum networks, influence in social networks and power dominating sets as motivation.
 
 **Grids and powers.** Write $P_n$ for the path on $n$ vertices. The grid $P_b\,\square\,P_\ell$ has
 the $b\ell$ vertices $(r,t)$ with $0\le r<b$ and $0\le t<\ell$. We call $r$ the row and $t$ the
@@ -313,7 +313,7 @@ There a starting set counts as zero forcing if every vertex set that contains it
 Two lemmas are formalised in the form the proof needs. The rank bounds appear as explicit factorisations of the matrix through a space of the stated
 dimension, and Lemma 3 states that a suitable number $c$ exists.
 
-Not checked by Lean: Theorem 3, the matrix and the pictures in Sections 3 and 4, and the remarks after Theorem 2. A small program, `tests/check.py`,
+Not checked by Lean: Theorem 3, the examples and the matrix in Sections 3 and 4, and the remarks after Theorem 2. A small program, `tests/check.py`,
 finds $Z$ by exhaustive search for all $b\le4$ and $b\le\ell\le6$. It also tests the pattern and the rank of the matrices modulo a prime, for $b\le\ell\le7$ in Section 6 and for $b\le\ell\le6$ in Section 7.
 A second program, `tests/known_bound.py`, computes the first lower bound discussed in Section 10.
 
@@ -331,12 +331,12 @@ A second program, `tests/known_bound.py`, computes the first lower bound discuss
 
 **What we add** is the lower bound in full. Part of it follows quickly from known results, although we found no place that says so.
 
-- The zero forcing number is at least the pathwidth [6, Lemma 4.20 and the text before it]. The pathwidth is at least the smallest number of outside neighbours of a set of $m$ vertices, for
+- The zero forcing number is at least the pathwidth [6, Lemma 4.20 and the text before it, credited there to Aazami and to Barioli et al.]. The pathwidth is at least the smallest number of outside neighbours of a set of $m$ vertices, for
   each $m$ [5, Theorem 2.2]. In a grid the sets with fewest neighbours are known and nested [5, Theorem 2.5, credited there to Moghadam and to Bollobás and
   Leader]. Together these facts give a lower bound for $Z$ of each power. We computed it for $2\le b\le14$, $b\le\ell\le33$ and $k<\ell$. It equals $bk$ exactly when $b\le3$ or $k\le\ell-b+2$.
 - Theorem 20 and Remark 21 of [1], applied to a grid with weights, appear to give the bound for $k\le\ell-b+1$. We have no general proof of this. It was checked for $b\le5$ and $\ell\le7$.
 
-For $b\ge4$ neither route reaches grids close to square with large $k$. The first missing case is $b=\ell=4$ and $k=3$, where the first route gives $11$ and the truth is $12$.
+For $b\ge4$ neither route reaches the largest values of $k$, those with $\ell-b+3\le k<\ell$, as far as we computed. The first missing case is $b=\ell=4$ and $k=3$, where the first route gives $11$ and the truth is $12$.
 
 We found no earlier proof of the corrected conjecture. Novelty is not established.
 

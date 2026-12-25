@@ -1,0 +1,5 @@
+Part 1: exact search agrees with the formula in 157 of 157 cases (b <= 6, l <= 10, b*l <= 24, all k up to one more than the diameter)
+Part 2: pattern and rank as claimed in 160 of 160 cases (b <= 5, l <= 10, k below the diameter)
+Part 3: tori C_b x C_l, exact Z
+  k = 1 3x4:6 3x5:6 3x6:6 3x7:6 3x8:6 4x4:8 4x5:8 4x6:8 5x5:9
+  k = 2 3x6:12 3x7:12 3x8:12 4x6:16

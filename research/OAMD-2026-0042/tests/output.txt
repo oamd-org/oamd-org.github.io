@@ -1,0 +1,26 @@
+1. The extremal matrix, order p = 1
+   angle  angle of T  least coefficient  sqrt(1+sin^2)  earlier value  source value
+       5    5.000000        1.003790876    1.003790876       1.003813      1.003820
+      15   15.000000        1.032950772    1.032950772       1.034654      1.035276
+      30   30.000000        1.118033989    1.118033989       1.142857      1.154701
+      45   45.000000        1.224744871    1.224744871       1.333333      1.414214
+      60   60.000000        1.322875656    1.322875656       1.600000      2.000000
+      75   75.000000        1.390328271    1.390328271       1.874437      2.000000
+      85   85.000000        1.411525372    1.411525372       1.984922      2.000000
+2. Random sectorial matrices: largest value of (least coefficient) / (bound)
+   size 1: order 1 against sqrt(1+sin^2): 0.998275   orders 1, 1.5, 2, 3 against the earlier value: 0.998270
+   size 2: order 1 against sqrt(1+sin^2): 0.999976   orders 1, 1.5, 2, 3 against the earlier value: 0.999565
+   size 3: order 1 against sqrt(1+sin^2): 0.999995   orders 1, 1.5, 2, 3 against the earlier value: 0.999921
+   size 4: order 1 against sqrt(1+sin^2): 0.999999   orders 1, 1.5, 2, 3 against the earlier value: 0.999947
+3. The worked example at 45 degrees
+   mean of |T| and |T*|: [[2.44949, 1.825742], [1.825742, 2.44949]]  sqrt6 = 2.44949  sqrt(10/3) = 1.825742
+   left side per unit coefficient: 19.595918  8 sqrt6 = 19.595918  right side: 24.0
+   least coefficient: 1.224745  sqrt(3/2) = 1.224745  earlier 4/3, source sqrt2 = 1.414214
+4. sqrt(1+sin^2) is below the earlier value for all orders 1 <= p <= 2
+   smallest gap on a grid of angles from 5 to 89.5 degrees: 1.437e-05
+5. Sums: norm of the sum divided by the norm of the sum of the averages (Step 7)
+   30 degrees: 28 matrices of size 30, ratio 1.118034, sqrt(1+sin^2) = 1.118034
+   45 degrees: 12 matrices of size 14, ratio 1.224745, sqrt(1+sin^2) = 1.224745
+   60 degrees: 8 matrices of size 10, ratio 1.322876, sqrt(1+sin^2) = 1.322876
+6. An arbitrary matrix can need the coefficient 2
+   T = E12: least coefficient 2.0

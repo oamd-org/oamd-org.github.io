@@ -232,7 +232,7 @@ We compared our statements with version 1 of [1], the only version listed on 25 
 
 [9] P. Dankelmann, G. S. Domke, W. Goddard, P. Grobler, J. H. Hattingh and H. C. Swart. *Maximum sizes of graphs with given domination parameters*. Discrete Mathematics 281 (2004), 137–148. [doi:10.1016/j.disc.2003.07.010](https://doi.org/10.1016/j.disc.2003.07.010).
 
-[10] Gao C. and Hou X. *Some remarks on maximum size of bipartite graphs with a given domination number* (in Chinese). Journal of Shandong University (Natural Science) 48(8) (2013), 21–23. [doi:10.6040/j.issn.1671-9352.0.2012.574](https://doi.org/10.6040/j.issn.1671-9352.0.2012.574).
+[10] Gao C. and Hou X. *Some remarks on maximum size of bipartite graphs with a given domination number* (in Chinese). Journal of Shandong University (Natural Science) 48(8) (2013), 21–23. The DOI 10.6040/j.issn.1671-9352.0.2012.574 did not resolve on 25 December 2026.
 
 [11] X. Wang. *Resolution of the Fischermann–Rautenbach–Volkmann conjecture on maximum graphs with a unique minimum dominating set*. Preprint, 2026. [doi:10.5281/zenodo.24793807](https://doi.org/10.5281/zenodo.24793807).
 

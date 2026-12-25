@@ -207,7 +207,7 @@ $m(H)=2h-2s$. This finishes the proof.
 
 The motivating question concerns tightness in Cooper, Desai and Sahay,
 Electronic Journal of Linear Algebra 40 (2024), Conjecture 1.36.
-The split test refines the crossing count and the embedding in that work, as noted above. For cut edges see Bahmanian and Šajna, Theorem 3.24. For compatible
+The split test refines the crossing count and the embedding in that work, as noted above. For ordinary graphs the crossing argument is older: Tuza (1989, Proposition 2(b)) used it to show that a connected graph without a bridge has only connected saturated hosts. For cut edges see Bahmanian and Šajna, Theorem 3.24. For compatible
 partitions see Herrmann and Moulton, Section 3, and Huber et al.,
 Theorem 4.2. Park (Proposition 2.8) gives the minimum length
 of a complete partition of $r$. For $h\ge ds$ the weights on our single
@@ -284,3 +284,4 @@ feasible order. Priority remains uncertain.
 - K. T. Huber, V. Moulton, C. Semple and T. Wu, Representing partitions on trees, SIAM Journal on Discrete Mathematics 28(3) (2014), 1152–1172. We cite Theorem 4.2 of the arXiv version, arXiv:1405.2225v1.
 - S. Park, Complete partitions, The Fibonacci Quarterly 36 (1998), 354–360.
 - E. O'Shea, M-partitions: optimal partitions of weight for one scale pan, Discrete Mathematics 289 (2004), 81–93. We cite Algorithm 2.8 of the arXiv version, arXiv:math/0311230.
+- Z. Tuza, C4-saturated graphs of minimum size, Acta Universitatis Carolinae. Mathematica et Physica 30(2) (1989), 161–167, [dml.cz/dmlcz/701810](http://dml.cz/dmlcz/701810).

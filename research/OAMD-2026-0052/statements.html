@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The zero forcing number of every power of a cylinder · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The zero forcing number of every power of a cylinder”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0052/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: The zero forcing number of every power of a cylinder"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The zero forcing number of every power of a cylinder”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0052/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0052/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: The zero forcing number of every power of a cylinder"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0052</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">The zero forcing number of every power of a cylinder</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Black vertices, zero forcing sets, the number Z (Section 1)</td>
+<td><a href="lean.html#L22">OAMD.CylinderPowers.Black</a> (line 22), <a href="lean.html#L27">OAMD.CylinderPowers.IsZF</a> (line 27), <a href="lean.html#L29">OAMD.CylinderPowers.zeroForcingNumber</a> (line 29)</td>
+</tr>
+<tr>
+<td>The k-th power, defined through walks of length at most k (Section 1)</td>
+<td><a href="lean.html#L33">OAMD.CylinderPowers.power</a> (line 33)</td>
+</tr>
+<tr>
+<td>The cycle on the residues modulo ℓ, and the k-th power of the cylinder</td>
+<td><a href="lean.html#L1517">OAMD.CylinderPowers.cyc</a> (line 1517), <a href="lean.html#L1522">OAMD.CylinderPowers.cylPower</a> (line 1522)</td>
+</tr>
+<tr>
+<td>The row distance ρ and the circular distance δ (Section 1)</td>
+<td><a href="lean.html#L1367">OAMD.CylinderPowers.rd</a> (line 1367), <a href="lean.html#L1056">OAMD.CylinderPowers.cd</a> (line 1056)</td>
+</tr>
+<tr>
+<td>Neighbours in the power are different vertices with ρ + δ ≤ k (Section 1)</td>
+<td><a href="lean.html#L1631">OAMD.CylinderPowers.cylPower_adj</a> (line 1631)</td>
+</tr>
+<tr>
+<td>Lemma 1, for a matrix that factors through a space of dimension R</td>
+<td><a href="lean.html#L39">OAMD.CylinderPowers.rank_bound</a> (line 39), <a href="lean.html#L607">OAMD.CylinderPowers.rank_bound’</a> (line 607)</td>
+</tr>
+<tr>
+<td>Upper bounds, items 1, 2 and 3 of Section 5</td>
+<td><a href="lean.html#L1647">OAMD.CylinderPowers.upper_rows</a> (line 1647), <a href="lean.html#L1682">OAMD.CylinderPowers.upper_cols</a> (line 1682), <a href="lean.html#L1723">OAMD.CylinderPowers.upper_arc</a> (line 1723)</td>
+</tr>
+<tr>
+<td>Lemma 2: the maps L, the polynomials p_r, and their existence (Sections 6 and 9)</td>
+<td><a href="lean.html#L87">OAMD.CylinderPowers.Lin</a> (line 87), <a href="lean.html#L100">OAMD.CylinderPowers.gs</a> (line 100), <a href="lean.html#L184">OAMD.CylinderPowers.Good</a> (line 184), <a href="lean.html#L475">OAMD.CylinderPowers.exists_good</a> (line 475)</td>
+</tr>
+<tr>
+<td>Lemma 2: the values that are zero</td>
+<td><a href="lean.html#L597">OAMD.CylinderPowers.Good.zero’</a> (line 597)</td>
+</tr>
+<tr>
+<td>The functions z_j, which are independent (Section 6)</td>
+<td><a href="lean.html#L901">OAMD.CylinderPowers.zz</a> (line 901), <a href="lean.html#L951">OAMD.CylinderPowers.zz_li</a> (line 951)</td>
+</tr>
+<tr>
+<td>The operator J, and E_R in the form V^s S^(−s) P(S) (Section 6)</td>
+<td><a href="lean.html#L889">OAMD.CylinderPowers.opJ</a> (line 889), <a href="lean.html#L895">OAMD.CylinderPowers.opP</a> (line 895)</td>
+</tr>
+<tr>
+<td>(F1)</td>
+<td><a href="lean.html#L907">OAMD.CylinderPowers.opJ_zz</a> (line 907), <a href="lean.html#L918">OAMD.CylinderPowers.opP_zz</a> (line 918)</td>
+</tr>
+<tr>
+<td>(F2), for powers of J applied to E</td>
+<td><a href="lean.html#L928">OAMD.CylinderPowers.opJ_opP</a> (line 928), <a href="lean.html#L1044">OAMD.CylinderPowers.opJ_pow</a> (line 1044)</td>
+</tr>
+<tr>
+<td>(F4), and the zero entries of J^j E</td>
+<td><a href="lean.html#L1067">OAMD.CylinderPowers.ent_zero</a> (line 1067), <a href="lean.html#L1185">OAMD.CylinderPowers.ent_far</a> (line 1185)</td>
+</tr>
+<tr>
+<td>(F5) and (F6)</td>
+<td><a href="lean.html#L1084">OAMD.CylinderPowers.ent_one</a> (line 1084), <a href="lean.html#L1100">OAMD.CylinderPowers.ent_two</a> (line 1100)</td>
+</tr>
+<tr>
+<td>(F7)</td>
+<td><a href="lean.html#L981">OAMD.CylinderPowers.Q0_coeff</a> (line 981), <a href="lean.html#L1171">OAMD.CylinderPowers.ent_band</a> (line 1171)</td>
+</tr>
+<tr>
+<td>The entries of J^j E at distance exactly e + j, with the case 2δ = ℓ (Section 7)</td>
+<td><a href="lean.html#L1124">OAMD.CylinderPowers.ent_edge</a> (line 1124)</td>
+</tr>
+<tr>
+<td>The space W, invariant under J, contains the image of E (Section 6)</td>
+<td><a href="lean.html#L1213">OAMD.CylinderPowers.Wsp</a> (line 1213), <a href="lean.html#L1219">OAMD.CylinderPowers.Wsp_E</a> (line 1219), <a href="lean.html#L1241">OAMD.CylinderPowers.Wsp_J</a> (line 1241)</td>
+</tr>
+<tr>
+<td>Lemma 3</td>
+<td><a href="lean.html#L1273">OAMD.CylinderPowers.ker_ge</a> (line 1273)</td>
+</tr>
+<tr>
+<td>The product Φ, its expansion, and its nonzero coefficients (Section 7)</td>
+<td><a href="lean.html#L496">OAMD.CylinderPowers.Phi</a> (line 496), <a href="lean.html#L542">OAMD.CylinderPowers.Phi_eq</a> (line 542), <a href="lean.html#L570">OAMD.CylinderPowers.qb_ne_zero</a> (line 570)</td>
+</tr>
+<tr>
+<td>Lemma 4, first and second step, and the bound</td>
+<td><a href="lean.html#L744">OAMD.CylinderPowers.ker_fac_le</a> (line 744), <a href="lean.html#L703">OAMD.CylinderPowers.Th_full</a> (line 703), <a href="lean.html#L803">OAMD.CylinderPowers.rank_main</a> (line 803)</td>
+</tr>
+<tr>
+<td>The pattern of the matrix M for a suitable c (Section 7)</td>
+<td><a href="lean.html#L1376">OAMD.CylinderPowers.cyl_pattern</a> (line 1376)</td>
+</tr>
+<tr>
+<td>The lower bound Z ≥ 2be + q·min(2b, D)</td>
+<td><a href="lean.html#L1439">OAMD.CylinderPowers.cyl_lower</a> (line 1439)</td>
+</tr>
+<tr>
+<td><strong>Theorem, part (a)</strong></td>
+<td><a href="lean.html#L1795">OAMD.CylinderPowers.zeroForcingNumber_cylPower</a> (line 1795)</td>
+</tr>
+<tr>
+<td><strong>Theorem, part (b)</strong></td>
+<td><a href="lean.html#L1819">OAMD.CylinderPowers.zeroForcingNumber_cylPower_large</a> (line 1819)</td>
+</tr>
+<tr>
+<td><strong>Theorem, part (c)</strong>. That the power is complete is shown inside the proof.</td>
+<td><a href="lean.html#L1833">OAMD.CylinderPowers.zeroForcingNumber_cylPower_complete</a> (line 1833)</td>
+</tr>
+<tr>
+<td>The whole Theorem as one statement in Mathlib notions</td>
+<td><a href="audit.html#L54">audit_cylinder</a> (line 54 of <code>lean/Audit.<wbr>lean</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The vertices are pairs (r, t) with r &lt; b and t a residue modulo l. The letter l in Lean is ℓ in the text.</li>
+<li><code>Black</code> is the smallest set of vertices that contains the starting set and is closed under the move. The text describes the game move by move. For a
+finite graph the two descriptions agree.</li>
+<li><code>zeroForcingNumber</code> is the smallest size of a finite starting set that turns everything black.</li>
+<li>Part (b) is stated with subtraction of natural numbers. Under its hypotheses no subtraction is cut off at zero, because k ≤ b − 2 + ⌊ℓ/2⌋ gives ℓ + 2b − 2 − 2k ≥ 2.</li>
+<li>The letters k’ and e in <code>cyl_<wbr>lower</code> are q and e in the text.</li>
+<li><code>lean/Audit.<wbr>lean</code> states the Theorem with Mathlib notions only. It uses the graph distance, and it describes zero forcing sets through vertex sets that are
+closed under the move. It then derives the statement from the declarations above. It also checks that every vertex of the cycle has exactly two different neighbours,
+and that the formula gives min(2b, ℓ) for k = 1 and b ≥ 2, and 2k for b = 1 and ℓ ≥ 2k + 1.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The Corollary on complex matrices. It is a written proof. Lean contains the matrix M only inside the proof of the lower bound.</li>
+<li>The two examples in Section 3, and the remarks on tori in Section 11.</li>
+<li>The counting bound of Section 8 with its computed cases, and how the value for long circles follows from the theorem of Kim, Kim and Lee.</li>
+<li>The sentences that describe how the value grows with k.</li>
+<li>The search over small cylinders and the matrix computations. The program <code>tests/check.<wbr>py</code> does them.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

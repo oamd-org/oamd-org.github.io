@@ -1,0 +1,36 @@
+1. The extremal matrix, order p = 2
+   angle  angle of T  least coefficient   first formula  second formula  sqrt(1+sin^2)  earlier value  source value
+       5    5.000000        1.003499434     1.003499434     1.003499434       1.003791       1.003805      1.003820
+      15   15.000000        1.026923983     1.026923983     1.026923983       1.032951       1.034034      1.035276
+      30   30.000000        1.086188703     1.086188703     1.086188703       1.118034       1.131371      1.154701
+      45   45.000000        1.154700538     1.154700538     1.154700538       1.224745       1.264911      1.414214
+      60   60.000000        1.215768875     1.215768875     1.215768875       1.322876       1.371989      1.414214
+      75   75.000000        1.257335200     1.257335200     1.257335200       1.390328       1.411051      1.414214
+      85   85.000000        1.270367488     1.270367488     1.270367488       1.411525       1.414173      1.414214
+2. Random sectorial matrices, order 2
+   size 1: largest (least coefficient)/(bound) 0.996493   largest eigenvalue in the tensor inequality minus 1: 6.7e-16
+   size 2: largest (least coefficient)/(bound) 0.999929   largest eigenvalue in the tensor inequality minus 1: 2.5e-14
+   size 3: largest (least coefficient)/(bound) 0.999968   largest eigenvalue in the tensor inequality minus 1: 6.1e-13
+   size 4: largest (least coefficient)/(bound) 0.999869   largest eigenvalue in the tensor inequality minus 1: 3.1e-15
+3. Steps 3, 4 and 5 for random matrices of size 2
+   smallest slack: step 3 -8.9e-16, step 4 -1.9e-15, step 5 -1.5e-11
+4. The worked example at 45 degrees
+   |T|_2 = [[2.802517, 0.0], [0.0, 1.070466]]  sqrt3*phi = 2.802517  sqrt3/phi = 1.070466
+   x*|T|_2 x = 3.211399, w*|T|_2 w = 3.211399, 3 sqrt3/phi = 3.211399; w*Tx = 3.708204, 6/phi = 3.708204
+   least coefficient 1.154701, 2/sqrt3 = 1.154701
+5. Comparison on a grid of angles from 1 to 89.9 degrees
+   smallest gap to sqrt(1+sin^2): 2.6e-06, to the earlier value: 2.6e-06
+   value at 89.9 degrees 1.272019, square root of the golden ratio 1.272020
+6. Sums: norm of the sum divided by the norm of the sum of the quadratic means (Section 7)
+   30 degrees: 6 matrices of size 8, ratio 1.086189, sharp value 1.086189
+   45 degrees: 4 matrices of size 6, ratio 1.154701, sharp value 1.154701
+   60 degrees: 4 matrices of size 6, ratio 1.215769, sharp value 1.215769
+7. Other orders: lower bounds for the best coefficient from one family of 2 x 2 matrices (no proof that they are best)
+   order     30 degrees (earlier)  45 degrees (earlier)  60 degrees (earlier)
+       1      1.118034 (1.142857)   1.224745 (1.333333)   1.322876 (1.600000)
+     1.5      1.100715 (1.137056)   1.184495 (1.297288)   1.259920 (1.467523)
+       2      1.086189 (1.131371)   1.154701 (1.264911)   1.215769 (1.371989)
+       3      1.065764 (1.120442)   1.115669 (1.211414)   1.159696 (1.253426)
+       4      1.052734 (1.110222)   1.091837 (1.171319)   1.126134 (1.188049)
+       8      1.028961 (1.077579)   1.049719 (1.089976)   1.067733 (1.090506)
+all checks passed

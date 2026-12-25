@@ -44,13 +44,13 @@
   },
   {
     "id": "OAMD-2026-0003",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "Sharp orders for disconnected saturated hypergraphs",
     "field": "Graph theory and combinatorics",
-    "one_line": "For connected forbidden hypergraphs with no degree-one vertices, we find the smallest order that allows a disconnected saturated host, and the largest finite least host order.",
+    "one_line": "For connected r-uniform patterns (r≥4) without degree-one vertices, we find the smallest order allowing a nonempty disconnected saturated host, and the largest minimum host order.",
     "topics": [
       "hypergraphs",
       "saturation",
@@ -61,7 +61,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0003/",
-    "sha256sums": "c611cf27f2415c7a194815eb2ed561d47f12c3acadfca1e50df8129cccb11f82"
+    "sha256sums": "d99151a73c147426cbe0817b1e1f840d9b88ad76c16d01f6b1d3538d492f01bb"
   },
   {
     "id": "OAMD-2026-0004",
@@ -87,7 +87,7 @@
   },
   {
     "id": "OAMD-2026-0005",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -105,7 +105,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0005/",
-    "sha256sums": "6ff80431664e05f00e6ef8e130dd36b461beeff608448f95f71cbb4af9be3c4c"
+    "sha256sums": "f20ab4107bc2de693166458300f627e3aa4769d0543c53aaf75bc7e60d31fa83"
   },
   {
     "id": "OAMD-2026-0006",
@@ -174,7 +174,7 @@
   },
   {
     "id": "OAMD-2026-0009",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -192,11 +192,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0009/",
-    "sha256sums": "16d75b3f307e51182d4d46e28344a791743d88ac260ae3f69326051dcf88ced9"
+    "sha256sums": "edba0a799eff86e189f6ff08dd5c2b4645efad31ec14d3ed235917ef74965406"
   },
   {
     "id": "OAMD-2026-0010",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -214,17 +214,17 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0010/",
-    "sha256sums": "20de78cf60525376fec4342c76e7b8f4a0296eb85e415d80da4031ade9398a6d"
+    "sha256sums": "4d8818b9e618175df620248069216c506af0c3ddab419beb695995dc93164473"
   },
   {
     "id": "OAMD-2026-0011",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "The sharp variance factor for tangent copies of a stationary process",
     "field": "Probability theory",
-    "one_line": "For a stationary process with full past known, an n-term sum has at most 1+√(1−1/n) times its tangent copies' variance, and this is optimal.",
+    "one_line": "With full past known, n-term sums of a stationary process have variance at most 1+√(1−1/n) times that of the tangent copies' sum; this is optimal.",
     "topics": [
       "decoupling",
       "stationary-processes",
@@ -236,7 +236,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0011/",
-    "sha256sums": "cadfe7f97c95579768e2abb9a4f9ec1e4ff86179689309b1bea56bf3257390ae"
+    "sha256sums": "41e232eaeffdcf7e7af85c728d85479413ae570f6c209ace197c02f06f026561"
   },
   {
     "id": "OAMD-2026-0013",
@@ -262,7 +262,7 @@
   },
   {
     "id": "OAMD-2026-0014",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -280,7 +280,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0014/",
-    "sha256sums": "a7b762e2a41628daa0008e74747c523fda48b526f65b71b0474e4586f82df6e8"
+    "sha256sums": "9b78f504a118a056cd7c54e7fd628f0ad82694592f33913f34fd17a2334f81dd"
   },
   {
     "id": "OAMD-2026-0015",
@@ -306,7 +306,7 @@
   },
   {
     "id": "OAMD-2026-0017",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -324,11 +324,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
-    "sha256sums": "31cacbad1d5d7c30e38f79232a32b4143385fb4670e9034e36d6c64d86a62678"
+    "sha256sums": "9795ffa69e145e02d1220d9124b44a544a14f156c17069db9e698144f116609e"
   },
   {
     "id": "OAMD-2026-0018",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -346,7 +346,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0018/",
-    "sha256sums": "f28c025fe3cc33b592c1799ef447d321e02e9a167ef648c42084d6ae351e36d7"
+    "sha256sums": "4e772104f8eb4720e298c27d84ef622015a77e74b5f5137057c37e8358c101d8"
   },
   {
     "id": "OAMD-2026-0019",
@@ -438,7 +438,7 @@
   },
   {
     "id": "OAMD-2026-0024",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -456,7 +456,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
-    "sha256sums": "e721448a263b9b2dc41e5584b28521ab4d0f0bab2f5d8bcb4996d56bc3872617"
+    "sha256sums": "11070418b7787bb1e51f9b970b1b80b01971b0a43484948c2fc9d026829c3aec"
   },
   {
     "id": "OAMD-2026-0025",
@@ -567,6 +567,28 @@
     "sha256sums": "48603a03fcb7a7d8c96c973bedea8ec0380f103276380f3dc4abc595930748e5"
   },
   {
+    "id": "OAMD-2026-0030",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The accuracy factor of path-dependent quadratic Lyapunov functions is attained",
+    "field": "Control theory",
+    "one_line": "The known accuracy factor of path-dependent quadratic Lyapunov functions is attained in every dimension and for every path length, not only for common quadratic functions.",
+    "topics": [
+      "joint-spectral-radius",
+      "switched-systems",
+      "lyapunov-functions",
+      "semidefinite-programming",
+      "sharp-constants"
+    ],
+    "lean_theorems": 40,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0030/",
+    "sha256sums": "1e73331d6de1a92144b6cf1f641d79d3d72c8ed3b721860f2108ae66c88ddbc8"
+  },
+  {
     "id": "OAMD-2026-0031",
     "version": 1,
     "date": "2026-12-25",
@@ -586,6 +608,28 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0031/",
     "sha256sums": "c48896263723947ce999088cf1ef0cda5b8471c3860b4e65b8085d4ec7bad5d6"
+  },
+  {
+    "id": "OAMD-2026-0032",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "For universally free numerical semigroups the Graver basis is the universal Markov basis",
+    "field": "Combinatorial commutative algebra",
+    "one_line": "For universally free numerical semigroups the Graver basis equals the universal Markov basis; with a second equality, this settles a conjecture that four families coincide.",
+    "topics": [
+      "numerical-semigroups",
+      "toric-ideals",
+      "markov-bases",
+      "graver-bases",
+      "commutative-algebra"
+    ],
+    "lean_theorems": 52,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0032/",
+    "sha256sums": "83cef1b3b0539eb94abccfa0c9a374dc69416b55c8b9d10d6316eb6fbe40a099"
   },
   {
     "id": "OAMD-2026-0034",
@@ -699,6 +743,28 @@
     "sha256sums": "14d0a5037326b67ab38fbfbd4153a5af9b597ba9ef4cd53cc9649fc8042433c2"
   },
   {
+    "id": "OAMD-2026-0042",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The best block coefficient for the average modulus of a sectorial matrix",
+    "field": "Matrix analysis",
+    "one_line": "For matrices whose numerical range lies in a sector of half-angle α < 90°, the best block-positivity coefficient for the averaged modulus is exactly √(1+sin²α).",
+    "topics": [
+      "matrix-inequalities",
+      "numerical-range",
+      "sectorial-matrices",
+      "block-matrices",
+      "sharp-constants"
+    ],
+    "lean_theorems": 45,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0042/",
+    "sha256sums": "dc6363773780c9e399c61ec99b3c26f4d54f0dbdb944b9ce12143e10e4ae50d3"
+  },
+  {
     "id": "OAMD-2026-0045",
     "version": 1,
     "date": "2026-12-25",
@@ -741,5 +807,116 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0046/",
     "sha256sums": "76264a76941ddaf718acbb4295f88e6724c38ef722013bf420b46708054c7094"
+  },
+  {
+    "id": "OAMD-2026-0048",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "When is the Maclaurin inequality on the faces of a simplex an equality?",
+    "field": "Extremal combinatorics",
+    "one_line": "In Snellman's Maclaurin inequality for nonnegative weights on the faces of one dimension of a simplex, equality holds exactly when all weights are equal.",
+    "topics": [
+      "maclaurin-inequality",
+      "equality-cases",
+      "simplex",
+      "cliques",
+      "motzkin-straus",
+      "extremal-combinatorics"
+    ],
+    "lean_theorems": 22,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0048/",
+    "sha256sums": "d3b7d98772cac1686502aaf61ccf483b2d90c2c353a1c595f45b174cb6f3292a"
+  },
+  {
+    "id": "OAMD-2026-0052",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The zero forcing number of every power of a cylinder",
+    "field": "Graph theory",
+    "one_line": "The zero forcing number of every power of a cylinder P_b □ C_ℓ with b ≥ 1 and ℓ ≥ 3, checked in Lean.",
+    "topics": [
+      "zero-forcing",
+      "graph-powers",
+      "cylinder-graphs",
+      "minimum-rank",
+      "roots-of-unity"
+    ],
+    "lean_theorems": 116,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0052/",
+    "sha256sums": "3814422cb588cd53b30beeb58f9ec34c9b747cc4c55bb98cc938e2df6c1f63bd"
+  },
+  {
+    "id": "OAMD-2026-0053",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The best block coefficient for the quadratic mean of a sectorial matrix",
+    "field": "Matrix analysis",
+    "one_line": "For matrices with numerical range in a sector of half-angle 0<α<90°, the best block coefficient for ((T*T+TT*)/2)^(1/2) is g/√(2g−1), with g>1, g+1/g=2+sin²α.",
+    "topics": [
+      "matrix-inequalities",
+      "numerical-range",
+      "sectorial-matrices",
+      "block-matrices",
+      "sharp-constants"
+    ],
+    "lean_theorems": 79,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0053/",
+    "sha256sums": "349f00570085b97f88c5850069eac640548dff05a5005fb0e76c15ce9c859a4c"
+  },
+  {
+    "id": "OAMD-2026-0054",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Power metrics keep the Cauchy–Schwarz quadruple inequality",
+    "field": "Metric geometry",
+    "one_line": "If four points satisfy the quadruple inequality for a metric d, they satisfy it for dᵃ, for every exponent a between 0 and 1.",
+    "topics": [
+      "metric-geometry",
+      "quadruple-inequality",
+      "sharp-constants",
+      "frechet-mean",
+      "snowflake-metrics"
+    ],
+    "lean_theorems": 31,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0054/",
+    "sha256sums": "2f0aea2d185b6b8d1c44fbd3b7816b3546d5880fbe3c6ca91acd7b77eb236101"
+  },
+  {
+    "id": "OAMD-2026-0055",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Drawing one resident at random: the exact loss when only one of two facilities can be built",
+    "field": "Algorithmic mechanism design",
+    "one_line": "Random dictatorship with proportional tie-breaking has approximation ratio exactly 3/2 for building one of two facilities on an interval, as conjectured in 2021.",
+    "topics": [
+      "mechanism-design",
+      "facility-location",
+      "random-dictatorship",
+      "approximation-ratio",
+      "strategyproofness"
+    ],
+    "lean_theorems": 38,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0055/",
+    "sha256sums": "26cffcafd85d07636e50677d198fee35955b1e58c916a54707a85dfef0b7dfb3"
   }
 ]

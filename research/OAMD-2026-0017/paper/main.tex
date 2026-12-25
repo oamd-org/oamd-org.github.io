@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0017\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0017, version 2\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -52,8 +52,7 @@ with centre $u$. Write
 M(r)=\max_{|\zeta|=1}\|u+r\zeta v\|
 \]
 for the distance from the origin to the farthest point of this circle. Now shrink the circle from
-$r=1$ to a smaller $r$. The farthest distance drops from $M(1)$ to $M(r)$. The constant answers
-the question: how large can this drop be? By definition (formula (1) of [1]),
+$r=1$ to a smaller $r$. The farthest distance drops from $M(1)$ to $M(r)$. The constant answers the question: how large can this drop be, compared with the factor $(1+r)/2$ that every Hilbert space guarantees? By definition (formula (1) of [1]),
 \[
 \DW(X)=\sup_{\|u\|=\|v\|=1,\ 0\le r\le1}\ (1+r)\,\frac{M(1)}{M(r)} .
 \]

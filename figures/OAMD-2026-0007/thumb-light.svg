@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0007"><title id="t0007">Left: four vertices all joined to each other and a fifth joined to two of them; the four triangles of the group carry weight nine quarters, the fifth triangle weight two. Right: on a common scale the spectral radius 3.323, the local bound 3.358 and the bound from the triangle count alone 3.504.</title>
+<path d="M370.4 36L370.4 324L111.2 180Z" fill="#257de0" fill-opacity="0.17"/>
+<path d="M370.4 36L370.4 324L284 180Z" fill="#257de0" fill-opacity="0.17"/>
+<path d="M370.4 36L370.4 324L528.8 180Z" fill="#f47230" fill-opacity="0.3"/>
+<path d="M370.4 36L111.2 180L284 180Z" fill="#257de0" fill-opacity="0.17"/>
+<path d="M370.4 324L111.2 180L284 180Z" fill="#257de0" fill-opacity="0.17"/>
+<path d="M370.4 36L370.4 324" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<path d="M370.4 36L111.2 180" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<path d="M370.4 36L284 180" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<path d="M370.4 36L528.8 180" stroke="#f47230" stroke-width="4" stroke-linecap="round"/>
+<path d="M370.4 324L111.2 180" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<path d="M370.4 324L284 180" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<path d="M370.4 324L528.8 180" stroke="#f47230" stroke-width="4" stroke-linecap="round"/>
+<path d="M111.2 180L284 180" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="370.4" cy="36" r="12" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="370.4" cy="324" r="12" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="111.2" cy="180" r="12" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="284" cy="180" r="12" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="528.8" cy="180" r="12" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+</svg>

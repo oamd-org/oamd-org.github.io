@@ -29,8 +29,7 @@ $$
 M(r)=\max_{|\zeta|=1}\|u+r\zeta v\|
 $$
 for the distance from the origin to the farthest point of this circle. Now shrink the circle from
-$r=1$ to a smaller $r$. The farthest distance drops from $M(1)$ to $M(r)$. The constant answers
-the question: how large can this drop be? By definition (formula (1) of [1]),
+$r=1$ to a smaller $r$. The farthest distance drops from $M(1)$ to $M(r)$. The constant answers the question: how large can this drop be, compared with the factor $(1+r)/2$ that every Hilbert space guarantees? By definition (formula (1) of [1]),
 $$
 DW_C(X)=\sup_{\|u\|=\|v\|=1,\ 0\le r\le1}\ (1+r)\,\frac{M(1)}{M(r)} .
 $$

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0008-figure-dark" role="img" aria-label="A region of allowed weights in the plane, bounded by the blue curve of the test with groups of three and four numbers. The curves for groups 2 + 5 and 1 + 6 lie outside it, so they add no restriction." font-family="Inter, system-ui, sans-serif">
+<path d="M47.6 80.91L61.03 85.15L80.77 91.95L98.91 98.74L115.64 105.52L131.12 112.3L145.48 119.07L158.84 125.84L171.3 132.6L182.95 139.36L193.87 146.12L204.12 152.87L213.76 159.63L222.84 166.37L231.42 173.12L239.53 179.86L247.21 186.61L254.49 193.35L261.41 200.08L267.99 206.82L274.25 213.55L280.22 220.29L285.92 227.02L291.36 233.75L296.57 240.48L301.55 247.2L306.33 253.93L310.9 260.65L315.3 267.38L319.52 274.1L323.58 280.82L327.48 287.55L331.24 294.27L334.87 300.99L338.36 307.7L341.73 314.42L344.98 321.14L348.12 327.86L351.16 334.57L354.1 341.29L356.94 348.01L359.69 354.72L362.36 361.44L364.94 368.15L367.45 374.86L369.88 381.58L372.23 388.29L374.52 395L376.75 401.71L378.91 408.42L381.01 415.14L383.06 421.85L385.04 428.56L386.98 435.27L388.86 441.98L390.7 448.69L392.49 455.4L394.23 462.11L395.93 468.82L397.59 475.52L399.2 482.23L400.78 488.94L401.57 492.4L47.6 492.4Z" fill="#338ced" fill-opacity="0.14"/>
+<line x1="47.6" y1="412" x2="503.2" y2="412" fill="none" stroke="#69727d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="128" y1="492.4" x2="128" y2="36.8" fill="none" stroke="#69727d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77.38 36.8L94.42 44.77L112.51 53.87L129.18 62.86L144.56 71.74L158.81 80.52L172.04 89.21L184.35 97.81L195.84 106.34L206.58 114.78L216.65 123.15L226.1 131.44L234.98 139.68L243.36 147.85L251.26 155.96L258.73 164.02L265.81 172.02L272.51 179.97L278.88 187.88L284.93 195.74L290.7 203.56L296.19 211.33L301.43 219.07L306.43 226.77L311.21 234.44L315.79 242.07L320.18 249.67L324.39 257.25L328.42 264.79L332.3 272.3L336.03 279.79L339.61 287.25L343.07 294.69L346.39 302.11L349.6 309.5L352.7 316.87L355.69 324.22L358.57 331.55L361.36 338.87L364.06 346.16L366.67 353.44L369.2 360.71L371.65 367.95L374.03 375.18L376.33 382.4L378.57 389.6L380.74 396.79L382.84 403.97L384.89 411.13L386.88 418.28L388.81 425.42L390.7 432.55L392.53 439.67L394.31 446.77L396.05 453.87L397.74 460.96L399.39 468.04L401 475.1L402.56 482.17L404.09 489.22L404.77 492.4" fill="none" stroke="#a3abb5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/>
+<path d="M47.6 67.39L56.63 70.43L77.33 78.02L96.27 85.55L113.67 93.03L129.72 100.47L144.56 107.86L158.32 115.22L171.12 122.54L183.06 129.82L194.22 137.08L204.68 144.3L214.49 151.5L223.72 158.67L232.42 165.83L240.63 172.95L248.4 180.06L255.75 187.15L262.73 194.22L269.35 201.28L275.65 208.32L281.65 215.34L287.37 222.36L292.83 229.35L298.04 236.34L303.03 243.31L307.81 250.28L312.38 257.23L316.77 264.17L320.99 271.11L325.04 278.03L328.93 284.95L332.68 291.86L336.29 298.76L339.76 305.65L343.12 312.54L346.35 319.42L349.48 326.29L352.5 333.16L355.42 340.03L358.24 346.88L360.98 353.74L363.62 360.59L366.19 367.43L368.68 374.27L371.09 381.1L373.43 387.93L375.7 394.76L377.91 401.58L380.05 408.4L382.13 415.22L384.16 422.03L386.13 428.84L388.05 435.65L389.92 442.45L391.73 449.25L393.51 456.05L395.23 462.85L396.92 469.64L398.56 476.43L400.16 483.22L401.72 490.01L402.26 492.4" fill="none" stroke="#a3abb5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M47.6 80.91L61.03 85.15L80.77 91.95L98.91 98.74L115.64 105.52L131.12 112.3L145.48 119.07L158.84 125.84L171.3 132.6L182.95 139.36L193.87 146.12L204.12 152.87L213.76 159.63L222.84 166.37L231.42 173.12L239.53 179.86L247.21 186.61L254.49 193.35L261.41 200.08L267.99 206.82L274.25 213.55L280.22 220.29L285.92 227.02L291.36 233.75L296.57 240.48L301.55 247.2L306.33 253.93L310.9 260.65L315.3 267.38L319.52 274.1L323.58 280.82L327.48 287.55L331.24 294.27L334.87 300.99L338.36 307.7L341.73 314.42L344.98 321.14L348.12 327.86L351.16 334.57L354.1 341.29L356.94 348.01L359.69 354.72L362.36 361.44L364.94 368.15L367.45 374.86L369.88 381.58L372.23 388.29L374.52 395L376.75 401.71L378.91 408.42L381.01 415.14L383.06 421.85L385.04 428.56L386.98 435.27L388.86 441.98L390.7 448.69L392.49 455.4L394.23 462.11L395.93 468.82L397.59 475.52L399.2 482.23L400.78 488.94L401.57 492.4" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="503.2" y="399.94" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">weight <tspan font-style="italic">a</tspan></text>
+<text x="136.04" y="53.55" font-size="23" font-weight="400" text-anchor="start" fill="#a3abb5" xml:space="preserve">weight <tspan font-style="italic">b</tspan></text>
+<text x="149.44" y="257.9" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">allowed for</text>
+<text x="149.44" y="290.06" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">all lists of</text>
+<text x="149.44" y="322.22" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">7 numbers</text>
+<circle cx="261.41" cy="200.08" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="540" y="84" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Tests with two values</text>
+<line x1="540" y1="136" x2="596" y2="136" fill="none" stroke="#a3abb5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/>
+<circle cx="626" cy="136" r="9" fill="#eceef0"/>
+<circle cx="670.2" cy="136" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="696.2" cy="136" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="722.2" cy="136" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="748.2" cy="136" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="774.2" cy="136" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800.2" cy="136" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="145" font-size="25" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">1 + 6</text>
+<line x1="540" y1="186" x2="596" y2="186" fill="none" stroke="#a3abb5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<circle cx="626" cy="186" r="9" fill="#eceef0"/>
+<circle cx="652" cy="186" r="9" fill="#eceef0"/>
+<circle cx="696.2" cy="186" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="722.2" cy="186" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="748.2" cy="186" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="774.2" cy="186" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800.2" cy="186" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="195" font-size="25" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">2 + 5</text>
+<line x1="540" y1="236" x2="596" y2="236" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="626" cy="236" r="9" fill="#eceef0"/>
+<circle cx="652" cy="236" r="9" fill="#eceef0"/>
+<circle cx="678" cy="236" r="9" fill="#eceef0"/>
+<circle cx="722.2" cy="236" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="748.2" cy="236" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="774.2" cy="236" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800.2" cy="236" r="8" fill="#101317" stroke="#eceef0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="245" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">3 + 4</text>
+<text x="540" y="312" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">3 + 4 alone decides</text>
+<circle cx="549" cy="400" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="572" y="408" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">equality at</text>
+<text x="572" y="442" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">(−5, −5, −5, 4, 4, 4, 4)</text>
+</svg>

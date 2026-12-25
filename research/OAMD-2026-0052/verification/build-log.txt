@@ -1,0 +1,42 @@
+$ lean -o Main.olean Main.lean
+Main.lean:703:25: warning: Variable name `hb` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:832:0: warning: automatically included section variable(s) unused in theorem `OAMD.CylinderPowers.chi_natCast`:
+  [NeZero l]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero l] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main.lean:1014:0: warning: automatically included section variable(s) unused in theorem `OAMD.CylinderPowers.Pol_monic`:
+  [NeZero l]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero l] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main.lean:1216:0: warning: automatically included section variable(s) unused in theorem `OAMD.CylinderPowers.Wsp_mem`:
+  hω
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hω in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main.lean:1519:0: warning: automatically included section variable(s) unused in theorem `OAMD.CylinderPowers.cyc_adj`:
+  [NeZero l]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero l] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main.lean:1545:0: warning: automatically included section variable(s) unused in theorem `OAMD.CylinderPowers.cd_self`:
+  [NeZero l]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero l] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+exit 0
+
+$ lean Audit.lean
+'audit_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

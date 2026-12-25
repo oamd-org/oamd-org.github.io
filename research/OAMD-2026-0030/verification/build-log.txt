@@ -1,0 +1,21 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.PathTight.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.tight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.tight_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.tight_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.tight_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.pair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PathTight.pair_jsr' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

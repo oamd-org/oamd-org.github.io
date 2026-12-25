@@ -159,8 +159,14 @@ $G$, so $g$ is not in $C(A)$. $\square$
 
 This is the argument by which the source proves its own direction of the equivalence. There
 the conclusion is only that $e$ is a $k$-bridge. We keep the additional information that $e$
-has exactly $r-1$ vertices in $A$. A $k$-bridge whose split is never of this kind does not
-produce a host that fails to be $k$-tight.
+has exactly $r-1$ vertices in $A$. A $k$-bridge whose split is never of this kind does not produce a host that fails to be $k$-tight.
+
+The condition of Lemma 3 is necessary for such a host, but it is not sufficient. Suppose the two
+blocks of Theorem 1 are joined by an edge that is split three against one instead. Then the condition holds for $k=1$,
+but every saturated host with an edge is still connected. This follows from the companion study OAMD-2026-0003, which
+gives the exact condition for $k=1$, $r\ge4$ and connected forbidden hypergraphs without vertices of degree one: a
+disconnected saturated host with an edge exists exactly when, for every $j$ from $1$ to $r-1$, some division is crossed by a
+single edge that has $j$ vertices on one side and $r-j$ on the other. Here $j=2$ is missing.
 
 ## 6. The construction for all $r\ge4$ and $1\le k\le r-2$
 
@@ -288,19 +294,23 @@ of this study.
   vertex set, then that set contains $0$, $2$ or $4$ vertices of $j$, never exactly one.
 
 The following is written only: the comparison with the wording of the source, the equivalence
-of $1$-tight and connected for hosts, the counts in the worked example, the case $r=3$,
-$k=1$, and the consequence of the literal reading noted in Section 11.
+of $1$-tight and connected for hosts, the counts in the worked
+example, the remark after Lemma 3 that its condition is not sufficient, the case $r=3$, $k=1$, and the
+consequence of the literal reading noted in Section 11.
 
 ## 10. Prior work and credit
 
 The definitions of $k$-bridge and $k$-tight family, the conjecture and the proof of its
-forward direction are due to Cooper, Desai and Sahay [1]. The notion of $k$-tightness is due
+forward direction are due to Cooper, Desai and Sahay [1]. For ordinary graphs ($r=2$, $k=1$) and connected $H$ the forward
+direction is older. Tuza [5, Proposition 2(b)] proved in 1989, by the same kind of argument, that a connected graph
+without a bridge has only connected saturated hosts. The notion of $k$-tightness is due
 to Nikiforov [2]. Lemma 3 is a refinement of the argument in [1]. The hypergraph of Theorem 1 is not
 new. It is the member $H_{(2,2)}$, with $r=4$ and blocks of five vertices, of a family that Behague
 [4, proof of Theorem 3] uses for a different question about saturation numbers. Our examples for
 $k=1$ all belong to that family. What we add is the property of their saturated hosts. The survey [3] is an
-entry point to the literature on saturated graphs and hypergraphs. A companion study,
-OAMD-2026-0003, asks how many vertices a disconnected saturated host needs when $k=1$.
+entry point to the literature on saturated graphs and hypergraphs. The companion study OAMD-2026-0003 determines, for $k=1$, $r\ge4$ and
+connected forbidden hypergraphs without vertices of degree one, when a disconnected saturated host exists and how many
+vertices it needs.
 
 We found no earlier disproof of the conjecture. Novelty is not established.
 
@@ -336,3 +346,6 @@ saturated graphs.* Electronic Journal of Combinatorics, Dynamic Survey DS19, sec
 
 [4] N. C. Behague. *Hypergraph saturation irregularities.* Electronic Journal of Combinatorics
 25(2) (2018), P2.11. [arXiv:1803.05799](https://arxiv.org/abs/1803.05799).
+
+[5] Z. Tuza. *C4-saturated graphs of minimum size.* Acta Universitatis Carolinae. Mathematica et
+Physica 30(2) (1989), 161–167. [dml.cz/dmlcz/701810](http://dml.cz/dmlcz/701810).

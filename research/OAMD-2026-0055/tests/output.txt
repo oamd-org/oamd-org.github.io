@@ -1,0 +1,20 @@
+1. Worked example: at 0, 15 agents want only facility 1 and 15 want both; at 1, 10 want only 1 and 10 want only 2
+   p = 1/2: best 30, expected 79/4 = 19.7500, ratio 120/79 = 1.51899
+   proportional, p = 8/13: best 30, expected 527/26 = 20.2692, ratio 780/527 = 1.48008
+   p = 0: best 30, expected 35/2 = 17.5000, ratio 12/7 = 1.71429
+2. Six agents without ties
+   best 3, expected 2, ratio 3/2
+3. The identities of the proof, at 3000 random rational points each
+   all hold
+4. Random instances with 1 to 9 agents and rational positions
+   proportional rule, exact: no ratio above 3/2, largest 3/2
+   fixed p, floating point: largest ratio seen and the bound
+      p = 0: 1.71429 <= 1.72076
+      p = 1/6: 1.63636 <= 1.64670
+      p = 1/3: 1.56522 <= 1.57980
+      p = 1/2: 1.50000 <= 1.51904
+      p = 2/3: 1.56522 <= 1.57980
+      p = 5/6: 1.63636 <= 1.64670
+      p = 1: 1.71429 <= 1.72076
+5. Strategyproofness of the proportional rule: 6000 random misreports, exact
+   profitable misreports found: 0

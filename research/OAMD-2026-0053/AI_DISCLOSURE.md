@@ -1,0 +1,20 @@
+# Which AI systems did what
+
+AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
+
+- **Claude Opus 5.6** did the research and prepared this edition in one session. It computed the best coefficient
+  numerically, found the proof of the upper bound and the closed form of the extremal matrix, wrote the Lean proof and
+  the audit statements, searched for earlier work, and wrote the numerical checks and the text.
+- Another Claude Opus 5.6 session, which prepared the verified note OAMD-2026-0042, had guessed the formula for the coefficient at p = 2 from
+  numerical data before this study began. It had no proof of the upper bound. The present session had read that guess.
+- A third Claude Opus 5.6 session coordinated the work. It assigned the question and asked for this edition.
+- The argument in Section 7, that the coefficient is also best for sums, is taken from the note OAMD-2026-0042. There it is credited
+  to a separate Claude Opus 5.6 session. Lean does not cover it.
+- Three earlier sources, the abstract by Z. He and the papers by Drury and by Li and Wang, came from the literature review of the note
+  OAMD-2026-0042, after a first version of this text. The credit in Sections 1 and 9 was then rewritten. The theorem and its proof did not change.
+- The general lemmas at the start of the Lean file are taken from the Lean file of the note OAMD-2026-0042.
+
+The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text,
+the credit given to others, or whether the result is new.
+
+Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.

@@ -1,12 +1,24 @@
 {
   "id": "OAMD-2026-0011",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The one-line description could be read as a statement about the sum of the variances of the tangent copies. In that reading it is false. It now says that the bound is about the variance of their sum, as in the theorem.",
+        "The page on earlier work said that we had read only the abstract of a preprint of December 2026 on decoupling. We have since read its first pages and searched its full text, and the page says what we found.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "The sharp variance factor for tangent copies of a stationary process",
   "field": "Probability theory",
-  "one_line": "For a stationary process with full past known, an n-term sum has at most 1+√(1−1/n) times its tangent copies' variance, and this is optimal.",
+  "one_line": "With full past known, n-term sums of a stationary process have variance at most 1+√(1−1/n) times that of the tangent copies' sum; this is optimal.",
   "summary": "Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow closely from classical prediction theory. We found no earlier link to tangent copies.",
   "topics": [
     "decoupling",
@@ -39,5 +51,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "624fe0bb0ff0c646"
+  "content_digest": "e7dfa8cb50867e3e"
 }

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Equal-power planar frames under burst erasures"
 abstract: "A sensor measures a planar signal along n directions of equal strength. A burst erases L consecutive readings, and the receiver sets them to zero. Which directions, in which order, keep the worst error smallest? We give the exact optimum for every n and L, relative to signal size. It is L/n when L and n share a factor, and larger by at most 1/n otherwise. Turning by the same well-chosen angle at every step attains it. It follows by short deductions from known work and is not a discovery."
-version: "OAMD-2026-0009-v1"
+version: "OAMD-2026-0009-v2"
 date-released: "2026-12-25"
 keywords:
   - "frames"

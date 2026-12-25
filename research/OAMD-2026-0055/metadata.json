@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0055",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Drawing one resident at random: the exact loss when only one of two facilities can be built",
+  "field": "Algorithmic mechanism design",
+  "one_line": "Random dictatorship with proportional tie-breaking has approximation ratio exactly 3/2 for building one of two facilities on an interval, as conjectured in 2021.",
+  "summary": "A street can get a library or a sports hall, not both. Residents have private positions and wishes. Random dictatorship draws one resident and builds something that resident wants, right there. Deligkas, Filos-Ratsikas and Voudouris conjectured that, with ties broken in proportion to support, the expected total benefit is always at least two thirds of the best possible. We prove this and find the exact ratio for every fixed tie-breaking probability. Among random dictatorships 3/2 is optimal. Whether other strategyproof rules do better is open.",
+  "topics": [
+    "mechanism-design",
+    "facility-location",
+    "random-dictatorship",
+    "approximation-ratio",
+    "strategyproofness"
+  ],
+  "targets": [
+    "OAMD.RandomDictator.proportional_ratio",
+    "OAMD.RandomDictator.any_tie_lower",
+    "OAMD.RandomDictator.fixed_ratio",
+    "OAMD.RandomDictator.fixed_best",
+    "OAMD.RandomDictator.proportional_strategyproof"
+  ],
+  "origin": {
+    "text": "A. Deligkas, A. Filos-Ratsikas and A. A. Voudouris, arXiv:2105.02712v1, Section 7, Conjecture 7.3 and the question before it, p. 18 (Games and Economic Behavior 139, 2023)",
+    "url": "https://arxiv.org/abs/2105.02712v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "b2d3a7785b0889f6"
+}

@@ -25,6 +25,10 @@ the arXiv listed only version 1. We read the definition, Theorem 5.1 with its pr
   J. Alonso and P. Martín in [arXiv:2604.02918v2](https://arxiv.org/abs/2604.02918v2) and answered
   by J. Qi and Q. Liu in [arXiv:2612.23770](https://arxiv.org/abs/2612.23770). Our result does not
   concern it.
+- H. Ma and W. Zhang ([Zenodo 25474476](https://zenodo.org/records/25474476), 21 December 2026) answer a
+  question of Li, Zhao and Li about a version of the circular von Neumann–Jordan constant of complex ℓ∞ⁿ that
+  uses finitely many rotations. That is a different constant. The study OAMD-2026-0034 in this collection says
+  more about that question.
 
 ## The candidate contribution
 

@@ -28,7 +28,9 @@ different numbering:
 - The notion of k-tightness is due to V. Nikiforov,
   [Analytic methods for uniform hypergraphs](https://arxiv.org/abs/1308.1654) (2014).
 - The definitions of k-bridge and k-tight family, the question, the conjecture and its forward
-  direction are due to Cooper, Desai and Sahay.
+  direction are due to Cooper, Desai and Sahay. For ordinary graphs, connected patterns and k = 1 the forward
+  direction is older: Z. Tuza, [C4-saturated graphs of minimum size](http://dml.cz/dmlcz/701810) (1989),
+  Proposition 2(b).
 - The main step of our proof, adding an edge with r−1 vertices on one side and pulling the
   division back to the forbidden hypergraph, is their proof of the forward direction. We only
   keep one more piece of information from it, the exact number r−1.
@@ -45,8 +47,8 @@ different numbering:
 - The observation that the ten-vertex example does not fit the remark that a 1-bridge is a
   plateau with smallest part one.
 
-The proofs are short. The value of the result is that it settles which form the converse cannot
-take. A correct characterisation has to look at how the bridges are split.
+The proofs are short. The result shows that the existence of a k-bridge alone does not decide the
+question when r ≥ 4 and k ≤ r−2. A correct characterisation has to look at which splits occur among the bridges.
 
 ## The search and its limits
 

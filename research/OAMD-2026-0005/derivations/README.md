@@ -40,7 +40,7 @@ $$
 - The unit length is a normalization. Parts 1 to 3 hold for every list of the stated shape and every real $L$ for which $h_5(z,x)=Lz$ at $z=a,b,c$, with the equality point in part 3 taken up to a positive factor. Under scaling by $r>0$ both $L$ and $\delta$ are multiplied by $r^4$, so $LR$ and $\Delta$ do not change.
 - The middle value occurs exactly once. The written proof of parts 1 and 2 also works when it occurs $M\ge1$ times, see the remark after Step 7. That extension is not checked in Lean.
 - We do not claim that $A=C$ forces equality. For a middle value occurring once, Eriksson's Theorem 1.4(4) states this. We neither use nor check it. If the middle value occurs more often it can fail: for multiplicities $(1,9,1)$ we found numerically a critical list proportional to $(-0.273191,\,-0.193692,\,1)$ with $LR\approx-0.459788$.
-- Such critical points need not exist for a given pair $(A,C)$. A numerical search found none for some pairs, see the limits below. The theorem describes them where they do exist.
+- For some pairs $(A,C)$ such critical points seem not to exist: a numerical search found none, see the limits below. The theorem describes them where they do exist.
 
 ## A worked example
 

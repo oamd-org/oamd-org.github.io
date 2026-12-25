@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0038"><title id="t0038">A square plot of two overlaps. The possible values fill the region under a curve that bends inward between two corners; the midpoint of the straight line between the corners lies outside. Small drawings show the four states of each corner and of the impossible midpoint.</title>
+<path d="M250.0 72.0Q440.0 452.0 630.0 452.0L250.0 452.0Z" fill="#338ced" fill-opacity=".2"/>
+<path d="M250.0 41.6V452H660.4" fill="none" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M250.0 72.0Q440.0 452.0 630.0 452.0" fill="none" stroke="#338ced" stroke-width="3.5"/>
+<path d="M250.0 72.0L630.0 452.0" stroke="#a3abb5" stroke-width="2.1" stroke-dasharray="7 5"/>
+<circle cx="250.0" cy="72.0" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="630.0" cy="452.0" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="440.0" cy="262.0" r="10" fill="#101317" stroke="#e76624" stroke-width="4.55"/>
+<path d="M84 132L84 64" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M152 64L152 132" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M84 132L152 64" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M84 132L152 132" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M84 64L152 132" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M84 64L152 64" stroke="#338ced" stroke-width="6"/>
+<circle cx="84" cy="132" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="68" y="139.26" text-anchor="end" font-size="22" font-weight="500" fill="#a3abb5">a</text>
+<circle cx="84" cy="64" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="68" y="71.26" text-anchor="end" font-size="22" font-weight="500" fill="#a3abb5">b</text>
+<circle cx="152" cy="64" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="168" y="71.26" text-anchor="start" font-size="22" font-weight="500" fill="#a3abb5">c</text>
+<circle cx="152" cy="132" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="168" y="139.26" text-anchor="start" font-size="22" font-weight="500" fill="#a3abb5">d</text>
+<path d="M746 386L814 386" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M746 454L814 386" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M746 454L814 454" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M746 386L814 454" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M746 454L746 386" stroke="#338ced" stroke-width="6"/>
+<path d="M814 386L814 454" stroke="#338ced" stroke-width="6"/>
+<circle cx="746" cy="454" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="730" y="461.26" text-anchor="end" font-size="22" font-weight="500" fill="#a3abb5">a</text>
+<circle cx="746" cy="386" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="730" y="393.26" text-anchor="end" font-size="22" font-weight="500" fill="#a3abb5">b</text>
+<circle cx="814" cy="386" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="830" y="393.26" text-anchor="start" font-size="22" font-weight="500" fill="#a3abb5">c</text>
+<circle cx="814" cy="454" r="7" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="830" y="461.26" text-anchor="start" font-size="22" font-weight="500" fill="#a3abb5">d</text>
+<path d="M588 222L692 118" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M588 222L692 222" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M588 118L692 222" stroke="#3a434d" stroke-width="1.5"/>
+<path d="M588 222L588 118" stroke="#e76624" stroke-width="6" stroke-dasharray="9.6 6.6"/>
+<path d="M588 118L692 118" stroke="#e76624" stroke-width="6" stroke-dasharray="9.6 6.6"/>
+<path d="M692 118L692 222" stroke="#e76624" stroke-width="6" stroke-dasharray="9.6 6.6"/>
+<circle cx="588" cy="222" r="8" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="572" y="229.92" text-anchor="end" font-size="24" font-weight="500" fill="#a3abb5">a</text>
+<circle cx="588" cy="118" r="8" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="572" y="125.92" text-anchor="end" font-size="24" font-weight="500" fill="#a3abb5">b</text>
+<circle cx="692" cy="118" r="8" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="708" y="125.92" text-anchor="start" font-size="24" font-weight="500" fill="#a3abb5">c</text>
+<circle cx="692" cy="222" r="8" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="708" y="229.92" text-anchor="start" font-size="24" font-weight="500" fill="#a3abb5">d</text>
+<text font-family="Inter, system-ui, sans-serif" x="466" y="270" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">average: impossible</text>
+<text font-family="Inter, system-ui, sans-serif" x="272" y="412" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">possible</text>
+<text font-family="Inter, system-ui, sans-serif" x="440" y="496" text-anchor="middle" font-size="22" font-weight="400" fill="#a3abb5">overlap ab = cd</text>
+<text font-family="Inter, system-ui, sans-serif" x="230" y="292.4" text-anchor="end" font-size="22" font-weight="400" fill="#a3abb5">overlap bc</text>
+</svg>

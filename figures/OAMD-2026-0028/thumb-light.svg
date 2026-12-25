@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0028-thumb-light" role="img" aria-label="Three pairs of elements swapped by g on the left, and six elements fixed by g inside a blue region on the right. An orange arrow from a inside the region to s outside it shows the product x times a." font-family="Inter, system-ui, sans-serif">
+<rect x="326" y="92" width="276" height="258" rx="26" fill="#257de0" stroke="#257de0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.12"/>
+<line x1="139.28" y1="42" x2="151.88" y2="42" fill="none" stroke="#a9b0b8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166.08 42L151.88 48.82L151.88 35.18Z" fill="#a9b0b8"/>
+<line x1="139.28" y1="42" x2="126.68" y2="42" fill="none" stroke="#a9b0b8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.48 42L126.68 35.18L126.68 48.82Z" fill="#a9b0b8"/>
+<line x1="139.28" y1="134" x2="151.88" y2="134" fill="none" stroke="#a9b0b8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166.08 134L151.88 140.82L151.88 127.18Z" fill="#a9b0b8"/>
+<line x1="139.28" y1="134" x2="126.68" y2="134" fill="none" stroke="#a9b0b8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.48 134L126.68 127.18L126.68 140.82Z" fill="#a9b0b8"/>
+<line x1="139.28" y1="226" x2="151.88" y2="226" fill="none" stroke="#a9b0b8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166.08 226L151.88 232.82L151.88 219.18Z" fill="#a9b0b8"/>
+<line x1="139.28" y1="226" x2="126.68" y2="226" fill="none" stroke="#a9b0b8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112.48 226L126.68 219.18L126.68 232.82Z" fill="#a9b0b8"/>
+<path d="M355.9 150.8C301.6 186.0 276.5 170.0 123.5 201.0" fill="none" stroke="#f47230" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M104.6 209.88L115.62 191.14L126.12 206.76Z" fill="#f47230"/>
+<circle cx="86.48" cy="42" r="21" fill="#ffffff" stroke="#5b6470" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="192.08" cy="42" r="21" fill="#ffffff" stroke="#5b6470" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86.48" cy="134" r="21" fill="#ffffff" stroke="#5b6470" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="192.08" cy="134" r="21" fill="#ffffff" stroke="#5b6470" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86.48" cy="226" r="21" fill="#ffffff" stroke="#f47230" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="192.08" cy="226" r="21" fill="#ffffff" stroke="#5b6470" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="371.6" cy="134" r="21" fill="#ffffff" stroke="#f47230" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="464" cy="134" r="21" fill="#ffffff" stroke="#257de0" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="556.4" cy="134" r="21" fill="#ffffff" stroke="#257de0" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="417.8" cy="226" r="21" fill="#ffffff" stroke="#257de0" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="510.2" cy="226" r="21" fill="#ffffff" stroke="#257de0" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="464" cy="318" r="21" fill="#ffffff" stroke="#257de0" stroke-width="3.06" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

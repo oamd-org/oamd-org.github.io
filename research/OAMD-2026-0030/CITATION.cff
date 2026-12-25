@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The accuracy factor of path-dependent quadratic Lyapunov functions is attained"
+abstract: "A freely switching linear system is stable when its joint spectral radius is below one. A standard estimate uses one quadratic function for each word of M modes. In dimension n it is too large by at most the factor n^(1/(2(M+1))). Gurvits and Samorodnitsky proved in 2005 that this is best possible for M = 0. For M = 1 the question was stated as open in 2014, and for all M in a thesis of 2017. Adding the identity to the 2005 matrices proves it for every M."
+version: "OAMD-2026-0030-v1"
+date-released: "2026-12-25"
+keywords:
+  - "joint-spectral-radius"
+  - "switched-systems"
+  - "lyapunov-functions"
+  - "semidefinite-programming"
+  - "sharp-constants"
+url: "https://oamd-org.github.io/research/OAMD-2026-0030/"

@@ -1,0 +1,289 @@
+{
+ "id": "OAMD-2026-0032",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "b654e6b1fa4996a550d94e775764179ae889a870f1c711f55ff3616a209d062b",
+  "Audit.lean": "3bf03c48dd20f3ea288c68b8ce5c14e0a82c0923cd03ed1ac42bdc2ff02c4f1b"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 52,
+ "checked": 55,
+ "axioms": {
+  "UnivFree.uf_of_ultra": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.ultra_of_uf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.universallyFree_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.markov_graver": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.restr_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.fibreAdj_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.foldr_gcd_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_restr_self": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.half": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.card_lt_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.claimY": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.supp_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.lcm_gcd_distrib": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.supp_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.rtg_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.uf_of_glue": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.freeFor_append_right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.graver_sub": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.arith": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.uf_mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.rtg_invariant": [],
+  "UnivFree.lcm_finset_gcd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.uf_of_universallyFree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.graver_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_single": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.proj.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.graver_iff_markov": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.rtg_map": [],
+  "UnivFree.freeFor_of_uf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.iterate_piece": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.inside": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_union'": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.lcm_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.le_deg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_eq_zero_of_supp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.glue_of_uf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.freeFor_cons": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.restr.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.universallyFree_of_card_le_two": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.supp_restr": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_restr": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg_proj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.graver_two_three": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.pairmem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.cross_case": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.key": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.graver_markov_aux": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.uf_iff_ultra": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.conj_glue": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.conjecture_glue": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.chain": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.universallyFree_iff_triples": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.deg.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "UnivFree.dvd_deg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 7.1,
+  "audit": 2.0,
+  "axioms": 4.9,
+  "replay": 312.0
+ }
+}

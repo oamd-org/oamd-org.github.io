@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0018",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The DOI that we gave for reference [10], a 2013 article by Gao and Hou, does not work. We removed the link and say so. Journal, volume and pages are unchanged.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set",
@@ -37,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e0426377070bcc95"
+  "content_digest": "c7a1f47cab19c97e"
 }

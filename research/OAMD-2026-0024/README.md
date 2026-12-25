@@ -1,8 +1,8 @@
 # The zero forcing number of every power of a rectangular grid
 
-**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 1 · 2026-12-25
+**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 2 · 2026-12-25
 
-In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails when one side is longer than the other in the wrong direction. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results.
+In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails for the grid with three rows and two columns. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0024/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -13,3 +13,15 @@ In a colouring game on a graph, a black vertex with exactly one white neighbour 
 Motivated by: [Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker, arXiv:2610.03892v1, Conjecture 12 (Section 3, page 7)](https://arxiv.org/abs/2610.03892v1).
 
 AI-generated. No human or peer review. Novelty is not established.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- Section 1 stated the minimum rank problem without the condition that the other entries must not be zero. As written, the answer would have been 0. The condition is now there. Theorem 3 always had it.
+- We said that others had noticed that the printed conjecture fails for all grids with more rows than columns. They recorded one such grid, with three rows and two columns, and the text now says so.
+- Section 10 now credits the bound by the pathwidth to Aazami and to Barioli and coauthors, and it describes correctly which cases two known routes do not reach: the largest values of k, also on long grids.
+- Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)

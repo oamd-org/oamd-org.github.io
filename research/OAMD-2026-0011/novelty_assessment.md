@@ -56,4 +56,5 @@ for sums of conditional means of stationary sequences. Neither search found an e
 The project's notes of 21 December 2026 already name the connection to prediction theory described above. A review on 25 December 2026 also searched
 the literature on linear prediction. It confirmed the connection and did not find the factor for tangent copies stated there. We
 did not open Rehnqvist's paper, did not search theses in depth, and have not contacted the authors. An anonymous preprint of 12 December 2026,
-[doi:10.5281/zenodo.25130960](https://doi.org/10.5281/zenodo.25130960), treats decoupling for martingales. We read only its abstract.
+[doi:10.5281/zenodo.25130960](https://doi.org/10.5281/zenodo.25130960), treats decoupling for martingales. We read its
+first two pages and searched the full text. It treats Lᵖ constants in Banach spaces and does not consider stationary processes.

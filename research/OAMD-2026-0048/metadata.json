@@ -1,0 +1,37 @@
+{
+  "id": "OAMD-2026-0048",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "When is the Maclaurin inequality on the faces of a simplex an equality?",
+  "field": "Extremal combinatorics",
+  "one_line": "In Snellman's Maclaurin inequality for nonnegative weights on the faces of one dimension of a simplex, equality holds exactly when all weights are equal.",
+  "summary": "Put nonnegative numbers on all faces of one dimension of a simplex. In December 2026 Snellman proved a sharp bound for a sum of products of these numbers, a step that Sós and Straus had called easy in 1982. Equal numbers reach the bound. The paper shows that no others do when the faces are corners, and leaves the other dimensions open. We show that no others do in any dimension, and add a term that measures part of the loss. The proof is short and follows the paper's induction. The result can also be deduced from published entropy inequalities.",
+  "topics": [
+    "maclaurin-inequality",
+    "equality-cases",
+    "simplex",
+    "cliques",
+    "motzkin-straus",
+    "extremal-combinatorics"
+  ],
+  "targets": [
+    "OAMD.FaceMaclaurin.equality_iff",
+    "OAMD.FaceMaclaurin.maclaurin_with_loss"
+  ],
+  "origin": {
+    "text": "J. Snellman, A Maclaurin inequality on the faces of a simplex, arXiv:2612.38604v1, Remark 7 (an unlabelled remark on the equality cases of Theorem 1)",
+    "url": "https://arxiv.org/abs/2612.38604v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "d3f014d943e81e13"
+}

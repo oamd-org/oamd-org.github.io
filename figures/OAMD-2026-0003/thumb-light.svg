@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0003"><title id="t0003">Left: three rows of eight points, joined by one edge shaped like a staircase that takes one, two and four points. Right: the six ways to separate the blocks split the seven points of that edge as 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1.</title>
+<rect x="40" y="24" width="560" height="84" rx="42" fill="#257de0" fill-opacity="0.18" stroke="#257de0" stroke-opacity=".55" stroke-width="2.4"/>
+<rect x="40" y="138" width="560" height="84" rx="42" fill="#257de0" fill-opacity="0.18" stroke="#257de0" stroke-opacity=".55" stroke-width="2.4"/>
+<rect x="40" y="252" width="560" height="84" rx="42" fill="#257de0" fill-opacity="0.18" stroke="#257de0" stroke-opacity=".55" stroke-width="2.4"/>
+<path d="M48 56.48Q48 32 72.48 32L91.52 32Q116 32 116 56.48L116 98.52Q116 123 140.48 123L159.52 123Q184 123 184 147.48L184 212.52Q184 237 208.48 237L295.52 237Q320 237 320 261.48L320 303.52Q320 328 295.52 328L72.48 328Q48 328 48 303.52Z" fill="#f47230" fill-opacity=".2" stroke="#f47230" stroke-width="4"/>
+<circle cx="82" cy="66" r="11" fill="#14181d"/>
+<circle cx="150" cy="66" r="11" fill="#14181d"/>
+<circle cx="218" cy="66" r="11" fill="#14181d"/>
+<circle cx="286" cy="66" r="11" fill="#14181d"/>
+<circle cx="354" cy="66" r="11" fill="#14181d"/>
+<circle cx="422" cy="66" r="11" fill="#14181d"/>
+<circle cx="490" cy="66" r="11" fill="#14181d"/>
+<circle cx="558" cy="66" r="11" fill="#14181d"/>
+<circle cx="82" cy="180" r="11" fill="#14181d"/>
+<circle cx="150" cy="180" r="11" fill="#14181d"/>
+<circle cx="218" cy="180" r="11" fill="#14181d"/>
+<circle cx="286" cy="180" r="11" fill="#14181d"/>
+<circle cx="354" cy="180" r="11" fill="#14181d"/>
+<circle cx="422" cy="180" r="11" fill="#14181d"/>
+<circle cx="490" cy="180" r="11" fill="#14181d"/>
+<circle cx="558" cy="180" r="11" fill="#14181d"/>
+<circle cx="82" cy="294" r="11" fill="#14181d"/>
+<circle cx="150" cy="294" r="11" fill="#14181d"/>
+<circle cx="218" cy="294" r="11" fill="#14181d"/>
+<circle cx="286" cy="294" r="11" fill="#14181d"/>
+<circle cx="354" cy="294" r="11" fill="#14181d"/>
+<circle cx="422" cy="294" r="11" fill="#14181d"/>
+<circle cx="490" cy="294" r="11" fill="#14181d"/>
+<circle cx="558" cy="294" r="11" fill="#14181d"/>
+</svg>

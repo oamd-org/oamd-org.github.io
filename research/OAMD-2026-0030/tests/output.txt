@@ -1,0 +1,10 @@
+== check.py
+Part 1: r^2 = 1.2961 certified for the pair J, B: True
+Part 2: determinant identity at 1001 points: True
+Part 2: r^2 = 4/3 + 1/1000 certified at 1001 values of p: True
+
+== pairs.cpp, seeds 1 and 7, 25 seconds each (last lines). Entries are divided by the joint spectral radius estimate.
+run 24 ratio 1.13845620 (L8 1.13845623): 0.146251 -2.074463 0.492362 -0.146249 0.190998 -2.150228 -0.071861 0.809001
+runs 120 best 1.13845620
+run 42 ratio 1.13845642 (L8 1.13845642): -0.184630 -0.172553 -0.872438 -0.815370 0.124502 1.381597 -0.735019 -0.124503
+runs 124 best 1.13845642

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oamd-org.github.io/sitemap.xml

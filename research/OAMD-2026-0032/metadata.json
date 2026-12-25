@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0032",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "For universally free numerical semigroups the Graver basis is the universal Markov basis",
+  "field": "Combinatorial commutative algebra",
+  "one_line": "For universally free numerical semigroups the Graver basis equals the universal Markov basis; with a second equality, this settles a conjecture that four families coincide.",
+  "summary": "For universally free numerical semigroups (free for every ordering of the minimal generators) we prove that the Graver basis of the toric ideal equals the universal Markov basis, and the universal Gröbner basis equals the set of circuits. With published results, this proves a conjecture of García-Marco, García-Sánchez, Ojeda and Tatakis on four families of semigroups. Lean checks only the first equality, in a fibre-graph form. We also answer their four-generator question. The triple criterion and gluing theorem we use were proved in a GitHub issue of 19 December 2026.",
+  "topics": [
+    "numerical-semigroups",
+    "toric-ideals",
+    "markov-bases",
+    "graver-bases",
+    "commutative-algebra"
+  ],
+  "targets": [
+    "UnivFree.graver_iff_markov",
+    "UnivFree.markov_graver",
+    "UnivFree.conjecture_glue",
+    "UnivFree.universallyFree_iff_triples",
+    "UnivFree.graver_two_three",
+    "UnivFree.universallyFree_of_card_le_two"
+  ],
+  "origin": {
+    "text": "García-Marco, García-Sánchez, Ojeda and Tatakis, arXiv:2303.06474v2, Conjectures 3.15, 5.4 and 5.5 and the question in Section 3.2 after Example 3.12; published in Journal of Pure and Applied Algebra 228 (2024) 107551",
+    "url": "https://arxiv.org/abs/2303.06474v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6",
+    "Claude Opus 5.5"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "920c69758d629090"
+}

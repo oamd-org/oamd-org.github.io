@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0055-figure-dark" role="img" aria-label="A symmetric valley-like curve of the ratio against the tie probability p, highest at 1.721 for p = 0 and p = 1 and lowest at 1.519 for p = 1/2, and below it a horizontal line at exactly 3/2 for the proportional rule." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="46" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Worst case: optimum / expected welfare</text>
+<line x1="126" y1="287" x2="874" y2="287" fill="none" stroke="#333940" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="295" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">1.6</text>
+<line x1="126" y1="154" x2="874" y2="154" fill="none" stroke="#333940" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="162" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">1.7</text>
+<line x1="126" y1="420" x2="874" y2="420" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="428" font-size="23" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">1.5</text>
+<path d="M150 126.39L157 132.6L164 138.76L171 144.89L178 150.98L185 157.03L192 163.04L199 169.02L206 174.95L213 180.85L220 186.72L227 192.54L234 198.33L241 204.09L248 209.81L255 215.49L262 221.14L269 226.76L276 232.34L283 237.89L290 243.4L297 248.88L304 254.33L311 259.74L318 265.13L325 270.48L332 275.8L339 281.09L346 286.34L353 291.57L360 296.77L367 301.93L374 307.07L381 312.18L388 317.25L395 322.3L402 327.32L409 332.31L416 337.27L423 342.2L430 347.11L437 351.99L444 356.84L451 361.66L458 366.46L465 371.23L472 375.97L479 380.69L486 385.38L493 390.04L500 394.68L507 390.04L514 385.38L521 380.69L528 375.97L535 371.23L542 366.46L549 361.66L556 356.84L563 351.99L570 347.11L577 342.2L584 337.27L591 332.31L598 327.32L605 322.3L612 317.25L619 312.18L626 307.07L633 301.93L640 296.77L647 291.57L654 286.34L661 281.09L668 275.8L675 270.48L682 265.13L689 259.74L696 254.33L703 248.88L710 243.4L717 237.89L724 232.34L731 226.76L738 221.14L745 215.49L752 209.81L759 204.09L766 198.33L773 192.54L780 186.72L787 180.85L794 174.95L801 169.02L808 163.04L815 157.03L822 150.98L829 144.89L836 138.76L843 132.6L850 126.39" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="150" cy="126.39" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="850" cy="126.39" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="394.68" r="9" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="239" font-size="25" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve">best fixed coin</text>
+<text x="500" y="273" font-size="25" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">≈ 1.519</text>
+<line x1="500" y1="295" x2="500" y2="380.68" fill="none" stroke="#69727d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172" y="128.39" font-size="24" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">≈ 1.721</text>
+<text x="500" y="460" font-size="25" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">chance proportional to approvals: exactly 3/2</text>
+<text x="150" y="500" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="500" y="500" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">1/2</text>
+<text x="850" y="500" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">1</text>
+<text x="500" y="530" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">chance <tspan font-style="italic">p</tspan> of facility 1 on a tie</text>
+</svg>

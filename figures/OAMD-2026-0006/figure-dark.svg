@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0006"><title id="t0006">Left: a tree with a centre, seven branch ends and three leaves on each of them. Right: two bars, the true value 25.30 of half the Laplacian energy and the proved lower bound 24.26, of which 20.55 comes from the leaves and 3.71 from the branch ends.</title>
+<path d="M232.0 270.0L232.0 164.2" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 164.2L174.2 82.7" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 164.2L232.0 74.0" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 164.2L289.8 82.7" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 270.0L314.7 204.0" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M314.7 204.0L342.4 108.1" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M314.7 204.0L385.2 147.8" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M314.7 204.0L414.5 198.4" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 270.0L335.2 293.6" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M335.2 293.6L427.5 255.4" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M335.2 293.6L423.1 313.6" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M335.2 293.6L401.7 368.0" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 270.0L277.9 365.4" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M277.9 365.4L365.3 413.7" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M277.9 365.4L317.0 446.6" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M277.9 365.4L261.2 463.8" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 270.0L186.1 365.4" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M186.1 365.4L202.8 463.8" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M186.1 365.4L147.0 446.6" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M186.1 365.4L98.7 413.7" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 270.0L128.8 293.6" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M128.8 293.6L62.3 368.0" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M128.8 293.6L40.9 313.6" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M128.8 293.6L36.5 255.4" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M232.0 270.0L149.3 204.0" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M149.3 204.0L49.5 198.4" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M149.3 204.0L78.8 147.8" stroke="#5a6570" stroke-width="2.5"/>
+<path d="M149.3 204.0L121.6 108.1" stroke="#5a6570" stroke-width="2.5"/>
+<circle cx="232.0" cy="270.0" r="10" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<circle cx="232.0" cy="164.2" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="174.2" cy="82.7" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="232.0" cy="74.0" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="289.8" cy="82.7" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="314.7" cy="204.0" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="342.4" cy="108.1" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="385.2" cy="147.8" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="414.5" cy="198.4" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="335.2" cy="293.6" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="427.5" cy="255.4" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="423.1" cy="313.6" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="401.7" cy="368.0" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="277.9" cy="365.4" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="365.3" cy="413.7" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="317.0" cy="446.6" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="261.2" cy="463.8" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="186.1" cy="365.4" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="202.8" cy="463.8" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="147.0" cy="446.6" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="98.7" cy="413.7" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="128.8" cy="293.6" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="62.3" cy="368.0" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="40.9" cy="313.6" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="36.5" cy="255.4" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="149.3" cy="204.0" r="13.5" fill="#e76624" stroke="#101317" stroke-width="2"/>
+<circle cx="49.5" cy="198.4" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="78.8" cy="147.8" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<circle cx="121.6" cy="108.1" r="10" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<text font-family="Inter, system-ui, sans-serif" x="500" y="134" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">Half the Laplacian energy</text>
+<path d="M500.0 152h340.1q4 0 4 4v16q0 4 -4 4h-340.1Z" fill="#a3abb5"/>
+<text font-family="Inter, system-ui, sans-serif" x="856.073" y="173" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">25.30</text>
+<text font-family="Inter, system-ui, sans-serif" x="500" y="254" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">Proved lower bound</text>
+<path d="M500.0 272h278.5q0 0 0 0v24q0 0 0 0h-278.5Z" fill="#338ced"/>
+<path d="M780.5 272h45.4q4 0 4 4v16q0 4 -4 4h-45.4Z" fill="#e76624"/>
+<text font-family="Inter, system-ui, sans-serif" x="841.935" y="293" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">24.26</text>
+<circle cx="513" cy="360" r="10" fill="#338ced"/>
+<text font-family="Inter, system-ui, sans-serif" x="538" y="368" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">21 leaves</text>
+<text font-family="Inter, system-ui, sans-serif" x="829.935" y="368" text-anchor="end" font-size="24" font-weight="500" fill="#eceef0">20.55</text>
+<circle cx="513" cy="404" r="13" fill="#e76624"/>
+<text font-family="Inter, system-ui, sans-serif" x="538" y="412" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">7 branch ends</text>
+<text font-family="Inter, system-ui, sans-serif" x="829.935" y="412" text-anchor="end" font-size="24" font-weight="500" fill="#eceef0">+ 3.71</text>
+</svg>

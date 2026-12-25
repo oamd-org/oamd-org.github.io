@@ -285,8 +285,8 @@ smallest eigenvalue with coefficients of equal size. This is what Theorem A says
 [5, Proposition 3.1] gives starting points with equality at every step. He, Gao, Jiang, Udell and Zhang [6] construct functions on which a different step size rule, due to Polyak, is as slow as its known guarantee.
 
 The conditions of Taylor, Hendrickx and Glineur [2] decide which finite sets of values and gradients come from a function of our class. Taylor's thesis [9, Theorem 3.14] goes further. It
-gives formulas for the lowest and the highest function of the class with given values and gradients at finitely many points of $R^n$. For the points $x_*,x_0,x_1$ of a sharp step, $f(z)$ is fixed exactly where these two functions agree. So in $R^n$ the set $R$ of Theorem B
-can in principle be computed from known formulas. We found no place where this was done, and our proof does not use them.
+describes the lowest and the highest function of the class with given values and gradients at finitely many points of $R^n$, as solutions of small convex optimisation problems. For the points $x_*,x_0,x_1$ of a sharp step, $f(z)$ is fixed exactly where these two functions agree. So in $R^n$ the set $R$ of Theorem B
+can in principle be computed from known results. We found no place where this was done, and our proof does not use them.
 
 To use the case of equality in a proof to describe worst-case functions is not new either. Rotaru, Glineur and Patrinos [10, Proposition 5.9] derive conditions on the values and gradients at the iterates that every worst-case function must satisfy, for gradient
 descent with step sizes fixed in advance on functions that need not be convex.

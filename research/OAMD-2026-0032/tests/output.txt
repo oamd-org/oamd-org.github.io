@@ -1,0 +1,6 @@
+random sample: 600 minimal sets (n = 3..5), 16 universally free, 584 not; all conditions agree (circuit test run on 123 of them)
+unique-form sample: 300 minimal sets (n = 3, 4), 101 universally free, 199 not; all conditions agree (circuit test run on 90 of them)
+n = 4: 400 sets tested, 375 satisfy (a), 328 of these have every pairwise lcm a Betti degree; all those are universally free
+Lemma 4: holds on 150 random universally free sets
+fibre of 30030: 26 factorizations, component sizes [12, 14] -> Markov elements of degree 30030: 168
+Betti degrees 2310, 2730 give [1, 1] elements; total 170

@@ -1,0 +1,37 @@
+{
+  "id": "OAMD-2026-0052",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The zero forcing number of every power of a cylinder",
+  "field": "Graph theory",
+  "one_line": "The zero forcing number of every power of a cylinder P_b □ C_ℓ with b ≥ 1 and ℓ ≥ 3, checked in Lean.",
+  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? We answer this for all powers of cylinders, that is, of grids whose rows are closed up to circles. For small powers the number is k·min(2b, ℓ). Lean checks the complete theorem. This naturally continues our study of rectangular grids and a 2026 paper by Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker. We know no source that asks this.",
+  "topics": [
+    "zero-forcing",
+    "graph-powers",
+    "cylinder-graphs",
+    "minimum-rank",
+    "roots-of-unity"
+  ],
+  "targets": [
+    "OAMD.CylinderPowers.zeroForcingNumber_cylPower",
+    "OAMD.CylinderPowers.zeroForcingNumber_cylPower_large",
+    "OAMD.CylinderPowers.zeroForcingNumber_cylPower_complete"
+  ],
+  "origin": {
+    "text": "Our own question, not posed in a paper. It continues the study OAMD-2026-0024 and Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker, arXiv:2610.03892v1, Section 3, on powers of paths, cycles and rectangular grids.",
+    "url": "https://arxiv.org/abs/2610.03892v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "7077f4dd26f608f2"
+}

@@ -5,11 +5,11 @@ that prepared this edition, so they may share blind spots with it. No human has 
 
 ## Mathematics and Lean statement
 
-This session re-derived the proofs of Theorems 1, 2 and 3 and found no gaps. Its own brute-force computation of the zero forcing number agreed in 150 cases, and it checked the matrices in 95 small cases. It confirmed that Lean covers Theorems 1 and 2 and the corollary but not Theorem 3, as the text says. It asked for no changes.
+This session re-derived the proofs of Theorems 1, 2 and 3 and found no gaps. Its own brute-force computation of the zero forcing number agreed in 150 cases, and it checked the matrices in 95 small cases. It confirmed that Lean covers Theorems 1 and 2 and the corollary but not Theorem 3, as the text says. It asked for no changes. Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed.
 
 ## Earlier work
 
-This session found that the printed conjecture had already been refuted publicly in October 2026, which the text now credits, and that two known routes give part of the lower bound. It found no earlier proof of the corrected conjecture and kept the label "candidate discovery". Several databases and one preprint text could not be consulted.
+This session found that the printed conjecture had already been refuted publicly in October 2026, which the text now credits, and that two known routes give part of the lower bound. It found no earlier proof of the corrected conjecture and kept the label "candidate discovery". Several databases and one preprint text could not be consulted. Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them.
 
 ## Independent re-derivation
 

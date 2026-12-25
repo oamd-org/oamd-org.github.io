@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Power metrics keep the Cauchy–Schwarz quadruple inequality · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Power metrics keep the Cauchy–Schwarz quadruple inequality”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0054/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Power metrics keep the Cauchy–Schwarz quadruple inequality"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Power metrics keep the Cauchy–Schwarz quadruple inequality”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0054/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0054/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Power metrics keep the Cauchy–Schwarz quadruple inequality"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0054</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Power metrics keep the Cauchy–Schwarz quadruple inequality</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Theorem 1</strong>: (Q) passes from d to dᵃ, 0 &lt; a ≤ 1</td>
+<td><a href="lean.html#L757">OAMD.Quadruple.snowflake</a> (line 757)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: the four constants</td>
+<td><a href="lean.html#L789">OAMD.Quadruple.quadruple_constants</a> (line 789)</td>
+</tr>
+<tr>
+<td>The sets of ratios whose suprema are the four constants (Section 2)</td>
+<td><a href="lean.html#L531">OAMD.Quadruple.KPow</a> (line 531), <a href="lean.html#L539">OAMD.Quadruple.JPow</a> (line 539), <a href="lean.html#L547">OAMD.Quadruple.KS0</a> (line 547), <a href="lean.html#L555">OAMD.Quadruple.JS0</a> (line 555)</td>
+</tr>
+<tr>
+<td>The class 𝒮₀ (Section 2)</td>
+<td><a href="lean.html#L242">OAMD.Quadruple.InS0</a> (line 242)</td>
+</tr>
+<tr>
+<td>The four triangle inequalities in (1)</td>
+<td><a href="lean.html#L563">OAMD.Quadruple.tri</a> (line 563)</td>
+</tr>
+<tr>
+<td>Exchanging the names of the points, so that B ≤ C and D ≤ A</td>
+<td><a href="lean.html#L222">OAMD.Quadruple.relabel</a> (line 222)</td>
+</tr>
+<tr>
+<td>h is concave for τ in 𝒮₀, and for powers</td>
+<td><a href="lean.html#L255">OAMD.Quadruple.InS0.concave_sqrt</a> (line 255), <a href="lean.html#L395">OAMD.Quadruple.concave_rpow</a> (line 395)</td>
+</tr>
+<tr>
+<td>Increments of a concave function decrease; subadditivity</td>
+<td><a href="lean.html#L170">OAMD.Quadruple.concave_incr</a> (line 170), <a href="lean.html#L179">OAMD.Quadruple.concave_subadd</a> (line 179)</td>
+</tr>
+<tr>
+<td>Step 1, all orders but one</td>
+<td><a href="lean.html#L186">OAMD.Quadruple.easy_orders</a> (line 186)</td>
+</tr>
+<tr>
+<td>Step 2, the upper bounds 4 and 2</td>
+<td><a href="lean.html#L287">OAMD.Quadruple.s0_bound</a> (line 287), <a href="lean.html#L579">OAMD.Quadruple.s0_metric</a> (line 579), <a href="lean.html#L329">OAMD.Quadruple.InS0.am_gm</a> (line 329)</td>
+</tr>
+<tr>
+<td>Step 3, the Huber function is in 𝒮₀</td>
+<td><a href="lean.html#L341">OAMD.Quadruple.huber</a> (line 341), <a href="lean.html#L343">OAMD.Quadruple.hasDerivAt_huber</a> (line 343), <a href="lean.html#L365">OAMD.Quadruple.huber_inS0</a> (line 365)</td>
+</tr>
+<tr>
+<td>Step 3, the four points and their ratios</td>
+<td><a href="lean.html#L665">OAMD.Quadruple.dtab</a> (line 665), <a href="lean.html#L670">OAMD.Quadruple.fourPoint</a> (line 670), <a href="lean.html#L681">OAMD.Quadruple.huber_values</a> (line 681), <a href="lean.html#L689">OAMD.Quadruple.s0_witness</a> (line 689)</td>
+</tr>
+<tr>
+<td>Step 4 (a) and the bound for powers</td>
+<td><a href="lean.html#L463">OAMD.Quadruple.power_bound</a> (line 463), <a href="lean.html#L571">OAMD.Quadruple.power_metric</a> (line 571)</td>
+</tr>
+<tr>
+<td>Step 4 (b), estimates (3) and (4)</td>
+<td><a href="lean.html#L53">OAMD.Quadruple.mixed_rpow</a> (line 53), <a href="lean.html#L121">OAMD.Quadruple.trapezoid_rpow</a> (line 121)</td>
+</tr>
+<tr>
+<td>Step 4 (c), inequality (2)</td>
+<td><a href="lean.html#L409">OAMD.Quadruple.extremal_ineq</a> (line 409)</td>
+</tr>
+<tr>
+<td>Step 5, points on the line</td>
+<td><a href="lean.html#L588">OAMD.Quadruple.line_points</a> (line 588)</td>
+</tr>
+<tr>
+<td>K_α = 2 and J_α = 1</td>
+<td><a href="lean.html#L600">OAMD.Quadruple.KPow_isLUB</a> (line 600), <a href="lean.html#L625">OAMD.Quadruple.JPow_isLUB</a> (line 625)</td>
+</tr>
+<tr>
+<td>K = 4 and J = 2 for the class 𝒮₀</td>
+<td><a href="lean.html#L720">OAMD.Quadruple.KS0_isLUB</a> (line 720), <a href="lean.html#L737">OAMD.Quadruple.JS0_isLUB</a> (line 737)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Everything is stated for actual metric spaces (<code>MetricSpace</code>). In Theorem 1 the space is arbitrary, and the four points need not be
+distinct. The sets behind the four constants use distinct points, as in the source.</li>
+<li><code>IsLUB s c</code> says that c is the least upper bound of the set s. This is the supremum.</li>
+<li>𝒮₀ is stated for functions on the real line, but only their values on [0, ∞) matter. The derivative at 0 is one-sided.</li>
+<li>The zero function is excluded in the two constants for 𝒮₀, because the ratio would be 0/0. In Lean this is a separate condition in the
+definitions of <code>KS0</code> and <code>JS0</code>, since <code>InS0</code> itself allows the zero function.</li>
+<li>In all four constants, (Q) is required for the four points in one given order, as in the source. In particular J = 2 for the class 𝒮₀ is proved in
+this reading only. If (Q) is required in every order, the value may be smaller.</li>
+<li>The metric spaces in the four sets are types in Lean’s lowest universe. Four points suffice for each ratio, so nothing is lost.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates both theorems without any definition of this study and derives them from the declarations above. It also
+prints the axioms used.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match those of the source. AI systems compared them with the source. No human has.</li>
+<li>The formula that links (Q) to the Cauchy–Schwarz inequality.</li>
+<li>That dᵃ is again a metric. This is well known.</li>
+<li>The worked example and the example from Table 1 of the cited 2026 paper. The program <code>tests/check.<wbr>py</code> checks them with exact fractions.</li>
+<li>The remark on (Q) in every order of the points. The program tests the example for K = 4 numerically. The value of J for the class 𝒮₀ in that
+reading is open here.</li>
+<li>The comparison with CAT(0) spaces, and results credited to others that the proof does not use.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>
