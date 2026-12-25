@@ -25,8 +25,8 @@ on that list is answered here.
 - The limit 8/π² is a known lower bound for every n. It follows from Theorem 5 of M. Pavlović,
   [Uniform c-convexity of Lᵖ, 0 < p ≤ 1](http://elib.mi.sanu.ac.rs/files/journals/publ/63/n057p117.pdf) (1988), as explained in OAMD-2026-0034.
 - The statement on polygons in Section 4 is known for segments of equal length: for n = 2 and 3 by J. Linhart, Über die Varianz der Breite von Zonotopen, Beiträge zur Algebra und Geometrie 27 (1988), 55–62, theorem on p. 58, and for every n as a short
-  consequence of Theorem 1.2 of H. Cohn and A. Kumar, [Universally optimal distribution of points on spheres](https://arxiv.org/abs/math/0607446) (2007). For segments of different lengths Linhart stated it as a conjecture (p. 61), in every dimension and for his
-  regular zonotopes. In the plane these are the square and the regular hexagon. For every n and all lengths the polygon statement follows from Theorem 7.1 and Corollary 7.5 of S. V. Borodachov, P. G. Boyvalenkov, P. D. Dragnev, D. P. Hardin, E. B. Saff and M. M. Stoyanova,
+  consequence of Theorem 1.2 of H. Cohn and A. Kumar, [Universally optimal distribution of points on spheres](https://arxiv.org/abs/math/0607446) (2007). For segments of different lengths Linhart stated it as a conjecture (p. 61), in every dimension and for the
+  zonotopes that the paper calls regular. In the plane these are the square and the regular hexagon. For every n and all lengths the polygon statement follows from Theorem 7.1 and Corollary 7.5 of S. V. Borodachov, P. G. Boyvalenkov, P. D. Dragnev, D. P. Hardin, E. B. Saff and M. M. Stoyanova,
   [Bounds on energy and potentials of discrete measures on the sphere](https://arxiv.org/abs/2412.07442) (2024; Expo. Math. 44 (2026), 125712). Together with Step 1 of our proof it also gives the value of the constant, and its conditions for equality give a large part of the description of the pairs that attain it.
 
 ## What this study adds

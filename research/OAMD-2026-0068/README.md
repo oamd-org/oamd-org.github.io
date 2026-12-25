@@ -1,6 +1,6 @@
 # A sharper guarantee for the random threshold dictator in obnoxious facility location
 
-**Candidate discovery** · Algorithmic game theory · OAMD-2026-0068 · version 3 · 2026-12-25
+**Candidate discovery** · Algorithmic game theory · OAMD-2026-0068 · version 4 · 2026-12-25
 
 Residents of a street report their positions. A rule should place an unwanted facility far away in total, without rewarding false reports. In 2026 Chan, Lin and Wang analysed a lottery and proved that the best total distance is at most 1.47359 times the expected one. They asked whether a sharper certificate can do better. We lower this bound to 1.43534 for their parameter and to 1.43083 for another one, and no parameter gets below 1.4303. This is a sharper analysis of a known mechanism, not a new mechanism.
 
@@ -15,6 +15,13 @@ Motivated by: [Chan, Lin and Wang, arXiv:2609.07261v1, Section 5 (Conclusion), p
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of earlier work: “… and found no smaller factor for this game, for this mechanism or any other.” That was wrong or not exact. It now says: “… and found no smaller factor for this game in the literature.”
+- The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.
+- The page on AI systems now also says where the text has words from the session that checked the mathematics, and that the checking sessions had no other part in the research.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -31,4 +38,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The sentence on the best known upper bound now refers to the literature only. Another law for the threshold may do better, as Section 9 says.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0068-v2/research/OAMD-2026-0068), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0068-v1/research/OAMD-2026-0068)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0068-v3/research/OAMD-2026-0068), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0068-v2/research/OAMD-2026-0068), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0068-v1/research/OAMD-2026-0068)

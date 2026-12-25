@@ -1,7 +1,8 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus, the family of models
-that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
+The review of the mathematics ran on Claude Opus 5.5 and 5.6, and the other two reviews ran on Claude Opus 5.6.
+This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
 `revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
@@ -13,7 +14,7 @@ This session re-derived the proofs, compared the Lean statements with the conjec
 
 ## Earlier work
 
-This session found no earlier proof of the exact value and no earlier answer to the conjecture. It corrected the credit: a 2021 survey already names the value for equal variances, and the criterion behind the short argument for the exact range was used before for another distance. The study now says which part is routine.
+This session found no earlier proof of the exact value and no earlier answer to the conjecture. It corrected the credit: a 2021 survey names the value for equal variances and a correlation of at least 0 (probably a slip), and the criterion behind the short proof of the range was used before for another distance. The study now says which part is routine.
 
 ## Independent re-derivation
 

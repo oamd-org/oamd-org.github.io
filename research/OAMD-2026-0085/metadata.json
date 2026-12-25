@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0085",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,17 @@
         "The note on version 2 and the page on earlier work said that the condition on n in Theorem C follows from Brown's theorem in about ten lines. That claimed too much. Only the last step of the proof follows, once one knows that there are n + 1 sets and that the three odd pairs are disjoint. Section 8 had this right, and the page on earlier work now says the same.",
         "The proof of Theorem C uses O'Neill's bound of three odd pairs, which we quote from the source and do not prove. Section 6 said so, but the list of what Lean does not check did not. Section 7 and that list now name it.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “It noted that some steps are standard and that a few older papers could not be opened.” That was wrong or not exact. It now says: “It noted that some steps are standard. It did not read a few older papers.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: the session that reviewed the mathematics supplied a remark in Section 9, some sentences in Section 8 and some wording elsewhere. The page now says so.",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "Section 7 said that the least values use O'Neill's bound of three odd pairs. Only the least value 3 uses it, and the text now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -54,5 +65,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "a292da5c02c0bb9e"
+  "content_digest": "593498598e5b32b5"
 }

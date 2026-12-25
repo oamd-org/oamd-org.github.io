@@ -14,7 +14,12 @@ review.
   Corollary 3, and wrote the exact computer checks.
 * A separate AI session derived Theorem 1, the lemma and Corollary 3 again without seeing the
   original proof. It supplied the explicit conditions in Theorem 2, Part 3, and Corollary 3, and
-  proposed the example $K_{2,2,2,2,2}$. Another AI session searched the literature.
+  proposed the example $K_{2,2,2,2,2}$.
+* Another AI session searched the literature. It also pointed out that the source already covers the
+  2-Leray case, and derived the bound on the clique number at the end of the section on the
+  missing-edge lemma in `novelty_assessment.md`.
+* A third one checked the proofs and the Lean statements of this edition. It supplied the passages on
+  how Lean writes the quantity $b$ and on what the computer check takes from study OAMD-2026-0015.
 * Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The contributor records are incomplete, so this list may be too.

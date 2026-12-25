@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Numbers whose multiples have the same digit sums"
 abstract: "Pongsriiam asked in 2021 whether equal digit sums of an and cn for every n force a=c, also for iterated digit sums and any base b. As printed, no (a=1, c=b). For m≥1, the m-fold digit sums agree for all n exactly when a/c is an integer power of b. A 2005 theorem of Dartyge and Tenenbaum, which sharpens one of Solinas (1989), gives m=1 and most of a proof for m≥2. We add the statement for m≥2, a self-contained proof and a Lean proof."
-version: "OAMD-2026-0089-v3"
+version: "OAMD-2026-0089-v4"
 date-released: "2026-12-25"
 keywords:
   - "digit-sums"

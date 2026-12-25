@@ -57,6 +57,6 @@
 <circle cx="480" cy="432" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="900" cy="432" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
 <text x="480" y="402" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">the six cards: the most for <tspan font-style="italic">t</tspan> ≥ 3</text>
-<text x="920" y="510" font-size="22" font-weight="400" text-anchor="end" fill="#5b6470" xml:space="preserve">2021 bound, reached for <tspan font-style="italic">t</tspan> = 2</text>
+<text x="920" y="510" font-size="22" font-weight="400" text-anchor="end" fill="#5b6470" xml:space="preserve">earlier bound, reached for <tspan font-style="italic">t</tspan> = 2</text>
 <text x="40" y="510" font-size="22" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">sums for other examples</text>
 </svg>

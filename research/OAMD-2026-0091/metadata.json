@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0091",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,16 @@
         "The text now also gives a short proof that the formula is right for correlation 1 and -1, for the Manhattan distance. Before, it only quoted a theorem of the source. The lists of what Lean does not check now name this case.",
         "The separate Lean file that states the results again now also contains the lower bound of Theorem 2 and the strict inequality for unequal standard deviations. Before, it only printed the axioms of these two, although the text said that the main theorems are stated again there.",
         "The page on the AI systems said that one session prepared this edition. That was true only of the first version, and the page now says so. The PDF now says at the end that this is AI-generated research without human or peer review. No theorem and no proof changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “It corrected the credit: a 2021 survey already names the value for equal variances, and the criterion behind the short argument for the exact range was used before for another distance.” That was wrong or not exact. It now says: “It corrected the credit: a 2021 survey names the value for equal variances and a correlation of at least 0 (probably a slip), and the criterion behind the short proof of the range was used before for another distance.”",
+        "The page on AI systems named two short arguments that came from sessions checking the study, but its last paragraph said that these sessions had no part in the research. The page now names what each of them supplied, also the wording of passages on earlier work, and the page on the reviews refers to it.",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -54,5 +64,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "af0595cfba0e9fb1"
+  "content_digest": "1a1c2a561961b5a8"
 }

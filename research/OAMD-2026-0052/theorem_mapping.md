@@ -40,7 +40,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - `zeroForcingNumber` is the smallest size of a finite starting set that turns everything black.
 - Part (b) is stated with subtraction of natural numbers. Under its hypotheses no subtraction is cut off at zero, because k ≤ b − 2 + ⌊ℓ/2⌋ gives ℓ + 2b − 2 − 2k ≥ 2.
 - The letters k' and e in `cyl_lower` are q and e in the text.
-- `lean/Audit.lean` states the Theorem with Mathlib notions only. It uses the graph distance, and it describes zero forcing sets through vertex sets that are
+- `lean/Audit.lean` states all values of the Theorem with Mathlib notions only. It uses the graph distance, and it describes zero forcing sets through vertex sets that are
   closed under the move. It then derives the statement from the declarations above. It also checks that every vertex of the cycle has exactly two different neighbours,
   and that the formula gives min(2b, ℓ) for k = 1 and b ≥ 2, and 2k for b = 1 and ℓ ≥ 2k + 1.
 

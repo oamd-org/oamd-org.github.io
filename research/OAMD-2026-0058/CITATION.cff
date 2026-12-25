@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Further cases of the Hao–Wang–Zhang conjecture, such as n = 60: a Davenport bound for Erdős–Burgess constants"
 abstract: "The Erdős–Burgess constant of a finite commutative ring is the least length at which every sequence has a nonempty subproduct that is idempotent. Hao, Wang and Zhang conjectured its value modulo n; it was known for squarefree n, for at most two distinct primes, and for twice an odd n of these kinds. We bound it, for every such ring, by the Davenport constant of a larger group. Known Davenport constants then prove the conjecture for n = 60, 240, 340 and others, including 12q for primes q ≥ 5."
-version: "OAMD-2026-0058-v3"
+version: "OAMD-2026-0058-v4"
 date-released: "2026-12-25"
 keywords:
   - "erdos-burgess-constant"

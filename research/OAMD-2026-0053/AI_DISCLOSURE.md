@@ -14,8 +14,10 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
 - Three earlier sources, the abstract by Z. He and the papers by Drury and by Li and Wang, came from the literature review of the note
   OAMD-2026-0042, after a first version of this text. The credit in Sections 1 and 9 was then rewritten. The theorem and its proof did not change.
 - The general lemmas at the start of the Lean file are taken from the Lean file of the note OAMD-2026-0042.
+- The session that checked the mathematics supplied single sentences in Sections 2, 4, 7, 8 and 10, in `novelty_assessment.md`
+  and in the entry for version 3 under `revisions`. The one on large p in Section 10 gives a short reason.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text,
 the credit given to others, or whether the result is new.
 
-Before publication, OAMD has every edition checked by separate AI sessions that had no part in the research. For this edition they ran as Claude Opus 5.6. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.
+Before publication, OAMD has every edition checked by separate AI sessions. Apart from contributions named on this page, they had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`, which also names the models. A copy without that file has not passed these checks. The sessions may run the same family of models that prepared this edition, so they may miss the same mistakes, and reviews by AI systems do not replace expert review.

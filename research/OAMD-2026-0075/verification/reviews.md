@@ -1,7 +1,7 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
-The review of the mathematics ran mostly on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
+The review of the mathematics ran on Claude Opus 5.5 and 5.6, and the other two reviews ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -10,11 +10,11 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived both theorems and the corollary step by step, checked every identity in exact arithmetic and compared the Lean statements with the text. It found no error. It asked for a more exact list of what is only written and not checked in Lean, and for the condition r < t in the short statement of the result. Both are done.
+This session re-derived both theorems and the corollary step by step, checked the polynomial identities in exact arithmetic and compared the Lean statements with the text. It found no error in the theorems, the proofs or the Lean statements. It asked for a more exact list of what is only written and not checked in Lean, and for the condition r < t in the short statement of the result. Both are done. It missed the faults that versions 2 and 3 corrected, among them the wrong study number in the footer of the PDF and that the short statement did not name the spaces.
 
 ## Earlier work
 
-This session found no source that asks this question or states the exact value for a general pair of radii. It recommended a note and not a discovery, because the same authors had already shown for two other constants that numbers can be replaced by Hilbert spaces. It compared every statement about other papers with those papers and asked for no change in version 1. For version 3 it confirmed two corrections that it had missed before: a wider credit to Davie, Haagerup and Tonge, and the right name of one space.
+This session found no source that asks this question or states the exact value for a general pair of radii. It recommended a note and not a discovery, because the same authors had already shown for two other constants that numbers can be replaced by Hilbert spaces. It compared all but one statement about other papers with them and asked for no change in version 1. For version 3 it confirmed two corrections that it had missed before: a wider credit to Davie, Haagerup and Tonge, and the right name of one space.
 
 ## Independent re-derivation
 

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0089",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,17 @@
         "The text said only that Dartyge and Tenenbaum build on work of Solinas from 1989. By their account, Solinas had already proved a weaker form of their theorem, so the case m = 1 appears to go back at least to 1989. The text now says so. We know the paper of Solinas only through theirs.",
         "Section 5 now lists exactly what the test program computes. That 16111111111 is the least number that separates 9 and 18 for two repeated digit sums is a written argument, not a computation.",
         "The page on the AI systems said that one session prepared this edition. In fact two reviewing sessions had also written some of the text of the first version, and other sessions made the later corrections. The page now says so. No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It asked for one clearer explanation in the worked example, which was changed.” That was wrong or not exact. It now says: “It found a wrong remark on the proof in the worked example, now corrected.”",
+        "The page on the reviews said about the review of earlier work: “This session found that the case of a single digit sum was already known: it follows from a theorem of Dartyge and Tenenbaum (2005), which could also replace most of our proof for repeated digit sums.” The session of the independent proof had found this. The review of earlier work confirmed it in the paper itself. The page now says so.",
+        "The page on AI systems said that two of the sessions that checked the study had written some of its text, but not which of them wrote what, and its last paragraph said that they had no part in the research. The page now names what each of the three sessions supplied, and the page on the reviews refers to it.",
+        "The last paragraph of the page on AI systems no longer names the models of the reviews. It refers to the page on the reviews, which names them.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -56,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "a95d813c703ca17f"
+  "content_digest": "c51559232eefd203"
 }

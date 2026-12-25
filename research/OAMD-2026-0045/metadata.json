@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0045",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -25,6 +25,18 @@
         "The account of the literature search was out of date. It said that zbMATH was not searched and that Semantic Scholar refused requests. Later AI sessions searched both and found no answer for three or more constraints. The account now says so.",
         "The statement on the AI systems said that one session prepared the edition. This is true for the first version only.",
         "No theorem and no Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “This session found that a preprint by Wang had already given the exact value for two constraints.” That was wrong or not exact. It now says: “This session confirmed that a preprint by Wang already has the exact value for two constraints.”",
+        "The page on the reviews said about the review of earlier work: “It read Wang's repository completely.” That was wrong or not exact. It now says: “It read the source of Wang's paper and the program that comes with it completely, but did not run the program.”",
+        "The page on the reviews said about the review of the mathematics: “It asked for four corrections, for example of what the Lean proof covers about attainment.” That was wrong or not exact. It now says: “It asked for four corrections of the first version, for example of what the Lean proof covers about attainment, and for small ones later.”",
+        "The page on AI systems now says that all later versions contain corrections, not only those that it named.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them also wrote some of the words. The page now says which. It no longer names the model of these sessions itself but refers to the page on the reviews, which does.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -61,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "957e5c4d2af36645"
+  "content_digest": "371ab265b3c9ce0d"
 }

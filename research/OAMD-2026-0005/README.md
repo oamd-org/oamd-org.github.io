@@ -1,6 +1,6 @@
 # A sharp residue bound for three-value critical points in degree six
 
-**Candidate discovery** · Symmetric polynomial inequalities · OAMD-2026-0005 · version 5 · 2026-12-25
+**Candidate discovery** · Symmetric polynomial inequalities · OAMD-2026-0005 · version 6 · 2026-12-25
 
 Where is the degree-six complete homogeneous polynomial smallest on the unit sphere? Critical points with three different values are the hard case. When the middle value occurs once, such a point is a saddle if one number is positive, and the uncertain part of that number is a scaled sum of three reciprocal slopes. We prove Eriksson's numerically predicted bound of -1/2 for that sum. The saddle property was announced earlier by Zixuan He. The candidate contribution is the proof of the bound and that only symmetric points attain it.
 
@@ -15,6 +15,15 @@ Motivated by: [L. Eriksson, preprint ARR-2026-378GWFZM8589MAZB, version 1 (9 Dec
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “It wrote its own version of the theorem in basic terms and proved it from the study's Lean code; a false version with a different constant was rejected.” That claimed too much: what the session wrote did not contain part 4 of the theorem or the equality case in part 3. The page now says: “It wrote parts 1 and 2 of the theorem and the bound in part 3 in its own basic terms and proved them from the study's Lean code; a false version with a different constant was rejected.”
+- The page on the reviews said about the review of earlier work: “It found that another author, Zixuan He, announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain.” That was wrong or not exact. It now says: “Another author, Zixuan He, had announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain.”
+- The page on the reviews said about the review of earlier work: “Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them.” That was wrong or not exact. It now says: “Version 2: a new session found that no statement about earlier work had changed, and passed the text.”
+- The page on the reviews said about the independent proof: “It confirmed the bound, the equality case and the determinant factor with its own proof, which is shorter than ours and is now used in the text with an explanation of how it relates to the Lean proof.” That was wrong or not exact. It now says: “It confirmed the bound and the equality case with its own proof. Its argument for the sign is shorter than ours and is now used in the text, with an explanation of how it relates to the Lean proof.”
+- The page on AI systems did not name the session that reviewed the mathematics. It now does, and it says where the text uses its wording.
+- No theorem, proof or Lean statement changed.
 
 **Version 5, 2026-12-25**
 
@@ -43,4 +52,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - One sentence said as a fact that some pairs of multiplicities have no critical point of the kind studied here. Only a numerical search supports this, and the text now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v4/research/OAMD-2026-0005), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v3/research/OAMD-2026-0005), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v2/research/OAMD-2026-0005), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v1/research/OAMD-2026-0005)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v5/research/OAMD-2026-0005), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v4/research/OAMD-2026-0005), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v3/research/OAMD-2026-0005), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v2/research/OAMD-2026-0005), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v1/research/OAMD-2026-0005)

@@ -14,8 +14,11 @@ has not been peer reviewed.
   numeric checks. The Lean proof file is unchanged from the original study.
 - **Three separate Claude Opus 5.6 sessions** reviewed this edition. One of them
   searched the literature and proposed wording for the comparison with earlier
-  work. Another proposed corrections to the text and the summary, which this
-  edition adopts. All three run the same model that prepared the edition.
+  work. Another checked the mathematics and proposed corrections to the text and
+  the summary, which this edition adopts. It also wrote the passage in the worked
+  example on lines that are spread evenly, with the example n = 101 and L = 50.
+  All three run the same model that prepared the edition.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The records of who contributed what are incomplete. The reviews were done by
 AI systems and are not a substitute for expert review. Lean checks the formal

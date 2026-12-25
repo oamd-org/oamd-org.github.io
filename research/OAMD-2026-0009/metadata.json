@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0009",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -29,6 +29,18 @@
         "The section on limits has a new example that shows this. For 5 readings and bursts of 3 that stay inside the list, an error of 0.7 is possible, while the best value for cyclic bursts is about 0.724. A numerical check of the example is new too.",
         "The limits said that fixed but different weights can do better. We had shown this only when n is kL+1 with k and L at least 2. The text now says so, and it names cases in which no choice of weights does better.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “… mainly from Singh's dissertation of 2012 and a theorem on planar spin systems.” That was wrong or not exact. It now says: “… mainly from Singh's dissertation of 2012 and a theorem on spin systems.”",
+        "The page on the reviews said about the review of earlier work: “It asked for a journal reference and for credit to the authors who introduced the worst-case measure, and both were added.” That was wrong or not exact. It now says: “It asked for a journal reference and for credit to earlier authors for the worst-case measure, and both were added.”",
+        "The page on the reviews said about the review of earlier work: “Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them.” That was wrong or not exact. It now says: “Version 2: a new session compared the changes. No statement about earlier work had changed.”",
+        "The page on the reviews said about the independent proof: “This session was given only the statement, not our proof.” That was wrong or not exact. It now says: “This session read the statement, the summary and the section headings, not our proof.”",
+        "The page on AI systems now says that later versions contain corrections by other AI sessions. It also names a passage in the worked example that came from the session that checked the mathematics.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -65,5 +77,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "f1e3032d79626965"
+  "content_digest": "80cf00087e5e8f0e"
 }

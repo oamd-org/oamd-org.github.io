@@ -1,6 +1,6 @@
 # What is known and what may be new
 
-**Status.** Verified note. The main result, that the three bounds are sharp for α ≤ −2 and not sharp where they are defined between −1 and 0, follows quickly from known theorems. Two smaller results may be new: equality in (9) for −2 < α < −1 and 0 < |a₂| < 2, and the answer no to the question of Elin, Jacobzon and Tuneski for 1 < β ≤ 4/3. We found no earlier proof of these two. Novelty is not established.
+**Status.** Verified note. We claim no discovery. The main result, that the three bounds are sharp for α ≤ −2 and not sharp where they are defined between −1 and 0, follows quickly from known theorems. Two smaller results may be new: equality in (9) for −2 < α < −1 and 0 < |a₂| < 2, and the answer no to the question of Elin, Jacobzon and Tuneski for 1 < β ≤ 4/3. We found no earlier proof of these two. Novelty is not established.
 
 ## The questions
 
@@ -43,7 +43,7 @@
 An expert would find most single steps routine. Points 1, 3 and 4, the cases α ≤ −2 and −1 < α < 0 in point 2, and the case β < 0 in point 5 are short consequences of known theorems. We do not call these results new. For point 1 only the Lean proof is new. In point 5 the case 4/3 < β < 3/2 needs only the classical inequality |a₃ − a₂²| ≤ 1 and a remark in the source. The cases
 1 < β ≤ 4/3 need more.
 
-So the results that may be new are equality in (9) for −2 < α < −1 and 0 < |a₂| < 2, and the answer no for 1 < β < 3/2, above all for β ≤ 4/3. For |a₂| = 2 the Koebe function gives equality.
+So the results that may be new are equality in (9) for −2 < α < −1 and 0 < |a₂| < 2, and the answer no for 1 < β ≤ 4/3. For |a₂| = 2 the Koebe function gives equality.
 
 ## Limits of the search
 

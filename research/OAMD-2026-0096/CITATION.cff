@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Which three-value critical points exist in degree six?"
 abstract: "To find the minimum of the degree-six complete homogeneous polynomial on the unit sphere, one studies critical points with three different values, the middle one occurring once. Our study OAMD-2026-0005, which builds on work of Eriksson, proved a sharp bound at such points but left open for which multiplicities they exist. We answer this. If the smallest value occurs A times and the largest C times, such a point exists exactly when C ≤ 4A+3 and A ≤ 4C+3. The proof is elementary and checked in Lean."
-version: "OAMD-2026-0096-v1"
+version: "OAMD-2026-0096-v2"
 date-released: "2026-12-25"
 keywords:
   - "symmetric-polynomials"

@@ -1,6 +1,6 @@
 # A counterexample to a conjecture on tight saturated hypergraphs
 
-**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 6 · 2026-12-25
+**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 7 · 2026-12-25
 
 A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. One example joins two complete blocks of five vertices by one edge. The existence of a bridge alone does not decide the question. For r ≥ 3 we do not settle the case k = r−1.
 
@@ -15,6 +15,15 @@ Motivated by: [Cooper, Desai and Sahay, arXiv:2401.10344v1, Conjecture 1.11, pub
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 7, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “It wrote a repaired version, under which the counterexample still works, and tried to break the new statement.” That was wrong or not exact. It now says: “It wrote a repaired version and checked that the counterexample still refutes it and a single edge does not.”
+- The page on the reviews said about the review of the mathematics: “… a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text.” That was wrong or not exact. It now says: “… a new session checked every changed sentence and passed the corrected text.”
+- The page on the reviews said about the review of earlier work: “This session looked for an earlier disproof of the conjecture and for papers citing it, and found none.” That was wrong or not exact. It now says: “This session found no earlier disproof of the conjecture, also not in the citing papers that it opened.”
+- The page on the reviews said about the review of earlier work: “… that our argument for edge size 3 repeats the authors' own construction,” That was wrong or not exact. It now says: “… that our argument for edge size 3 resembles the authors' construction,”
+- The page on the reviews said about the independent proof: “… and found smaller counterexamples of its own.” That was wrong or not exact. It now says: “… and found counterexamples with fewer edges.”
+- No theorem, proof or Lean statement changed.
 
 **Version 6, 2026-12-25**
 
@@ -52,4 +61,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v5/research/OAMD-2026-0010), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v4/research/OAMD-2026-0010), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v3/research/OAMD-2026-0010), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v2/research/OAMD-2026-0010), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)
+Earlier versions: [version 6](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v6/research/OAMD-2026-0010), [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v5/research/OAMD-2026-0010), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v4/research/OAMD-2026-0010), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v3/research/OAMD-2026-0010), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v2/research/OAMD-2026-0010), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)

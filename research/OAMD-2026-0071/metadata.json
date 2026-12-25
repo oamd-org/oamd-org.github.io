@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0071",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -31,6 +31,22 @@
         "The page on the AI systems now says that one session prepared the first version only, and that later corrections come from other sessions.",
         "No theorem, proof, number or Lean file changed."
       ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “For version 3 it checked the condition t ≥ 3, which another AI session had found missing in the statement of Theorem B.” That was wrong or not exact. It now says: “It had missed that Theorem B needs the condition t ≥ 3. Another AI session found this, and version 4 has it throughout.”",
+        "The page on the reviews also said that this review asked for clear labels on two statements that Lean does not check. There were three. The page now says so.",
+        "The page on the reviews said about the review of earlier work: “For version 3 it checked the corrected sentences.” That was wrong or not exact. It now says: “In version 4 it checked that the sentences about the value 1/2 have the condition t ≥ 3 where they need it.”",
+        "The page on the reviews said about the independent proof: “This session was given only the claims and proved all three again: the bound for every t from three on, its decay when the number of indices grows, and that the six permutations are the only case with the value one half.” That was wrong or not exact. It now says: “This session was given only the claims and proved all three again: the bound for every t from three on, that the six permutations reach the value one half, and that this is the only case.”",
+        "The page on the reviews said about the independent proof: “It also found a false sentence in our text about the case where the number of indices equals t. That sentence is corrected.” That was wrong or not exact. It now says: “Its value for the case where the number of indices equals t showed that a sentence in our text was false. It is corrected.”",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems did not name a few sentences that the session reviewing the mathematics had worded. It names them now.",
+        "The summaries said that O'Neill and Verstraëte generalised the inequality in 2021. That was wrong: their first arXiv version of December 2018 already has it, and 2021 is only the year of publication. Both summaries are corrected.",
+        "Section 8 named two versions of that paper as the ones we used. It now adds that the first arXiv version was used only for the history in Section 7.",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -38,7 +54,7 @@
   "title": "The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2",
   "field": "Extremal combinatorics",
   "one_line": "For t ≥ 3, the sum in O'Neill and Verstraëte's set-tuple inequality is at most 1/2, which six permutations reach for t = 3.",
-  "summary": "In 1965 Bollobás proved an inequality for pairs of sets that is now a standard tool. O'Neill and Verstraëte generalised it from pairs to tuples in 2021, with a parameter t. For t = 2 their bound 1 is reached. They asked whether it is always tight. It is not. For every t ≥ 3 the sum is at most 1/2, and it tends to 0 when the number of indices grows. The six permutations of 1, 2, 3 give exactly 1/2 for t = 3. The proof is short.",
+  "summary": "In 1965 Bollobás proved an inequality for pairs of sets that is now a standard tool. O'Neill and Verstraëte generalised it from pairs to tuples, with a parameter t. For t = 2 their bound 1 is reached. They asked whether it is always tight. It is not. For every t ≥ 3 the sum is at most 1/2, and it tends to 0 when the number of indices grows. The six permutations of 1, 2, 3 give exactly 1/2 for t = 3. The proof is short.",
   "topics": [
     "bollobas-set-pairs",
     "set-tuples",
@@ -66,5 +82,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "badf280a22f228bf"
+  "content_digest": "4243f10225059721"
 }

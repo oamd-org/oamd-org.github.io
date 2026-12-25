@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -9,11 +9,11 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived the theorems on negative parameters, the example with a complex parameter and the exact range in which the estimate is sharp, and compared the Lean statements with the text. After the credits were completed it confirmed that the added sentences are mathematically right.
+This session re-derived the theorems on negative parameters, the two worked examples and the exact range in which the estimate is sharp, and compared the Lean statements with the text. After the credits were completed it confirmed that the added sentences are mathematically right.
 
 ## Earlier work
 
-This session read Dziok's papers of 2013 and 2014, which already state one of the estimates and wrongly claim that it is always sharp. For version 3 it checked in the sources that two statements first presented as new are short consequences of classical theorems. The study says so now. Two older papers could not be read.
+This session read Dziok's paper of 2013 and its correction of 2014. The paper already states two of the bounds and wrongly claims that they are always sharp. For version 3 the session checked, in two papers that quote the classical theorems, that two statements first presented as new are short consequences of them. The study says so now. Four older papers that may contain parts of this study were not read. Several others the session knew only by title or by a short review.
 
 ## Independent re-derivation
 

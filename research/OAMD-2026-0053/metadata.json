@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0053",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,15 @@
         "Section 7 now says what inequality (3) of the source is. The number (3) also stands for another formula in this study.",
         "The statement on the AI systems said that one session prepared the edition. This is true for the first version only.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “This session found that a theorem of Drury and a public note of December 2026 already give smaller factors than the source, and that a record by Z. He, now removed, had announced one too.” That was wrong or not exact. It now says: “This session confirmed that a theorem of Drury and a public note of December 2026 give smaller factors than the source, and that a record by Z. He, now removed, had announced one too.”",
+        "The page on AI systems now says where the text has sentences from the session that checked the mathematics. It also says that the checking sessions had no other part in the research, and it refers to the page on the reviews for their models.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -59,5 +68,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "20ca4fef8fbd06c6"
+  "content_digest": "40316164d25c3da9"
 }

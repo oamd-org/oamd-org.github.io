@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0049",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -13,6 +13,20 @@
         "The list of formal statements said that nothing in the Lean files covers a middle value that occurs more than 2k-2 times in degree eight and higher. This was not true. The files prove the signs of the slopes, the slope formula and the case in which the middle value is zero for these points too. Only the inequality is not proved there.",
         "Section 5 now says what a quotient means where its denominator is zero, and Section 3 repeats Eriksson's short proof that a point whose middle value occurs more than once is never a minimum.",
         "No theorem and no step of the proofs changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session re-derived every step of the proof, recomputed the counterexample exactly and compared the Lean statements with the source. It found no error and asked for no required change.” That was wrong or not exact. It now says: “This session re-derived every step of the proof, recomputed the counterexample and compared Lean with the text. It required no change, but missed a false sentence on Lean, now corrected.”",
+        "The page on the reviews said about the review of earlier work: “This session found no earlier answer to the conjecture.” That was wrong or not exact. It now says: “Our own study OAMD-2026-0005 had proved pattern (ii) in degree six. Beyond that, this session found no earlier answer on either pattern.”",
+        "The page on the reviews said about the review of earlier work: “It asked for one more credit: Brazitikos and Pandis proved the bound on the number of different values before the paper we had named. The study now says so.” That was wrong or not exact. It now says: “Its main correction of the credits: Brazitikos and Pandis proved the bound on the number of different values before the paper we named. The study says so.”",
+        "The page on the reviews said about the independent proof: “It confirmed the counterexample to the second observation with rigorous numerical bounds.” That was wrong or not exact. It now says: “It confirmed the counterexample to pattern (i) with rigorous numerical bounds.”",
+        "The page on the reviews said about the independent proof: “It also found one of our statements too vague to test, and the study now names the point and the degrees it is about.” That was wrong or not exact. It now says: “It also found that one claim, as we had put it to this session, was too vague to test. The study names the point and the degrees.”",
+        "The page on AI systems did not say that the session that reviewed earlier work also worded several sentences on earlier work in this study. It says so now.",
+        "That page also said that Claude Opus 5.6 sessions with no part in the research check every edition. That was not exact: some reviews of other studies ran on Claude Opus 5.5, and some reviewers supplied words or arguments. The page now refers to the page on the reviews, which names the models.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -55,5 +69,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "634784d031e946a3"
+  "content_digest": "83c4f4ec86f8d472"
 }

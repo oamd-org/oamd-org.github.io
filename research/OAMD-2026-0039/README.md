@@ -1,6 +1,6 @@
 # The best randomized voting rule for the median voter
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 4 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 5 · 2026-12-25
 
 Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A December 2026 preprint placed the best guarantee of a randomized rule with m candidates between 4 − 3/m and 4 − 1/m for odd m, and asked to close the gap. Some lottery achieves 4 − 3/m for every m ≥ 3, the exact answer for odd m. For odd m ≤ 9 an earlier computer result implies this. OAMD-2026-0065 treats even m.
 
@@ -15,6 +15,16 @@ Motivated by: [Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “After one change in the credits it read the changed parts again.” That was wrong or not exact. It now says: “It also checked Part 4 and a new credit, both added later.”
+- The page on the reviews said about the review of the mathematics: “No theorem or proof had to change.” That was wrong or not exact. It now says: “No theorem had to change. Version 4 repairs the rule for ties in the proof.”
+- The page on the reviews said about the review of earlier work: “This session found that Frank and Lederer had already defined the rule behind the proof and had computed the answer for at most nine candidates.” That was wrong or not exact. It now says: “This session found that Frank and Lederer had the rule behind the proof and a computer result that implies the answer for odd numbers up to 9.”
+- The page on AI systems now says that all later versions contain corrections, not only those that it named.
+- The page on the reviews did not say that the independent proof was made before Part 4 was added. It now says: “Part 4 was added later and is not covered by this check.”
+- The page on AI systems said that OAMD has every study checked by sessions that had no part in the research. That was not exact: in some studies such a session also supplied something that is now in the text. In this study two of them supplied some of the words, and the page now says where. It no longer names the model of these sessions itself but refers to the page on the reviews, which does.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -40,4 +50,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v3/research/OAMD-2026-0039), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v4/research/OAMD-2026-0039), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v3/research/OAMD-2026-0039), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)

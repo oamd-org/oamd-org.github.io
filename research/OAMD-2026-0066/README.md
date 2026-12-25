@@ -1,6 +1,6 @@
 # The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ
 
-**Verified note** · Functional analysis · OAMD-2026-0066 · version 4 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0066 · version 5 · 2026-12-25
 
 Fix two vectors x and y of n complex numbers, with length the sum of absolute values. Rotate y through a full turn and average the squared length of x+y. In a Hilbert space the average is always ‖x‖²+‖y‖². Here it can be smaller. Li, Zhao and Li bounded the smallest factor from both sides in 2026. They did not pose the exact value as a question. We give it for every n: 1 for n=1, about 0.818 for n=2, then decreasing towards 8/π²≈0.811.
 
@@ -15,6 +15,18 @@ Motivated by: [Li, Zhao and Li, arXiv:2611.29266v1, Corollary 7.5, which bounds 
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “It found no error in the mathematics.” That was wrong or not exact. It now says: “It found one gap in (b), now closed.”
+- The page on the reviews said about the review of the mathematics: “For version 3 it confirmed the sentence on the equality conditions and the remark that the theorem of 2024 holds in every dimension.” That was wrong or not exact. It now says: “For version 3 it confirmed the sentences on the equality conditions and on Linhart's conjecture in every dimension.”
+- The page on the reviews said about the review of earlier work: “This session found that J. Linhart proved the polygon statement behind the result for equal segments in 1988.” That was wrong or not exact. It now says: “This session found that J. Linhart proved the polygon step for two or three equal segments in 1988.”
+- The page on the reviews said about the review of earlier work: “After version 1 was public it found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments.” That was wrong or not exact. It now says: “Later another reviewer found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments.”
+- The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.
+- The text on the conjecture of Linhart now uses the name instead of pronouns.
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied passages of the first version. The page now names these passages.
+- Section 1 defined the constants for every complex normed space and said that 1 lies between them. For the zero space this was false, because it has no quotient at all. The text now excludes this space. The theorem was not affected.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -40,4 +52,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The study is now called a note and no longer a candidate discovery.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v3/research/OAMD-2026-0066), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v2/research/OAMD-2026-0066), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v1/research/OAMD-2026-0066)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v4/research/OAMD-2026-0066), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v3/research/OAMD-2026-0066), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v2/research/OAMD-2026-0066), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0066-v1/research/OAMD-2026-0066)

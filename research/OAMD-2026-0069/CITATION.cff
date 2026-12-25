@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The random-order bound for permanents is not the best row-by-row bound"
 abstract: "The permanent of a nonnegative matrix is hard to compute, so one bounds it by a product of one number per row. In December 2026 T. Nguyen asked whether the numbers from a random-order entropy argument are the smallest possible. No: for rows (1,t,t) with 0 < t ≤ 1/20 an explicit rule gives less. This part follows quickly from a theorem of MacMahon. A written proof, not checked by Lean, covers all rows: only rows with at most two nonzero entries, or equal nonzero entries, allow no improvement."
-version: "OAMD-2026-0069-v3"
+version: "OAMD-2026-0069-v4"
 date-released: "2026-12-25"
 keywords:
   - "permanents"

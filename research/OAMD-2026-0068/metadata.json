@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0068",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -23,6 +23,16 @@
         "A comment in the Lean file named a condition that the theorem below it does not have. The comment is corrected.",
         "The record of the search now includes two later searches, which found no earlier improvement. The page on the AI systems now says that one session prepared the first version only.",
         "No theorem or proof in Lean changed. The results are the same."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “… and found no smaller factor for this game, for this mechanism or any other.” That was wrong or not exact. It now says: “… and found no smaller factor for this game in the literature.”",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems now also says where the text has words from the session that checked the mathematics, and that the checking sessions had no other part in the research.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -58,5 +68,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "0d1c6c0acab896da"
+  "content_digest": "51a77daab13169f0"
 }

@@ -293,7 +293,7 @@ We found no earlier source for these constants. Novelty is not established.
 
 - Theorems 1 and 2 concern isometries and unital maps. The proof also works for partial isometries with $\Phi(X^*X)=\Phi(Y^*Y)=1$.
 - The constants are the best ones for every prescribed $n\ge2$ and $k\ge2$. To see this, add uncoupled coordinates with diagonal entry $\sqrt{Mm}$ to the examples of Section 5. For $k\le n$ let $\Phi(Z)$ be the upper left $k\times k$ corner of $Z$. For $k>n$ let $\Phi(Z)$ have the two diagonal blocks $Z$ and $z_{11}1$, where $z_{11}$ is the first entry of $Z$. If $n=1$ or $k=1$, then $\Gamma$ is a multiple of the identity, and Lin's bound always holds. This remark is not part of the Lean proof.
-- Zhang [5] and Liao and Wu [6] also consider powers of the two factors of $\Gamma$. We did not look for the best constants there.
+- Fu and Yang [4], Zhang [5] and Liao and Wu [6] also consider powers of the two factors of $\Gamma$. We did not look for the best constants there.
 - The proof is short. The point of the study is the exact answer, not a new method.
 
 ## References

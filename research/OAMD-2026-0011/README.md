@@ -1,6 +1,6 @@
 # The sharp variance factor for tangent copies of a stationary process
 
-**Verified note** · Probability theory · OAMD-2026-0011 · version 5 · 2026-12-25
+**Verified note** · Probability theory · OAMD-2026-0011 · version 6 · 2026-12-25
 
 Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow from known results on prediction and polynomials. We found no earlier link to tangent copies.
 
@@ -15,6 +15,12 @@ Motivated by: [De la Peña, Yao, Alemayehu and de la Peña, Electronic Communica
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed.” That was wrong or not exact. It now says: “Versions 2 to 5: a new session checked the changes and passed the text. One Lean file got a new comment and two examples; no theorem or proof changed.”
+- The page on the reviews said about the review of earlier work: “This session found no earlier statement of the constant for stationary processes, but it found that the constant 2 and its sharpness were published and that the exact constants follow in a few lines from classical prediction theory. The study says so in its summary.” That was wrong or not exact. It now says: “This session found no earlier statement of the constant for stationary processes. It confirmed that the constant 2 is published and sharp and, as our notes said, that the exact constants follow in a few lines from classical prediction theory. The study says so.”
+- No theorem, proof or Lean statement changed.
 
 **Version 5, 2026-12-25**
 
@@ -41,4 +47,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on earlier work said that we had read only the abstract of a preprint of December 2026 on decoupling. We have since read its first pages and searched its full text, and the page says what we found.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v4/research/OAMD-2026-0011), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v3/research/OAMD-2026-0011), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v2/research/OAMD-2026-0011), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v1/research/OAMD-2026-0011)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v5/research/OAMD-2026-0011), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v4/research/OAMD-2026-0011), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v3/research/OAMD-2026-0011), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v2/research/OAMD-2026-0011), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v1/research/OAMD-2026-0011)

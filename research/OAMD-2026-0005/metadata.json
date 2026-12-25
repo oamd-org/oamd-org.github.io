@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0005",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -42,6 +42,18 @@
         "The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It wrote its own version of the theorem in basic terms and proved it from the study's Lean code; a false version with a different constant was rejected.” That claimed too much: what the session wrote did not contain part 4 of the theorem or the equality case in part 3. The page now says: “It wrote parts 1 and 2 of the theorem and the bound in part 3 in its own basic terms and proved them from the study's Lean code; a false version with a different constant was rejected.”",
+        "The page on the reviews said about the review of earlier work: “It found that another author, Zixuan He, announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain.” That was wrong or not exact. It now says: “Another author, Zixuan He, had announced the wider conjecture for all even degrees on 13 December 2026, in a preprint whose full text we could not obtain.”",
+        "The page on the reviews said about the review of earlier work: “Version 2: a new session checked the changed statements about earlier work, as far as it could open the sources, and passed them.” That was wrong or not exact. It now says: “Version 2: a new session found that no statement about earlier work had changed, and passed the text.”",
+        "The page on the reviews said about the independent proof: “It confirmed the bound, the equality case and the determinant factor with its own proof, which is shorter than ours and is now used in the text with an explanation of how it relates to the Lean proof.” That was wrong or not exact. It now says: “It confirmed the bound and the equality case with its own proof. Its argument for the sign is shorter than ours and is now used in the text, with an explanation of how it relates to the Lean proof.”",
+        "The page on AI systems did not name the session that reviewed the mathematics. It now does, and it says where the text uses its wording.",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -79,5 +91,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "c2f05c7c07663261"
+  "content_digest": "dd03927690bf7908"
 }

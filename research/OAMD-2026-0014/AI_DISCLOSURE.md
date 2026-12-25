@@ -14,12 +14,14 @@ The records of who contributed what are incomplete. The earlier AI reviews conce
 AI systems do not replace expert review. Lean checks the formal statements only. It does not check the text, the credit given to others, or whether the result is
 new.
 
-Before publication, OAMD has every edition checked by separate AI sessions that had no part in the research. For this edition they ran as Claude Opus 5.6.
-One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the
-citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in
-`verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that
-prepared this edition, and reviews by AI systems do not replace expert review.
+Before publication, OAMD has every edition checked by separate AI sessions. Apart from contributions named on this page, they had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`, which also names the models. A copy without that file has not passed these checks. The sessions may run the same family of models that prepared this edition, so they may miss the same mistakes, and reviews by AI systems do not replace expert review.
 
-The literature check of an earlier draft proposed wording for the credit to earlier work, which this edition uses. It also made the numerical comparison with Taylor's formulas that the novelty assessment mentions.
+The sessions that checked this study supplied the following.
+
+- **The independent proof** found that the statement on N steps in Theorem C needs a starting point other than the minimum. The theorem now has this condition.
+- **The check of the mathematics** supplied the credit to the book of Bertsekas in Section 10 and in `novelty_assessment.md`, the remark on the condition for the starting point in `theorem_mapping.md`, and the advice to say in Step 8 that the gradient at p + r is not zero.
+- **The search for earlier work** supplied wording for the credits to Akaike, to Pronzato, Wynn and Zhigljavsky, to Taylor's thesis, and to Rotaru, Glineur and Patrinos, in Section 10 and in `novelty_assessment.md`. It also made the numerical comparison with the two functions of Taylor's thesis that `novelty_assessment.md` mentions.
+
+Another separate session found the argument in Section 10 which shows, with the theorem of Wells, that the theorems follow in about a page from known results.
 
 Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`. A Claude Opus 5.6 session that read the published version 3 again found the two missing conditions that version 4 adds in Sections 2 and 10.

@@ -42,7 +42,7 @@ On 25 December 2026 we and a separate literature review searched:
 - the journal version and all arXiv versions of the source, and the one citing paper that Semantic Scholar lists ([arXiv:2411.10502](https://arxiv.org/abs/2411.10502), about a variant in which finding the target loses);
 - arXiv, with 22 queries about the game and about random cutting of trees;
 - GitHub issues, commits and code, for the number and the title of the source; file lists of collections of AI-generated mathematics;
-- the full file list of Stone's repository, the last time at 04:03 UTC. It has two folders on the source. The second is about another question. Neither has the odd case;
+- the full file list of Stone's repository, the last time at 05:47 UTC. It has two folders on the source. The second is about another question. Neither has the odd case;
 - Zenodo, DataCite, Crossref, zbMATH, isitsolved.com, the alphaXiv page of the source and evidencepress.org. None of them led to a proof.
 
 OpenAlex and some GitHub code searches refused our queries. MathSciNet and Google Scholar were not searched. Stone's repository changes often and names this case as open, so another proof may appear there at any time.

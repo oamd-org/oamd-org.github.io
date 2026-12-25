@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0065",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -27,6 +27,17 @@
         "Section 2 said that the computation for ten candidates has not been repeated. A reviewer has run it again, with the programs of this study only. The text now says so.",
         "The page on the AI systems now says that one session prepared the first version only.",
         "No theorem and no proof changed. In Lean only this one statement in the audit file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “This session compared the study with its sources and repeated the searches that had failed before.” That was wrong or not exact. It now says: “This session compared the study with its sources and repeated failed searches. One failed again.”",
+        "The page on the reviews said about the independent proof: “It advised against a conjecture for all even numbers, and the study makes none.” This advice was given in a message and is not in the report of that review. The page now says what the report says: “For even numbers from ten on it proved only the two bounds.”",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them contributed to the first version. They gave a consequence in Section 11, the closest public work, words on the searches, a test in one program and a sentence in the summary. The page now names these contributions. It also says now that another session put in the corrections that were asked for before the first publication.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -69,5 +80,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "56e7279ae0b17983"
+  "content_digest": "e9cbba7e441918ab"
 }

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Voting rules that see only who wins each duel"
 abstract: "Voters rank candidates by hidden distances. A voting rule sees only which of two candidates wins each majority duel, and may use a lottery. How far from the best candidate can its choice be? The best guarantee is the same for the median distance and for the total distance. With m ≥ 3 candidates it is 4−3/m if 4 does not divide m, and smaller if it does. For four candidates it is 29/9. This is a note: large parts were known from earlier work."
-version: "OAMD-2026-0077-v3"
+version: "OAMD-2026-0077-v4"
 date-released: "2026-12-25"
 keywords:
   - "voting"

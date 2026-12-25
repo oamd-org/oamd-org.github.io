@@ -144,7 +144,7 @@ hypothesis <code>blocks</code> makes them the actual multiplicities. For integer
 <ul>
 <li>That the recursion for h_j gives the sum of all monomials. Two examples in <code>Audit.<wbr>lean</code> show it for two variables in degrees two and six.</li>
 <li>That lines x+tv and curves on the sphere give the same notion of critical point (the chain rule).</li>
-<li>The uniqueness of a(b), its continuity and the limit statements are not stated as separate theorems. They are used inside the proof of <code>existsLarge</code>.</li>
+<li>The uniqueness of a(b) and its continuity are not stated as separate theorems. They are used inside the proof of <code>existsLarge</code>. Lean does not use the limit a → −∞. It uses the value a = −(C+3), where H_3 is negative (<code>cub_<wbr>root</code>).</li>
 <li>The short computation for σ = 0 in Section 5.1. Lean uses another proof of the same fact.</li>
 <li>The count of types for a given number of variables in Section 2, the numbers in Section 3, and all of Section 6.</li>
 <li>Uniqueness of the critical point, which we do not claim, and other degrees.</li>

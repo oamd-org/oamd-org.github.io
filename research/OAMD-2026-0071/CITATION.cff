@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2"
-abstract: "In 1965 Bollobás proved an inequality for pairs of sets that is now a standard tool. O'Neill and Verstraëte generalised it from pairs to tuples in 2021, with a parameter t. For t = 2 their bound 1 is reached. They asked whether it is always tight. It is not. For every t ≥ 3 the sum is at most 1/2, and it tends to 0 when the number of indices grows. The six permutations of 1, 2, 3 give exactly 1/2 for t = 3. The proof is short."
-version: "OAMD-2026-0071-v4"
+abstract: "In 1965 Bollobás proved an inequality for pairs of sets that is now a standard tool. O'Neill and Verstraëte generalised it from pairs to tuples, with a parameter t. For t = 2 their bound 1 is reached. They asked whether it is always tight. It is not. For every t ≥ 3 the sum is at most 1/2, and it tends to 0 when the number of indices grows. The six permutations of 1, 2, 3 give exactly 1/2 for t = 3. The proof is short."
+version: "OAMD-2026-0071-v5"
 date-released: "2026-12-25"
 keywords:
   - "bollobas-set-pairs"

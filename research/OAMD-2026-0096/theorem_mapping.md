@@ -44,7 +44,7 @@ Each row gives a claim of the paper and the Lean declarations that state or prov
 
 - That the recursion for h_j gives the sum of all monomials. Two examples in `Audit.lean` show it for two variables in degrees two and six.
 - That lines x+tv and curves on the sphere give the same notion of critical point (the chain rule).
-- The uniqueness of a(b), its continuity and the limit statements are not stated as separate theorems. They are used inside the proof of `existsLarge`.
+- The uniqueness of a(b) and its continuity are not stated as separate theorems. They are used inside the proof of `existsLarge`. Lean does not use the limit a → −∞. It uses the value a = −(C+3), where H_3 is negative (`cub_root`).
 - The short computation for σ = 0 in Section 5.1. Lean uses another proof of the same fact.
 - The count of types for a given number of variables in Section 2, the numbers in Section 3, and all of Section 6.
 - Uniqueness of the critical point, which we do not claim, and other degrees.

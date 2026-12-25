@@ -1,7 +1,7 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
-The review of the mathematics ran mostly on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
+The review of the mathematics ran on Claude Opus 5.5 and 5.6, and the other two reviews ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -10,7 +10,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated the Lean theorems in basic terms. It found no error in the mathematics. It asked the text to say that the thesis itself works with matrices of finite size, because the Lean statements do so too, and suggested clearer words in several places.
+This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated Theorem 1 in Lean in basic terms. It found no error in the mathematics. It asked the text to say that the thesis itself works with matrices of finite size, because the Lean statements do so too, and suggested clearer words in several places.
 
 ## Earlier work
 

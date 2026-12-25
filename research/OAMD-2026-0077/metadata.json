@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0077",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,16 @@
         "For eight candidates, the comparison with rules that see complete rankings said only that the exact value is not known. Two computed values from an earlier study in this series suggest that a rule that sees only the duels loses something there, too. The text now gives both numbers and says that they are computed and not proved.",
         "The page on the use of AI said that one session prepared this edition. That is true for the first version only, and the page now says so.",
         "No theorem changed, and no proof of a theorem and no Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session re-derived both theorems, compared the definitions with the source and the Lean statements with the text, and recomputed the best guarantees for three to six candidates in exact arithmetic. It found no error and required no change. The value for eight candidates comes from an earlier study of this series; the session did not recompute it.” That was wrong or not exact. It now says: “This session re-derived both theorems, compared the definitions with the source and the Lean statements with the text, and recomputed the best guarantees for three to eight candidates in exact arithmetic. The values for eight candidates are computed and not proved. It found no error in the mathematics and required no change. It overlooked that the PDF of the first two versions did not say that no human has reviewed the work.”",
+        "The page on the reviews did not say that the review of earlier work had missed three credits and had proposed misleading words for the introduction. Version 2 corrected both. The page now says so.",
+        "The page on the AI systems said that the sessions that checked the study had no part in the research. That was not exact. The one that checked the mathematics had suggested a step of the argument in Section 2. The one that searched for earlier work had proposed a sentence in Section 8, a row of the page on earlier work and two sentences of the list of changes for version 3. The words of two passages in Section 2 came from a separate session that read the study later. The page now names all of this. For the models of the reviews it now refers to the page on the reviews.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -61,5 +71,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e1a6f53ae3befcb6"
+  "content_digest": "fdb3a31fa5a80344"
 }

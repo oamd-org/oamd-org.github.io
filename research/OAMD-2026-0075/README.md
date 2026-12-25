@@ -1,6 +1,6 @@
 # How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces
 
-**Verified note** · Functional analysis · OAMD-2026-0075 · version 3 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0075 · version 4 · 2026-12-25
 
 In a complex normed space, take a circle whose centre has length 1 and let its radius grow from r to t. By what factor can its farthest distance from the origin grow? For the ℓ₁-sum of two nonzero complex Hilbert spaces we give the exact largest factor for all 0 < r < t. It does not depend on the two spaces. So the circular Dunkl–Williams constant of Li, Zhao and Li is the same for all of them, about 2.0998. For three nonzero summands it is larger.
 
@@ -15,6 +15,14 @@ Motivated by: [A follow-up to the companion study OAMD-2026-0017. The constant i
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of earlier work: “It compared every statement about other papers with those papers and asked for no change in version 1.” That was wrong or not exact. It now says: “It compared all but one statement about other papers with them and asked for no change in version 1.”
+- The page on the reviews said about the review of the mathematics: “This session re-derived both theorems and the corollary step by step, checked every identity in exact arithmetic and compared the Lean statements with the text. It found no error.” That was not exact. It checked the polynomial identities in exact arithmetic, and it found no error in the theorems, the proofs or the Lean statements. The page now says so, and it says that this review had missed the faults that versions 2 and 3 corrected.
+- The page on the AI systems said that the sessions that checked the study had no part in the research. That was not exact: the one that reviewed the mathematics had proposed some of the wording in Section 6 and on the page on Lean. The page now says so. It also names the session that supplied the argument in Section 7 for all pairs of spaces. For the models of the reviews it now refers to the page on the reviews.
+- Section 6 named Theorem 2 for two copies of the complex numbers next to special cases of results of Li, Zhao and Li, and did not say that it is from the companion study OAMD-2026-0017. It now says so.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -35,4 +43,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on Lean said that "we" compared the formal definitions with the source. AI systems did this, and no human. The page now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v2/research/OAMD-2026-0075), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v1/research/OAMD-2026-0075)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v3/research/OAMD-2026-0075), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v2/research/OAMD-2026-0075), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v1/research/OAMD-2026-0075)

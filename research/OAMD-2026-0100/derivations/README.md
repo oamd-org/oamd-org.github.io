@@ -67,7 +67,7 @@ The second graph violates the bound, is repaired by nine universal vertices, and
 the seventeenth.
 
 Part of this is already in [2]: Theorem 3, Part 1, Theorem 3, Part 3 (inside a proof there), and Theorem 2 when $4m\ne h^2$ or $b=0$. This study
-adds Theorem 1, the case $4m=h^2$ with $b>0$, and Theorem 4. We include proofs of everything.
+adds Theorem 1, the full answer in the case $4m=h^2$, and Theorem 4. We include proofs of everything.
 
 The theorems describe the shape of $R$ and decide when $R$ is unbounded. They do not give a formula for its
 smallest and largest elements.
@@ -293,7 +293,7 @@ $r$ if $4m<h^2$. The bound in Theorem 3, Part 3, is in its proof of that. For $4
 which satisfy (1) for every $r$ by its Theorem 2, Part 3, and, by Part 1 there, the graphs that satisfy (1) themselves. It left the other graphs with $4m=h^2$ open. It did not consider gaps.
 
 After the reduction in Step 2 the argument is a study of the signs of one polynomial of degree four. The tools are
-elementary, and an expert would find them routine. We found no earlier statement of Theorem 1, of the case $4m=h^2$ with $b>0$, or of the
+elementary, and an expert would find them routine. We found no earlier statement of Theorem 1, of the full answer in the case $4m=h^2$, or of the
 examples. Novelty is not established. See the [novelty assessment](../novelty_assessment.md).
 
 ## Limits

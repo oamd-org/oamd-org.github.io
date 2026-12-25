@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0066",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -35,6 +35,21 @@
         "Section 2 called the link with the maximum norm only a comparison of two formulas. There is a reason for it: one pair attains both values. Section 2 now says how.",
         "The page on the AI systems now says that one session prepared the first version only.",
         "No theorem and no proof changed. In Lean only the audit file has one more statement."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It found no error in the mathematics.” That was wrong or not exact. It now says: “It found one gap in (b), now closed.”",
+        "The page on the reviews said about the review of the mathematics: “For version 3 it confirmed the sentence on the equality conditions and the remark that the theorem of 2024 holds in every dimension.” That was wrong or not exact. It now says: “For version 3 it confirmed the sentences on the equality conditions and on Linhart's conjecture in every dimension.”",
+        "The page on the reviews said about the review of earlier work: “This session found that J. Linhart proved the polygon statement behind the result for equal segments in 1988.” That was wrong or not exact. It now says: “This session found that J. Linhart proved the polygon step for two or three equal segments in 1988.”",
+        "The page on the reviews said about the review of earlier work: “After version 1 was public it found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments.” That was wrong or not exact. It now says: “Later another reviewer found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments.”",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "The text on the conjecture of Linhart now uses the name instead of pronouns.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied passages of the first version. The page now names these passages.",
+        "Section 1 defined the constants for every complex normed space and said that 1 lies between them. For the zero space this was false, because it has no quotient at all. The text now excludes this space. The theorem was not affected.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -72,5 +87,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "269c6fae9b796a44"
+  "content_digest": "8b1cdfc431dc994e"
 }

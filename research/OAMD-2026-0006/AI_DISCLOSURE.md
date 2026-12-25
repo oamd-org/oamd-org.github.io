@@ -15,6 +15,6 @@ The contributor records are incomplete. The names above are those the records sh
 
 Lean checks the statements listed in theorem_mapping.md. It does not check the prose, the literature comparison or the numerical tables.
 
-Three separate Claude Opus 5.6 sessions reviewed the first version. One of them also searched the literature and proposed wording for the comparison with earlier work. Another found the published bound for sums of eigenvalues, derived its form (6) for trees, and wrote most of the passage that compares it with (5). The third proposed corrections at most. All three run the same model that prepared it.
+Three separate Claude Opus 5.6 sessions reviewed the first version. One of them also searched the literature, proposed wording for the comparison with earlier work, and supplied the example of the path on four vertices after Corollary 3. Another found the published bound for sums of eigenvalues, derived its form (6) for trees, wrote most of the passage that compares it with (5), and worded the passage on cores that contain leaves. The third proposed corrections at most. All three run the same model that prepared it.
 
 Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.

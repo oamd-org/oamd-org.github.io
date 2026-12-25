@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0074",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,16 @@
         "The text said that Lean does not check the values for three and five vertices. Lean checks them for the star. Only the double star and the path with five vertices are not checked. The text now says so.",
         "The page on the use of AI said that one session prepared this edition. That is true for the first version only, and the page now says so.",
         "No theorem and no Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems did not say that the session that checked the mathematics had proposed wording for some sentences of the text, and that a separate session had supplied the case of stars in the proof of Proposition 3. The page now names both.",
+        "The page on earlier work said that the files of Stone's repository were last listed at 04:03 UTC on 25 December 2026. They were listed again at 05:47 UTC, with the same result. The page now gives this time.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -57,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "6f587f776e19cef7"
+  "content_digest": "1879a21ebb3b67b9"
 }

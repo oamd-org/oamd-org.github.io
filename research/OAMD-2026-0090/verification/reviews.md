@@ -1,7 +1,7 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them did the research, but some of them supplied parts of the text. Two short arguments in Section 7 came from the session that reviewed earlier work. Some sentences may use wording that they proposed.
-The review of the mathematics ran mostly on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+Separate AI sessions examined this study. None of them did the research, but some of them supplied parts of the text. Two short arguments in Section 7 came from the session that reviewed earlier work. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
+The review of the mathematics ran on Claude Opus 5.5 and 5.6, and the other two reviews ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -18,4 +18,4 @@ This session did not find the constant 2 or the formula for the Kreiss constant 
 
 ## Independent re-derivation
 
-This session was given only the claims and proved them again in its own way, including the closed formula and the two statements that Lean does not check. It compared them with several hundred random matrices by computer. It found no error and needed no extra assumption.
+This session was given only the claims and proved them again in its own way, including three that Lean does not check, one of them the closed formula. It tested three of them on 400 to 60,000 random matrices each. It found no error and needed no extra assumption.

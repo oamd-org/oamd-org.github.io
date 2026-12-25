@@ -111,8 +111,8 @@ We read this version and the preprint <a href="https://arxiv.org/abs/1912.11230v
 <h2 id="what-this-note-adds">What this note adds<a class="anchor" href="#what-this-note-adds" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>A complete proof in ordinary mathematical language, with a worked example. The earlier repository contains the Lean proof and a short outline of it.</li>
-<li>A second Lean proof, written separately. The two proofs share the general plan: inclusion and exclusion over two kinds of sets, pairing with complements, determinants for the signed count, and exchange of the three coordinates.
-The middle part is different. The earlier proof sums the remaining terms with linear maps over the field with two elements. Ours reduces the congruences to the parity of the number of diagonals that miss exactly one given symbol, and shows with sums of signs that this parity
+<li>A second Lean proof, written separately. The two proofs share the general plan: inclusion and exclusion over two kinds of sets, pairing with complements, determinants for the signed count, exchange of the three coordinates, and reduction of the congruences to one parity.
+The middle part is different. The earlier proof sums the remaining terms with linear maps over the field with two elements. In ours this parity is that of the number of diagonals that miss exactly one given symbol, and sums of signs show that it
 does not change when rows, columns and symbols exchange their roles.</li>
 <li>The congruence for E_(n−2) modulo 2 when n ≡ 2 mod 4. The earlier repository does not state it, but it follows at once from the congruences given there.</li>
 </ul>
@@ -121,7 +121,7 @@ does not change when rows, columns and symbols exchange their roles.</li>
 stopped several of the GitHub code searches and the citation service Semantic Scholar. We looked through three later papers on transversals,
 <a href="https://arxiv.org/abs/2412.12466">arXiv:2412.12466</a>, <a href="https://arxiv.org/abs/2607.17547">arXiv:2607.17547</a> and <a href="https://arxiv.org/abs/2610.35611">arXiv:2610.35611</a>, by searching their text for the words parity, conjecture and modulo, and found neither conjecture treated there.
 In these searches we found the proof of the third conjecture, but not the repository of burgerge, although it was public. This shows how easily such work is missed. We did not search MathSciNet or Google Scholar, and we have not contacted the authors. Unindexed work, theses and results in other terminology may have been missed.</p>
-</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0059%2C%20version%202%3A%20">Tell us on GitHub</a>.</p>
+</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0059%2C%20version%203%3A%20">Tell us on GitHub</a>.</p>
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>

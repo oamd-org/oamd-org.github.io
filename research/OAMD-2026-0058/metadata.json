@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0058",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -28,6 +28,18 @@
         "One row of the table of Lean statements spoke of a finite group. It now says finite abelian group, as the Lean statement does.",
         "The statement on the AI systems said that one session researched and wrote the edition. This is true only of the first version, and the statement now says so.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "That page also said that the sessions that checked the study had no part in the research. That was not exact. The argument for one value in the proof of Corollary D, item 2, came from the reviews, and the session that checked the literature wrote most of the passages with the further credits. The page now says so.",
+        "The page on the reviews said about the review of the mathematics: “This session re-derived every step, counted the open cases again and restated the bound in Lean.” That was wrong or not exact. It now says: “This session re-derived every step except the cited theorems, counted the open cases again and restated the bound in Lean.”",
+        "It also said there: “All are corrected; the theorems are not affected.” It now adds: “It also wrote the missing argument, which the independent re-derivation had given too. It had called a false remark about the smallest cases of another family right; a later session found that fault.”",
+        "The page on the reviews said about the review of earlier work: “It had missed that paper and a wrong sentence before.” That was wrong or not exact. It now says: “It had missed that paper and a wrong sentence before, and it had passed a claim of novelty that was too strong.”",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -64,5 +76,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e519107dfe0d6a27"
+  "content_digest": "1b7ea4e08c311d8c"
 }

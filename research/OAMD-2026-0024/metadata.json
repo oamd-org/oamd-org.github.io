@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0024",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -45,6 +45,16 @@
         "The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It asked for no changes.” That was wrong or not exact. It now says: “It required no changes.”",
+        "The page on the reviews said about the review of the mathematics: “Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text.” That was wrong or not exact. It now says: “Version 2: a new session checked the changed sentences against the theorems and the source and passed the corrected text.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: at least one of them supplied something that is now in the study. The page now says so.",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -78,5 +88,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "fb88ef13930eadb2"
+  "content_digest": "e57f1e4f473a4026"
 }

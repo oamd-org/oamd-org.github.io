@@ -1,6 +1,6 @@
 # When is the Maclaurin inequality on the faces of a simplex an equality?
 
-**Verified note** · Extremal combinatorics · OAMD-2026-0048 · version 4 · 2026-12-25
+**Verified note** · Extremal combinatorics · OAMD-2026-0048 · version 5 · 2026-12-25
 
 Put nonnegative numbers on all faces of one dimension of a simplex. In December 2026 Snellman proved a sharp bound for a sum of products of these numbers, a step that Sós and Straus had called easy in 1982. Equal numbers reach the bound. The paper shows that no others do when the faces are corners, and leaves the other dimensions open. We show that no others do in any dimension, and add a term that measures part of the loss. The proof is short and follows the paper's induction. The result can also be deduced from published entropy inequalities.
 
@@ -15,6 +15,13 @@ Motivated by: [J. Snellman, A Maclaurin inequality on the faces of a simplex, ar
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the sessions that examined the study: “None of them wrote it.” That was wrong or not exact. It now says: “None of them wrote it, with two exceptions: the session that proved the claims without seeing our proof found the stronger loss term in Section 10, and the session that reviewed earlier work found the route through entropy inequalities and wrote the passage about it at the end of Section 5.”
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied arguments that are now in the study. The page now says so, and it refers to the page on the reviews for the models.
+- That page had also named only a part of what these sessions wrote. It now says that the session that reviewed earlier work wrote the passage at the end of Section 5 and worded several remarks on earlier work, and that the session that reviewed the mathematics wrote two sentences in Section 8 on what the test program covers. It also says that the later session that wrote the words on the stronger loss term is not one of the three on the page on the reviews.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -38,4 +45,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The text called the equality cases "new" for faces larger than single corners, although this study claims no discovery and the result also follows from published inequalities. It now says only what this study adds.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v3/research/OAMD-2026-0048), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v2/research/OAMD-2026-0048), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v1/research/OAMD-2026-0048)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v4/research/OAMD-2026-0048), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v3/research/OAMD-2026-0048), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v2/research/OAMD-2026-0048), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v1/research/OAMD-2026-0048)

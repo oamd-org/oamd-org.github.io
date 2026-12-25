@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0076",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,19 @@
         "Section 10 quotes a computation from our study OAMD-2026-0024, on a simpler bound for grids. We had left out the condition that the grid has at least as many layers as the graph H has vertices. Without it the sentence was false: for three vertices, two layers and k = 1 the bound is 2 and not 3. The sentence now gives the whole range, 2 ≤ n ≤ 14, n ≤ ℓ ≤ 33 and 1 ≤ k < ℓ. The page on earlier work had the same gap and is corrected too.",
         "The summary of the text now says that k is at least 1. The theorems always said so.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the sessions that examined the study: “None of them wrote it.” That was wrong or not exact. It now says: “None of them wrote it, with two exceptions: the session that reviewed earlier work supplied the argument in Section 10 for k ≤ ℓ−n+1 and for boxes, and the boxes named in Section 2, and the session that reviewed the mathematics wrote several sentences in Sections 10 and 12.”",
+        "The page on the reviews said about the review of the mathematics: “It found no exception and no error.” That was wrong or not exact. It now says: “It found no exception and no gap.”",
+        "The page on the reviews said about the review of earlier work: “A later search found a manuscript by Budnitz of December 2026 that settles paths of two and three points; it is now credited too.” That was wrong or not exact. It now says: “Another session later found a manuscript by Budnitz of December 2026 on paths of two and three points; it is now credited too.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied words or arguments that are now in the study. The page now says so, and it also names the sentences that the session that reviewed the mathematics wrote.",
+        "The page on AI systems named Claude Opus 5.5 as a second model of the reviews. Our records show only Claude Opus 5.6, the model that also prepared the study. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems now says that all later versions contain corrections, not only those that it named.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -53,5 +66,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "123c79ad201a726a"
+  "content_digest": "75e78119ad8bd0b9"
 }

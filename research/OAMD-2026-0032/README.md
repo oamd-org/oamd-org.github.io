@@ -1,6 +1,6 @@
 # For universally free numerical semigroups the Graver basis is the universal Markov basis
 
-**Candidate discovery** · Combinatorial commutative algebra · OAMD-2026-0032 · version 5 · 2026-12-25
+**Candidate discovery** · Combinatorial commutative algebra · OAMD-2026-0032 · version 6 · 2026-12-25
 
 For universally free numerical semigroups (free for every ordering of the minimal generators) we prove that the Graver basis of the toric ideal equals the universal Markov basis. With earlier results, this proves a conjecture of García-Marco, García-Sánchez, Ojeda and Tatakis on four families of semigroups. Its Gröbner basis part follows quickly from their own theorem. Lean checks the new equality in a fibre-graph form. We also answer their four-generator question. The triple criterion and gluing theorem we use were proved in a GitHub issue of 19 December 2026.
 
@@ -15,6 +15,14 @@ Motivated by: [García-Marco, García-Sánchez, Ojeda and Tatakis, arXiv:2303.06
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “The summary now says that two equalities, not one, give the conjecture.” That was wrong or not exact. It now says: “The paper now says that two equalities, not one, give the conjecture.”
+- The page on the reviews said about the review of earlier work: “It confirmed that two results used in the proofs were proved first in a public GitHub issue of 19 December 2026, as the text says.” That was wrong or not exact. It now says: “It found that two results used in the proofs were proved first in a public GitHub issue of 19 December 2026. The text now says so.”
+- The page on the reviews said about the review of earlier work: “It asked for seven corrections of credits, titles and places in the source.” That was wrong or not exact. It now says: “Its first check asked for seven corrections, among them a title and a missing citation.”
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: all three supplied something that is now in the study. The page now says what each of them supplied, and it refers to the page on the reviews, which names the models.
+- No theorem, proof or Lean statement changed.
 
 **Version 5, 2026-12-25**
 
@@ -43,4 +51,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on the use of AI said that all reviews ran on Claude Opus 5.6. The session that proved the claims again without seeing our proof ran mostly on Claude Opus 5.5. The page now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v4/research/OAMD-2026-0032), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v3/research/OAMD-2026-0032), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v1/research/OAMD-2026-0032)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v5/research/OAMD-2026-0032), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v4/research/OAMD-2026-0032), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v3/research/OAMD-2026-0032), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v1/research/OAMD-2026-0032)

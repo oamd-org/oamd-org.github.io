@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0004",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -21,6 +21,19 @@
         "Our lower bound for the number of missing edges is not the best possible. The text now says so and gives a slightly better one. It also credits a theorem of Han and Kwak (2012), which already implies ours in small cases.",
         "The negative answer to the wider question of Fløystad and Holmsen also follows from a theorem of 2006. The text now says so and refers to study OAMD-2026-0015.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session re-derived every step, checked the statements on all graphs with 3 to 5 vertices and on 1,500 random larger ones, and restated Theorem 1 in basic terms and proved it from the study's Lean code.” That was wrong or not exact. It now says: “This session re-derived every step, tested most statements on all graphs with 3 to 5 vertices and on 1,500 random larger ones, and restated Theorem 1 in basic terms and proved it from the study's Lean code.”",
+        "The page on the reviews said about the review of the mathematics: “It also tested the counterexample of the companion study OAMD-2026-0015 with its own program.” That left out that the main part of the test was a sample. It now says: “It also tested the counterexample of the companion study OAMD-2026-0015 with its own program, but for triangles and four-cycles only at about one in a hundred of its vertices.”",
+        "The page on the reviews now also says about the review of the mathematics: “Like the review of earlier work, it passed four sentences on the source that left out a condition. Version 2 repairs them.”",
+        "The page on the reviews said about the review of earlier work: “It checked every statement about the source paper and noticed that one inequality printed there fails for a path on three vertices, which does not affect this study. It asked for corrections to the summary and to the credit for one bound, and they were made.” That was wrong or not exact. It now says: “It confirmed that one inequality printed in the source paper fails for a path on three vertices, which does not affect this study. It passed four sentences on the source that left out a condition. Version 2 repairs them, two at its request.”",
+        "The page on the reviews said about the independent proof: “It proved that the inequality survives when universal vertices are added, that it becomes strict unless the graph is complete, and the bound on missing edges, all with its own arguments. It also showed that enough universal vertices always repair the inequality, with an explicit number.” That was wrong or not exact. It now says: “For graphs without induced four-cycles it proved in its own way that the inequality survives when universal vertices are added, that it becomes strict unless the graph is complete, and the bound on missing edges. It also gave a number of universal vertices that repairs the inequality.”",
+        "The page on AI systems did not say what two of the reviewing sessions supplied. The session that searched the literature supplied a remark on what the source already covers, and a bound on the clique number. The session that checked the mathematics supplied the passages on how Lean writes the quantity b and on what the computer check takes from study OAMD-2026-0015. The page now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -62,5 +75,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "c43137c07662e9d2"
+  "content_digest": "71d524ebc9795210"
 }

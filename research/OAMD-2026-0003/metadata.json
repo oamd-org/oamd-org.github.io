@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0003",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -21,6 +21,19 @@
         "The conditions on the forbidden hypergraph stood before the theorem but not in it. The theorem now says itself that the hypergraph is connected and has no vertex of degree one, and that edges have at least four vertices. The headline formula says so too.",
         "The page on Lean said that the separate statement file checks three numerical pairs. It does more: it also states the threshold and the upper bound in general.",
         "No proof and no Lean file changed, and the theorem claims the same as before."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “… a clearer one-sentence summary, and two missing remarks in the lower bound.” That was wrong or not exact. It now says: “… a correct one-line summary, and two missing remarks in the lower bound.”",
+        "The page on the reviews said about the review of the mathematics: “… a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text.” That was wrong or not exact. It now says: “… a new session checked every changed sentence and passed the corrected text.”",
+        "The page on the reviews said about the review of earlier work: “… already gives disconnected saturated hosts for all larger orders.” That was wrong or not exact. It now says: “… already gives, for every h above r(r+1), a forbidden hypergraph on h vertices with a disconnected saturated host.”",
+        "The page on the reviews said about the review of earlier work: “It found no earlier source for the exact threshold, the saving just below it, or the general maximum.” That was not exact, because the threshold already contains the saving. It now says: “It found no earlier source for the exact threshold, with its saving of one vertex for some edge sizes, or the general maximum.”",
+        "The page on the reviews said about the independent proof: “… and checked the threshold by exact search for edge sizes 4 to 16.” That was wrong or not exact. It now says: “… and a program using part of them agreed for edge sizes 4 to 16.”",
+        "The page on AI systems now names two short passages written by the session that checked the mathematics.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -60,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "2083ca75228051e5"
+  "content_digest": "e072e62cb0edb8a7"
 }

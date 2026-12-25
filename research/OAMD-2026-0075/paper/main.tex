@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0075, version 3\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0075, version 4\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -213,7 +213,7 @@ The Lean 4 proof covers the following statements, for all nonzero complex inner 
 
 \quad$\bullet$ The maximum over all rotations in the definition of $M$ is attained, in every complex normed space.
 
-The following is written only: the closed form and the decimals, the worked example, the remark on three summands, the bound $1+t-r$ and the statements about other spaces in Section 1, the remark on the Grothendieck constant in Section 7, the statements in Section 8, and the results of [1] and [3] in the generality stated there (the range of the constant, the case of Hilbert spaces, formula (2) of [1] for all Banach spaces, the value $2-r$ for the maximum norm, and the result on Jarosz constants). The special cases used here are proved again in Lean: Step 1, the pair of Step 8 with the lower bound in Theorem 2, and the case $H_1=H_2=\mathbf C$ of Theorem 2. In Lean, Theorem 2 is proved directly from Steps 1 to 4, as in [2], and not from Theorem 1. A small program tests the identities in exact arithmetic and compares the formula with random pairs of vectors.
+The following is written only: the closed form and the decimals, the worked example, the remark on three summands, the bound $1+t-r$ and the statements about other spaces in Section 1, the remark on the Grothendieck constant in Section 7, the statements in Section 8, and the results of [1] and [3] in the generality stated there (the range of the constant, the case of Hilbert spaces, formula (2) of [1] for all Banach spaces, the value $2-r$ for the maximum norm, and the result on Jarosz constants). The special cases used here are proved again in Lean: Step 1, the pair of Step 8 with the lower bound in Theorem 2, and also the case $H_1=H_2=\mathbf C$ of Theorem 2, which is from [2]. In Lean, Theorem 2 is proved directly from Steps 1 to 4, as in [2], and not from Theorem 1. A small program tests the identities in exact arithmetic and compares the formula with random pairs of vectors.
 
 \topic{7. Prior work and credit}
 

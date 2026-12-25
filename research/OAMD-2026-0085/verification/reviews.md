@@ -1,7 +1,8 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus, the family of models
-that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
+The review of the mathematics ran on Claude Opus 5.5 and 5.6, and the other two reviews ran on Claude Opus 5.6.
+This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
 `revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
@@ -13,7 +14,7 @@ This session derived the three theorems again line by line, compared the Lean st
 
 ## Earlier work
 
-This session found no earlier answer for sets of size five or more. It confirmed that the counterexample for size three is in the paper that asks the question, as the study says, and compared the quotations and the credit with the sources. It noted that some steps are standard and that a few older papers could not be opened.
+This session found no earlier answer for sets of size five or more. It confirmed that the counterexample for size three is in the paper that asks the question, as the study says, and compared the quotations and the credit with the sources. It noted that some steps are standard. It did not read a few older papers.
 
 ## Independent re-derivation
 

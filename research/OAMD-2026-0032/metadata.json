@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0032",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -42,6 +42,17 @@
         "The page on the AI systems said that one session prepared this edition. Other sessions made the last corrections to the first version and all corrections in later versions. The page now says so.",
         "No theorem and no Lean file changed. The proofs are the same."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “The summary now says that two equalities, not one, give the conjecture.” That was wrong or not exact. It now says: “The paper now says that two equalities, not one, give the conjecture.”",
+        "The page on the reviews said about the review of earlier work: “It confirmed that two results used in the proofs were proved first in a public GitHub issue of 19 December 2026, as the text says.” That was wrong or not exact. It now says: “It found that two results used in the proofs were proved first in a public GitHub issue of 19 December 2026. The text now says so.”",
+        "The page on the reviews said about the review of earlier work: “It asked for seven corrections of credits, titles and places in the source.” That was wrong or not exact. It now says: “Its first check asked for seven corrections, among them a title and a missing citation.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: all three supplied something that is now in the study. The page now says what each of them supplied, and it refers to the page on the reviews, which names the models.",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -79,5 +90,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "e3448ef186cac7b3"
+  "content_digest": "2e5ddcff94d297ca"
 }

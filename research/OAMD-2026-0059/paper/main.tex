@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0059, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0059, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
 \renewcommand{\labelitemi}{$\bullet$}
@@ -214,7 +214,7 @@ The left side does not depend on $y$ and the right side does not depend on $i$ a
 Here $H_i(L')$ is the number of ways to choose $n$ cells of $L$, one in each column and one with each symbol, that use every row except row $i$.
 
 \emph{Proof.} \textbf{Step 1. Inclusion and exclusion.} Let $N(R,S,j)$ be the number of cells in column $j$ with row in $R$ and symbol in $S$. Let $p(R,S)=1$ if $N(R,S,j)$ is odd for every column $j$, and $p(R,S)=0$ otherwise. Ryser's formula for
-the permanent says that the number of diagonals with all symbols in $S$ is
+the permanent [5] says that the number of diagonals with all symbols in $S$ is
 \[
 \operatorname{per}A_S=\sum_R(-1)^{|R|}\prod_jN(R,S,j). \tag{5}
 \]
@@ -339,8 +339,8 @@ The program \texttt{tests/check.py} runs through all diagonals of 2, 200, 300 an
 by Akbari and Alipour [3] and in [1]. Lemma 3 refines determinant identities of Newman [4] that are used in [1], and an expert would find it routine. We know [2], [3], [4] and [5] only through [1].
 
 \textbf{The proof in [7].} The first proof of both conjectures that we know of is the Lean proof [7]. We read its description, its main statements and several of its proof files. We did not run Lean on it. The two proofs have much in common. Both apply inclusion and exclusion to sets of rows or columns and
-sets of symbols at the same time, both pair sets with their complements, both compare determinants of complementary symbol sets for the signed count, and both exchange the three coordinates for the four types. They differ in the middle. In [7] the products are expanded modulo $4$, and the terms that remain are summed with the help of linear maps over the field
-with two elements. Here the congruences are reduced to the parity of the auxiliary numbers $H_y$, the identity $N_r=2H_r(L')$ is used, and the exchange of roles is proved with sums of signs and a free action (Section 7).
+sets of symbols at the same time, both pair sets with their complements, both compare determinants of complementary symbol sets for the signed count, both exchange the three coordinates for the four types, and both reduce the congruences to one parity. They differ in the middle. In [7] the products are expanded modulo $4$, and the terms that remain are summed with the help of linear maps over the field
+with two elements. Here this parity is that of the auxiliary numbers $H_y$, the identity $N_r=2H_r(L')$ is used, and the exchange of roles is proved with sums of signs and a free action (Section 7).
 
 \textbf{What this note adds.} A proof that can be read without Lean, a worked example, and a second formal proof, written separately. The congruence for $E_{n-2}$ when $n\equiv2\pmod4$ is not stated in [7], but it follows at once from the congruences given there.
 

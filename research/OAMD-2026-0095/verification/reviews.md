@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it, with two exceptions: the session that reviewed the mathematics contributed Theorem 3 (a), and the proof of the lower bound on the number of edges came from the session that proved the claims without seeing our proof. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it, with two exceptions: the session that reviewed the mathematics contributed Theorem 3 (a), and the proof of the lower bound on the number of edges came from the session that proved the claims without seeing our proof. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -9,7 +9,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session read every step of the proofs and compared the text with the Lean statements. It found no error. It is the independent check of the proof of the lower bound on the number of edges, which came from the blind session. It contributed Theorem 3 (a) itself, and corrected six sentences, among them the one-line summary.
+This session read every step of the proofs and compared the text with the Lean statements. It found no error in the theorems, the proofs or the Lean statements. Sentences of the text that it found wrong or not exact were corrected before publication. It is the independent check of the proof of the lower bound on the number of edges, which came from the blind session. It contributed Theorem 3 (a). The one-line summary it wrote lacked a condition and is corrected.
 
 ## Earlier work
 

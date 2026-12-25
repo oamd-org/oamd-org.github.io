@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0059",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,6 +14,19 @@
         "Section 6 used in both directions a fact that it stated in one direction only. The fact is now stated in full. It follows by counting sets.",
         "The statement on the AI systems now makes clear that one session wrote the first version only.",
         "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “In the first version one Lean file did not compile and one sentence claimed too much for Lean.” That was wrong or not exact. It now says: “In the first draft one Lean file did not compile and one sentence claimed too much for Lean.”",
+        "The page on the reviews said about the review of the mathematics: “This session re-derived the proof line by line, compared the Lean statements with the printed conjectures, and tested every congruence with its own program, among others on all 9408 reduced squares of order six.” That was not exact: inside the proof it tested only some of the congruences. The page now says that it tested every congruence of the theorem.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: the session that checked the mathematics supplied the wording of a few sentences. The page now names them. For the models of these sessions it now refers to the page on the reviews.",
+        "The comparison with the Lean proof of burgerge did not say that this proof, too, reduces the congruences to one parity. Section 11 and the page on earlier work now say so.",
+        "Section 7 now cites Ryser's book where it uses Ryser's formula. Before, only the list of references and a remark in Section 11 named the book.",
+        "Version 2 also reworded the sentence on the 67 transversals in Section 3. Its entry did not name this.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -49,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "afa899d9c30e83be"
+  "content_digest": "a35be7c48fc827d2"
 }

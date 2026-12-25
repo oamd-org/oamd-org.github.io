@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0090",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,17 @@
         "The table of what Lean checks named the wrong statement for one direction of Step 0, from the norm bound to the inequality with the determinant. It now names the right one. The proof always used the right one.",
         "The text said that the test program recomputes the numbers in Section 3. It did not do so for the matrices A_c. The program now computes them too, for five values of c, and agrees with the formula.",
         "The page on the AI systems said that one session prepared this edition. In fact other AI sessions supplied parts of the text before version 1 and corrected later versions, and the page now says so. No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the independent proof: “This session was given only the claims and proved them again in its own way, including the closed formula and the two statements that Lean does not check.” That was wrong or not exact. It now says: “This session was given only the claims and proved them again in its own way, including three that Lean does not check, one of them the closed formula.”",
+        "The page on the reviews said about the independent proof: “It compared them with several hundred random matrices by computer.” That was wrong or not exact. It now says: “It tested three of them on 400 to 60,000 random matrices each.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: at least one of them supplied something that is now in the study. The page now says so.",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -52,5 +63,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "2f83a7e41574c6dc"
+  "content_digest": "1a1a516e2425ebee"
 }

@@ -1,6 +1,6 @@
 # A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond
 
-**Candidate discovery** · Mathematical optimisation · OAMD-2026-0045 · version 3 · 2026-12-25
+**Candidate discovery** · Mathematical optimisation · OAMD-2026-0045 · version 4 · 2026-12-25
 
 Minimising a quadratic function over a bounded region cut out by m convex quadratic inequalities is hard in general. Zhang and Xia analysed a cheap method: one trust-region step around the analytic centre, then one line search. They asked for its sharp worst-case guarantee for any m. We give an explicit lower bound for every m ≥ 2 and prove that it is the exact value for 2 to 15 constraints. Zhonghan Wang had already settled two constraints. From 16 constraints on, the exact value stays open.
 
@@ -15,6 +15,15 @@ Motivated by: [Zhang and Xia, arXiv:2612.34341v1, Section 5, last sentence: the 
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of earlier work: “This session found that a preprint by Wang had already given the exact value for two constraints.” That was wrong or not exact. It now says: “This session confirmed that a preprint by Wang already has the exact value for two constraints.”
+- The page on the reviews said about the review of earlier work: “It read Wang's repository completely.” That was wrong or not exact. It now says: “It read the source of Wang's paper and the program that comes with it completely, but did not run the program.”
+- The page on the reviews said about the review of the mathematics: “It asked for four corrections, for example of what the Lean proof covers about attainment.” That was wrong or not exact. It now says: “It asked for four corrections of the first version, for example of what the Lean proof covers about attainment, and for small ones later.”
+- The page on AI systems now says that all later versions contain corrections, not only those that it named.
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them also wrote some of the words. The page now says which. It no longer names the model of these sessions itself but refers to the page on the reviews, which does.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -33,4 +42,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The sentence on dimension one did not cover the case in which the first step does not move. It now does.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0045-v2/research/OAMD-2026-0045), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0045-v1/research/OAMD-2026-0045)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0045-v3/research/OAMD-2026-0045), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0045-v2/research/OAMD-2026-0045), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0045-v1/research/OAMD-2026-0045)

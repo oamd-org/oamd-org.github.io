@@ -1,6 +1,6 @@
 # Alpha-convex functions with a gap: when every expression occurs
 
-**Verified note** · Complex analysis · OAMD-2026-0098 · version 3 · 2026-12-25
+**Verified note** · Complex analysis · OAMD-2026-0098 · version 4 · 2026-12-25
 
 Alpha-convex functions are defined by an expression that must have positive real part on the unit disk. In 2018 Kazantsev asked which such expressions occur. Our study OAMD-2026-0029 showed that all occur exactly when α ≤ −2 or α ≥ 0. This note extends that result: all expressions 1+O(z^p) occur exactly when α ≤ −2/p or α ≥ 0. Between −2/p and −2/(p+1), a small first coefficient is enough and a large one is impossible. The proof is a short application of a known lemma.
 
@@ -16,6 +16,15 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the sessions that examined the study: “None of them wrote it.” That was wrong or not exact. It now says: “None of them wrote it, but each of them supplied something that is in the text. The session that reviewed earlier work supplied the description for α = −1, the direct argument for it and several passages on earlier work. The session that reviewed the mathematics supplied the example with |F′(0)| ≈ 0.541 and the statement on symmetric functions. The session that proved the claims without seeing our proof supplied the averaging argument for α = −1/n. The last two both proposed the sentence on α = −2/(p+1).”
+- The page on the reviews said about the independent proof: “The remark on a second problem in the same paper was not in its list.” That was wrong or not exact. It now says: “Some smaller parts of the text were not in its list, among them the description for α = −1 and the remark on a second problem in the same paper.”
+- The page on AI systems named only a part of what the sessions that checked the study had supplied, and its last paragraph said that they had no part in the research. The page now names what each of the three sessions supplied, and the page on the reviews refers to it.
+- The page on AI systems named Claude Opus 5.5 as a second model of the reviews. Our records show only Claude Opus 5.6, the model that also prepared the study. The page now refers to the page on the reviews, which names the models.
+- The page on AI systems said that only the corrections of version 3 came from another AI session. Those of version 2 did too. The page now says this of all later versions.
+- No theorem, proof or Lean statement changed.
+
 **Version 3, 2026-12-25**
 
 - The summary of the text said that a small first coefficient is enough when the gap is one step too short. This was false for α = −1 and p = 1, where the coefficient must be 0. The summary now states the condition α < −2/(p+1), as Theorem B always did.
@@ -30,4 +39,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - For p = 2, Theorem B (a) follows at once from Proposition 1 and a formula in the paper of Kazantsev that the study already cites. The text now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0098-v2/research/OAMD-2026-0098), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0098-v1/research/OAMD-2026-0098)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0098-v3/research/OAMD-2026-0098), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0098-v2/research/OAMD-2026-0098), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0098-v1/research/OAMD-2026-0098)

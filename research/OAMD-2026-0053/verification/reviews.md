@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -13,7 +13,7 @@ This session re-derived every step, compared the Lean statements with the 2026 s
 
 ## Earlier work
 
-This session found that a theorem of Drury and a public note of December 2026 already give smaller factors than the source, and that a record by Z. He, now removed, had announced one too. The text credits all three. It found no earlier proof of the best factor for the quadratic mean, so the label "candidate discovery" stays.
+This session confirmed that a theorem of Drury and a public note of December 2026 give smaller factors than the source, and that a record by Z. He, now removed, had announced one too. The text credits all three. It found no earlier proof of the best factor for the quadratic mean, so the label "candidate discovery" stays.
 
 ## Independent re-derivation
 

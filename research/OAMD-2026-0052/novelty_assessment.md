@@ -23,7 +23,7 @@ OAMD-2026-0024 proves the corrected conjecture for grids and finds the number fo
   They do not mention graph powers, but their Theorem 4.8 gives our value 2kb for ℓ ≥ 2bk²−k+1, and the same value for powers of tori in that range. Section 8 of the paper names the steps.
 - **A counting bound.** The zero forcing number is at least the smallest number of outside neighbours of a set of m vertices, for each m. This is known, by way of the pathwidth
   ([arXiv:2508.18104](https://arxiv.org/abs/2508.18104), Lemma 4.20, and [arXiv:1101.0964](https://arxiv.org/abs/1101.0964), Theorem 2.2). In 1233 of 1759 computed cases this already gives our value.
-  Section 8 of the paper lists the ranges. It misses many cylinders with ℓ close to 2b.
+  Section 8 of the paper lists the ranges. It misses the value for at least one k on every computed cylinder with b ≥ 4 and ℓ ≥ 6, and on some with b = 3.
 - **From our own study OAMD-2026-0024.** The plan of the lower bound, the orthogonal polynomials on the path side (Lemma 2), the product Φ, and about 600 lines of the Lean file.
 
 ## What this note adds

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0095",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,6 +14,18 @@
         "The footer of the PDF did not name the study. It now gives the number and the version.",
         "The page on the use of AI now says that another AI session made these corrections.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It contributed Theorem 3 (a) itself, and corrected six sentences, among them the one-line summary.” That was wrong or not exact. It now says: “It contributed Theorem 3 (a). The one-line summary it wrote lacked a condition and is corrected.”",
+        "The page on the reviews also said of the review of the mathematics: “It found no error.” It found none in the theorems, the proofs or the Lean statements, but some sentences of the text were wrong or not exact. They were corrected before publication. The page now says so.",
+        "The page on AI systems now also names the words that the review of the mathematics supplied, and the page on the reviews refers to it.",
+        "The page on AI systems named Claude Opus 5.5 as a second model of the reviews. Our records show only Claude Opus 5.6, the model that also prepared the study. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems now says that all later versions contain corrections, not only those that it named.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -54,5 +66,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "0a2cffa9ef419009"
+  "content_digest": "28edddfe40c62a53"
 }

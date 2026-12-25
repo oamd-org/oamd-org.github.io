@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0099",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -18,6 +18,17 @@
       "changes": [
         "The program behind the number 1.1115 in Section 8 treats two agents who want the same facility as interchangeable. The explanation at its top did not say why this is allowed. It now does: one may average the rule over the exchange of such agents. The program, its result and the number are unchanged.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “This session found no earlier proof of 10/9, or of any bound above 24/23, for public wishes.” That was wrong or not exact. It now says: “This session found no earlier published proof of 10/9, or of any bound above 24/23, for all randomized strategyproof rules with public wishes in the two models of this study.”",
+        "The page on AI systems named only a part of what the sessions that checked the study had supplied, and its last paragraph said that they had no part in the research. The page now also names two short arguments in Section 3 and the wording of several sentences, among them the one-line summary, and the page on the reviews refers to it.",
+        "The page on AI systems said that every change is listed in this record. That was not exact, because the change that added that sentence was not listed. The page now says that the corrections are listed.",
+        "The page on AI systems named Claude Opus 5.5 as a second model of the reviews. Our records show only Claude Opus 5.6, the model that also prepared the study. The page now refers to the page on the reviews, which names the models.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -51,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "5898836de2538b0f"
+  "content_digest": "132756906d2e6761"
 }

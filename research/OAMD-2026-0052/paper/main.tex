@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0052, version 4\hfill GRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0052, version 5\hfill GRAPH THEORY\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\medskip\pagebreak[2]{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
@@ -254,7 +254,7 @@ It is applied to the $k$-th power of the infinite strip with $b$ rows. There $2k
 \end{itemize}
 \textbf{What this note adds} is the complete table of values. We found no place that states it. Much of the lower bound can be had more simply. After $m$ moves, the $m$ vertices that have moved and all their neighbours are black. So the zero forcing number of any graph is at least the
 smallest number of outside neighbours of a set of $m$ vertices, for each $m$. This bound is known: the zero forcing number is at least the pathwidth [8, Lemma 4.20 and the text before it, credited there to Aazami and to Barioli et al.], and the pathwidth is at least this number [7, Theorem 2.2]. A separate AI session, which reviewed the literature, computed this bound for all $k$ below the largest distance, for $b\le6$ with $\ell\le24$, $b=7$ with $\ell\le22$, and $8\le b\le10$ with $\ell\le16$.
-It gives the exact value in 1233 of these 1759 cases, namely when $b\le2$, or $\ell\le5$, or $\ell\ge2k+2b-3$, or $b\ge\lfloor\ell/2\rfloor+k-1$, or $k\ge b-3+\lfloor\ell/2\rfloor$, and in no other. It misses many cylinders with $\ell$ close to $2b$. The first is $b=3$, $\ell=6$, $k=2$,
+It gives the exact value in 1233 of these 1759 cases, namely when $b\le2$, or $\ell\le5$, or $\ell\ge2k+2b-3$, or $b\ge\lfloor\ell/2\rfloor+k-1$, or $k\ge b-3+\lfloor\ell/2\rfloor$, and in no other. So it misses the value for at least one $k$ on every cylinder in this range with $b\ge4$ and $\ell\ge6$, and for $b=3$ on every one with even $\ell\ge6$. The first case is $b=3$, $\ell=6$, $k=2$,
 where it gives $11$ and the truth is $12$. That program is not part of the files of this study.
 
 The operators $E$ and $J$ on the circle are the new step compared with [3]. A specialist would find the upper bounds, Lemma 1 and the lower bound in the ranges just named routine. We claim no discovery: we know no source that asks this question.

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0010",
-  "version": 6,
+  "version": 7,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -54,6 +54,18 @@
         "The statement on the AI systems spoke of three reviewing sessions. That was the number for the first version. Two further sessions checked versions 2 to 5, and the statement now says so.",
         "Neither theorem changed, and no Lean file changed."
       ]
+    },
+    {
+      "version": 7,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It wrote a repaired version, under which the counterexample still works, and tried to break the new statement.” That was wrong or not exact. It now says: “It wrote a repaired version and checked that the counterexample still refutes it and a single edge does not.”",
+        "The page on the reviews said about the review of the mathematics: “… a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text.” That was wrong or not exact. It now says: “… a new session checked every changed sentence and passed the corrected text.”",
+        "The page on the reviews said about the review of earlier work: “This session looked for an earlier disproof of the conjecture and for papers citing it, and found none.” That was wrong or not exact. It now says: “This session found no earlier disproof of the conjecture, also not in the citing papers that it opened.”",
+        "The page on the reviews said about the review of earlier work: “… that our argument for edge size 3 repeats the authors' own construction,” That was wrong or not exact. It now says: “… that our argument for edge size 3 resembles the authors' construction,”",
+        "The page on the reviews said about the independent proof: “… and found smaller counterexamples of its own.” That was wrong or not exact. It now says: “… and found counterexamples with fewer edges.”",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -93,5 +105,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "e9d8426e90346616"
+  "content_digest": "6377bf2f5b12a726"
 }

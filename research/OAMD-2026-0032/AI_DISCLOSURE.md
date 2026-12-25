@@ -34,4 +34,16 @@ made the corrections that followed the literature check and the blind check as C
 Another Claude Opus 5.6 session made the last corrections to the first version, before it was
 published. Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
-Before publication, OAMD has every edition checked by separate Claude Opus sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. In this study the first of these sessions ran mostly as Claude Opus 5.5 and the other two as Claude Opus 5.6. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same family of models that prepared this edition, so they may miss the same mistakes, and reviews by AI systems do not replace expert review.
+The three sessions described in the last paragraph also supplied parts of the study:
+
+- **The independent proof** (the blind check) supplied the argument in Section 1 that both gcds in
+  Conjecture 5.5 are greater than 1, the remark there on which question Theorem B answers, and the
+  example {2, 3, 5} in Section 2.
+- **The check of the mathematics** supplied the last step in the proof of Lemma 2 (Section 4.1), because
+  the earlier step was false. It also worded some smaller corrections.
+- **The search for earlier work** was made by the literature session named above. It also worded several
+  passages on earlier work, in Sections 1, 4.4 and 6 and in `novelty_assessment.md`.
+
+The independent proof ran mostly as Claude Opus 5.5, the other two as Claude Opus 5.6.
+
+Before publication, OAMD has every edition checked by separate AI sessions. Apart from contributions named on this page, they had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`, which also names the models. A copy without that file has not passed these checks. The sessions may run the same family of models that prepared this edition, so they may miss the same mistakes, and reviews by AI systems do not replace expert review.

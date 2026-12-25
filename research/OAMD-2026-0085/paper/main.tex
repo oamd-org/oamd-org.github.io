@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0085, version 3\hfill EXTREMAL COMBINATORICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0085, version 4\hfill EXTREMAL COMBINATORICS\qquad \thepage}
 \def\@listi{\leftmargin1.4em\topsep2pt\itemsep2pt\parsep0pt}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
@@ -175,7 +175,7 @@ The file \texttt{lean/Main.lean} proves the following in Lean 4 with Mathlib. Th
 
 The file \texttt{lean/Audit.lean} states these results again with $\mathrm{op}(\mathcal F)$ written out. It also states O'Neill's question as printed, with 4 for $k=3$ and 5 for larger $k$, and proves that the answer is yes exactly when $k\equiv1\pmod4$ (\texttt{printed\_\allowbreak question}).
 
-\textbf{Written proof only, not checked in Lean:} Theorem C, the example with five singletons, the family with five odd pairs for equal sizes, and the least values in the corollary. O'Neill's bound 3 is quoted from [1]. The proof of Theorem C and the least values use it. The program \texttt{tests/check.py} counts the odd pairs in the examples, for $k\le35$ in Theorem B and $k\le21$ in the family from [1]. It also finds the least number of odd pairs in four small cases by exhaustive search (Section 9). These are tests and not proofs.
+\textbf{Written proof only, not checked in Lean:} Theorem C, the example with five singletons, the family with five odd pairs for equal sizes, and the least values in the corollary. O'Neill's bound 3 is quoted from [1]. The proof of Theorem C and the least value 3 use it. The program \texttt{tests/check.py} counts the odd pairs in the examples, for $k\le35$ in Theorem B and $k\le21$ in the family from [1]. It also finds the least number of odd pairs in four small cases by exhaustive search (Section 9). These are tests and not proofs.
 
 \topic{8. Prior work and credit}
 

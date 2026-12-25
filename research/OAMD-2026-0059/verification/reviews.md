@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -9,7 +9,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived the proof line by line, compared the Lean statements with the printed conjectures, and tested every congruence with its own program, among others on all 9408 reduced squares of order six. In the first version one Lean file did not compile and one sentence claimed too much for Lean. Both were repaired.
+This session re-derived the proof line by line, compared the Lean statements with the printed conjectures, and tested every congruence of the theorem with its own program, among others on all 9408 reduced squares of order six. In the first draft one Lean file did not compile and one sentence claimed too much for Lean. Both were repaired.
 
 ## Earlier work
 

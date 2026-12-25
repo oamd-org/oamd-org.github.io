@@ -1,6 +1,6 @@
 # Voting rules that see only who wins each duel
 
-**Verified note** · Social choice theory · OAMD-2026-0077 · version 3 · 2026-12-25
+**Verified note** · Social choice theory · OAMD-2026-0077 · version 4 · 2026-12-25
 
 Voters rank candidates by hidden distances. A voting rule sees only which of two candidates wins each majority duel, and may use a lottery. How far from the best candidate can its choice be? The best guarantee is the same for the median distance and for the total distance. With m ≥ 3 candidates it is 4−3/m if 4 does not divide m, and smaller if it does. For four candidates it is 29/9. This is a note: large parts were known from earlier work.
 
@@ -16,6 +16,13 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “This session re-derived both theorems, compared the definitions with the source and the Lean statements with the text, and recomputed the best guarantees for three to six candidates in exact arithmetic. It found no error and required no change. The value for eight candidates comes from an earlier study of this series; the session did not recompute it.” That was wrong or not exact. It now says: “This session re-derived both theorems, compared the definitions with the source and the Lean statements with the text, and recomputed the best guarantees for three to eight candidates in exact arithmetic. The values for eight candidates are computed and not proved. It found no error in the mathematics and required no change. It overlooked that the PDF of the first two versions did not say that no human has reviewed the work.”
+- The page on the reviews did not say that the review of earlier work had missed three credits and had proposed misleading words for the introduction. Version 2 corrected both. The page now says so.
+- The page on the AI systems said that the sessions that checked the study had no part in the research. That was not exact. The one that checked the mathematics had suggested a step of the argument in Section 2. The one that searched for earlier work had proposed a sentence in Section 8, a row of the page on earlier work and two sentences of the list of changes for version 3. The words of two passages in Section 2 came from a separate session that read the study later. The page now names all of this. For the models of the reviews it now refers to the page on the reviews.
+- No theorem, proof or Lean statement changed.
+
 **Version 3, 2026-12-25**
 
 - The PDF did not say that no human has reviewed the study. It now says so at the end.
@@ -30,4 +37,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Three credits were added: a rule of the same authors with the guarantee 4 minus 1/m, and in the paper on the total distance, earlier claims by Anshelevich and others and by Kempe and a bound of 4.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0077-v2/research/OAMD-2026-0077), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0077-v1/research/OAMD-2026-0077)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0077-v3/research/OAMD-2026-0077), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0077-v2/research/OAMD-2026-0077), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0077-v1/research/OAMD-2026-0077)

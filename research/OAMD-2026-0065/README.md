@@ -1,6 +1,6 @@
 # The median voter and an even number of candidates
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0065 · version 3 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0065 · version 4 · 2026-12-25
 
 Voters rank candidates by distance, but a voting rule sees only the rankings. How well can a lottery do for the median voter? A December 2026 preprint asked for the best guarantee with m candidates. For odd m ≥ 3 it is 4−3/m, by that preprint and an earlier study here. For even m ≥ 4 it is smaller, and at least an explicit L(m). It equals L(m) for four and six (29/9, 547/157) and, by computer search outside Lean, for eight and ten. Even m ≥ 12 stay open.
 
@@ -15,6 +15,14 @@ Motivated by: [Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of earlier work: “This session compared the study with its sources and repeated the searches that had failed before.” That was wrong or not exact. It now says: “This session compared the study with its sources and repeated failed searches. One failed again.”
+- The page on the reviews said about the independent proof: “It advised against a conjecture for all even numbers, and the study makes none.” This advice was given in a message and is not in the report of that review. The page now says what the report says: “For even numbers from ten on it proved only the two bounds.”
+- The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them contributed to the first version. They gave a consequence in Section 11, the closest public work, words on the searches, a test in one program and a sentence in the summary. The page now names these contributions. It also says now that another session put in the corrections that were asked for before the first publication.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -35,4 +43,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Section 11 and the page on earlier work now also name a bound of the same paper for rules that see only who wins each duel. It covers the numbers of candidates that are powers of 3. Section 9 has such a bound for other numbers.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v2/research/OAMD-2026-0065), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v1/research/OAMD-2026-0065)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v3/research/OAMD-2026-0065), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v2/research/OAMD-2026-0065), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v1/research/OAMD-2026-0065)

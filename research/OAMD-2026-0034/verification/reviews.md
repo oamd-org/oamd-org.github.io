@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -9,11 +9,11 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived the theorem with its end points and compared the definition with the source. It also checked, by its own calculation and its own Lean proof, our statement that a printed remark in a 1988 paper is not true when read literally. The formal theorem covers the whole result. It asked for no changes.
+This session re-derived the theorem with its end points and compared the definition with the source. It also checked, by its own calculation and its own Lean proof, our statement that a printed remark in a 1988 paper is not true when read literally. Lean covers the whole result. The session asked for two changes in version 3.
 
 ## Earlier work
 
-This session found that a second open problem, which our first draft also answered, had been solved in public on 2 December 2026, and that a third statement follows from known results. The study was cut down to the one theorem for which it found no earlier proof. It also corrected what we said about a paper that nobody here could read.
+This session found that a second open problem, which our first draft also answered, had been solved in public on 2 December 2026, and that a third statement follows from known results. One theorem was left. This session missed that it follows from a known one. It also corrected what we said about a paper that nobody here could read.
 
 ## Independent re-derivation
 

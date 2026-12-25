@@ -1,6 +1,6 @@
 # The sharp second Hankel bound for nonpositive alpha
 
-**Verified note** · Complex analysis · OAMD-2026-0002 · version 4 · 2026-12-25
+**Verified note** · Complex analysis · OAMD-2026-0002 · version 5 · 2026-12-25
 
 Alpha-convex functions are analytic functions on the unit disk. A 2026 preprint conjectured how large the coefficient combination a₂a₄ − a₃² can be, for every real alpha except three. For every alpha below −2 we prove the conjectured value and construct a function that reaches it. Strictly between −2 and 0 the formula is too large wherever it is defined: known results quickly give the true maximum, 1.
 
@@ -15,6 +15,14 @@ Motivated by: [Bravo, Carrasco, Hernández and Venegas, conjecture on p. 12 of a
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “… then tried four false variants, which Lean rejected.” That was wrong or not exact. It now says: “… then tried four altered forms, which Lean rejected.”
+- The page on the reviews said about the review of the mathematics: “It asked for eight changes, mostly to wording and credit.” That was wrong or not exact. It now says: “It asked for changes, mostly to wording and credit.”
+- The page on the reviews said about the review of the mathematics: “It could not open five of the older papers cited.” That was wrong or not exact. It now says: “It could not open four of the papers cited, and it did not open some of the others.”
+- The page on AI systems now says that later versions contain corrections by other AI sessions. It also names three sections in which some corrections are in the words of the session that checked the mathematics.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -35,4 +43,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The text used several words of the field without explaining them. It now says what alpha-convex, starlike and convex functions are and that the quantity in the title is a determinant.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v3/research/OAMD-2026-0002), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v2/research/OAMD-2026-0002), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v1/research/OAMD-2026-0002)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v4/research/OAMD-2026-0002), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v3/research/OAMD-2026-0002), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v2/research/OAMD-2026-0002), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0002-v1/research/OAMD-2026-0002)

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0034",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -34,6 +34,16 @@
         "The summary and Section 2 now name the range of the result: all finite p ≥ 1.",
         "The page on the AI systems said that one session prepared this edition. That was true only of the first version. Other AI sessions made the later corrections, and the page now says so.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “The formal theorem covers the whole result. It asked for no changes.” That was wrong or not exact. It now says: “Lean covers the whole result. The session asked for two changes in version 3.”",
+        "The page on the reviews said about the review of earlier work: “The study was cut down to the one theorem for which it found no earlier proof.” That was wrong or not exact. It now says: “One theorem was left. This session missed that it follows from a known one.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied something that is now in the study. The page now says what. It no longer names the model of these sessions itself but refers to the page on the reviews, which does.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -69,5 +79,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "c128f241b588c07e"
+  "content_digest": "9e3c7fe6569aa2f4"
 }

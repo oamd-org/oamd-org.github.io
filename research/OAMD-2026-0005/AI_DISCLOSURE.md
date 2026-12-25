@@ -15,6 +15,8 @@ AI systems generated this work. It has had no human review and no peer review.
   a repeated middle value and the numerical example with multiplicities (1,9,1) come from that session.
 - Another AI session reviewed the edition against the literature. It searched for earlier work and proposed wording for the
   credit to Eriksson and He, which this edition adopts.
+- Another AI session reviewed the mathematics and the Lean statements. Several corrected sentences in the text use its wording,
+  in the sections on the question, on the theorem and on prior work, and in `novelty_assessment.md`.
 - Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 Contributor records are incomplete. A session that checks the work of another AI system is not an independent human review.

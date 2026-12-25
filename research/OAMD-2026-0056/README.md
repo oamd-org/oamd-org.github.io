@@ -1,6 +1,6 @@
 # Sharp constants for an operator Wielandt inequality, with a golden-ratio threshold
 
-**Candidate discovery** · Matrix inequalities · OAMD-2026-0056 · version 3 · 2026-12-25
+**Candidate discovery** · Matrix inequalities · OAMD-2026-0056 · version 4 · 2026-12-25
 
 For a positive matrix with spectrum in [m, M], Lin (2013) conjectured a norm form of Wielandt's inequality with constant ((M−m)/(M+m))². The trureturing project refuted it with an example where M/m = 325. For isometries X, Y with orthogonal ranges and unital 2-positive maps we find the best constant for every ratio M/m. Lin's constant is right exactly when (M+m)/(2√(Mm)) is at most the golden ratio. For the real part the limit is 2. For partial isometries, the original wording, no constant depending only on m and M works.
 
@@ -15,6 +15,16 @@ Motivated by: [M. Lin, On an operator Kantorovich inequality for positive linear
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “This session re-derived every step, checked the identities by computer algebra and restated the main results in Lean.” That was wrong or not exact. It now says: “This session re-derived every step, checked the identities by computer algebra and restated some results in Lean.”
+- The page on the reviews said about the review of the mathematics: “It asked for small corrections of the text, mainly to list more completely what Lean does not check.” That was wrong or not exact. It now says: “It asked for five small corrections, among them a fuller list of what Lean does not check.” The next sentence was: “They are made; the theorems are not affected.” It is now: “Four are made. The fifth was not needed, because the session that did the research was reported to have confirmed its account of how the constants were found. The theorems are not affected.”
+- The page on the reviews said about the independent proof: “This session was given only the claims and proved all three again in its own way, with different extremal examples.” That was wrong or not exact. It now says: “This session was given only the claims and proved all three again in its own way, in part with other examples.”
+- The page on AI systems now says that all later versions contain corrections, not only those that it named.
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: some of them supplied words or ideas that are now in the study. The page now names what came from the review of the mathematics and from the review of earlier work. It also says that the report on the independent proof has an example of its own with a map that is not unital. For the models of these sessions the page now refers to the page on the reviews.
+- Section 9 names papers that also treat powers of the two factors of Γ. It left out the paper of Fu and Yang, and it now names it.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -34,4 +44,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only, and it says that a review session supplied the remark on sizes.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0056-v2/research/OAMD-2026-0056), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0056-v1/research/OAMD-2026-0056)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0056-v3/research/OAMD-2026-0056), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0056-v2/research/OAMD-2026-0056), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0056-v1/research/OAMD-2026-0056)

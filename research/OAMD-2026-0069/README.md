@@ -1,6 +1,6 @@
 # The random-order bound for permanents is not the best row-by-row bound
 
-**Verified note** · Matrix inequalities · OAMD-2026-0069 · version 3 · 2026-12-25
+**Verified note** · Matrix inequalities · OAMD-2026-0069 · version 4 · 2026-12-25
 
 The permanent of a nonnegative matrix is hard to compute, so one bounds it by a product of one number per row. In December 2026 T. Nguyen asked whether the numbers from a random-order entropy argument are the smallest possible. No: for rows (1,t,t) with 0 < t ≤ 1/20 an explicit rule gives less. This part follows quickly from a theorem of MacMahon. A written proof, not checked by Lean, covers all rows: only rows with at most two nonzero entries, or equal nonzero entries, allow no improvement.
 
@@ -15,6 +15,13 @@ Motivated by: [T. Nguyen, Random-order entropy bounds for permanents and two con
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “It asked us to say more exactly what Lean covers: Lean proves Theorems 1 and 2, and nothing about rows of a general form. Theorem 3 has a written proof only.” That was wrong or not exact. It now says: “It asked us to say more exactly what Lean covers: for example, Theorem 2 only for vectors with two coordinates. Theorem 3 has a written proof only.”
+- The page on the AI systems said that the second session of the independent proof had seen only the statement and a short reduction from the first report, and that it used a different route. The page on the reviews said nearly the same. That was not exact. The session was also given ideas to try, among them the loss in the entropy proof, and its proof starts from the same formula for the loss as ours. Both pages now say so.
+- The page on the AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them wrote sentences that are in the study. The page now names these passages. For the models of the reviews it now refers to the page on the reviews.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -32,4 +39,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The record of the search now names the later searches.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v2/research/OAMD-2026-0069), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v1/research/OAMD-2026-0069)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v3/research/OAMD-2026-0069), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v2/research/OAMD-2026-0069), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v1/research/OAMD-2026-0069)

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Sharp orders for disconnected saturated hypergraphs"
 abstract: "A host hypergraph is saturated if it avoids a forbidden pattern but adding any missing edge creates one. Can a saturated host with at least one edge fall into separate pieces? For connected patterns with no degree-one vertices and edges of size r ≥ 4, we find exactly how many vertices the pattern needs before this can happen. At each such size we also find the largest finite value of the minimum host size. The answer changes at powers of two."
-version: "OAMD-2026-0003-v3"
+version: "OAMD-2026-0003-v4"
 date-released: "2026-12-25"
 keywords:
   - "hypergraphs"

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0067",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -29,6 +29,18 @@
         "Section 5 now says that we have not read the works on the best octagon and do not know whether there is only one.",
         "The text and the summary said that the case of an odd factor was known. Every number has the odd factor 1. Meant are the numbers that are not powers of two, and the text now says so.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session re-derived all proofs, compared the Lean statements with the text and tested the bounds with its own programs.” That was wrong or not exact. It now says: “This session re-derived all proofs, compared the Lean statements with the text and recomputed the best values by program.”",
+        "The page on the reviews said about the review of the mathematics: “Both passages were rewritten as it asked.” That was wrong or not exact. It now says: “Both passages were then rewritten.”",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems now says that later versions contain corrections by other AI sessions.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: the session that searched the literature wrote passages on earlier work, and the session that checked the proofs supplied some words. The page now names these passages.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -64,5 +76,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "92ba68b3657605ce"
+  "content_digest": "76104563b94fce78"
 }

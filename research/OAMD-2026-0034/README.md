@@ -1,6 +1,6 @@
 # The circular von Neumann–Jordan constant of the complex ℓₚ plane
 
-**Verified note** · Functional analysis · OAMD-2026-0034 · version 4 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0034 · version 5 · 2026-12-25
 
 Fix vectors x, y in a complex normed space and average the squared length of x+ζy over all rotations ζ. In a Hilbert space this gives ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the extreme factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2. This result is a short consequence of a classical rearrangement theorem.
 
@@ -15,6 +15,13 @@ Motivated by: [Li, Zhao and Li, arXiv:2611.29266v1, Section 11 (Open problems fo
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “The formal theorem covers the whole result. It asked for no changes.” That was wrong or not exact. It now says: “Lean covers the whole result. The session asked for two changes in version 3.”
+- The page on the reviews said about the review of earlier work: “The study was cut down to the one theorem for which it found no earlier proof.” That was wrong or not exact. It now says: “One theorem was left. This session missed that it follows from a known one.”
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied something that is now in the study. The page now says what. It no longer names the model of these sessions itself but refers to the page on the reviews, which does.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -39,4 +46,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Some words suggested that a person had checked a calculation by hand. No person did. The one-line description no longer uses a name that it does not explain, and Section 9 now says what this study leaves open, not what is unknown.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v3/research/OAMD-2026-0034), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v2/research/OAMD-2026-0034), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v4/research/OAMD-2026-0034), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v3/research/OAMD-2026-0034), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v2/research/OAMD-2026-0034), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034)

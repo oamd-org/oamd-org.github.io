@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -9,7 +9,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived the proofs of Theorems 1, 2 and 3 and found no gaps. Its own brute-force computation of the zero forcing number agreed in 150 cases, and it checked the matrices in 95 small cases. It confirmed that Lean covers Theorems 1 and 2 and the corollary but not Theorem 3, as the text says. It asked for no changes. Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed.
+This session re-derived the proofs of Theorems 1, 2 and 3 and found no gaps. Its own brute-force computation of the zero forcing number agreed in 150 cases, and it checked the matrices in 95 small cases. It confirmed that Lean covers Theorems 1 and 2 and the corollary but not Theorem 3, as the text says. It required no changes. Version 2: a new session checked the changed sentences against the theorems and the source and passed the corrected text. No theorem, proof or Lean file changed.
 
 ## Earlier work
 

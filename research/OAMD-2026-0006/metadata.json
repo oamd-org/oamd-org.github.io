@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0006",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,18 @@
         "The section on adding edges spoke of a core of a connected graph, but a core was defined for trees only. The section now states the conditions itself: the set is not empty, it is connected inside the graph, and every vertex is within distance two of it.",
         "Theorem 1 began with trees on at least two vertices and then stated bound (3) for every order. It now says plainly that (3) holds for every tree with a core, also for the tree with one vertex.",
         "No claim of a theorem, no proof and no Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “It restated the main bounds for the standard Laplacian matrix of a graph and proved them from the study's Lean code.” That was wrong or not exact. It now says: “It restated bounds (2), (3) and (5) for the standard Laplacian matrix of a graph and proved them from the study's Lean code.”",
+        "The page on the reviews said about the review of earlier work: “This session compared the bounds with earlier ones by Das and Mojallal, by Ganie, Rather and Pirzada, and others, and corrected two citations.” That was wrong or not exact. It now says: “This session compared the bounds with earlier ones by Das and Mojallal, by Ganie, Rather and Pirzada, and others. It asked for two corrections of citations, and they were made.”",
+        "The page on the reviews said about the review of earlier work: “Two of the manuscripts cited could not be verified in full.” That was wrong or not exact. It now says: “Several related papers were not read in full.”",
+        "The page on the reviews said about the independent proof: “It proved all three bounds independently, showed that the first one holds for every n with a little room to spare, and confirmed that the leading constant cannot be improved.” That was wrong or not exact. It now says: “It proved bounds (1) to (3), but was not given (4) and (5), the bounds with leaves. It showed that (3) holds for every n and that the leading constant cannot be improved.”",
+        "The page on AI systems left out two things that reviewing sessions supplied. The session that searched the literature supplied the example of the path on four vertices. The session that reviewed the mathematics worded the passage on cores that contain leaves. The page now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -52,5 +64,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "4b768b5dd653b2ea"
+  "content_digest": "241c459d992d4494"
 }

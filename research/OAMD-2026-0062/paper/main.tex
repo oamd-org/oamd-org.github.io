@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0062, version 3\hfill NUMERICAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0062, version 4\hfill NUMERICAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
 \newcommand{\qedm}{\quad{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -29,7 +29,7 @@
 \medskip\hrule\medskip
 {\small AI-generated research. No human or peer review. Novelty not established.}
 
-\textbf{Summary.} Some time-stepping methods for differential equations inherit the stability of small forward Euler steps. The \textit{SSP coefficient} of a method says how much larger its own steps may be. For Runge–Kutta methods with $s$ stages and order at least two it is at most $2s$. That was conjectured in 2009 and proved in 2026 by others, in three texts [1, 2, 10]. The extension to general linear methods was called an open problem in Ketcheson's thesis of 2009 [11]. We give a direct proof for every general linear method of order at least two, with any number of external values, and check it in Lean. The bound is a short consequence of known theorems: of a theorem of Aldous and Shepp of 1987 on random waiting times [12], applied to many steps at once, and also of the Runge–Kutta theorem. Section 8 gives both arguments. Here every new evaluation of the right-hand side counts as a stage, and the order is that of the values which the method carries from step to step, without a finishing procedure. Both conventions matter.
+\textbf{Summary.} Some time-stepping methods for differential equations inherit the stability of small forward Euler steps. The \textit{SSP coefficient} of a method says how much larger its own steps may be. For Runge–Kutta methods with $s$ stages and order at least two it is at most $2s$. That was conjectured in 2009 and proved in 2026 by others, in three texts [1, 2, 10]. The extension to general linear methods was called an open problem in Ketcheson's thesis of 2009 [11]. We give a direct proof for every general linear method of order at least two whose stages and external values approximate the solution, however many external values it has, and check it in Lean. The bound is a short consequence of known theorems: of a theorem of Aldous and Shepp of 1987 on random waiting times [12], applied to many steps at once, and also of the Runge–Kutta theorem. Section 8 gives both arguments. Here every new evaluation of the right-hand side counts as a stage, and the order is that of the values which the method carries from step to step, without a finishing procedure. Both conventions matter.
 
 \topic{1. The question}
 

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Counting transversals of Latin squares of even order modulo four"
 abstract: "In a Latin square every symbol occurs once in each row and column. A transversal is a choice of cells meeting every row, column and symbol exactly once. For even orders Best and Wanless conjectured how the number of transversals is related, modulo four, to counts of near misses. The GitHub user burgerge published Lean proofs of both conjectures on 13 December 2026. We found our proof separately and later. This note gives a complete written proof and a second proof in Lean. It claims no discovery."
-version: "OAMD-2026-0059-v2"
+version: "OAMD-2026-0059-v3"
 date-released: "2026-12-25"
 keywords:
   - "latin-squares"

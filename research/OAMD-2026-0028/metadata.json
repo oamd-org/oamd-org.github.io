@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0028",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -29,6 +29,18 @@
         "The section on limits said that we say nothing about noncyclic groups, except one, in the restricted reading. The statement on the AI systems mentions a result about them that is left out. The section now says so, and that we do not claim this result here.",
         "The statement on the AI systems now makes clear that one session wrote the first version only, and that the result left out was in an unpublished earlier version.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session re-derived both theorems and the proposition for arbitrary finite groups and found no gaps.” That was wrong or not exact. It now says: “This session re-derived both theorems and the proposition and found no gaps.”",
+        "The page on the reviews said about the review of the mathematics: “It rebuilt the smaller example of the earlier public answer and confirmed that it works.” That was wrong or not exact. It now says: “It rebuilt the 14-element example of the earlier public answer and confirmed that it works.”",
+        "The page on the reviews said about the review of earlier work: “The study was then reduced to what the issue does not contain, credits it, and is published as a note.” That was wrong or not exact. It now says: “The study was then reduced to two theorems that the issue does not contain, credits it, and is published as a note. Its Proposition 3 is in the issue for abelian unit groups, and the study says so.”",
+        "The page on the reviews said about the independent proof: “The first confirmed an earlier version with larger examples. The second was given the final statements and confirmed them with its own proofs for all finite groups, and checked the example by computer for 14 groups, nonabelian ones included.” That was wrong or not exact. It now says: “The first confirmed Theorem 2 and an earlier Theorem 1 with larger examples. The second proved the final Theorem 1 and Proposition 3 again for all finite groups and checked the example by computer for 14 groups, nonabelian ones included.”",
+        "The statement on the AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them proposed wording that the text uses. The statement now says where. For the models of these sessions it now refers to the page on the reviews.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -61,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "cfaf64ffd5e5a69e"
+  "content_digest": "5675230571f7a15b"
 }

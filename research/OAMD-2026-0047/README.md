@@ -1,6 +1,6 @@
 # Cycles and short paths minimise the variance of the random resolving time
 
-**Verified note** · Graph theory · OAMD-2026-0047 · version 3 · 2026-12-25
+**Verified note** · Graph theory · OAMD-2026-0047 · version 4 · 2026-12-25
 
 Draw random vertices of a connected graph until the distances to them tell all vertices apart. Geneson, Lu and Worley asked which graphs of each order minimise and maximise the variance of the number of draws. We settle the minimum for every order n ≥ 4: the path for n = 4, 6, 8, 10, and the cycle otherwise. The same holds when edges must be told apart. The proofs combine known facts. The mixed version stays open. The asymptotic maximum was found earlier by Blake Stone.
 
@@ -15,6 +15,14 @@ Motivated by: [Geneson, Lu and Worley, Probabilistic metric dimension of graphs,
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “This session re-derived every step, tested the theorems on all connected graphs with up to 7 vertices with its own programs and restated two of them in Lean.” That was wrong or not exact. It now says: “This session re-derived the theorems, tested them on all connected graphs with up to 7 vertices with its own programs and restated two of them in Lean.”
+- The page on the reviews said about the review of earlier work: “It also found that two steps of our proofs were known. The study credits all of this.” That was wrong or not exact. It now says: “It found two known steps in our proofs and missed a third, found by another session.”
+- The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.
+- The page on AI systems did not name what the session that reviewed the mathematics had supplied: the value for the graph G_9 in Section 10 and a correction in the proof of Theorem 3. It does now. It also says which passages the reviews worded.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -34,4 +42,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Section 10 now says how the two bounds on the random time give the variance bound. A reader who inserts them in the usual formula gets too little.
 - No theorem and no Lean file changed. The longer proof is still there.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v2/research/OAMD-2026-0047), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v1/research/OAMD-2026-0047)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v3/research/OAMD-2026-0047), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v2/research/OAMD-2026-0047), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v1/research/OAMD-2026-0047)

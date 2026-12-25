@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0001",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,18 @@
         "The summary and the introduction spoke of the growth per step. They now say that the bound is for the long run. A single step can keep the whole squared length, for example for ten maps in five dimensions.",
         "The headline formula now says that it is for n > d. The remark that nothing is lost when there is room for perpendicular directions now says that it is for at least two maps.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of earlier work: “This session searched for earlier versions of the bound. It found the ingredients in the literature but no earlier statement of the general bound.” That was right, and it still holds. The page now says instead: “This session searched the literature and opened the cited sources. In the end it found the credits right and the statement on novelty cautious.”",
+        "The page on the reviews said about the review of earlier work: “It could not open Welch's 1974 paper or that of Gurvits and Samorodnitsky.” That was wrong or not exact. It now says: “It has not read Welch's 1974 paper or that of Gurvits and Samorodnitsky.”",
+        "The page on the reviews said about the review of the mathematics: “It asked for three wording changes, including one false line in the theorem table. All were made and it then passed the final text.” That counted only the changes for version 1. It now also names those for version 2 and a point that this review had missed.",
+        "The page on AI systems did not name the session that reviewed the mathematics. It now does, and it says where the text uses wording from that session and from the session that searched the literature.",
+        "The page on AI systems said only that the session that prepared the first version added the section on where the condition matters. The example there that gives S(n,d) ≥ 2^(−1/d) is older: it was already in the project's notes of 21 December 2026. The page now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -50,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "cce1015815e0dfb2"
+  "content_digest": "3ca917338d3ecabd"
 }

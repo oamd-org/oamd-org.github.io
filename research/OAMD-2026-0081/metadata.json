@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0081",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,15 @@
         "The test program and its stored output called the number 3.95e-04 the best fit by pure states to the list of Theorem 1. That was false. The fitted vectors do not have length exactly 1, and the number contains the errors of their squared lengths. The program and its output now say so. The number is the same, and neither the paper nor a proof uses it.",
         "The page on the AI systems now says that other AI sessions made the corrections after the first version.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated the Lean theorems in basic terms.” That was wrong or not exact. It now says: “This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated Theorem 1 in Lean in basic terms.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact. The page now names more of the passages and arguments that came from them. For the models of these sessions the page now refers to the page on the reviews.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -54,5 +63,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "aff4fb7bc5f3422c"
+  "content_digest": "2e791db2a1e4089a"
 }

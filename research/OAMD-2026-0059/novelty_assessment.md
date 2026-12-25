@@ -40,8 +40,8 @@ We read this version and the preprint [arXiv:1912.11230v1](https://arxiv.org/abs
 ## What this note adds
 
 - A complete proof in ordinary mathematical language, with a worked example. The earlier repository contains the Lean proof and a short outline of it.
-- A second Lean proof, written separately. The two proofs share the general plan: inclusion and exclusion over two kinds of sets, pairing with complements, determinants for the signed count, and exchange of the three coordinates.
- The middle part is different. The earlier proof sums the remaining terms with linear maps over the field with two elements. Ours reduces the congruences to the parity of the number of diagonals that miss exactly one given symbol, and shows with sums of signs that this parity
+- A second Lean proof, written separately. The two proofs share the general plan: inclusion and exclusion over two kinds of sets, pairing with complements, determinants for the signed count, exchange of the three coordinates, and reduction of the congruences to one parity.
+ The middle part is different. The earlier proof sums the remaining terms with linear maps over the field with two elements. In ours this parity is that of the number of diagonals that miss exactly one given symbol, and sums of signs show that it
  does not change when rows, columns and symbols exchange their roles.
 - The congruence for E_(n−2) modulo 2 when n ≡ 2 mod 4. The earlier repository does not state it, but it follows at once from the congruences given there.
 

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Cycles and short paths minimise the variance of the random resolving time"
 abstract: "Draw random vertices of a connected graph until the distances to them tell all vertices apart. Geneson, Lu and Worley asked which graphs of each order minimise and maximise the variance of the number of draws. We settle the minimum for every order n ≥ 4: the path for n = 4, 6, 8, 10, and the cycle otherwise. The same holds when edges must be told apart. The proofs combine known facts. The mixed version stays open. The asymptotic maximum was found earlier by Blake Stone."
-version: "OAMD-2026-0047-v3"
+version: "OAMD-2026-0047-v4"
 date-released: "2026-12-25"
 keywords:
   - "metric-dimension"

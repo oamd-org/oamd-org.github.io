@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed. The reviews summarised below ran on Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -13,7 +13,7 @@ This session checked both theorems line by line and restated the main one in Lea
 
 ## Earlier work
 
-This session found no earlier proof of 10/9, or of any bound above 24/23, for public wishes. The method is known: the nearest proof is in the paper of Fang, Fang, Liu and Li, which is now credited for it. A related paper on given candidate places was added. A correction to the former paper from April 2026 could not be opened, and the text says what this leaves uncertain. The study is a note.
+This session found no earlier published proof of 10/9, or of any bound above 24/23, for all randomized strategyproof rules with public wishes in the two models of this study. The method is known: the nearest proof is in the paper of Fang, Fang, Liu and Li, which is now credited for it. A related paper on given candidate places was added. A correction to the former paper from April 2026 could not be opened, and the text says what this leaves uncertain. The study is a note.
 
 ## Independent re-derivation
 

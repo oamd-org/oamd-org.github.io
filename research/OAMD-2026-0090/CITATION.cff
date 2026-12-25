@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The Kreiss constant of a 2×2 matrix and its largest transient growth"
 abstract: "A stable linear system can grow before it decays. The Kreiss constant estimates the peak without following the solutions. A monograph of November 2026 asks how large the ratio of peak to Kreiss constant can be for 2×2 matrices. The supremum is 2, and it is not attained. If the constant is at most K ≥ 1, the largest possible peak is K + √(K² − 1). Lean checks both statements. The analogous exact constant for powers was already public. A formula for the constant has a written proof only."
-version: "OAMD-2026-0090-v3"
+version: "OAMD-2026-0090-v4"
 date-released: "2026-12-25"
 keywords:
   - "kreiss-matrix-theorem"

@@ -1,6 +1,6 @@
 # When can the entropy of a sum exceed the entropy of a difference?
 
-**Candidate discovery** · Information theory · OAMD-2026-0083 · version 4 · 2026-12-25
+**Candidate discovery** · Information theory · OAMD-2026-0083 · version 5 · 2026-12-25
 
 Roll the same die twice. Is the sum less predictable than the difference? Measured by entropy, it sometimes is. Abbe, Li and Madiman asked for the smallest modulus with such an example. We show that it is 4, and we determine all abelian groups that have an example. For whole numbers we give an example with 5 values, where the source had 8. A written proof, not checked by Lean, shows that three whole numbers are not enough. Whether four are enough stays open.
 
@@ -15,6 +15,14 @@ Motivated by: [E. Abbe, J. Li and M. Madiman, Entropies of weighted sums in cycl
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “This session checked every step and constant again with exact arithmetic, also in the long proof that three whole numbers are not enough.” That was wrong or not exact. It now says: “This session checked every step and recomputed every constant, also in the long proof that three whole numbers are not enough.”
+- The novelty assessment and the page on the reviews said that the session that checked the literature read the four arXiv versions of the source. It read parts of the newest one and searched the three older ones for certain words. The novelty assessment also said that this session looked at the papers that cite the source or the paper of Lapidoth and Pete. It read their titles and some of the abstracts. The texts now say this.
+- The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied wording that is now in the text. The page now names it.
+- The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -35,4 +43,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - One remark could be read as if the case of more than three values were settled. It concerns only some sets of four integers, and the text now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v3/research/OAMD-2026-0083), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v2/research/OAMD-2026-0083), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v1/research/OAMD-2026-0083)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v4/research/OAMD-2026-0083), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v3/research/OAMD-2026-0083), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v2/research/OAMD-2026-0083), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0083-v1/research/OAMD-2026-0083)

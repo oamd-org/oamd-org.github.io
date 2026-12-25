@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set"
 abstract: "In 2025 Koch and Narayan conjectured how many edges a bipartite graph without isolated vertices can have if it has only one smallest dominating set. Demonstrandum Research refuted this in June 2026. The repository FlareZ123/sniper posted the exact maximum in December 2026, with a proof awaiting independent review. For n vertices and only one smallest dominating set, of γ vertices, we give a short complete proof of the upper bound ⌊(n−γ+1)²/4⌋. Lean checks it, and that it is attained for γ≥2 and n≥5γ−4."
-version: "OAMD-2026-0018-v5"
+version: "OAMD-2026-0018-v6"
 date-released: "2026-12-25"
 keywords:
   - "domination"

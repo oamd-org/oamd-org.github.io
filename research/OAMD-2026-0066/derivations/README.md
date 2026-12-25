@@ -11,7 +11,7 @@ $\frac12+\frac1\pi$ for $n=2$, and it decreases towards $8/\pi^2$.
 
 ## 1. The question
 
-**An average that detects Euclidean geometry.** Let $X$ be a complex normed space. A vector $y$ can be rotated:
+**An average that detects Euclidean geometry.** Let $X\ne\{0\}$ be a complex normed space. A vector $y$ can be rotated:
 multiply it by $e^{it}$, a complex number of modulus one. Fix two vectors $x$ and $y$, rotate $y$ through a full
 turn, and average the squared length of the sum:
 $$
@@ -23,7 +23,7 @@ $$
 Q(x,y)=\frac{M(x,y)}{\|x\|^2+\|y\|^2}\qquad((x,y)\ne(0,0))
 $$
 tells us by which factor. Li, Zhao and Li [1] call its infimum $L(X)$ the *lower circular von Neumann–Jordan
-constant* of $X$ and write $c_{\mathrm{NJ}}^{\circ}(X)$. Its supremum $U(X)$ is the upper constant. They write $M_X(x,y)^2$ for our $M(x,y)$. Taking $y=0$ gives $Q=1$, so $L(X)\le1\le U(X)$.
+constant* of $X$ and write $c_{\mathrm{NJ}}^{\circ}(X)$. Its supremum $U(X)$ is the upper constant. They write $M_X(x,y)^2$ for our $M(x,y)$. Taking $y=0$ and $x\ne0$ gives $Q=1$, so $L(X)\le1\le U(X)$.
 
 **The space.** Complex $\ell_1^n$ is the space of $n$-tuples of complex numbers with the norm
 $\|x\|=|x_1|+\dots+|x_n|$.
@@ -102,9 +102,9 @@ So part (a) contains the following statement. *Among all convex polygons with at
 $2n$-gon has the smallest mean value of $H^2$.* The mean value of $H$ is fixed by the perimeter, so the regular polygon is the one whose support function is closest
 to a constant, as it is for a disk. With more sides it comes closer to a disk. The limit $8/\pi^2$ is the value that belongs to a disk.
 
-**A conjecture of Linhart.** In 1988 Linhart [4] studied the variance of the width of zonotopes. A zonotope is a sum of $n$ segments in $d$-dimensional space. He called it *regular* if the segments have equal lengths,
-any two of them span lines at the same angle, and the directions are balanced (they form a so-called eutactic star). He proved that regular zonotopes have the smallest variance among all zonotopes spanned by $n$ segments of the same length. He conjectured
-that this remains true if the lengths may differ and only their sum is fixed. In the plane the only regular zonotopes in his sense are the square ($n=2$) and the regular hexagon ($n=3$). The statement above contains the planar case of his conjecture. For all $n$ and all lengths it also follows from a theorem of Borodachov and others [6], see Section 8. The same theorem gives his conjecture in every dimension. This is the subject of our later study OAMD-2026-0084.
+**A conjecture of Linhart.** In 1988 Linhart [4] studied the variance of the width of zonotopes. A zonotope is a sum of $n$ segments in $d$-dimensional space. Linhart called it *regular* if the segments have equal lengths,
+any two of them span lines at the same angle, and the directions are balanced (they form a so-called eutactic star). The paper proves that regular zonotopes have the smallest variance among all zonotopes spanned by $n$ segments of the same length. Linhart conjectured
+that this remains true if the lengths may differ and only their sum is fixed. In the plane the only regular zonotopes in this sense are the square ($n=2$) and the regular hexagon ($n=3$). The statement above contains the planar case of this conjecture. For all $n$ and all lengths it also follows from a theorem of Borodachov and others [6], see Section 8. The same theorem gives the conjecture in every dimension. This is the subject of our later study OAMD-2026-0084.
 
 ## 5. Proof of (a)
 

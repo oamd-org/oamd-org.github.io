@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0083",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -30,6 +30,17 @@
         "Section 9 now names a paper of Cohen and Zamir (2008) that we could not read. According to Lapidoth and Pete, it shows that the two entropies can differ by almost one bit. We do not know whether it contains small examples. The section also repeats the credit to Harremoës and Topsøe for the case of three elements.",
         "The headline formula now says that the group is abelian. The theorem always said so.",
         "No theorem and no Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “This session checked every step and constant again with exact arithmetic, also in the long proof that three whole numbers are not enough.” That was wrong or not exact. It now says: “This session checked every step and recomputed every constant, also in the long proof that three whole numbers are not enough.”",
+        "The novelty assessment and the page on the reviews said that the session that checked the literature read the four arXiv versions of the source. It read parts of the newest one and searched the three older ones for certain words. The novelty assessment also said that this session looked at the papers that cite the source or the paper of Lapidoth and Pete. It read their titles and some of the abstracts. The texts now say this.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied wording that is now in the text. The page now names it.",
+        "The page on AI systems called the models of the reviews closely related to the one that prepared the study. That said too little: some of the reviews ran on the same model. The page now refers to the page on the reviews, which names the models.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -67,5 +78,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "9065c93b3895b041"
+  "content_digest": "0fb0193ac9bee2c8"
 }

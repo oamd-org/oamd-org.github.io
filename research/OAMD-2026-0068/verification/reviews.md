@@ -1,7 +1,7 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
-The review of the mathematics ran mostly on Claude Opus 5.5, and the review of earlier work ran mostly on Claude Opus 5.5, and the other review ran on Claude Opus 5.6.
+Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
+The review of the mathematics ran on Claude Opus 5.5 and 5.6, the review of earlier work ran on Claude Opus 5.5 and 5.6, and the other review ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -14,7 +14,7 @@ This session re-derived every step, recomputed every constant in exact arithmeti
 
 ## Earlier work
 
-This session compared the quotations and page numbers with both public versions of the source and found no smaller factor for this game, for this mechanism or any other. It could not open an older paper on agents with weights. What is visible of that paper points to the factor 3/2.
+This session compared the quotations and page numbers with both public versions of the source and found no smaller factor for this game in the literature. It could not open an older paper on agents with weights. What is visible of that paper points to the factor 3/2.
 
 ## Independent re-derivation
 

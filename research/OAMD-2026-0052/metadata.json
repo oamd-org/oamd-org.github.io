@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0052",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -32,6 +32,18 @@
         "The page on earlier work said that we have no answer for real symmetric matrices. We know it in special cases, such as b = 1, and the page now says so.",
         "The page on the AI systems now says that one AI session wrote the first version and that other AI sessions made the later corrections.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the independent proof: “The study says so and leaves the real case open.” That was wrong or not exact. It now says: “The study says so. For real symmetric matrices it gives the answer only in special cases.”",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: the session that reviewed earlier work supplied the counting bound and the derivation for long circles in Section 8, and the derivation for long tori in Section 11. The page now says so. It also no longer says that every edition is checked by Claude Opus 5.6, because some reviews of other studies ran on Claude Opus 5.5.",
+        "That page also said that other sessions asked for corrections before the first publication. It now adds that another AI session made them.",
+        "Section 8 and the page on earlier work said about the counting bound: “It misses many cylinders with ℓ close to 2b.” That is true, but most of the missed cases are not close to 2b. Both places now say on which computed cylinders the bound misses a value.",
+        "The page that compares the text with the Lean files said that the file Audit.lean states the Theorem. It states all values of the Theorem, and the page now says that.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -66,5 +78,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "bc00041e5316972f"
+  "content_digest": "d1ceb93be9f49735"
 }

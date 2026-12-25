@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0014",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -30,6 +30,17 @@
         "Section 10 said that a known result on quadratic functions is what Theorem A says for a quadratic function. This is true only if the smallest and the largest eigenvalue are the two constants of the class. Other quadratic functions of the class have no step of this kind. The text now says so.",
         "The statement on existence in Section 2 now says that the function belongs to the class and has the given minimiser. The headline formula now says what its two vectors are.",
         "No proof and no Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the review of the mathematics: “Version 2: a new session compared every changed sentence with the theorem and the Lean statement and passed the corrected text. No theorem, proof or Lean file changed.” That was wrong or not exact. It now says: “Version 2: a new session compared the corrected credit with the literature report. Version 4 adds two conditions that it had missed. No proof or Lean file changed.”",
+        "The page on the reviews said about the review of earlier work: “This session found no earlier characterisation for general functions, but it found that the statement about quadratic functions follows from a paper of Pronzato, Wynn and Zhigljavsky (2006), and that the rectangle can be computed from a formula in Taylor's thesis. The study now credits both and claims only the result for general functions.” That was wrong or not exact. It now says: “This session found no earlier characterisation for general functions, but it found that for quadratic functions the statement on later steps follows from a paper of Pronzato, Wynn and Zhigljavsky (2006), and that the rectangle can be computed from a theorem in Taylor's thesis. The study credits both.”",
+        "In the text on earlier work, one sentence about the theorem of Wells now says “the same theorem” instead of “his theorem”.",
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: each of them supplied something that is now in the study. The page now says what came from each of them. It also says that another session found the argument with the theorem of Wells in Section 10. For the models of these sessions it now refers to the page on the reviews.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -71,5 +82,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "48a8beda83b8eaee"
+  "content_digest": "40f83a8b6d151a34"
 }

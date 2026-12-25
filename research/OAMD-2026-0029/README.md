@@ -1,6 +1,6 @@
 # When are the bounds for alpha-convex functions of negative order sharp?
 
-**Verified note** · Complex analysis · OAMD-2026-0029 · version 4 · 2026-12-25
+**Verified note** · Complex analysis · OAMD-2026-0029 · version 5 · 2026-12-25
 
 Alpha-convex functions are analytic functions on the unit disk, on a scale that includes starlike and convex functions. A 2026 preprint leaves open whether three coefficient bounds are sharp for negative alpha. A 2013 paper claimed this for two, with a gap in the proof. We show that all three are sharp when alpha is at most −2, and decide each case between −2 and 0, where the 2013 claim fails. We also complete half of a 2018 problem of Kazantsev and answer a question about a related family.
 
@@ -15,6 +15,17 @@ Motivated by: [Bravo, Carrasco, Hernández and Venegas, arXiv:2606.21574v2, Rema
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the reviews said about the review of the mathematics: “This session re-derived the theorems on negative parameters, the example with a complex parameter and the exact range in which the estimate is sharp, and compared the Lean statements with the text.” That was wrong or not exact. It now says: “This session re-derived the theorems on negative parameters, the two worked examples and the exact range in which the estimate is sharp, and compared the Lean statements with the text.”
+- The page on the reviews said about the review of earlier work: “This session read Dziok's papers of 2013 and 2014, which already state one of the estimates and wrongly claim that it is always sharp.” That was wrong or not exact. It now says: “This session read Dziok's paper of 2013 and its correction of 2014. The paper already states two of the bounds and wrongly claims that they are always sharp.”
+- The page on the reviews said about the review of earlier work: “For version 3 it checked in the sources that two statements first presented as new are short consequences of classical theorems.” That was wrong or not exact. It now says: “For version 3 the session checked, in two papers that quote the classical theorems, that two statements first presented as new are short consequences of them.”
+- The page on the reviews said about the review of earlier work: “Two older papers could not be read.” That was wrong or not exact. It now says: “Four older papers that may contain parts of this study were not read. Several others the session knew only by title or by a short review.”
+- The statement on the AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied passages in the section on prior work. The statement now names these passages. For the models of these sessions it now refers to the page on the reviews.
+- The text called part (c) of Theorem 5 new for all β between 1 and 3/2. This part says that the estimate is not sharp when the modulus of 1−λ is small. For β above 4/3 it follows quickly from known results. The text now says so, gives the argument, and calls only the case 1 < β ≤ 4/3 new.
+- The page on earlier work gave two different ranges of β for this result. Both places now say 1 < β ≤ 4/3. The page now also says plainly that no discovery is claimed.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -38,4 +49,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - A proof step is now explained more precisely. The proof that certain coefficients are not zero now gives the reason.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v3/research/OAMD-2026-0029), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v2/research/OAMD-2026-0029), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v1/research/OAMD-2026-0029)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v4/research/OAMD-2026-0029), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v3/research/OAMD-2026-0029), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v2/research/OAMD-2026-0029), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v1/research/OAMD-2026-0029)

@@ -24,7 +24,7 @@ and that a numerical search found none for (1,8), (1,10), (2,20) and (10,60). Th
 papers that Semantic Scholar lists as citing Brazitikos and Pandis (first page), the repository of Eriksson's preprint (unchanged since 9 December 2026), isitsolved.com, mathdiscoveries.org, evidencepress.org, GitHub issues, and
 the file names in ten public collections of AI-generated mathematics on GitHub (two of the lists were cut off by GitHub).
 
-The literature reviewer also searched the text of local copies of 19 public collections, read the titles of the nine papers and records that Semantic Scholar lists as citing Brazitikos and Pandis and of the two that cite
+The literature reviewer also searched the text of local copies of 19 public collections (in one large collection, one of the phrases was not searched to the end), read the titles of the nine papers and records that Semantic Scholar lists as citing Brazitikos and Pandis and of the two that cite
 arXiv:2602.03058, and made one general web search. Nothing on the question turned up.
 
 **Not possible.** GitHub's code search refused most queries because of rate limits, and OpenAlex refused all of them. We did not use the search pages of arXiv and Zenodo, which do not allow scripts. Further

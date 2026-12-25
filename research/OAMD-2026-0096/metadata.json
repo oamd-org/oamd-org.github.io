@@ -1,7 +1,22 @@
 {
   "id": "OAMD-2026-0096",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them supplied something that is now in the study. The page now names what each of them supplied, and the page on the reviews refers to it.",
+        "The page on what Lean checks said that the Lean proof uses limit statements. Where the proof in Section 5.3 takes a limit, Lean uses one explicit value instead. The page now says so.",
+        "The report on the search now says that one phrase was not searched to the end in one large collection.",
+        "The page on AI systems named Claude Opus 5.5 as a second model of the reviews. Our records show only Claude Opus 5.6, the model that also prepared the study. The page now refers to the page on the reviews, which names the models.",
+        "The page on AI systems now says that later versions contain corrections by other AI sessions.",
+        "No theorem, proof or Lean statement changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Which three-value critical points exist in degree six?",
@@ -34,5 +49,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "07f39ba8b212d4ad"
+  "content_digest": "65e932bda51e5fe0"
 }

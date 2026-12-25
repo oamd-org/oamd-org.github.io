@@ -1,6 +1,6 @@
 # Five growth rates for planar switched systems with omitted comparisons
 
-**Verified note** · Control theory · OAMD-2026-0013 · version 5 · 2026-12-25
+**Verified note** · Control theory · OAMD-2026-0013 · version 6 · 2026-12-25
 
 A planar switched system applies one of n ≥ 2 linear maps at each step, chosen by an adversary. Each mode has a quadratic energy between one and two times the squared length. Every step, even within the same mode, must at least halve the energy, but each mode may omit one such comparison. The largest growth factor of the squared length per step, over all such systems, is attained. It is 1, 4/5, (81/200)^(1/3), 1/√2 or 1/2. Short patterns of omitted comparisons decide which, and n plays no role.
 
@@ -15,6 +15,14 @@ Motivated by: [The question is our own and continues our study OAMD-2026-0001. T
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- The page on the reviews said about the independent proof: “One inequality in that argument was checked by computer in exact rational arithmetic.” That was wrong or not exact. It now says: “Three inequalities in it were checked by computer in exact rational arithmetic.”
+- The page on the reviews said that the review of earlier work asked for one replacement in the credit. It asked for several, and later for the word “quadratic” in the summary. The page now says so.
+- The page on the reviews now also says what the review of the mathematics had missed: a false sentence on limits, and conditions that the summary and the headline formula left out. Versions 4 and 5 corrected them.
+- The page on the use of AI said that the sessions that checked the study had no part in the research. That was not exact: the one that searched the literature supplied two passages in the section on prior work and an example in the list of changes. The page now names them. For the models of these sessions it now refers to the page on the reviews.
+- No theorem, proof or Lean statement changed.
 
 **Version 5, 2026-12-25**
 
@@ -43,4 +51,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The description of the review that had not seen our proof used the same words. It now says that this AI session gave a written argument.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v4/research/OAMD-2026-0013), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v3/research/OAMD-2026-0013), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v2/research/OAMD-2026-0013), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v1/research/OAMD-2026-0013)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v5/research/OAMD-2026-0013), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v4/research/OAMD-2026-0013), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v3/research/OAMD-2026-0013), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v2/research/OAMD-2026-0013), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0013-v1/research/OAMD-2026-0013)

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0013",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -42,6 +42,17 @@
         "The page on the use of AI listed the work of the session that prepared the first version as if it described every version. It now says that later versions contain corrections by other AI sessions.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the reviews said about the independent proof: “One inequality in that argument was checked by computer in exact rational arithmetic.” That was wrong or not exact. It now says: “Three inequalities in it were checked by computer in exact rational arithmetic.”",
+        "The page on the reviews said that the review of earlier work asked for one replacement in the credit. It asked for several, and later for the word “quadratic” in the summary. The page now says so.",
+        "The page on the reviews now also says what the review of the mathematics had missed: a false sentence on limits, and conditions that the summary and the headline formula left out. Versions 4 and 5 corrected them.",
+        "The page on the use of AI said that the sessions that checked the study had no part in the research. That was not exact: the one that searched the literature supplied two passages in the section on prior work and an example in the list of changes. The page now names them. For the models of these sessions it now refers to the page on the reviews.",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -75,5 +86,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "812f5269e96572b4"
+  "content_digest": "9bfdc933d3f15ffc"
 }
