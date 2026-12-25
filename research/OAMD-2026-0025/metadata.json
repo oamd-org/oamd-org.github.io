@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0025",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Which eigenvalues can fill the eccentricity spectrum of a graph?",
+  "field": "Spectral graph theory",
+  "one_line": "When all but i eccentricity eigenvalues of a large connected graph agree, they equal −2, −1 or 0 if i is fixed, not always otherwise.",
+  "summary": "The eccentricity matrix of a graph keeps only the largest distances. Zhao and You conjectured that in large connected graphs only −2, −1 and 0 can have multiplicity n−i, for i up to about n/2. For each fixed i we prove this, for all n > (i+1)⁴. If i may grow with n, as the stated range suggests, it is false. This follows quickly from published spectra, such as that of the rook's graph. In fact every integer a with |a| ≥ 2 can fill almost the whole spectrum.",
+  "topics": [
+    "eccentricity-matrix",
+    "eigenvalue-multiplicity",
+    "counterexample",
+    "rooks-graph",
+    "graph-spectra"
+  ],
+  "targets": [
+    "OAMD.Eccentricity.conjecture_false",
+    "OAMD.Eccentricity.conjecture_fixed",
+    "OAMD.Eccentricity.order_bound",
+    "OAMD.Eccentricity.rook_mult",
+    "OAMD.Eccentricity.every_integer",
+    "OAMD.Eccentricity.mult_eq_dimEig",
+    "OAMD.Eccentricity.eq_eccMatrix"
+  ],
+  "origin": {
+    "text": "Zhao and You, arXiv:2409.07198v1, Conjecture 1 (page 19)",
+    "url": "https://arxiv.org/abs/2409.07198v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "7fa82e4580768090"
+}

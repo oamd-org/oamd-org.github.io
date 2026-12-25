@@ -1,0 +1,318 @@
+{
+ "id": "OAMD-2026-0027",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "c2e607533c4277dd06b6cb087cb3dbe0c9f1e0aa893b25d79b8a45c92e1af3fb",
+  "Audit.lean": "01735e4ad02593b9dfd180a34b8c5e62ef3881442c6204b9a2701e06579582ef"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 55,
+ "checked": 59,
+ "axioms": {
+  "OAMD.Gap.dEq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.g.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.lH": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.schwarz": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.lDer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.origin": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.fromF": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.factor": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.powDer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.pair": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.D.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.cayley": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.first": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.rewriteJ": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.lPos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.factors": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.inclusion": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.quotient": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.antiderivative": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.unique": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.unpow": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.cancel": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.series": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.solve": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.readoff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.monomial": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.holo": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.extend": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.contact": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.lcDer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.iterHolo": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.dEqIter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.equation": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.hypothesis": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.powMem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.shifts": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.den": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.expand": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.outer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.leading": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.dg.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.peel": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.lift": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.shift": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.term": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.coefficientDisk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.L.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.taylor": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.near": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.radial": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.upper": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.inner": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.same": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.scale": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.positive": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.lcHolo": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.fromP": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Gap.primitive": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 6.5,
+  "audit": 1.5,
+  "axioms": 2.7,
+  "replay": 477.8
+ }
+}

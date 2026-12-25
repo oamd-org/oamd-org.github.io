@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Four random points and three moments · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← Four random points and three moments</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the text and the Lean declaration that states or proves it.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the text</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The uniform law on [−1,1], as Lebesgue measure conditioned on the interval</td>
+<td><a href="lean.html#L1046">OAMD.FourNodes.unif</a> (line 1046)</td>
+</tr>
+<tr>
+<td>The event: moments of orders 1, 2, 3 within ε/√4 of the integrals of x, x², x³ (Section 1)</td>
+<td><a href="lean.html#L1074">OAMD.FourNodes.Match</a> (line 1074)</td>
+</tr>
+<tr>
+<td>The probability p(ε) (Section 2)</td>
+<td><a href="lean.html#L1078">OAMD.FourNodes.p</a> (line 1078)</td>
+</tr>
+<tr>
+<td>The true moments are 0, 1/3, 0 and √4 = 2, so the event is the one written in Section 2</td>
+<td><a href="lean.html#L1057">OAMD.FourNodes.moment</a> (line 1057), <a href="lean.html#L1080">OAMD.FourNodes.mem_Match</a> (line 1080)</td>
+</tr>
+<tr>
+<td><strong>Theorem</strong>, both bounds, for all 0 &lt; ε ≤ 1/100</td>
+<td><a href="lean.html#L1154">OAMD.FourNodes.four_nodes</a> (line 1154)</td>
+</tr>
+<tr>
+<td>Corollary, part 1: explicit error for 0 &lt; ε ≤ 1/100, and O(ε⁴ log(1/ε)) as ε → 0</td>
+<td><a href="lean.html#L1167">OAMD.FourNodes.four_nodes_error</a> (line 1167), <a href="lean.html#L1188">OAMD.FourNodes.four_nodes_isBigO</a> (line 1188)</td>
+</tr>
+<tr>
+<td>Corollary, part 2</td>
+<td><a href="lean.html#L1208">OAMD.FourNodes.four_nodes_limit</a> (line 1208)</td>
+</tr>
+<tr>
+<td>Corollary, part 3</td>
+<td><a href="lean.html#L1237">OAMD.FourNodes.four_nodes_leading</a> (line 1237), <a href="lean.html#L1253">OAMD.FourNodes.four_nodes_unbounded</a> (line 1253)</td>
+</tr>
+<tr>
+<td>Λ(ε) &gt; 0 for 0 &lt; ε ≤ 1/100, so the lower bound is not vacuous</td>
+<td><a href="lean.html#L956">OAMD.FourNodes.lam_pos</a> (line 956)</td>
+</tr>
+<tr>
+<td>p(ε) is a four-dimensional volume divided by 16 (used in Section 4)</td>
+<td><a href="lean.html#L1263">OAMD.FourNodes.p_volume</a> (line 1263), <a href="lean.html#L1107">OAMD.FourNodes.pi_unif</a> (line 1107)</td>
+</tr>
+<tr>
+<td>With sum zero, the third power sum vanishes exactly for two opposite pairs (Section 2)</td>
+<td><a href="lean.html#L1281">OAMD.FourNodes.opposite_pairs</a> (line 1281)</td>
+</tr>
+<tr>
+<td>Step 1: the linear map, its effect on volume, and p(ε) = vol(S)</td>
+<td><a href="lean.html#L589">OAMD.FourNodes.N</a> (line 589), <a href="lean.html#L543">OAMD.FourNodes.vol_preimage</a> (line 543), <a href="lean.html#L1118">OAMD.FourNodes.preimage_N</a> (line 1118), <a href="lean.html#L1147">OAMD.FourNodes.p_eq</a> (line 1147)</td>
+</tr>
+<tr>
+<td>Step 2: the cube imposes nothing</td>
+<td><a href="lean.html#L294">OAMD.FourNodes.support</a> (line 294)</td>
+</tr>
+<tr>
+<td>Step 3: 48 pieces of equal volume</td>
+<td><a href="lean.html#L565">OAMD.FourNodes.half</a> (line 565), <a href="lean.html#L648">OAMD.FourNodes.chambers</a> (line 648)</td>
+</tr>
+<tr>
+<td>Step 4: the coordinates (y, t, a, σ) with factor 1/2, and the description of D by (1) and (2)</td>
+<td><a href="lean.html#L76">OAMD.FourNodes.coord</a> (line 76), <a href="lean.html#L818">OAMD.FourNodes.vol_D</a> (line 818), <a href="lean.html#L846">OAMD.FourNodes.mem_D</a> (line 846)</td>
+</tr>
+<tr>
+<td>Section 5: the bound on R</td>
+<td><a href="lean.html#L340">OAMD.FourNodes.lin_part</a> (line 340)</td>
+</tr>
+<tr>
+<td>Section 5: upper bound, pointwise and integrated over σ</td>
+<td><a href="lean.html#L354">OAMD.FourNodes.upper</a> (line 354), <a href="lean.html#L896">OAMD.FourNodes.inner_upper</a> (line 896)</td>
+</tr>
+<tr>
+<td>Section 5: lower bound, pointwise and integrated over σ</td>
+<td><a href="lean.html#L440">OAMD.FourNodes.lower</a> (line 440), <a href="lean.html#L924">OAMD.FourNodes.inner_lower</a> (line 924)</td>
+</tr>
+<tr>
+<td>Section 6: the closed form of I(E, β)</td>
+<td><a href="lean.html#L229">OAMD.FourNodes.leading</a> (line 229), <a href="lean.html#L779">OAMD.FourNodes.model</a> (line 779)</td>
+</tr>
+<tr>
+<td>Section 6: the bounds for vol(S)</td>
+<td><a href="lean.html#L961">OAMD.FourNodes.volS_upper</a> (line 961), <a href="lean.html#L1000">OAMD.FourNodes.volS_lower</a> (line 1000)</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li><code>p e</code> is the measure of the event under the product of four copies of the uniform law. Independence is
+expressed by this product measure. The audit file adds a version for any four random variables whose joint law is that product.</li>
+<li>The logarithm is the natural logarithm. The name <code>lam e</code> stands for Λ(ε).</li>
+<li>In Lean the four points are numbered 0 to 3, and the new coordinates are stored in the order d, c, b, a. The letter <code>s</code> in
+<code>coord</code>, <code>mem_D</code>, <code>upper</code> and <code>lower</code> is the σ of the text.</li>
+<li><code>lean/Audit.lean</code> restates the theorem, the explicit error bound for the four-dimensional volume, the random-variable version, all the limits and
+the positivity of the lower bound in terms of Mathlib only, without the definitions of this study, and derives them from the declarations above.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>The consequence that the moment vector has no density bounded near the target (Section 2). Lean checks the limit it follows from.</li>
+<li>The explanation of near misses and the unit-square model in Section 1.</li>
+<li>The formula for the third power sum as a displayed identity in Section 2. It is a step inside the proof of <code>opposite_pairs</code>. The remaining condition u² + v² = 2/3 is written only.</li>
+<li>The decimal numbers in the worked example, and both numerical checks in <code>tests/</code>.</li>
+<li>Everything in Section 8: the comparison with the known density, the short derivation from it and the remark on saddle points.</li>
+<li>That the formal definitions match the wording of the source. We compared them by hand.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

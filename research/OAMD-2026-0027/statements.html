@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The first free coefficient of alpha-convex functions for nonpositive alpha · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← The first free coefficient of alpha-convex functions for nonpositive alpha</a></p><h1>What Lean checks</h1><article class="paper"><p>The first example in lean/Audit.lean states part (a) without using any definition of the study.
+The second does the same for part (b), and the third for the case n = 2, α &lt; −1.
+In Lean, <code>a</code> is the parameter α, and the coefficients are <code>p.coeff k</code> for a power series <code>p</code> of <code>f</code> at the origin.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theorem, part (a)</td>
+<td><a href="lean.html#L893">OAMD.Gap.coefficientDisk</a></td>
+<td>Equality of sets, for all real α ≤ 0 and all n ≥ 1</td>
+</tr>
+<tr>
+<td>Theorem, part (b)</td>
+<td><a href="lean.html#L1123">OAMD.Gap.unique</a></td>
+<td>At most one function for each boundary value. Existence is part (a)</td>
+</tr>
+<tr>
+<td>Kazantsev's hypothesis</td>
+<td><a href="lean.html#L936">OAMD.Gap.hypothesis</a></td>
+<td>For α &lt; −1, the maximum of the modulus of the third coefficient when the second is zero</td>
+</tr>
+<tr>
+<td>The class M_α</td>
+<td><a href="lean.html#L146">OAMD.Gap.J</a>, <a href="lean.html#L149">OAMD.Gap.Class</a></td>
+<td>The definition, with both denominators nonzero away from the origin</td>
+</tr>
+<tr>
+<td>Step 1, the formula for J</td>
+<td><a href="lean.html#L153">OAMD.Gap.rewriteJ</a></td>
+<td>J = P + α z P′/P</td>
+</tr>
+<tr>
+<td>Lemma 1</td>
+<td><a href="lean.html#L175">OAMD.Gap.inclusion</a></td>
+<td>Every real α</td>
+</tr>
+<tr>
+<td>Lemma 2, bound</td>
+<td><a href="lean.html#L503">OAMD.Gap.leading</a></td>
+<td>The bound 2</td>
+</tr>
+<tr>
+<td>Lemma 2, equality</td>
+<td><a href="lean.html#L966">OAMD.Gap.monomial</a></td>
+<td>The equality case, with the denominator cleared</td>
+</tr>
+<tr>
+<td>Step 2</td>
+<td><a href="lean.html#L610">OAMD.Gap.pair</a>, <a href="lean.html#L691">OAMD.Gap.upper</a></td>
+<td>The functions G and K, and the bound for every real α</td>
+</tr>
+<tr>
+<td>Lemma 3</td>
+<td><a href="lean.html#L722">OAMD.Gap.lift</a></td>
+<td>Membership in the class and all coefficients up to order n + 1</td>
+</tr>
+<tr>
+<td>Step 4</td>
+<td><a href="lean.html#L812">OAMD.Gap.inner</a></td>
+<td>The function p for −2 ≤ β ≤ 0</td>
+</tr>
+<tr>
+<td>Step 5, existence of p</td>
+<td><a href="lean.html#L838">OAMD.Gap.outer</a></td>
+<td>The function p for β &lt; −2, by a different argument</td>
+</tr>
+<tr>
+<td>Step 6</td>
+<td><a href="lean.html#L997">OAMD.Gap.fromP</a>, <a href="lean.html#L1049">OAMD.Gap.fromF</a></td>
+<td>P determines f, and J determines P when nα &lt; −2</td>
+</tr>
+</tbody>
+</table>
+<p>The argument for Step 5 in Lean uses <a href="lean.html#L357">OAMD.Gap.equation</a> for the differential equation and
+<a href="lean.html#L399">OAMD.Gap.positive</a> for the positive real part. These two results, and the other declarations before line 455, are taken from
+the study OAMD-2026-0002.</p>
+<p>Lean does not check:</p>
+<ul>
+<li>the integral formula for Q and Lemma 4 in the form given in the paper,</li>
+<li>part (c) of the theorem, that is, the explicit formulas for f, and Step 7,</li>
+<li>the worked example's formula for f (the radius 1/2 at n = 2, α = −3/2 is checked in lean/Audit.lean),</li>
+<li>the remarks on the second coefficient, the number 1/3 and positive α,</li>
+<li>any statement about earlier literature.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

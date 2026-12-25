@@ -1,0 +1,5 @@
+1. q = 0.619, 0.620, ..., 0.999: slopes outside [mu, L] found for 0 values of q
+   q = 987/1597  kappa = 17.944252  below the threshold, largest slope - L = 2.288e-07
+   q = 3/5  kappa = 16.000000  below the threshold, largest slope - L = 2.444e-02
+2. worked example, x_0, x_1, ...: 124, -46, -5/3, 32, -299/27, -20/81, 496/27 ; formula holds for 60 points
+3. identity behind (5) and positivity of the quadratic form: 2000 random rational points, no failure

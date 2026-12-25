@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on"
+abstract: "Polyak's heavy-ball method adds momentum to gradient descent. With its classical parameters it can fail on strongly convex functions. A 2026 preprint proved failure for functions of one variable, started without momentum, for condition numbers of at least 100, and asked about all values from 9+4√5 (about 17.94) on. The answer is yes, end point included: one explicit formula gives a run that approaches a cycle of three points. The failing start is delicate: in numerical tests, starts very close to it converge. Such cycles were known for runs with a push, and so was convergence from rest below 9+4√5."
+version: "OAMD-2026-0021-v1"
+date-released: "2026-12-25"
+keywords:
+  - "optimization"
+  - "heavy-ball-method"
+  - "momentum"
+  - "limit-cycles"
+  - "counterexample"
+url: "https://oamd-org.github.io/research/OAMD-2026-0021/"

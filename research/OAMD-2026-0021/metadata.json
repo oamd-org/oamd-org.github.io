@@ -1,0 +1,37 @@
+{
+  "id": "OAMD-2026-0021",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on",
+  "field": "Optimization",
+  "one_line": "On smooth strongly convex functions of one variable, Polyak's heavy ball can fail from rest at every condition number ≥ 9+4√5; below, convergence was known.",
+  "summary": "Polyak's heavy-ball method adds momentum to gradient descent. With its classical parameters it can fail on strongly convex functions. A 2026 preprint proved failure for functions of one variable, started without momentum, for condition numbers of at least 100, and asked about all values from 9+4√5 (about 17.94) on. The answer is yes, end point included: one explicit formula gives a run that approaches a cycle of three points. The failing start is delicate: in numerical tests, starts very close to it converge. Such cycles were known for runs with a push, and so was convergence from rest below 9+4√5.",
+  "topics": [
+    "optimization",
+    "heavy-ball-method",
+    "momentum",
+    "limit-cycles",
+    "counterexample"
+  ],
+  "targets": [
+    "OAMD.HeavyBallRest.fails_from_rest",
+    "OAMD.HeavyBallRest.converges",
+    "OAMD.HeavyBallRest.rest_convergence_iff"
+  ],
+  "origin": {
+    "text": "M. Hernanz, arXiv:2611.12310v2, Section D.4: \"Whether Polyak's tuning fails from rest in one dimension for every κ ≥ 9+4√5 remains open.\"",
+    "url": "https://arxiv.org/abs/2611.12310v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "11048ddf3a2aa3d8"
+}

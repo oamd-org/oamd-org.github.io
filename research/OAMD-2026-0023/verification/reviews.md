@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived every step of the proof, including the upper bound 6 − 4α, compared the quoted conjecture and definitions with the second version of the source, and evaluated the norms with its own program. It found no error and asked for no change.
+
+## Earlier work
+
+This session found that known theorems already refute the conjecture for n = 1, 2 and 3, so the study became a note whose new part is n ≥ 4. It also suggested the reduction behind the upper bound 6 − 4α. The author session wrote its own proof of that bound, and the mathematics reviewer checked it separately.
+
+## Independent re-derivation
+
+This session was given only the four claims and the source, not our proof. It proved all of them, for every real α in (0,1]. It warned that the case n = 1 is degenerate and should not carry the refutation, and it does not. The upper bound 6 − 4α was added later and is not covered by this check.

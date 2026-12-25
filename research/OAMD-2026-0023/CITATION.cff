@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "A conjectured Schwarzian norm fails: by known theorems for n ≤ 3, and by a Lean-checked proof for n ≥ 4"
+abstract: "The Schwarzian norm is a measure of how far an analytic function on the unit disc is from a Möbius map. A 2026 preprint conjectured its largest value among 1/n-convex functions. That value is too small for every n ≥ 1. For n = 1 this is classical, and for n = 2, 3 it follows from the preprint's own Theorem 2. For n = 2, z/√(1−z²) has norm 3, not at most 5/2. We add a proof for n ≥ 4, checked in Lean. The true maximum is unknown."
+version: "OAMD-2026-0023-v1"
+date-released: "2026-12-25"
+keywords:
+  - "schwarzian-derivative"
+  - "geometric-function-theory"
+  - "alpha-convex-functions"
+  - "counterexample"
+  - "extremal-problems"
+url: "https://oamd-org.github.io/research/OAMD-2026-0023/"

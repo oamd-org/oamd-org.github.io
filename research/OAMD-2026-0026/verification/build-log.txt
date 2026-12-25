@@ -1,0 +1,17 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'audit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_random' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

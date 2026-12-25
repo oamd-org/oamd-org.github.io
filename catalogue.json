@@ -349,6 +349,28 @@
     "sha256sums": "2db208786d3d2053239bd069b4eddceb405d15b78b3ef54384a819b7e0fda7c1"
   },
   {
+    "id": "OAMD-2026-0021",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on",
+    "field": "Optimization",
+    "one_line": "On smooth strongly convex functions of one variable, Polyak's heavy ball can fail from rest at every condition number ≥ 9+4√5; below, convergence was known.",
+    "topics": [
+      "optimization",
+      "heavy-ball-method",
+      "momentum",
+      "limit-cycles",
+      "counterexample"
+    ],
+    "lean_theorems": 31,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0021/",
+    "sha256sums": "00f593a8f56190d747d7aa9f8281ccb38f9e5ab5ff3d1916df1ac71e1bb7c754"
+  },
+  {
     "id": "OAMD-2026-0022",
     "version": 1,
     "date": "2026-12-25",
@@ -371,6 +393,28 @@
     "sha256sums": "e49f17bf15fcc0d2fca98bd0e66f23dbd7f94241d44bedb508b55d826661019b"
   },
   {
+    "id": "OAMD-2026-0023",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "A conjectured Schwarzian norm fails: by known theorems for n ≤ 3, and by a Lean-checked proof for n ≥ 4",
+    "field": "Complex analysis",
+    "one_line": "A conjectured maximum Schwarzian norm of 1/n-convex functions is wrong: known theorems show it for n ≤ 3, our Lean-checked proof for n ≥ 4.",
+    "topics": [
+      "schwarzian-derivative",
+      "geometric-function-theory",
+      "alpha-convex-functions",
+      "counterexample",
+      "extremal-problems"
+    ],
+    "lean_theorems": 58,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0023/",
+    "sha256sums": "ea4dc67fc4848c5dafcbcb631f33379892d82e2c18350f87a0820f5d694e3769"
+  },
+  {
     "id": "OAMD-2026-0024",
     "version": 1,
     "date": "2026-12-25",
@@ -391,5 +435,70 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
     "sha256sums": "c3bab5f26bd1b71e669902917abcfffd4dad0e8137db00ab20ed05bfc01ad8bb"
+  },
+  {
+    "id": "OAMD-2026-0025",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Which eigenvalues can fill the eccentricity spectrum of a graph?",
+    "field": "Spectral graph theory",
+    "one_line": "When all but i eccentricity eigenvalues of a large connected graph agree, they equal −2, −1 or 0 if i is fixed, not always otherwise.",
+    "topics": [
+      "eccentricity-matrix",
+      "eigenvalue-multiplicity",
+      "counterexample",
+      "rooks-graph",
+      "graph-spectra"
+    ],
+    "lean_theorems": 43,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0025/",
+    "sha256sums": "501268d912d0b2f28573dab197623c873f53452dd6829c00bf3de957ff174a56"
+  },
+  {
+    "id": "OAMD-2026-0026",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Four random points and three moments",
+    "field": "Probability",
+    "one_line": "Four independent uniform points on [−1,1] match the first three moments within ε/2 with probability 3ε³(log(1/ε)+log(2/√3)+3/2), up to relative error O(ε).",
+    "topics": [
+      "small-ball-probability",
+      "quadrature",
+      "random-designs",
+      "moments",
+      "asymptotics"
+    ],
+    "lean_theorems": 56,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0026/",
+    "sha256sums": "e1c4ec4539b313f14f1535f3160d09aa52dc0f793565b77a11fca1c94c6828b3"
+  },
+  {
+    "id": "OAMD-2026-0027",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The first free coefficient of alpha-convex functions for nonpositive alpha",
+    "field": "Complex analysis",
+    "one_line": "If a₂ to aₙ vanish, the possible values of aₙ₊₁ for alpha-convex functions with alpha ≤ 0 fill an explicit disk, confirming Kazantsev’s 2018 hypothesis.",
+    "topics": [
+      "geometric-function-theory",
+      "alpha-convex-functions",
+      "coefficient-bounds",
+      "sharp-constants"
+    ],
+    "lean_theorems": 55,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0027/",
+    "sha256sums": "9ebd9a2a0f64247e60729f2d010e84401f8da99987aaca2bbca0395179d58226"
   }
 ]

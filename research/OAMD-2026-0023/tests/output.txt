@@ -1,0 +1,24 @@
+1. exact inequality and closed form: k = 1..200 ok
+2. Schwarzian of f against the formula: largest difference below 1e-7: True
+3.  n   conjectured   |Sf(r)|(1-r^2)^2 at r = 0.999
+    1   0.000000      2.000000
+    2   2.500000      2.820986
+    3   3.555556      3.631013
+    4   4.125000      4.150717
+    5   4.480000      4.490980
+    6   4.722222      4.727660
+    8   5.031250      5.033026
+   10   5.220000      5.220743
+4.  n   conjectured   V(1)        max V(c)    at c
+    2   2.500000      2.500000    3.538474    0.6332
+    3   3.555556      3.555556    4.233833    0.6830
+    4   4.125000      4.125000    4.623724    0.7090
+    5   4.480000      4.480000    4.872700    0.7250
+   10   5.220000      5.220000    5.408034    0.7583
+    V(1/2) = 3.3961, 3.9879, 4.3323 for n = 2, 3, 4, equal to the closed forms in Section 7
+5. z/(1-z^2) gives a3 = 1/(1+2a); the printed function (g3 = 1/3) gives a third of that
+5b. upper bound: 200000 random cases, none above 2 + 4 beta
+6.  n   largest value in a random search with up to three points
+    2   3.5383
+    3   4.2338
+    4   4.6237

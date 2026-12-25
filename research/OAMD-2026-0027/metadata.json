@@ -1,0 +1,37 @@
+{
+  "id": "OAMD-2026-0027",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The first free coefficient of alpha-convex functions for nonpositive alpha",
+  "field": "Complex analysis",
+  "one_line": "If a₂ to aₙ vanish, the possible values of aₙ₊₁ for alpha-convex functions with alpha ≤ 0 fill an explicit disk, confirming Kazantsev’s 2018 hypothesis.",
+  "summary": "Alpha-convex functions are analytic functions on the unit disk, on a scale that includes starlike and convex functions. Suppose that such a function begins z + a zⁿ⁺¹. Which values can a take? For every real alpha at most 0 and every n at least 1, the answer is a closed disk about zero with an explicit radius. Each boundary value belongs to exactly one function, given by a formula. For n = 2 and alpha below −1 this confirms that a bound proved by Kazantsev in 2018 is sharp.",
+  "topics": [
+    "geometric-function-theory",
+    "alpha-convex-functions",
+    "coefficient-bounds",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.Gap.coefficientDisk",
+    "OAMD.Gap.unique",
+    "OAMD.Gap.hypothesis"
+  ],
+  "origin": {
+    "text": "A. V. Kazantsev, On some \"collateral\" effects in the alpha-convex theory (2018), Hypothesis in Section 2",
+    "url": "https://doi.org/10.1134/S199508021809041X"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra",
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "478d4a94279fa6ec"
+}

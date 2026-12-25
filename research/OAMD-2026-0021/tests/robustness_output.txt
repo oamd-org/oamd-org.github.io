@@ -1,0 +1,17 @@
+1. floating point, start 124: more than 1 away from the cycle at step 174 ; x_300 = 5.262599
+   random starts in [-200, 200] that reach the minimiser: 3000 of 3000
+   400 digits, start 124, x_898, x_899, x_900: -5.0000 -0.0000 16.0000
+   400 digits, start 124 + 1e-20 : distance to the minimiser after 3000 steps 0e+00
+   400 digits, start 124 + -1e-20 : distance to the minimiser after 3000 steps 0e+00
+   400 digits, start 124 + 1e-3 : distance to the minimiser after 3000 steps 0e+00
+   400 digits, start 124 + -1e-3 : distance to the minimiser after 3000 steps 0e+00
+   400 digits, start 124 + 1 : distance to the minimiser after 3000 steps 0e+00
+   400 digits, start 124 + -1 : distance to the minimiser after 3000 steps 0e+00
+2. 500 digits: distance to the minimiser, exact start after 300 steps; starts moved by +-1e-20 and +-1e-2 after 3000 steps
+   kappa = 9+4sqrt5 : 1e+00 0e+00 0e+00 0e+00 0e+00
+   kappa = 18 : 1e+00 0e+00 0e+00 0e+00 0e+00
+   kappa = 25 : 1e+00 0e+00 0e+00 0e+00 0e+00
+   kappa = 49 : 1e+00 0e+00 0e+00 0e+00 0e+00
+   kappa = 75 : 1e+00 2e-272 8e-273 2e-299 7e-300
+   kappa = 100 : 2e+00 1e-236 1e-236 2e-259 7e-260
+   kappa = 1000 : 2e+00 3e-75 1e-75 1e-82 9e-83

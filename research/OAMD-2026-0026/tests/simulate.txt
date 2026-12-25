@@ -1,0 +1,3 @@
+eps 0.05  hits 3486762  p = 1.7434e-03  standard error 9.3e-07
+eps 0.02  hits 266904  p = 1.3345e-04  standard error 2.6e-07
+eps 0.01  hits 37553  p = 1.8776e-05  standard error 9.7e-08

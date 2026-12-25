@@ -1,0 +1,16 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.SchwarzianNorm.simple_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SchwarzianNorm.simple_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SchwarzianNorm.exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.SchwarzianNorm.conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

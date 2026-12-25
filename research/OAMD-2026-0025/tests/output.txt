@@ -1,0 +1,33 @@
+Rook's graphs
+  3 x 3: n = 9, eccentricities [2], eigenvalue 2 has multiplicity 4 (not more than n/2)
+  4 x 4: n = 16, eccentricities [2], eigenvalue 2 has multiplicity 9 (more than n/2)
+  5 x 5: n = 25, eccentricities [2], eigenvalue 2 has multiplicity 16 (more than n/2)
+  6 x 6: n = 36, eccentricities [2], eigenvalue 2 has multiplicity 25 (more than n/2)
+  7 x 7: n = 49, eccentricities [2], eigenvalue 2 has multiplicity 36 (more than n/2)
+  3 x 5: n = 15, eccentricities [2], eigenvalue 2 has multiplicity 8 (more than n/2)
+  4 x 4, all eigenvalues: {18: 1, 2: 9, -6: 6}
+Other products
+  K5 x K5 x K5: n = 125, eccentricities [3], eigenvalue -3 has multiplicity 64 (more than n/2)
+  K_(6,6) x K6: n = 72, eccentricities [3], eigenvalue 3 has multiplicity 50 (more than n/2)
+  K_(6,6): n = 12, eccentricities [2], eigenvalue -2 has multiplicity 10 (more than n/2)
+Paths
+  eigenvalue 0 has multiplicity at least n - 4 for n = 6, ..., 12
+Triangular graphs
+  T_5: n = 10, eccentricities [2], eigenvalue 2 has multiplicity 5 (not more than n/2)
+  T_6: n = 15, eccentricities [2], eigenvalue 2 has multiplicity 9 (more than n/2)
+  T_7: n = 21, eccentricities [2], eigenvalue 2 has multiplicity 14 (more than n/2)
+  T_8: n = 28, eccentricities [2], eigenvalue 2 has multiplicity 20 (more than n/2)
+  T_9: n = 36, eccentricities [2], eigenvalue 2 has multiplicity 27 (more than n/2)
+  T_10: n = 45, eccentricities [2], eigenvalue 2 has multiplicity 35 (more than n/2)
+Examples that follow from theorems of Ashokan and Chithra
+  from K_8 and one vertex: n = 37, eccentricities [2, 3, 4], eigenvalue 4 has multiplicity 20 (more than n/2)
+  from K_(7,7): n = 63, eccentricities [2, 3], eigenvalue 3 has multiplicity 36 (more than n/2)
+Disjoint edges
+  n = 13: v = 6, eigenvalue -4 has multiplicity 7
+  n = 16: v = 7, eigenvalue -4 has multiplicity 9
+  n = 40: v = 10, eigenvalue -4 has multiplicity 30
+  multiplicity n - v, more than n/2, for every n = 13, ..., 40
+Bounds
+  3183 connected graphs (all labelled graphs with 2 to 5 vertices, random ones with 6 to 9)
+  1062 pairs of a graph and an integer eigenvalue from -10 to 10 outside -2, -1, 0
+  n <= (i+1)^4 always, and n <= i(i+3)/2 whenever the eigenvalue is above -3
