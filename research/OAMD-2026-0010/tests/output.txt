@@ -1,0 +1,28 @@
+1. The ten-vertex hypergraph
+   edges: 11 - all of size 4
+   nontrivial cuts: 511 - each crossed by at least one edge, so connected
+   cuts crossed by exactly one edge: 1
+   that cut: {0,1,2,3,4} | {5,6,7,8,9}  crossing edge: {0,1,5,6}
+   split of that edge: (2, 2)
+   least number of crossing edges over all other cuts: 4
+2. The 1-bridges and their plateau partitions
+   1-bridge {0,1,5,6}  components after deletion: ['{0,1,2,3,4}', '{5,6,7,8,9}']
+   all nontrivial plateau partitions: [(2, 2)]
+   a partition with smallest part 1 occurs: False
+3. The general construction
+   r=4 k=1: 10 vertices, 11 edges, connected, bridge splits 2-2, sets with one relevant edge: 2, with r-1 vertices inside: 0
+   r=4 k=2: 10 vertices, 61 edges, connected, bridge splits 2-2, sets with one relevant edge: 1, with r-1 vertices inside: 0
+   r=5 k=1: 12 vertices, 13 edges, connected, bridge splits 2-3, sets with one relevant edge: 2, with r-1 vertices inside: 0
+   r=5 k=2: 12 vertices, 103 edges, connected, bridge splits 2-3, sets with one relevant edge: 1, with r-1 vertices inside: 0
+   r=5 k=3: 12 vertices, 403 edges, connected, bridge splits 3-2, sets with one relevant edge: 1, with r-1 vertices inside: 0
+   r=6 k=1: 14 vertices, 15 edges, connected, bridge splits 2-4, sets with one relevant edge: 2, with r-1 vertices inside: 0
+   r=6 k=2: 14 vertices, 162 edges, connected, bridge splits 2-4, sets with one relevant edge: 1, with r-1 vertices inside: 0
+   r=6 k=3: 14 vertices, 897 edges, connected, bridge splits 3-3, sets with one relevant edge: 1, with r-1 vertices inside: 0
+   r=6 k=4: 14 vertices, 2122 edges, connected, bridge splits 4-2, sets with one relevant edge: 1, with r-1 vertices inside: 0
+4. Saturated hosts of the ten-vertex hypergraph
+   two disjoint complete blocks of five, new edge of type (2, 2): 100 of 100 create a copy
+   two disjoint complete blocks of five, new edge of type (3, 1): 0 of 100 create a copy
+   greedy hosts on 10 vertices starting from nothing: 6 of 6 connected
+   greedy hosts on 10 vertices starting from two blocks of five: 6 of 6 connected
+   greedy hosts on 11 vertices starting from two blocks of five: 3 of 3 connected
+all checks passed

@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "A counterexample to a conjecture on tight saturated hypergraphs"
+abstract: "A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. Our smallest example joins two complete blocks of five vertices by one edge. What matters is how a bridge is split, not only whether one exists. For r ≥ 3 we do not settle the case k = r−1."
+version: "OAMD-2026-0010-v1"
+date-released: "2026-12-25"
+keywords:
+  - "hypergraphs"
+  - "saturation"
+  - "counterexample"
+  - "extremal-combinatorics"
+  - "connectivity"
+url: "https://oamd-org.github.io/research/OAMD-2026-0010/"

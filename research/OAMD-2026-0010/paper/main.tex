@@ -1,0 +1,413 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,color}
+\linespread{1.00}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfinfo{/Title (A counterexample to a conjecture on tight saturated hypergraphs) /Author (OAMD - AI-generated mathematics)}
+\setlength{\textwidth}{158mm}
+\setlength{\textheight}{237mm}
+\setlength{\oddsidemargin}{0mm}
+\setlength{\topmargin}{-10mm}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{14pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\definecolor{ink}{rgb}{0.05,0.28,0.27}
+\makeatletter
+\def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0010\hfill EXTREMAL HYPERGRAPH THEORY\qquad \thepage}
+\makeatother
+\newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\bridgeless}{\text{-bridgeless}}
+\newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
+
+\begin{document}
+{\LARGE\bfseries A counterexample to a conjecture on\\[2pt] tight saturated hypergraphs\par}
+{\large\itshape Ten vertices, eleven edges, and a bridge that is split the wrong way\par}
+\medskip\hrule\medskip
+\textbf{Summary.} Cooper, Desai and Sahay proved that if a forbidden hypergraph has
+no ``$k$-bridge'', then every saturated host is ``$k$-tight''. They conjectured that the
+converse holds for connected forbidden hypergraphs. We show that the converse fails for
+every edge size $r\ge4$ and every $k$ with $1\le k\le r-2$. The smallest case of our
+construction has ten vertices and eleven edges, and its proof fits on one page.
+
+\topic{1. The question}
+Fix $r\ge2$. An \textbf{$r$-graph} $G$ is a finite vertex set $V(G)$ with a set $E(G)$ of
+$r$-element subsets, called \textbf{edges}. The definitions below are those of the source
+[1]. We give the preprint number first and the journal number second. Throughout,
+$1\le k\le r-1$.
+
+\textbf{Connected.} For every division of the vertices into two nonempty parts, some edge
+meets both parts. We say that such an edge \textbf{crosses} the division. The source uses the
+word without a definition. This is the usual meaning, and it agrees with Remark 1.17 (Remark
+1.27) there, which says that $1$-tight and connected are the same for graphs with an edge.
+
+\textbf{$k$-tight} (Definition 1.4, Definition 1.26, due to Nikiforov [2]). $G$ has an
+edge, and for every proper subset $U$ of $V(G)$ that contains an edge of $G$ there is an
+edge $e$ with $k\le|e\cap U|\le r-1$.
+
+\textbf{$k$-bridge} (Definition 1.5, Definition 1.31). An edge $e$ for which the vertices
+can be divided into parts $A$ and $B$ so that $e$ is the only edge with $|e\cap A|\ge k$ and
+$e\cap B\ne\emptyset$. An $r$-graph without a $k$-bridge is \textbf{$k$-bridgeless}.
+
+\textbf{$F(H)$.} The family of all $r$-graphs that contain no copy of $H$. A copy is given
+by an injective map of vertices that sends edges to edges. It need not be induced.
+
+\textbf{$k$-tight family} (Definition 1.6, Definition 1.33). A family in which every
+edge-maximal member is $k$-tight.
+
+For $k=1$ and a graph with at least one edge, being $1$-tight is the same as being
+connected. If no edge crosses a division, then every edge lies in one of the two parts, so
+one part contains an edge and shows that $G$ is not $1$-tight. The other direction is
+immediate.
+
+\textbf{The conjecture} (Conjecture 1.11 of the preprint, Conjecture 1.36 of the journal
+version). Let $H$ be a connected $r$-graph and let $1\le k\le r-1$. Then
+\[
+H\text{ is }k\bridgeless\quad\Longleftrightarrow\quad F(H)\text{ is a }k\text{-tight family}.
+\]
+The direction from left to right is a theorem of the same authors (Theorem 1.10, Theorem
+1.34), and it stands. We refute the direction from right to left.
+
+\textbf{What ``edge-maximal'' means.} We call $G$ \textbf{$H$-saturated} if it contains no
+copy of $H$, but adding any missing edge on the same vertices creates one. This is how the
+source's proofs use the word edge-maximal. The sentence that introduces the word says more,
+namely that $G$ contains every $H$-free $r$-graph on the same vertex set.
+
+\emph{Why the counterexample works under both readings.} If $G$ is $H$-free and contains
+every $H$-free $r$-graph on its vertex set, then adding a missing edge gives an $r$-graph
+not contained in $G$, which must therefore contain $H$, so $G$ is $H$-saturated. Hence a
+statement about all $H$-saturated hosts, such as the theorems below, covers the edge-maximal
+hosts in either sense.
+
+\newpage
+\topic{2. The theorems}
+\textbf{Theorem 1 (ten vertices).} \emph{Let $L=\{0,1,2,3,4\}$ and $R=\{5,6,7,8,9\}$. Let
+$H$ be the $4$-graph on these ten vertices whose edges are the five $4$-subsets of $L$, the
+five $4$-subsets of $R$, and the joining edge $j=\{0,1,5,6\}$. Then $H$ is connected and $j$
+is a $1$-bridge of $H$, but every $H$-saturated $4$-graph with at least one edge is
+$1$-tight, that is, connected.}
+
+\begin{center}
+\setlength{\unitlength}{1mm}
+\begin{picture}(110,38)
+\color{ink}\linethickness{0.35mm}
+\qbezier(0,18)(0,36)(22,36)
+\qbezier(22,36)(44,36)(44,18)
+\qbezier(44,18)(44,0)(22,0)
+\qbezier(22,0)(0,0)(0,18)
+\qbezier(66,18)(66,36)(88,36)
+\qbezier(88,36)(110,36)(110,18)
+\qbezier(110,18)(110,0)(88,0)
+\qbezier(88,0)(66,0)(66,18)
+\qbezier(24,18)(24,26)(55,26)
+\qbezier(55,26)(86,26)(86,18)
+\qbezier(86,18)(86,10)(55,10)
+\qbezier(55,10)(24,10)(24,18)
+\color{black}
+\put(31,18){\makebox(0,0){$\bullet$}}
+\put(31,14.4){\makebox(0,0){\small$0$}}
+\put(37,18){\makebox(0,0){$\bullet$}}
+\put(37,14.4){\makebox(0,0){\small$1$}}
+\put(73,18){\makebox(0,0){$\bullet$}}
+\put(73,14.4){\makebox(0,0){\small$5$}}
+\put(79,18){\makebox(0,0){$\bullet$}}
+\put(79,14.4){\makebox(0,0){\small$6$}}
+\put(14,27){\makebox(0,0){$\bullet$}}
+\put(17,27){\makebox(0,0){\small$2$}}
+\put(9,18){\makebox(0,0){$\bullet$}}
+\put(12,18){\makebox(0,0){\small$3$}}
+\put(14,9){\makebox(0,0){$\bullet$}}
+\put(17,9){\makebox(0,0){\small$4$}}
+\put(96,27){\makebox(0,0){$\bullet$}}
+\put(93,27){\makebox(0,0){\small$7$}}
+\put(101,18){\makebox(0,0){$\bullet$}}
+\put(98,18){\makebox(0,0){\small$8$}}
+\put(96,9){\makebox(0,0){$\bullet$}}
+\put(93,9){\makebox(0,0){\small$9$}}
+\put(22,31){\makebox(0,0){$L$}}
+\put(88,31){\makebox(0,0){$R$}}
+\put(55,18){\makebox(0,0){$j$}}
+\end{picture}
+
+\small The example. All $4$-subsets of $L$ and all $4$-subsets of $R$ are edges, and $j$ joins
+the blocks.
+\end{center}
+
+\textbf{Theorem 2 (general case).} \emph{Let $r\ge4$ and $1\le k\le r-2$. There is a connected
+$r$-graph $H$ on $2r+2$ vertices that has a $k$-bridge, although every $H$-saturated
+$r$-graph with at least one edge is $k$-tight.}
+
+So $F(H)$ is a $k$-tight family and $H$ is not $k$-bridgeless. The conjecture is false for
+every pair $(r,k)$ with $r\ge4$ and $1\le k\le r-2$.
+
+The condition ``with at least one edge'' needs a word. The definition of $k$-tight requires an
+edge, and an $r$-graph on fewer than $r$ vertices has none, although it is edge-maximal. Read
+literally, no family $F(H)$ would be $k$-tight, and the source's own theorem would fail. We
+therefore leave out hosts with fewer than $r$ vertices, as the source evidently intends. No
+other host is excluded. On $r$ or more vertices a single edge does not contain $H$, because
+$H$ has several edges, so a saturated host is never empty.
+
+\topic{3. A worked example}
+To see what goes wrong with the converse, try to build a disconnected saturated host for the
+$H$ of Theorem 1. The natural attempt is to take two separate complete blocks, for example
+all $4$-subsets of $L$ and all $4$-subsets of $R$, ten edges in total. This host is $H$-free,
+since $H$ has eleven edges.
+
+There are $210$ four-element subsets of the ten vertices, so $200$ are missing. Of these,
+$\binom52\binom52=100$ take two vertices from each block, and adding any one of them gives a
+copy of $H$. The other $100$ take three vertices from one block and one from the other.
+Adding one of those gives no copy of $H$: the new graph again has eleven edges, so a copy
+would use all of them, but $H$ has no division crossed by a single edge that is split three
+against one. The host is therefore not saturated.
+
+Now extend it to a saturated host on the same ten vertices. No edge taking two vertices from
+each block may be added, since that would complete a copy of $H$. So the extension must
+contain an edge of the second type, and that edge connects the two blocks. The proof shows
+that this happens for every host, not only for complete blocks.
+
+\newpage
+\topic{4. Proof of Theorem 1}
+\textbf{Step 1. Divisions of $H$ crossed by at most one edge.} Suppose a division separates
+two vertices $x,y$ of the block $L$. The edges inside $L$ are obtained by leaving out one
+vertex of $L$. Leaving out any of the three vertices other than $x$ and $y$ gives an edge
+that contains both $x$ and $y$, so at least three edges cross the division. The same holds
+for $R$. Hence a division crossed by at most one edge keeps $L$ together and $R$ together,
+and it can only be the division into $L$ and $R$. The edges inside a block do not cross it.
+The edge $j=\{0,1,5,6\}$ does, with two vertices on each side.
+
+This proves three facts. Every division is crossed by some edge, so $H$ is connected. The
+edge $j$ is a $1$-bridge. And whenever a division is crossed by exactly one edge, that edge
+is split \textbf{two against two}.
+
+\textbf{Step 2. What a disconnected saturated host would force.} Suppose an $H$-saturated
+$4$-graph $G$ has an edge but is not connected. Divide its vertices into nonempty parts $U$
+and $W$ that no edge crosses, named so that $U$ contains an edge $a$. Choose three vertices
+of $a$ and one vertex $w$ of $W$, and let $f$ be the set of these four vertices. It crosses
+the division, so it is not an edge of $G$.
+
+Since $G$ is saturated, adding $f$ creates a copy of $H$, given by an injective map $\varphi$
+from the vertices of $H$ to those of $G$. The copy must use $f$, because $G$ alone contains
+no copy. So $f=\varphi(e)$ for some edge $e$ of $H$.
+
+Divide the vertices of $H$ according to whether $\varphi$ sends them to $U$ or to $W$. Every
+edge of $H$ other than $e$ is sent to an edge of $G$, so it does not cross this division.
+The edge $e$ is sent to $f$, so it does cross, and it is split \textbf{three against one}.
+
+\textbf{Step 3. Conclusion.} Step 2 gives a division of $H$ crossed by exactly one edge,
+which is split three against one. Step 1 says that such an edge is split two against two.
+This is a contradiction, so $G$ is connected. \qed
+
+\topic{5. The division that a saturated host forces}
+The second step works for all $r$ and $k$. For an $r$-graph $H$ and a set $A$ of its
+vertices write
+\[
+C(A)=\{e\in E(H):k\le|e\cap A|\le r-1\}.
+\]
+An edge has at most $r-1$ vertices in $A$ exactly when it has a vertex outside $A$. So $e$
+is a $k$-bridge exactly when $C(A)=\{e\}$ for some $A$.
+
+\textbf{Lemma 3.} \emph{Let $1\le k\le r-1$, let $H$ be an $r$-graph, and let $G$ be an
+$H$-saturated $r$-graph that has an edge but is not $k$-tight. Then there are a set $A$ of
+vertices of $H$ and an edge $e$ of $H$ with}
+\[
+C(A)=\{e\}\qquad\text{and}\qquad|e\cap A|=r-1.
+\]
+\emph{Proof.} Since $G$ is not $k$-tight, there is a proper subset $U$ of $V(G)$ that
+contains an edge $a$ of $G$, while no edge of $G$ has between $k$ and $r-1$ vertices in $U$.
+Take $r-1$ vertices of $a$ and one vertex outside $U$, and let $f$ be the resulting set. It
+has $r-1$ vertices in $U$, so it is not an edge of $G$. Adding it creates a copy of $H$ by an
+injective map $\varphi$, and $f=\varphi(e)$ for some edge $e$ of $H$. Let $A$ be the set of
+vertices that $\varphi$ sends into $U$. Then $|g\cap A|=|\varphi(g)\cap U|$ for every edge
+$g$ of $H$. For $g=e$ this number is $r-1$. For $g\ne e$ the set $\varphi(g)$ is an edge of
+$G$, so $g$ is not in $C(A)$. \qed
+
+This is the argument by which the source proves its own direction of the equivalence. There
+the conclusion is only that $e$ is a $k$-bridge. We keep the additional information that $e$
+has exactly $r-1$ vertices in $A$. A $k$-bridge whose split is never of this kind does not
+produce a host that fails to be $k$-tight.
+
+\topic{6. The construction for all $r\ge4$ and $1\le k\le r-2$}
+Let $P$ and $Q$ be disjoint sets of $r+1$ vertices each, and put $m=\max(k,2)$. Then
+$2\le m\le r-2$. The $r$-graph $H$ on $P\cup Q$ has these edges:
+
+\quad$\bullet$ every $r$-subset of $P$,
+
+\quad$\bullet$ every $r$-subset of $P\cup Q$ with fewer than $k$ vertices in $P$,
+
+\quad$\bullet$ one joining edge $j$ with $m$ vertices in $P$ and $r-m$ vertices in $Q$.
+
+The second item includes all $r$-subsets of $Q$, so both blocks $P$ and $Q$ are complete. For
+$k=1$ it contains nothing else, and $r=4$, $k=1$ is the example of Theorem 1.
+
+\textbf{Step 1. $H$ is connected and $j$ is a $k$-bridge.} Two vertices of the same block lie
+in a common edge inside that block. So a division crossed by no edge keeps both blocks
+together, and $j$ crosses the division into $P$ and $Q$. Hence $H$ is connected. Next,
+$C(P)=\{j\}$: the edges inside $P$ have $r$ vertices in $P$, those of the second kind have
+fewer than $k$, and $j$ has $m$, where $k\le m\le r-1$.
+
+\textbf{Step 2. No set $A$ is as in Lemma 3.} Suppose that $C(A)=\{f\}$ and $|f\cap A|=r-1$.
+We derive a contradiction in every case.
+
+\emph{(a) Each block is contained in $A$ or has fewer than $k$ vertices in $A$.} Let $X$ be a
+block with $t$ vertices in $A$, and suppose $k\le t\le r$. If $t\le r-1$, there are at least
+two vertices of $X$ outside $A$. Leaving out either one gives an edge inside $X$ with $t$
+vertices in $A$. These are two different edges in $C(A)$. If $t=r$, leaving out either of two
+vertices of $X\cap A$ gives two different edges with $r-1$ vertices in $A$. Both contradict
+$C(A)=\{f\}$.
+
+\emph{(b) Both blocks have fewer than $k$ vertices in $A$.} Let $T=f\cap A$, a set of $r-1$
+vertices. It has fewer than $k$ vertices in $P$. At least two vertices of $Q$ lie outside
+$A$. Adding either of them to $T$ gives an edge of the second kind with $r-1$ vertices in
+$A$. Again $C(A)$ has two different elements.
+
+\emph{(c) $Q$ is contained in $A$ and $P$ has fewer than $k$ vertices in $A$.} If $k=1$, then
+$A=Q$, so $f$ has $r-1$ vertices in $Q$ and exactly one in $P$. But the edges of $H$ have $r$,
+$0$ or $m=2$ vertices in $P$. If $k\ge2$, choose a vertex $x$ of $P$ outside $A$. For every
+$(r-1)$-subset $T$ of $Q$ the set $T\cup\{x\}$ has one vertex in $P$, so it is an edge, and it
+has $r-1$ vertices in $A$. There is more than one choice of $T$, a contradiction.
+
+\emph{(d) $P$ is contained in $A$ and $Q$ has fewer than $k$ vertices in $A$.} If $A=P$, then
+$f=j$ by Step 1, and $|j\cap A|=m\le r-2$, a contradiction. Otherwise $Q$ has a vertex $c$ in
+$A$, which forces $k\ge2$. Take $k-1$ vertices of $P$, the vertex $c$, and $r-k$ vertices of
+$Q$ outside $A$. There are enough of the latter, because more than $r+1-k$ vertices of $Q$ lie
+outside $A$. The resulting set has $k-1$ vertices in $P$, so it is an edge. It has exactly $k$
+vertices in $A$, so it is in $C(A)$ and equals $f$. But $f$ has $r-1>k$ vertices in $A$.
+
+\emph{(e) Both blocks are contained in $A$.} Then every edge has $r$ vertices in $A$, and
+$C(A)$ is empty.
+
+By (a) these cases are exhaustive. By Lemma 3 every $H$-saturated $r$-graph with an edge is
+$k$-tight. This proves Theorem 2. \qed
+
+\topic{7. A related remark in the source}
+Remark 7.2 of the preprint, Remark 7.3 of the journal version, concerns the case $k=1$. Let
+$\lambda$ be a way to write $r$ as a sum of at least two positive integers
+$\lambda_1\ge\dots\ge\lambda_\ell$. The source calls an edge $e$ of $H$ a
+\textbf{$\lambda$-plateau} if deleting $e$ leaves a disjoint union of hypergraphs
+$H_1,\dots,H_\ell$ with $|e\cap V(H_i)|=\lambda_i$ for each $i$. The remark says that a
+$1$-bridge is a $\lambda$-plateau for some $\lambda$ with $\lambda_\ell=1$.
+
+In the example of Theorem 1 the edge $j$ is a $1$-bridge. Deleting it leaves exactly two
+connected pieces, on $L$ and on $R$, and $j$ has two vertices in each. So the only possible
+partition is $\lambda=(2,2)$, and its smallest part is $2$. The remark therefore does not hold
+for this example. Deleting a $1$-bridge separates the two parts of a
+division that only it crosses, so it is always a $\lambda$-plateau for some $\lambda$. But the
+smallest part need not be $1$. The proofs of the source's theorems that we read do not cite
+the remark. In particular its partial converse (Theorem 7.1, Theorem 7.6) assumes plateaus for
+all relevant partitions, including $(3,1)$ here, and is consistent with our example.
+
+\topic{8. Which cases remain}
+\begin{center}
+\begin{tabular}{lll}
+Pair $(r,k)$ & Converse direction & Source\\\hline
+$r=2$, $k=1$ & true & Corollaries 1.12 and 1.37 of [1]\\
+$r=3$, $k=1$ & true & short argument below\\
+$r\ge4$, $1\le k\le r-2$ & false & Theorem 2\\
+$r\ge3$, $k=r-1$ & not settled here &
+\end{tabular}
+\end{center}
+\emph{The case $r=3$, $k=1$.} Let $H$ be a connected $3$-graph on $h$ vertices with at least
+two edges and a $1$-bridge $e$. Some division into parts $A$ and $B$ is crossed by $e$ alone,
+and we may assume that $e$ has two vertices in $A$ and one in $B$. Let $q$ be the larger of
+$|A|$ and $|B|$, so $q<h$. If $q\le2$, then neither part contains an edge and $e$ is the only
+edge, which we excluded. So $q\ge3$. Let $G$ consist of two disjoint complete $3$-graphs on $q$
+vertices each. It has edges, it is disconnected, and it is $H$-free because $H$ is connected
+and has more than $q$ vertices. A missing edge has two vertices in one block and one in the
+other. Map $e$ onto it, with $A$ going into the first of these blocks and $B$ into the second.
+All other edges of $H$ lie inside $A$ or inside $B$ and are sent to edges of $G$. So $G$ is
+$H$-saturated and not $1$-tight. If $H$ has only one edge, a host on three or more vertices is
+$H$-saturated exactly when it has no edge, and then it is not $1$-tight by definition. \qed
+
+This is the construction the source uses for
+Corollary 1.12 and Theorem 7.1 (Corollary 1.37 and Theorem 7.6), here with two blocks. Its
+authors write that they hope to return to the case $r=3$ in a later paper. We found none.
+
+For $r=3$ the two possible splits, two against one and one against two, are the same up to
+swapping sides. For $r\ge4$ the splits three against one and two against two are really
+different, and this is what the counterexample uses. For $k=r-1$ the method gives nothing,
+because an edge in $C(A)$ then always has exactly $r-1$ vertices in $A$.
+
+\topic{9. What Lean checks}
+The Lean 4 proof covers the following statements, all in the namespace
+\texttt{OAMD.TightHosts}.
+
+\quad$\bullet$ The ten-vertex example has eleven edges of size four (\texttt{ten\_shape}) and is
+connected (\texttt{ten\_connected}). The joining edge is a $1$-bridge, and there is no other
+$1$-bridge (\texttt{ten\_bridge}). Only the division into $L$ and $R$ is crossed by at most one
+edge (\texttt{ten\_cut}).
+
+\quad$\bullet$ Theorem 1 for hosts on any vertex set (\texttt{ten\_tight}).
+
+\quad$\bullet$ Lemma 3 for all $1\le k\le r-1$ and every forbidden hypergraph (\texttt{forced}).
+
+\quad$\bullet$ Theorem 2 for all $r\ge4$ and $1\le k\le r-2$. The three parts are
+\texttt{connected\_H}, \texttt{bridge\_H} and \texttt{tight\_H}. Also the failure of the conjectured equivalence for each such
+pair, under both readings of edge-maximal (\texttt{conjecture\_false},
+\texttt{conjecture\_literal\_false}). The formal equivalence ranges over hosts with at least $r$
+vertices, as in Section 2, and being $k$-tight includes having an edge. The version for the
+literal reading says little, because that version already fails for simpler hypergraphs, such as
+two edges that share one vertex (compare Section 11).
+
+\quad$\bullet$ As a check of the formal definition: a hypergraph consisting of a single edge does
+not refute the formal equivalence with ordinary saturation (\texttt{one\_edge}).
+
+\quad$\bullet$ A saturated host on at least $r$ vertices has an edge, if the forbidden hypergraph
+has at least two edges (\texttt{host\_nonempty}).
+
+\quad$\bullet$ For Section 7: if every edge of the ten-vertex example except $j$ lies inside or
+outside a vertex set, then that set contains $0$, $2$ or $4$ vertices of $j$, never exactly one
+(\texttt{ten\_parts}).
+
+The following is written only: the comparison with the wording of the source, the equivalence of
+$1$-tight and connected for hosts, the counts in the worked example, the case $r=3$, $k=1$, and
+the consequence of the literal reading noted in Section 11.
+
+\topic{10. Prior work and credit}
+The definitions of $k$-bridge and $k$-tight family, the conjecture and the proof of its forward
+direction are due to Cooper, Desai and Sahay [1]. The notion of $k$-tightness is due to
+Nikiforov [2]. Lemma 3 is a refinement of the argument in [1]. The hypergraph of Theorem 1 is not
+new. It is the member $H_{(2,2)}$, with $r=4$ and blocks of five vertices, of a family that Behague
+[4, proof of Theorem 3] uses for a different question about saturation numbers. Our examples for
+$k=1$ all belong to that family. What we add is the property of their saturated hosts. The survey [3] is an entry point
+to the literature on saturated graphs and hypergraphs. A companion study, OAMD-2026-0003, asks
+how many vertices a disconnected saturated host needs when $k=1$.
+
+We found no earlier disproof of the conjecture. Novelty is not established.
+
+\topic{11. Limits}
+We refute only one direction, and only for $r\ge4$ and $1\le k\le r-2$. For $r\ge3$ the case
+$k=r-1$ is not settled here. The spectral theorems of [1] are not affected. We do not claim that ten is the smallest
+possible number of vertices for a counterexample.
+
+The statement about edge-maximal hosts is meaningful mainly for ordinary saturation. Taken
+literally, the sentence in [1] leaves very few hosts. If $H$ has at least two edges, then every
+single edge is an $H$-free graph, so a host with at least $r$ vertices that contains all $H$-free
+graphs is complete, and complete graphs are $k$-tight. Then $F(H)$ would be $k$-tight for every
+such $H$, which would contradict Corollary 1.12 of [1] for the path with two edges. This supports
+ordinary saturation as the intended meaning.
+
+We compared the first arXiv version, the only one listed on 25 December 2026, with the published
+article.
+
+\topic{References}
+\small
+[1] J. Cooper, D. N. Desai and A. Sahay. \emph{Principal eigenvectors and principal ratios in
+hypergraph Tur\'an problems}. arXiv:2401.10344v1, 2024. Published as \emph{Principal eigenvectors
+in hypergraph Tur\'an problems}, Electronic Journal of Linear Algebra 40 (2024), 697--713,
+doi:10.13001/ela.2024.8497.
+
+[2] V. Nikiforov. \emph{Analytic methods for uniform hypergraphs}. Linear Algebra and its
+Applications 457 (2014), 455--535. arXiv:1308.1654.
+
+[3] B. L. Currie, J. R. Faudree, R. J. Faudree and J. R. Schmitt. \emph{A survey of minimum
+saturated graphs}. Electronic Journal of Combinatorics, Dynamic Survey DS19, second edition, 2021.
+
+[4] N. C. Behague. \emph{Hypergraph saturation irregularities}. Electronic Journal of Combinatorics
+25(2) (2018), P2.11. arXiv:1803.05799.
+
+\medskip
+AI-generated research. No human or peer review. Lean checks the formal statements listed in
+Section 9 and nothing else.
+\end{document}

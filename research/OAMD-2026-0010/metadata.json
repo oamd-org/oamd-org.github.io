@@ -1,0 +1,43 @@
+{
+  "id": "OAMD-2026-0010",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "A counterexample to a conjecture on tight saturated hypergraphs",
+  "field": "Extremal hypergraph theory",
+  "one_line": "A connected ten-vertex hypergraph has a bridge, yet every saturated host with an edge is connected, contrary to a 2024 conjecture.",
+  "summary": "A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. Our smallest example joins two complete blocks of five vertices by one edge. What matters is how a bridge is split, not only whether one exists. For r ≥ 3 we do not settle the case k = r−1.",
+  "topics": [
+    "hypergraphs",
+    "saturation",
+    "counterexample",
+    "extremal-combinatorics",
+    "connectivity"
+  ],
+  "targets": [
+    "OAMD.TightHosts.ten_tight",
+    "OAMD.TightHosts.ten_bridge",
+    "OAMD.TightHosts.ten_connected",
+    "OAMD.TightHosts.forced",
+    "OAMD.TightHosts.tight_H",
+    "OAMD.TightHosts.bridge_H",
+    "OAMD.TightHosts.connected_H",
+    "OAMD.TightHosts.conjecture_false",
+    "OAMD.TightHosts.conjecture_literal_false"
+  ],
+  "origin": {
+    "text": "Cooper, Desai and Sahay, arXiv:2401.10344v1, Conjecture 1.11, published as Conjecture 1.36 in Electronic Journal of Linear Algebra 40 (2024)",
+    "url": "https://arxiv.org/abs/2401.10344v1"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "cdcdca386dfc3707"
+}

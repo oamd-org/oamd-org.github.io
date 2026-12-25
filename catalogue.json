@@ -43,6 +43,27 @@
     "sha256sums": "64891c3ecb48b52e896c83647a79a8f7987515662403eff9d0f8473c94af2b16"
   },
   {
+    "id": "OAMD-2026-0003",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Sharp orders for disconnected saturated hypergraphs",
+    "field": "Graph theory and combinatorics",
+    "one_line": "For connected forbidden hypergraphs with no degree-one vertices, we find the smallest order that allows a disconnected saturated host, and the largest finite least host order.",
+    "topics": [
+      "hypergraphs",
+      "saturation",
+      "extremal-combinatorics",
+      "sharp-bounds"
+    ],
+    "lean_theorems": 126,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0003/",
+    "sha256sums": "42255976aaf8ac0e10c36a12c2d43d5d769f188e970890f93340626f1a5df30c"
+  },
+  {
     "id": "OAMD-2026-0005",
     "version": 1,
     "date": "2026-12-25",
@@ -127,5 +148,27 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0009/",
     "sha256sums": "e6184a7cb8a303e7d236b2142c51ae4f518299a365ca26c64d5660be212668b3"
+  },
+  {
+    "id": "OAMD-2026-0010",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "A counterexample to a conjecture on tight saturated hypergraphs",
+    "field": "Extremal hypergraph theory",
+    "one_line": "A connected ten-vertex hypergraph has a bridge, yet every saturated host with an edge is connected, contrary to a 2024 conjecture.",
+    "topics": [
+      "hypergraphs",
+      "saturation",
+      "counterexample",
+      "extremal-combinatorics",
+      "connectivity"
+    ],
+    "lean_theorems": 31,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0010/",
+    "sha256sums": "fe83211254e9c8ce82db8fd52525b8aec7d0bc2e8d3c735abe6e22a3de30fed6"
   }
 ]

@@ -1,0 +1,42 @@
+{
+  "id": "OAMD-2026-0003",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Sharp orders for disconnected saturated hypergraphs",
+  "field": "Graph theory and combinatorics",
+  "one_line": "For connected forbidden hypergraphs with no degree-one vertices, we find the smallest order that allows a disconnected saturated host, and the largest finite least host order.",
+  "summary": "A host hypergraph is saturated if it avoids a forbidden pattern but adding any missing edge creates one. Can a saturated host with at least one edge fall into separate pieces? For connected patterns with no degree-one vertices and edges of size r ≥ 4, we find exactly how many vertices the pattern needs before this can happen. At each such size we also find the largest finite value of the minimum host size. The answer changes at powers of two.",
+  "topics": [
+    "hypergraphs",
+    "saturation",
+    "extremal-combinatorics",
+    "sharp-bounds"
+  ],
+  "targets": [
+    "OAMD.Profile.sharp",
+    "OAMD.Profile.existence",
+    "OAMD.Profile.ceiling",
+    "OAMD.Profile.host_weights",
+    "OAMD.Profile.order_lower",
+    "OAMD.Profile.every_order",
+    "OAMD.Profile.power_index",
+    "OAMD.Profile.extremal_order",
+    "OAMD.Profile.all_uniformities"
+  ],
+  "origin": {
+    "text": "Cooper, Desai and Sahay, Electronic Journal of Linear Algebra 40 (2024), Conjecture 1.36",
+    "url": "https://doi.org/10.13001/ela.2024.8497"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "834ab8898ff9da8f"
+}
