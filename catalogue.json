@@ -19,7 +19,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0001/",
-    "sha256sums": "8e426b13091bf07bf185194029866d1b86324a1a1086530b69cf7cb243b60510"
+    "sha256sums": "bf37f8aeb7630dbabc79393116a9b9a9ce6081baa134aa5266c1e2cb23c263aa"
   },
   {
     "id": "OAMD-2026-0002",
@@ -40,7 +40,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0002/",
-    "sha256sums": "64891c3ecb48b52e896c83647a79a8f7987515662403eff9d0f8473c94af2b16"
+    "sha256sums": "4fcd780d6e125c5675eb641f29b1576cde5ec57187820a5e514ac9e4d015ed0d"
   },
   {
     "id": "OAMD-2026-0003",
@@ -61,7 +61,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0003/",
-    "sha256sums": "42255976aaf8ac0e10c36a12c2d43d5d769f188e970890f93340626f1a5df30c"
+    "sha256sums": "c611cf27f2415c7a194815eb2ed561d47f12c3acadfca1e50df8129cccb11f82"
   },
   {
     "id": "OAMD-2026-0004",
@@ -83,7 +83,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0004/",
-    "sha256sums": "f7ae3bedcac47189d0ad95c72c52f7e1c8115a8c4d86d944971501b789bfbabe"
+    "sha256sums": "86f2263d8c5cedbfe78792f598de24c69554f941bf64ad581214aeb592e16ab7"
   },
   {
     "id": "OAMD-2026-0005",
@@ -105,7 +105,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0005/",
-    "sha256sums": "956977d27fe7a1e3ec0230dd1ce215e95ef382f8281f94eb6fab428f1c020bb2"
+    "sha256sums": "6ff80431664e05f00e6ef8e130dd36b461beeff608448f95f71cbb4af9be3c4c"
   },
   {
     "id": "OAMD-2026-0006",
@@ -128,7 +128,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0006/",
-    "sha256sums": "09c6820a461e3f7ad58cb3b472e0edd3f7170fc8ba29bd3acd1b87bb185215c0"
+    "sha256sums": "6ed2ce2cc685d133fd70d876001ea6756a09a1b341d83bde52a6f9b0349f3fe4"
   },
   {
     "id": "OAMD-2026-0007",
@@ -149,7 +149,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0007/",
-    "sha256sums": "77ee412eb733eedb902409649d333d2d9dc6628c9b73867839506455bd5d0c8a"
+    "sha256sums": "1e1b09af265d383d25e8b793cb72bb045ca8ef629cda58ef2f60f4f55ed8929e"
   },
   {
     "id": "OAMD-2026-0008",
@@ -170,7 +170,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0008/",
-    "sha256sums": "893e54f22fa8cbdbf518168b5f4b5f1a76800f99caa3cd5722a1f5be4e4c785b"
+    "sha256sums": "ff56b18d1d0b9d62018e446d7b89ea3b529078fd378edbe5f5b117d63ecc91d0"
   },
   {
     "id": "OAMD-2026-0009",
@@ -192,7 +192,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0009/",
-    "sha256sums": "e6184a7cb8a303e7d236b2142c51ae4f518299a365ca26c64d5660be212668b3"
+    "sha256sums": "16d75b3f307e51182d4d46e28344a791743d88ac260ae3f69326051dcf88ced9"
   },
   {
     "id": "OAMD-2026-0010",
@@ -214,7 +214,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0010/",
-    "sha256sums": "fe83211254e9c8ce82db8fd52525b8aec7d0bc2e8d3c735abe6e22a3de30fed6"
+    "sha256sums": "20de78cf60525376fec4342c76e7b8f4a0296eb85e415d80da4031ade9398a6d"
   },
   {
     "id": "OAMD-2026-0011",
@@ -236,7 +236,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0011/",
-    "sha256sums": "3c72f2596205c1351b434bf12f2284f01d85e536ed71311dd7d009de267842fa"
+    "sha256sums": "cadfe7f97c95579768e2abb9a4f9ec1e4ff86179689309b1bea56bf3257390ae"
   },
   {
     "id": "OAMD-2026-0013",
@@ -258,7 +258,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0013/",
-    "sha256sums": "5d60df657717b759a5acb7f355482be57e315c48c777ffb349a796a187931e34"
+    "sha256sums": "76d5e5d169a6d3b06eb78bf5ba06683f653197b506316d4d1fd4161850c17563"
   },
   {
     "id": "OAMD-2026-0014",
@@ -280,7 +280,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0014/",
-    "sha256sums": "aeb6d90f30130820b16bbcecb88ca2f9375a18e2add255f9836614a725cc4ba7"
+    "sha256sums": "a7b762e2a41628daa0008e74747c523fda48b526f65b71b0474e4586f82df6e8"
   },
   {
     "id": "OAMD-2026-0015",
@@ -302,7 +302,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0015/",
-    "sha256sums": "de8e397eef605c817a59c91f5a845ed716b47a155a7169c402ef6c983a653cfb"
+    "sha256sums": "b1c5ec18425fcf7534a8df85da5342b25367c961528dcbf5189c816536485efe"
   },
   {
     "id": "OAMD-2026-0017",
@@ -324,7 +324,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
-    "sha256sums": "3ce9e097217d98351216cc5745784e08f9d726d3a2cc646275d8019da581c81c"
+    "sha256sums": "31cacbad1d5d7c30e38f79232a32b4143385fb4670e9034e36d6c64d86a62678"
   },
   {
     "id": "OAMD-2026-0018",
@@ -346,7 +346,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0018/",
-    "sha256sums": "5c05831932da62302b9f2d6789d50d07a07bddb04770f2d3a6e4cae372d2b52e"
+    "sha256sums": "f28c025fe3cc33b592c1799ef447d321e02e9a167ef648c42084d6ae351e36d7"
   },
   {
     "id": "OAMD-2026-0019",
@@ -368,7 +368,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0019/",
-    "sha256sums": "2db208786d3d2053239bd069b4eddceb405d15b78b3ef54384a819b7e0fda7c1"
+    "sha256sums": "9497fd26f041b3396584e4e6804ec2dc7a4301c9a73ff8313a7112bd21ada44f"
   },
   {
     "id": "OAMD-2026-0021",
@@ -390,7 +390,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0021/",
-    "sha256sums": "00f593a8f56190d747d7aa9f8281ccb38f9e5ab5ff3d1916df1ac71e1bb7c754"
+    "sha256sums": "9c7544bbea6b9684524e343fa53ce8a9ed1148a134d2e9bc289962e4592e75b3"
   },
   {
     "id": "OAMD-2026-0022",
@@ -412,7 +412,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0022/",
-    "sha256sums": "e49f17bf15fcc0d2fca98bd0e66f23dbd7f94241d44bedb508b55d826661019b"
+    "sha256sums": "b632dab7a6cdfbf9346b4283ae741465e1d2a3c2fd5769da4fef438dae897f3e"
   },
   {
     "id": "OAMD-2026-0023",
@@ -434,7 +434,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0023/",
-    "sha256sums": "ea4dc67fc4848c5dafcbcb631f33379892d82e2c18350f87a0820f5d694e3769"
+    "sha256sums": "4cf5a522b7faac91857bdafda69dec2006358df52ac522f8aac28cb8157ce443"
   },
   {
     "id": "OAMD-2026-0024",
@@ -456,7 +456,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
-    "sha256sums": "c3bab5f26bd1b71e669902917abcfffd4dad0e8137db00ab20ed05bfc01ad8bb"
+    "sha256sums": "e721448a263b9b2dc41e5584b28521ab4d0f0bab2f5d8bcb4996d56bc3872617"
   },
   {
     "id": "OAMD-2026-0025",
@@ -478,7 +478,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0025/",
-    "sha256sums": "501268d912d0b2f28573dab197623c873f53452dd6829c00bf3de957ff174a56"
+    "sha256sums": "c735f41a69c1c6cd04a70b4335165f20e6e5d8e4041b14646b0421d3d418f73b"
   },
   {
     "id": "OAMD-2026-0026",
@@ -500,7 +500,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0026/",
-    "sha256sums": "e1c4ec4539b313f14f1535f3160d09aa52dc0f793565b77a11fca1c94c6828b3"
+    "sha256sums": "e2641cd4dfae0f9a54242789d55c972b6df69ecd4252061969408b3251e14601"
   },
   {
     "id": "OAMD-2026-0027",
@@ -521,7 +521,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0027/",
-    "sha256sums": "9ebd9a2a0f64247e60729f2d010e84401f8da99987aaca2bbca0395179d58226"
+    "sha256sums": "410c871e8f1d7fe2f5e99c5665c59fa11f505eb6b74c2ad2e973e133a6cf51fd"
   },
   {
     "id": "OAMD-2026-0028",
@@ -542,7 +542,94 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0028/",
-    "sha256sums": "6b568ce862aa67061ecf8833d7472611df590f2fc86e4a4dcbc1e832c125b980"
+    "sha256sums": "66fc93e9673059fc884bcbafdd15294c86f7f9bf98c8bd30273a5e86c800f2f2"
+  },
+  {
+    "id": "OAMD-2026-0029",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "When are the bounds for alpha-convex functions of negative order sharp?",
+    "field": "Complex analysis",
+    "one_line": "Three published coefficient bounds for alpha-convex functions are sharp when alpha ≤ −2, and none is sharp where defined between −1 and 0.",
+    "topics": [
+      "geometric-function-theory",
+      "alpha-convex-functions",
+      "coefficient-bounds",
+      "fekete-szego",
+      "sharp-constants"
+    ],
+    "lean_theorems": 117,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0029/",
+    "sha256sums": "48603a03fcb7a7d8c96c973bedea8ec0380f103276380f3dc4abc595930748e5"
+  },
+  {
+    "id": "OAMD-2026-0031",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "An exact gain curve for a switched linear system, and a gain jump in the plane",
+    "field": "Control theory",
+    "one_line": "One planar switched system has worst-case gain exactly τ/sinh τ at dwell time τ>0; another's gain jumps from infinity to 1.",
+    "topics": [
+      "switched-systems",
+      "dwell-time",
+      "input-output-gain",
+      "control-theory"
+    ],
+    "lean_theorems": 61,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0031/",
+    "sha256sums": "c48896263723947ce999088cf1ef0cda5b8471c3860b4e65b8085d4ec7bad5d6"
+  },
+  {
+    "id": "OAMD-2026-0034",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The circular von Neumann–Jordan constant of the complex ℓₚ plane",
+    "field": "Functional analysis",
+    "one_line": "On the complex ℓₚ plane, the Hadamard bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant.",
+    "topics": [
+      "banach-spaces",
+      "geometric-constants",
+      "norm-inequalities",
+      "functional-analysis",
+      "sharp-constants"
+    ],
+    "lean_theorems": 44,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0034/",
+    "sha256sums": "a89b27e2664f68a33ac2bc8a515d6419656da705e782516e033fc3e7365c8b8a"
+  },
+  {
+    "id": "OAMD-2026-0035",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Edge-count counterexamples to an Ore-type conjecture on Berge cycles stop at nine vertices",
+    "field": "Extremal hypergraph theory",
+    "one_line": "Edge-count counterexamples to an Ore-type conjecture on Berge cycles exist for 8 and 9 vertices and for no larger number; n ≥ 10 stays open.",
+    "topics": [
+      "hypergraphs",
+      "berge-cycles",
+      "hamiltonian-cycles",
+      "counterexample",
+      "extremal-combinatorics"
+    ],
+    "lean_theorems": 15,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0035/",
+    "sha256sums": "53ddde102195d1f5e6c875b4b449840200a991a948938d9b9a8fcff31596f5de"
   },
   {
     "id": "OAMD-2026-0037",
@@ -564,7 +651,30 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0037/",
-    "sha256sums": "89408b9eea860e73743798edbb76170c1744289827809df94df46ccd77a6b378"
+    "sha256sums": "cd895454b745d026bf32fd72fb146533f1103d7dae42178624b14da04536f18d"
+  },
+  {
+    "id": "OAMD-2026-0038",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Convex sets of state overlaps and graphs without a K4 minor",
+    "field": "Quantum information theory",
+    "one_line": "For a finite graph, the achievable overlaps of quantum states on its edges form a convex set exactly when the graph has no K4 minor.",
+    "topics": [
+      "quantum-information",
+      "convexity",
+      "graph-minors",
+      "counterexample",
+      "gram-matrices",
+      "coherence"
+    ],
+    "lean_theorems": 68,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0038/",
+    "sha256sums": "d5bf1515516fc5b67adae58ffc7a1d1372e7ebd930ecbc13d2782c257dd4afe4"
   },
   {
     "id": "OAMD-2026-0039",
@@ -586,6 +696,50 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0039/",
-    "sha256sums": "47c48e8421dab87912d908c881f3ef6b2bba52564f8807abbd82069f0df69035"
+    "sha256sums": "14d0a5037326b67ab38fbfbd4153a5af9b597ba9ef4cd53cc9649fc8042433c2"
+  },
+  {
+    "id": "OAMD-2026-0045",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond",
+    "field": "Mathematical optimisation",
+    "one_line": "Exact worst-case quality of an analytic-centre trust-region step plus line search for 2–15 convex quadratic constraints (two: Wang), and a lower bound beyond.",
+    "topics": [
+      "quadratic-optimisation",
+      "analytic-centre",
+      "trust-region",
+      "approximation-guarantee",
+      "line-search"
+    ],
+    "lean_theorems": 57,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0045/",
+    "sha256sums": "aec62e965ba4d6396fe1da2a3c340562c0f39a514794bc75afb983478305efc5"
+  },
+  {
+    "id": "OAMD-2026-0046",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Conserved quantities of a fourth-order max recurrence",
+    "field": "Difference equations",
+    "one_line": "Lean-checked closed formula for a third conserved quantity of a max recurrence (Zixuan He announced one earlier), and no independent continuous fourth on one region.",
+    "topics": [
+      "difference-equations",
+      "max-type-equations",
+      "first-integrals",
+      "piecewise-linear-maps",
+      "discrete-dynamics"
+    ],
+    "lean_theorems": 41,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0046/",
+    "sha256sums": "76264a76941ddaf718acbb4295f88e6724c38ef722013bf420b46708054c7094"
   }
 ]

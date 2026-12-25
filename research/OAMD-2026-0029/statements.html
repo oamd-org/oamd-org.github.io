@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: When are the bounds for alpha-convex functions of negative order sharp? · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← When are the bounds for alpha-convex functions of negative order sharp?</a></p><h1>What Lean checks</h1><article class="paper"><p>In Lean, <code>a</code> is the parameter α, <code>μ</code> is λ, and the coefficients are <code>p.coeff 2</code> and <code>p.coeff 3</code> for a power series <code>p</code> of <code>f</code> at the origin.
+&quot;Maximum&quot; means that the value is attained and is an upper bound. <code>lean/Audit.lean</code> restates every claim without the definitions of this study
+and derives it from the declarations below.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The expression J and the classes M_α (d = 0) and, with a = 1−β and d = β/2, the classes of Question C</td>
+<td><a href="lean.html#L240">OAMD.Mocanu.J</a> (line 240), <a href="lean.html#L341">OAMD.Mocanu.Class</a> (line 341)</td>
+<td>Written out from the definition, with f and f′ nonzero away from the origin</td>
+</tr>
+<tr>
+<td>Theorem 1</td>
+<td><a href="lean.html#L1055">OAMD.Mocanu.image</a> (line 1055)</td>
+<td>All real α</td>
+</tr>
+<tr>
+<td>Theorem 2, equality in (9)</td>
+<td><a href="lean.html#L1764">OAMD.Mocanu.nineSharp</a> (line 1764)</td>
+<td>α &lt; −1 and every s with 0 ≤ s ≤ min(2, −2/(1+α))</td>
+</tr>
+<tr>
+<td>Theorem 2, range of the modulus of a₂</td>
+<td><a href="lean.html#L1750">OAMD.Mocanu.range</a> (line 1750)</td>
+<td>The modulus of a₂ and the modulus of (1+α)a₂ are at most 2, for every real α. All values in between occur by the previous row</td>
+</tr>
+<tr>
+<td>Theorem 2, strict inequality</td>
+<td><a href="lean.html#L1795">OAMD.Mocanu.nineStrict</a> (line 1795)</td>
+<td>−1 &lt; α &lt; 0, α ≠ −1/2. The size of the gap is not stated in Lean</td>
+</tr>
+<tr>
+<td>Theorem 3, γ₁</td>
+<td><a href="lean.html#L1815">OAMD.Mocanu.logOne</a> (line 1815)</td>
+<td>Maximum of the modulus of a₂/2 for every α ≤ 0</td>
+</tr>
+<tr>
+<td>Theorem 3, γ₂</td>
+<td><a href="lean.html#L1849">OAMD.Mocanu.logTwo</a> (line 1849)</td>
+<td>Maximum of the modulus of a₃/2 − a₂²/4 for every α ≤ 0</td>
+</tr>
+<tr>
+<td>Theorem 3, the bounds are too large between −2 and 0</td>
+<td><a href="lean.html#L1886">OAMD.Mocanu.logStrict</a> (line 1886)</td>
+<td>α ≠ −1, −1/2</td>
+</tr>
+<tr>
+<td>Theorem 4 (a)</td>
+<td><a href="lean.html#L1629">OAMD.Mocanu.fsOuter</a> (line 1629)</td>
+<td>α ≤ −2, all complex λ</td>
+</tr>
+<tr>
+<td>Theorem 4 (b)</td>
+<td><a href="lean.html#L1658">OAMD.Mocanu.fsInner</a> (line 1658)</td>
+<td>−1 ≤ α ≤ 0, all complex λ</td>
+</tr>
+<tr>
+<td>Theorem 4 (c)</td>
+<td><a href="lean.html#L1675">OAMD.Mocanu.fsKoebe</a> (line 1675)</td>
+<td>−2 ≤ α ≤ 0, complex λ for which 3−4λ has modulus at least 1</td>
+</tr>
+<tr>
+<td>Theorem 4 (d)</td>
+<td><a href="lean.html#L1686">OAMD.Mocanu.fsMiddle</a> (line 1686)</td>
+<td>−2 &lt; α &lt; −1, real λ below the stated threshold</td>
+</tr>
+<tr>
+<td>Theorem 5 (a)</td>
+<td><a href="lean.html#L2078">OAMD.Mocanu.ejtSharp</a> (line 2078)</td>
+<td>β ≤ 1, all complex λ</td>
+</tr>
+<tr>
+<td>Theorem 5 (b)</td>
+<td><a href="lean.html#L2741">OAMD.Mocanu.ejtBeyond</a> (line 2741)</td>
+<td>1 &lt; β &lt; 3/2. The bound is the maximum exactly when the modulus of 1−λ is at least m</td>
+</tr>
+<tr>
+<td>In place of Theorem 5 (c): the bound is not reached</td>
+<td><a href="lean.html#L2741">OAMD.Mocanu.ejtBeyond</a> (line 2741), <a href="lean.html#L2454">OAMD.Mocanu.ejtNot</a> (line 2454)</td>
+<td>1 &lt; β &lt; 3/2 and modulus of 1−λ less than m. ejtBeyond says that m is not the greatest value, and by <a href="lean.html#L2010">OAMD.Mocanu.ejtUpper</a> (line 2010) no value exceeds m. ejtNot is the case λ = 1. That the supremum is smaller is only written</td>
+</tr>
+<tr>
+<td>Theorem 5, the bound is a maximum for all λ exactly when β ≤ 1</td>
+<td><a href="lean.html#L2672">OAMD.Mocanu.filtration</a> (line 2672)</td>
+<td>β &lt; 3/2</td>
+</tr>
+<tr>
+<td>Second worked example and end of Step 8</td>
+<td><a href="lean.html#L2117">OAMD.Mocanu.ejtGap</a> (line 2117)</td>
+<td>4/3 &lt; β &lt; 3/2, λ = 1: all values are at most 1, and m &gt; 1</td>
+</tr>
+<tr>
+<td>Step 1, formula for J</td>
+<td><a href="lean.html#L244">OAMD.Mocanu.rewriteJ</a> (line 244)</td>
+<td></td>
+</tr>
+<tr>
+<td>Lemma 1</td>
+<td><a href="lean.html#L531">OAMD.Mocanu.inclusion</a> (line 531)</td>
+<td>Every real α</td>
+</tr>
+<tr>
+<td>Step 2</td>
+<td><a href="lean.html#L475">OAMD.Mocanu.pairW</a> (line 475), <a href="lean.html#L386">OAMD.Mocanu.coeffs</a> (line 386), <a href="lean.html#L521">OAMD.Mocanu.body</a> (line 521), <a href="lean.html#L552">OAMD.Mocanu.starBody</a> (line 552)</td>
+<td>Formulas (1), (2), (4)</td>
+</tr>
+<tr>
+<td>Step 3, solution of the linear equation</td>
+<td><a href="lean.html#L669">OAMD.Mocanu.equation</a> (line 669)</td>
+<td>α &lt; −1 or α &gt; 0</td>
+</tr>
+<tr>
+<td>Lemma 2</td>
+<td><a href="lean.html#L756">OAMD.Mocanu.zero</a> (line 756), <a href="lean.html#L773">OAMD.Mocanu.vdisk</a> (line 773), <a href="lean.html#L803">OAMD.Mocanu.vcontact</a> (line 803)</td>
+<td></td>
+</tr>
+<tr>
+<td>Lemma 3</td>
+<td><a href="lean.html#L822">OAMD.Mocanu.julia</a> (line 822)</td>
+<td>A weaker inequality, 2b ≥ 1 + (1−c)/(4(1+c)), which is enough</td>
+</tr>
+<tr>
+<td>Step 4</td>
+<td><a href="lean.html#L972">OAMD.Mocanu.realize</a> (line 972)</td>
+<td>α ≤ −2 or α ≥ 0</td>
+</tr>
+<tr>
+<td>Lemma 4</td>
+<td><a href="lean.html#L1473">OAMD.Mocanu.attain</a> (line 1473), <a href="lean.html#L1116">OAMD.Mocanu.realpos</a> (line 1116), <a href="lean.html#L1280">OAMD.Mocanu.twoContacts</a> (line 1280)</td>
+<td>The function T_c, the comparison on the real axis, and the case of two zeros</td>
+</tr>
+<tr>
+<td>The functions z/(1−z)², z/(1−z²) and z/(1−z)</td>
+<td><a href="lean.html#L1513">OAMD.Mocanu.koebe</a> (line 1513), <a href="lean.html#L1544">OAMD.Mocanu.root</a> (line 1544), <a href="lean.html#L2682">OAMD.Mocanu.halfPlane</a> (line 2682)</td>
+<td>Membership in the class and the coefficients a₂, a₃. The closed formula is used only for z/(1−z)</td>
+</tr>
+<tr>
+<td>Step 7, the claim</td>
+<td><a href="lean.html#L1910">OAMD.Mocanu.ordered</a> (line 1910)</td>
+<td>α &gt; 0</td>
+</tr>
+<tr>
+<td>Step 8, Carathéodory's inequality, the rigid case of the Schwarz lemma, the growth of the recursion</td>
+<td><a href="lean.html#L2238">OAMD.Mocanu.carath</a> (line 2238), <a href="lean.html#L2334">OAMD.Mocanu.rigid</a> (line 2334), <a href="lean.html#L2386">OAMD.Mocanu.grow</a> (line 2386)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The first part of the file, up to line 338, is taken from the study OAMD-2026-0002, with changes of names. The code for the linear equation and the
+first contact also goes back to that study and is extended here to α = −2 and α &gt; 0.</p>
+<h2>What Lean does not check</h2>
+<ul>
+<li>Theorem 5 (c) as stated. Lean proves that no function reaches the value m. The compactness argument that makes the supremum smaller is only written.
+For 4/3 &lt; β &lt; 3/2 and λ = 1 the gap is checked.</li>
+<li>The size of the gap in Theorem 2, that is, the lower bound for the difference of the two sides.</li>
+<li>That a₂/2 and a₃/2 − a₂²/4 are the logarithmic coefficients of f.</li>
+<li>The formulas for J in the worked examples and the numerical values there.</li>
+<li>The lower and upper bound for the open window after Theorem 4.</li>
+<li>That the formal definitions and the inequalities match the wording of the cited papers. AI systems compared them with the source. No human has.</li>
+<li>Any statement about earlier literature.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

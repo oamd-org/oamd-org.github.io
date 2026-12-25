@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0031",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "An exact gain curve for a switched linear system, and a gain jump in the plane",
+  "field": "Control theory",
+  "one_line": "One planar switched system has worst-case gain exactly τ/sinh τ at dwell time τ>0; another's gain jumps from infinity to 1.",
+  "summary": "Let g(τ) be the worst-case gain of a switched linear system whose modes must each last at least τ. In 2004 Hespanha asked whether g is convex, smooth or continuous. A preprint by Sen Cao (December 2026) answered first: all three can fail. This note adds simple planar examples. In one, g(τ) = τ/sinh τ for τ > 0, which is not convex, as a hand computation shows. In the other, g is infinite below a prescribed T and equal to 1 from T on. Lean checks both.",
+  "topics": [
+    "switched-systems",
+    "dwell-time",
+    "input-output-gain",
+    "control-theory"
+  ],
+  "targets": [
+    "OAMD.DwellGain.gain_twoSys",
+    "OAMD.DwellGain.gain_twoSys_zero",
+    "OAMD.DwellGain.gain_not_convex",
+    "OAMD.DwellGain.gain_jumpSys",
+    "OAMD.DwellGain.gain_not_continuous",
+    "OAMD.DwellGain.twoSys_hurwitz",
+    "OAMD.DwellGain.jumpSys_hurwitz"
+  ],
+  "origin": {
+    "text": "J. P. Hespanha, L2-induced gains of switched linear systems, Problem 4.1 in Unsolved Problems in Mathematical Systems and Control Theory, Princeton University Press, 2004, third question; first answered by S. Cao, preprint of 3 December 2026, doi:10.5281/zenodo.24816076",
+    "url": "https://doi.org/10.1515/9781400826155.131"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "e2e71d75a793cb61"
+}

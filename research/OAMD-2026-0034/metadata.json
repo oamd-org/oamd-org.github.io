@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0034",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The circular von Neumann–Jordan constant of the complex ℓₚ plane",
+  "field": "Functional analysis",
+  "one_line": "On the complex ℓₚ plane, the Hadamard bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant.",
+  "summary": "Fix two vectors x and y in a complex normed space, rotate y through a full turn and average the squared length of x+y. In a Hilbert space the average is always ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the largest and smallest factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2.",
+  "topics": [
+    "banach-spaces",
+    "geometric-constants",
+    "norm-inequalities",
+    "functional-analysis",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.CircularNJ.upper",
+    "OAMD.CircularNJ.upper_eq",
+    "OAMD.CircularNJ.lower",
+    "OAMD.CircularNJ.lower_eq"
+  ],
+  "origin": {
+    "text": "Li, Zhao and Li, arXiv:2611.29266v1, Section 11 (Open problems for this work), problem (1), and Remark 7.9",
+    "url": "https://arxiv.org/abs/2611.29266v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "83ce95409d3f5252"
+}

@@ -1,0 +1,16 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "Convex sets of state overlaps and graphs without a K4 minor"
+abstract: "Put a quantum state on every vertex of a graph and record, on every edge, the overlap of its two states. A 2025 thesis states that the possible lists always form a convex set, and leaves three related conjectures and an open question. We show that the set is convex exactly when the graph has no K4 minor. If all states share one eigenbasis, it is convex exactly when every component is a star or a single vertex. So the conjectures fail in general."
+version: "OAMD-2026-0038-v1"
+date-released: "2026-12-25"
+keywords:
+  - "quantum-information"
+  - "convexity"
+  - "graph-minors"
+  - "counterexample"
+  - "gram-matrices"
+  - "coherence"
+url: "https://oamd-org.github.io/research/OAMD-2026-0038/"

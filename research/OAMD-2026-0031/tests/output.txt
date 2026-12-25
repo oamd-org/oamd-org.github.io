@@ -1,0 +1,21 @@
+1. periodic signal
+   tau=0.1: state error 2.2e-16, gain of the round 0.998335, tau/sinh(tau) 0.998335
+   tau=0.5: state error 0.0e+00, gain of the round 0.959517, tau/sinh(tau) 0.959517
+   tau=1: state error 1.1e-16, gain of the round 0.850918, tau/sinh(tau) 0.850918
+   tau=2: state error 5.6e-17, gain of the round 0.551441, tau/sinh(tau) 0.551441
+   tau=3: state error 3.5e-18, gain of the round 0.299465, tau/sinh(tau) 0.299465
+2. two-mode system, step 0.05, horizon 60
+   tau=0.25: periodic 0.9867, best of 6 random 0.9456, proved 0.9897
+   tau=0.5: periodic 0.9568, best of 6 random 0.9142, proved 0.9595
+   tau=1: periodic 0.8489, best of 6 random 0.8129, proved 0.8509
+   tau=1.5: periodic 0.7032, best of 6 random 0.6863, proved 0.7045
+   tau=2: periodic 0.5507, best of 6 random 0.5421, proved 0.5514
+3. three-mode system, T = 1: growth factor of one double step
+   tau=0.8: 1.079873
+   tau=0.9: 1.044101
+   tau=0.99: 1.004735
+   tau=1: 1.000000
+   tau=1.01: 0.995199
+   tau=1.1: 0.949339
+4. convexity: g(1)=0.850918, mean of g(0) and g(2)=0.775721, c(2-s)=1.2727
+5. corner: tau*=2.177319, left slope -0.283374, right slope 0

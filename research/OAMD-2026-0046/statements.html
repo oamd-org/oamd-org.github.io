@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Conserved quantities of a fourth-order max recurrence · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← Conserved quantities of a fourth-order max recurrence</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it. A state is (x, y, z, w) with the newest term w last. R is the region x ≥ w ≥ y ≥ z ≥ 0.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The map F (Section 1)</td>
+<td><a href="lean.html#L24">OAMD.MaxFour.F</a> (line 24)</td>
+</tr>
+<tr>
+<td>The two earlier integrals V₁ and V₂</td>
+<td><a href="lean.html#L28">OAMD.MaxFour.V1</a> (line 28), <a href="lean.html#L33">OAMD.MaxFour.V2</a> (line 33)</td>
+</tr>
+<tr>
+<td>The level of a block, and V₃ (Section 3)</td>
+<td><a href="lean.html#L39">OAMD.MaxFour.run3</a> (line 39), <a href="lean.html#L43">OAMD.MaxFour.V3</a> (line 43)</td>
+</tr>
+<tr>
+<td>The region R</td>
+<td><a href="lean.html#L990">OAMD.MaxFour.Region</a> (line 990)</td>
+</tr>
+<tr>
+<td>(a) V₃ is continuous on ℝ⁴</td>
+<td><a href="lean.html#L778">OAMD.MaxFour.V3_continuous</a> (line 778)</td>
+</tr>
+<tr>
+<td>(a) V₃(F(p)) = V₃(p) for every p</td>
+<td><a href="lean.html#L528">OAMD.MaxFour.V3_invariant</a> (line 528)</td>
+</tr>
+<tr>
+<td>Ten blocks fail at (90, 100, 40, 0) (Section 5)</td>
+<td><a href="lean.html#L1052">OAMD.MaxFour.ten_not_enough</a> (line 1052)</td>
+</tr>
+<tr>
+<td>(b) The values V₁ = x, V₂ = x + w − z, V₃ = max{z, x − w} on R</td>
+<td><a href="lean.html#L724">OAMD.MaxFour.V1_value</a> (line 724), <a href="lean.html#L733">OAMD.MaxFour.V2_value</a> (line 733), <a href="lean.html#L674">OAMD.MaxFour.V3_value</a> (line 674)</td>
+</tr>
+<tr>
+<td>(b) The image of R₁ under (V₁, V₂, V₃) is exactly the set a &lt; b, b + c &lt; 2a, 2a − b &lt; 2c</td>
+<td><a href="lean.html#L1026">OAMD.MaxFour.image_open_piece</a> (line 1026)</td>
+</tr>
+<tr>
+<td>(b) Every (a, b, c) in that set is a value at a point with x &gt; w &gt; y &gt; z &gt; 0</td>
+<td><a href="lean.html#L787">OAMD.MaxFour.independent</a> (line 787)</td>
+</tr>
+<tr>
+<td>(c) A continuous first integral does not depend on y on R</td>
+<td><a href="lean.html#L938">OAMD.MaxFour.no_fourth</a> (line 938)</td>
+</tr>
+<tr>
+<td>(c) The formula for z ≥ x − w</td>
+<td><a href="lean.html#L965">OAMD.MaxFour.function_of_three</a> (line 965)</td>
+</tr>
+<tr>
+<td>(c) The formula for z ≤ x − w</td>
+<td><a href="lean.html#L975">OAMD.MaxFour.function_of_three'</a> (line 975)</td>
+</tr>
+<tr>
+<td>(c) At each point of R, H agrees with one of two continuous functions of V₁, V₂, V₃</td>
+<td><a href="lean.html#L995">OAMD.MaxFour.two_graphs</a> (line 995)</td>
+</tr>
+<tr>
+<td>(c) No fourth: the values of (V₁, V₂, V₃, H) on R contain no open subset of ℝ⁴</td>
+<td><a href="lean.html#L1008">OAMD.MaxFour.no_independent_fourth</a> (line 1008)</td>
+</tr>
+<tr>
+<td>V₁ and V₂ are first integrals (known)</td>
+<td><a href="lean.html#L744">OAMD.MaxFour.V1_invariant</a> (line 744), <a href="lean.html#L759">OAMD.MaxFour.V2_invariant</a> (line 759)</td>
+</tr>
+<tr>
+<td>Decreasing starts have period 11 (known, Section 7)</td>
+<td><a href="lean.html#L1061">OAMD.MaxFour.decreasing_periodic</a> (line 1061)</td>
+</tr>
+<tr>
+<td>Step 1, a low term forces a high block</td>
+<td><a href="lean.html#L100">OAMD.MaxFour.below</a> (line 100)</td>
+</tr>
+<tr>
+<td>Step 2, high blocks come back</td>
+<td><a href="lean.html#L108">OAMD.MaxFour.persist_pos</a> (line 108), <a href="lean.html#L461">OAMD.MaxFour.persist</a> (line 461)</td>
+</tr>
+<tr>
+<td>Section 6, relations 1 to 4</td>
+<td><a href="lean.html#L841">OAMD.MaxFour.swap</a> (line 841), <a href="lean.html#L627">OAMD.MaxFour.t3</a> (line 627), <a href="lean.html#L642">OAMD.MaxFour.t2</a> (line 642), <a href="lean.html#L656">OAMD.MaxFour.t1</a> (line 656)</td>
+</tr>
+<tr>
+<td>Section 6, a continuous function with two periods of irrational ratio is constant</td>
+<td><a href="lean.html#L801">OAMD.MaxFour.periodic_const</a> (line 801)</td>
+</tr>
+<tr>
+<td>Section 6, the case where x/(w − z) is irrational</td>
+<td><a href="lean.html#L845">OAMD.MaxFour.const_of_good</a> (line 845)</td>
+</tr>
+</tbody>
+</table>
+<h2>The audit file</h2>
+<p><code>lean/Audit.lean</code> restates the main results and derives them from the declarations above. The first three statements do not use the definitions of <code>lean/Main.lean</code>.
+The file also prints the axioms on which the main theorems depend.</p>
+<table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Place</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(a) for any real sequence that obeys the recurrence, with V₃ written out</td>
+<td><a href="audit.html#L9">example</a> (line 9)</td>
+</tr>
+<tr>
+<td>(c), independence of y, with the map and the region written out</td>
+<td><a href="audit.html#L42">example</a> (line 42)</td>
+</tr>
+<tr>
+<td>(a), (b) and (c) together: a continuous first integral V exists such that (V₁, V₂, V) takes every value in the open set, and no continuous first integral H gives values (V₁, V₂, V, H) on R that contain an open subset of ℝ⁴. V₁, V₂ and R are written out</td>
+<td><a href="audit.html#L53">example</a> (line 53)</td>
+</tr>
+<tr>
+<td>The open set in (b) is not empty</td>
+<td><a href="audit.html#L75">example</a> (line 75)</td>
+</tr>
+<tr>
+<td>V₃(5, 2, 1, 3) = 2, the worked example</td>
+<td><a href="audit.html#L78">example</a> (line 78)</td>
+</tr>
+<tr>
+<td>The two formulas in (c) agree where z = x − w</td>
+<td><a href="audit.html#L83">example</a> (line 83)</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li><code>V3</code> takes the maximum over j = 0, ..., 10 of the level of the first three entries of the j-th iterate of <code>F</code>. In the paper the blocks are numbered from 1 to 11.</li>
+<li><code>independent</code> and <code>image_open_piece</code> state only which values occur. They do not mention functional independence.</li>
+<li>The name <code>no_fourth</code> belongs to the statement that <code>H</code> does not depend on y. The statement that there is no independent fourth is <code>no_independent_fourth</code>.</li>
+<li>In the theorems for part (c), <code>H</code> is continuous on all of ℝ⁴ and invariant at every point. The lemmas for relations 1 to 4 need only the invariance. The conclusion is about points of R only.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>That (V₁, V₂, V₃) maps every open part of R₁ and of R₂ onto a set with an interior point. The paper gives the short argument by rank. For R₂ only the values are checked.</li>
+<li>That fewer than ten blocks fail. The paper gives the argument.</li>
+<li>The remarks after the theorem on locally Lipschitz functions, on maps from an interval onto a cube, and on pairs of points with equal V₁, V₂, V₃ in different halves of R.</li>
+<li>That V₁ = V₂ = x on the set x &gt; y &gt; z &gt; w &gt; 0 (Section 7).</li>
+<li>That four independent first integrals exist near points of the set x &gt; y &gt; z &gt; w &gt; 0 (Section 7). Lean checks only the period 11.</li>
+<li>The comparison of V₃ with the smallest term and with the lower limit of the sequence, and the failure of continuity of the lower limit (Section 7).</li>
+<li>The period 97 of the two orbits in Section 4 and that they have no state in common. The program <code>tests/check.py</code> computes this exactly.</li>
+<li>Anything about the Lyness map.</li>
+<li>The wording of the source, the abstract of He's record, novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

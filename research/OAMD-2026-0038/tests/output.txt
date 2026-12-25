@@ -1,0 +1,16 @@
+four-state inequality: smallest slack in 20000 random cases = -8.88e-16
+diamond t=0.0: ab=0.500 cd=0.500 ac=0.000 ad=0.000 bd=0.000 bc=0.2500 (cos^2 t/4=0.2500)
+diamond t=0.3: ab=0.500 cd=0.500 ac=0.000 ad=0.000 bd=0.000 bc=0.2282 (cos^2 t/4=0.2282)
+diamond t=0.7: ab=0.500 cd=0.500 ac=0.000 ad=0.000 bd=0.000 bc=0.1462 (cos^2 t/4=0.1462)
+diamond t=1.2: ab=0.500 cd=0.500 ac=0.000 ad=0.000 bd=0.000 bc=0.0328 (cos^2 t/4=0.0328)
+robust inequality: smallest slack in 20000 random cases = 2.70e-02
+angle criterion, 5-cycle: smallest (sum of others - largest) = 0.0754
+angle criterion, K4 minus an edge: smallest (sum of others - largest) = 0.0000
+n=3: value at equal angles 1.250000, n cos^2(pi/2n)-1 = 1.250000
+n=4: value at equal angles 2.414214, n cos^2(pi/2n)-1 = 2.414214
+n=5: value at equal angles 3.522542, n cos^2(pi/2n)-1 = 3.522542
+n=6: value at equal angles 4.598076, n cos^2(pi/2n)-1 = 4.598076
+triangle conditions at the K4 point: [0.0, 0.5, 0.5, 0.0]
+concavity of F: smallest midpoint gap = 1.98e-08
+qubit example: average Gram matrix is the identity: True
+two triangles glued along an edge, vectors in R^3: largest error in 2000 cases = 7.2e-15

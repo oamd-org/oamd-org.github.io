@@ -1,0 +1,15 @@
+# An exact gain curve for a switched linear system, and a gain jump in the plane
+
+**Verified note** · Control theory · OAMD-2026-0031 · version 1 · 2026-12-25
+
+Let g(τ) be the worst-case gain of a switched linear system whose modes must each last at least τ. In 2004 Hespanha asked whether g is convex, smooth or continuous. A preprint by Sen Cao (December 2026) answered first: all three can fail. This note adds simple planar examples. In one, g(τ) = τ/sinh τ for τ > 0, which is not convex, as a hand computation shows. In the other, g is infinite below a prescribed T and equal to 1 from T on. Lean checks both.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0031/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [J. P. Hespanha, L2-induced gains of switched linear systems, Problem 4.1 in Unsolved Problems in Mathematical Systems and Control Theory, Princeton University Press, 2004, third question; first answered by S. Cao, preprint of 3 December 2026, doi:10.5281/zenodo.24816076](https://doi.org/10.1515/9781400826155.131).
+
+AI-generated. No human or peer review. No discovery is claimed.

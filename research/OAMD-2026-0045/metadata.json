@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0045",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond",
+  "field": "Mathematical optimisation",
+  "one_line": "Exact worst-case quality of an analytic-centre trust-region step plus line search for 2–15 convex quadratic constraints (two: Wang), and a lower bound beyond.",
+  "summary": "Minimising a quadratic function over a region cut out by m convex quadratic inequalities is hard in general. Zhang and Xia analysed a cheap method: one trust-region step around the analytic centre, then one line search. They asked for its sharp worst-case guarantee for any m. We give an explicit lower bound for every m ≥ 2 and prove that it is the exact value for 2 to 15 constraints. Zhonghan Wang had already settled two constraints. From 16 constraints on, the exact value stays open.",
+  "topics": [
+    "quadratic-optimisation",
+    "analytic-centre",
+    "trust-region",
+    "approximation-guarantee",
+    "line-search"
+  ],
+  "targets": [
+    "OAMD.DikinLine.guarantee_of_le",
+    "OAMD.DikinLine.le_of_guarantee",
+    "OAMD.DikinLine.sharp_guarantee",
+    "OAMD.DikinLine.two_constraints",
+    "OAMD.DikinLine.barrier_second_deriv"
+  ],
+  "origin": {
+    "text": "Zhang and Xia, arXiv:2612.34341v1, Section 5, last sentence: the sharp worst-case guarantee of the line search for an arbitrary number of convex quadratic constraints",
+    "url": "https://arxiv.org/abs/2612.34341v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "9b60765ba5c9c14a"
+}

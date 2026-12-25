@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Systems of m convex quadratic inequalities, feasible set, barrier, centre, norm (Section 1)</td>
+<td><a href="lean.html#L271">OAMD.DikinLine.QSystem</a> (line 271), <a href="lean.html#L282">OAMD.DikinLine.QSystem.slack</a> (line 282), <a href="lean.html#L285">OAMD.DikinLine.QSystem.F</a> (line 285), <a href="lean.html#L288">OAMD.DikinLine.QSystem.barrier</a> (line 288), <a href="lean.html#L291">OAMD.DikinLine.QSystem.IsAnalyticCenter</a> (line 291), <a href="lean.html#L295">OAMD.DikinLine.QSystem.hess</a> (line 295)</td>
+</tr>
+<tr>
+<td>Quadratic objective, one run of the method, guarantee over all dimensions (Section 1)</td>
+<td><a href="lean.html#L301">OAMD.DikinLine.Quad</a> (line 301), <a href="lean.html#L311">OAMD.DikinLine.IsRun</a> (line 311), <a href="lean.html#L321">OAMD.DikinLine.Guarantee</a> (line 321)</td>
+</tr>
+<tr>
+<td>The norm is the second derivative of the barrier along lines</td>
+<td><a href="lean.html#L1349">OAMD.DikinLine.barrier_second_deriv</a> (line 1349)</td>
+</tr>
+<tr>
+<td>The function φ_m (Section 2)</td>
+<td><a href="lean.html#L327">OAMD.DikinLine.X</a> (line 327), <a href="lean.html#L329">OAMD.DikinLine.φ</a> (line 329)</td>
+</tr>
+<tr>
+<td>The two ellipsoids (Section 4, Step 0)</td>
+<td><a href="lean.html#L379">OAMD.DikinLine.sum_al</a> (line 379), <a href="lean.html#L422">OAMD.DikinLine.outer</a> (line 422), <a href="lean.html#L442">OAMD.DikinLine.inner</a> (line 442)</td>
+</tr>
+<tr>
+<td>The numbers p, b, δ (Section 4, Step 1)</td>
+<td><a href="lean.html#L500">OAMD.DikinLine.pb_alg</a> (line 500), <a href="lean.html#L588">OAMD.DikinLine.pb_facts</a> (line 588)</td>
+</tr>
+<tr>
+<td>The line lemma (Section 4, Step 2)</td>
+<td><a href="lean.html#L41">OAMD.DikinLine.line_lemma</a> (line 41), <a href="lean.html#L609">OAMD.DikinLine.line_feasible</a> (line 609)</td>
+</tr>
+<tr>
+<td>Optimality conditions of the trust-region step (Section 4, Step 3)</td>
+<td><a href="lean.html#L114">OAMD.DikinLine.trs</a> (line 114)</td>
+</tr>
+<tr>
+<td>Section 4, Step 4</td>
+<td><a href="lean.html#L650">OAMD.DikinLine.scalar_lower</a> (line 650)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>: every α with 0 ≤ α ≤ φ_m(w) on [0,1] is a valid guarantee, for every m ≥ 2</td>
+<td><a href="lean.html#L738">OAMD.DikinLine.guarantee_of_le</a> (line 738)</td>
+</tr>
+<tr>
+<td>The planar instance, its centre and norm (Section 5)</td>
+<td><a href="lean.html#L858">OAMD.DikinLine.exS</a> (line 858), <a href="lean.html#L873">OAMD.DikinLine.exq</a> (line 873), <a href="lean.html#L899">OAMD.DikinLine.ex_center</a> (line 899), <a href="lean.html#L914">OAMD.DikinLine.ex_hess</a> (line 914)</td>
+</tr>
+<tr>
+<td>No valid guarantee exceeds φ_m(w) when the instance exists for w (Section 5, Steps 2 to 5)</td>
+<td><a href="lean.html#L930">OAMD.DikinLine.le_of_guarantee</a> (line 930)</td>
+</tr>
+<tr>
+<td>The rational certificates for m = 2 to 15 (Section 5, Step 1)</td>
+<td><a href="lean.html#L1098">OAMD.DikinLine.table</a> (line 1098), <a href="lean.html#L1265">OAMD.DikinLine.good_all</a> (line 1265)</td>
+</tr>
+<tr>
+<td>φ_m has a minimum on [0,1]</td>
+<td><a href="lean.html#L1298">OAMD.DikinLine.exists_min</a> (line 1298)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: for 2 ≤ m ≤ 15 the minimum of φ_m is the greatest valid guarantee</td>
+<td><a href="lean.html#L1309">OAMD.DikinLine.sharp_guarantee</a> (line 1309)</td>
+</tr>
+<tr>
+<td>For m = 2, 0.30099 is a valid guarantee and 0.301 is not</td>
+<td><a href="lean.html#L1320">OAMD.DikinLine.two_constraints</a> (line 1320)</td>
+</tr>
+<tr>
+<td>Theorems 1 and 2 with matrices, without the definitions above</td>
+<td><a href="audit.html#L126">OAMD.DikinLineAudit.audit_all</a> (line 126)</td>
+</tr>
+<tr>
+<td>The statement for m = 2 with matrices</td>
+<td><a href="audit.html#L136">OAMD.DikinLineAudit.audit_two</a> (line 136)</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li>In <code>Main.lean</code> the matrices Q_i and A are symmetric bilinear forms on ℝⁿ, and c_i and b are linear maps. <code>Audit.lean</code> states the same with
+matrices and vectors, and proves that the two versions are equivalent (<code>spec_iff</code>). It defines the norm yᵀHy as the second derivative of the barrier along a line.</li>
+<li>m counts the constraints and is stored in the type <code>Fin m</code>. The dimension n is quantified inside <code>Guarantee</code>, so one constant has to work for all n.</li>
+<li>A run includes the hypotheses that the feasible set is bounded and that the centre is strictly feasible and minimises the barrier. The minimisers are
+arbitrary, so ties are covered. If the trust-region solution is the centre, the line is a point and the output is the centre.</li>
+<li>The guarantee is stated for a minimum point and a maximum point of q on the feasible set. They exist because that set is compact. This existence is
+not proved in Lean and is not needed there.</li>
+<li><code>sharp_guarantee</code> and <code>audit_all</code> say &quot;greatest element of the set of valid guarantees&quot; (<code>IsGreatest</code>). That the instance attains the value follows from the proof of
+<code>le_of_guarantee</code>. It is not a separate Lean statement.</li>
+<li>The statements are not empty. <code>audit_two</code> shows for m = 2 that some constants are valid and others are not.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>Theorem 3, that is everything about the limit of m²α(m) and the second family of instances (Section 6).</li>
+<li>That the condition in Section 5, Step 1 fails at m = 16 and 17, and the 0.13 percent in Section 6. These are floating-point computations in <code>tests/check.py</code>.</li>
+<li>The remark that the value is the same in every fixed dimension n ≥ 2, and that the method is exact for n = 1.</li>
+<li>The uniqueness of the trust-region solution in Section 5.</li>
+<li>The worked example. The program <code>tests/check.py</code> checks it in exact arithmetic.</li>
+<li>The rounded values in Section 2, and the agreement with Wang's constant. The program computes them.</li>
+<li>That the formal definitions match the wording of the source. AI systems compared them with the source. No human has.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

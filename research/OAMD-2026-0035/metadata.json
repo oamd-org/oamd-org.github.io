@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0035",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Edge-count counterexamples to an Ore-type conjecture on Berge cycles stop at nine vertices",
+  "field": "Extremal hypergraph theory",
+  "one_line": "Edge-count counterexamples to an Ore-type conjecture on Berge cycles exist for 8 and 9 vertices and for no larger number; n ≥ 10 stays open.",
+  "summary": "Li, Lu and Luo conjectured that a hypergraph on n ≥ 6 vertices, with edges of size at most three, has a Hamiltonian Berge cycle if non-adjacent vertices have shadow degree sums at least n+1. The open-math-results project refuted this for n = 6 and 7 in November 2026, with fewer than n edges. We add examples for n = 8 and 9. By an elementary count, for n ≥ 10 the condition forces at least n edges, so this obstruction disappears. For n ≥ 10 the conjecture stays open.",
+  "topics": [
+    "hypergraphs",
+    "berge-cycles",
+    "hamiltonian-cycles",
+    "counterexample",
+    "extremal-combinatorics"
+  ],
+  "targets": [
+    "OAMD.OreBerge.counterexamples",
+    "OAMD.OreBerge.six_vertices",
+    "OAMD.OreBerge.claim_false",
+    "OAMD.OreBerge.card_ge",
+    "OAMD.OreBerge.few_edges_iff"
+  ],
+  "origin": {
+    "text": "Li, Lu and Luo, An Ore-type theorem for [3]-graphs, arXiv:2505.12035v1, Conjecture 7",
+    "url": "https://arxiv.org/abs/2505.12035v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "15b5c7ae0745d974"
+}

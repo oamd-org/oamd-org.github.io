@@ -1,0 +1,28 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.MaxFour.V1_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.V2_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.V3_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.V3_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.V1_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.V2_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.V3_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.no_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.function_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.function_of_three'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.two_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.no_independent_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.image_open_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.ten_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MaxFour.decreasing_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

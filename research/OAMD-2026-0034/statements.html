@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The circular von Neumann–Jordan constant of the complex ℓₚ plane · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← The circular von Neumann–Jordan constant of the complex ℓₚ plane</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The average M(x, y) over a full turn (Section 1)</td>
+<td><a href="lean.html#L380">OAMD.CircularNJ.circ</a> (line 380)</td>
+</tr>
+<tr>
+<td>The set of quotients Q(x, y) and the constants U(X) and L(X) (Section 1)</td>
+<td><a href="lean.html#L503">OAMD.CircularNJ.quot</a> (line 503), <a href="lean.html#L854">OAMD.CircularNJ.upperConst</a> (line 854), <a href="lean.html#L857">OAMD.CircularNJ.lowerConst</a> (line 857)</td>
+</tr>
+<tr>
+<td>The number Bₚ (Section 1)</td>
+<td><a href="lean.html#L384">OAMD.CircularNJ.B</a> (line 384)</td>
+</tr>
+<tr>
+<td>‖x‖² as N(‖x₁‖², ‖x₂‖²) in complex ℓₚ² (Section 4)</td>
+<td><a href="lean.html#L221">OAMD.CircularNJ.N</a> (line 221), <a href="lean.html#L369">OAMD.CircularNJ.nsq</a> (line 369)</td>
+</tr>
+<tr>
+<td>Step 1, the squared size of one coordinate</td>
+<td><a href="lean.html#L346">OAMD.CircularNJ.coord</a> (line 346)</td>
+</tr>
+<tr>
+<td>Step 1, the weights ρ that do not depend on t</td>
+<td><a href="lean.html#L242">OAMD.CircularNJ.split_weight</a> (line 242)</td>
+</tr>
+<tr>
+<td>Step 1, Minkowski's inequality and its reversed form</td>
+<td><a href="lean.html#L231">OAMD.CircularNJ.N_add_le</a> (line 231), <a href="lean.html#L678">OAMD.CircularNJ.N_add_ge</a> (line 678)</td>
+</tr>
+<tr>
+<td>Step 1, the average of four integrals</td>
+<td><a href="lean.html#L253">OAMD.CircularNJ.N_split</a> (line 253), <a href="lean.html#L273">OAMD.CircularNJ.mix_le</a> (line 273), <a href="lean.html#L295">OAMD.CircularNJ.N_int</a> (line 295)</td>
+</tr>
+<tr>
+<td>Step 2, concavity of t ↦ t^(1/r) in the form used</td>
+<td><a href="lean.html#L45">OAMD.CircularNJ.conc_rpow</a> (line 45), <a href="lean.html#L60">OAMD.CircularNJ.mid_concave</a> (line 60)</td>
+</tr>
+<tr>
+<td>Step 2, the four substitutions and the four-point inequality</td>
+<td><a href="lean.html#L32">OAMD.CircularNJ.int_shift</a> (line 32), <a href="lean.html#L38">OAMD.CircularNJ.int_refl</a> (line 38), <a href="lean.html#L137">OAMD.CircularNJ.W_four</a> (line 137), <a href="lean.html#L170">OAMD.CircularNJ.W_int</a> (line 170)</td>
+</tr>
+<tr>
+<td>Step 3, one exchange</td>
+<td><a href="lean.html#L69">OAMD.CircularNJ.swap_concave</a> (line 69), <a href="lean.html#L116">OAMD.CircularNJ.G_swap</a> (line 116)</td>
+</tr>
+<tr>
+<td>Step 4, the integral I and its value</td>
+<td><a href="lean.html#L270">OAMD.CircularNJ.I0</a> (line 270), <a href="lean.html#L387">OAMD.CircularNJ.I0_eq</a> (line 387), <a href="lean.html#L428">OAMD.CircularNJ.const_eq</a> (line 428)</td>
+</tr>
+<tr>
+<td>Upper bound: M(x, y) ≤ Bₚ(‖x‖² + ‖y‖²) for 2 ≤ p &lt; ∞</td>
+<td><a href="lean.html#L434">OAMD.CircularNJ.circ_le</a> (line 434)</td>
+</tr>
+<tr>
+<td>The pair (1, 1), (1, −1) has quotient Bₚ</td>
+<td><a href="lean.html#L461">OAMD.CircularNJ.circ_hadamard</a> (line 461), <a href="lean.html#L512">OAMD.CircularNJ.hadamard_mem</a> (line 512)</td>
+</tr>
+<tr>
+<td>The case 1 ≤ p ≤ 2, with every inequality reversed</td>
+<td><a href="lean.html#L532">OAMD.CircularNJ.mid_convex</a> (line 532), <a href="lean.html#L540">OAMD.CircularNJ.swap_convex</a> (line 540), <a href="lean.html#L579">OAMD.CircularNJ.G_swap'</a> (line 579), <a href="lean.html#L597">OAMD.CircularNJ.W_four'</a> (line 597), <a href="lean.html#L628">OAMD.CircularNJ.W_int'</a> (line 628), <a href="lean.html#L720">OAMD.CircularNJ.N_split'</a> (line 720), <a href="lean.html#L737">OAMD.CircularNJ.le_mix</a> (line 737), <a href="lean.html#L759">OAMD.CircularNJ.N_int'</a> (line 759), <a href="lean.html#L820">OAMD.CircularNJ.circ_ge</a> (line 820)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, 2 ≤ p &lt; ∞: Bₚ is the largest quotient; U(ℓₚ²) = Bₚ</td>
+<td><a href="lean.html#L522">OAMD.CircularNJ.upper</a> (line 522), <a href="lean.html#L859">OAMD.CircularNJ.upper_eq</a> (line 859)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, 1 ≤ p ≤ 2: Bₚ is the smallest quotient; L(ℓₚ²) = Bₚ</td>
+<td><a href="lean.html#L841">OAMD.CircularNJ.lower</a> (line 841), <a href="lean.html#L862">OAMD.CircularNJ.lower_eq</a> (line 862)</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li>Complex ℓₚ² is Mathlib's <code>PiLp p (fun _ : Fin 2 =&gt; ℂ)</code>. Here <code>p</code> is an extended real number, and the hypotheses say 2 ≤ p &lt; ∞ or 1 ≤ p ≤ 2.
+<code>lean/Audit.lean</code> confirms that the norm is (|x₁|ᵖ + |x₂|ᵖ)^(1/p).</li>
+<li>The average is an integral over t from 0 to 2π divided by 2π. The definitions make sense for every complex normed space.</li>
+<li>The set of quotients contains only pairs (x, y) ≠ (0, 0), as in the source. The denominator is then positive.</li>
+<li><code>IsGreatest</code> says that the number belongs to the set of quotients and that no quotient is larger. <code>IsLeast</code> is the same with &quot;smaller&quot;. So the
+supremum and infimum are attained, and the default value that Lean gives to the supremum of an unbounded set plays no role.</li>
+<li><code>lean/Audit.lean</code> restates both halves of Theorem 1 without any definition of this study and derives them from the declarations above. It
+also prints the axioms used.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>That the formal definitions match formulas (2.1) to (2.3) and (7.10) of the source. AI systems compared them with the source. No human has.</li>
+<li>Section 5: the reading of the remark by Pavlović and the calculation for p = 1. Lean does prove that B₁, given by the integral, is the smallest quotient
+in complex ℓ₁². It does not evaluate the integral as 1/2 + 1/π.</li>
+<li>Section 6: the number Kₚ, Proposition 2 and the comparison with Bₚ.</li>
+<li>The worked example and all decimals. The program <code>tests/check.py</code> checks them numerically.</li>
+<li>The results credited to others, except that the quotient of the pair (1, 1), (1, −1) is Bₚ, which is proved again.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

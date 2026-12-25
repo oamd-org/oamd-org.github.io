@@ -17,7 +17,7 @@ lake exe cache get
 lake env lean -o Main.olean Main.lean
 LEAN_PATH=&quot;$(lake env printenv LEAN_PATH):.&quot; lake env lean Audit.lean
 </code></pre>
-<p>No output from the last two commands means every statement was accepted. Warnings do not affect correctness.</p>
+<p>If both commands finish without an error, every statement was accepted. If the last one prints lines about axioms, they should name only <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. A warning that a declaration uses <code>sorry</code> would mean an unfinished proof. Other warnings are about style.</p>
 <h2>What this does not show</h2>
 <p>Lean confirms the formal statements listed in the <a href="statements.html">statement map</a>. It does not check the prose, the references,
 or whether the result is new or important.</p>

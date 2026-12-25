@@ -1,0 +1,26 @@
+example m=3: output value -65/2  quality 1775/11872 = 0.14951145552560646
+m= 2 minimiser w=0.185045 value=0.3009968178 m^2*value=1.20399 instance exists: True
+m= 3 minimiser w=0.220027 value=0.1495097889 m^2*value=1.34559 instance exists: True
+m= 4 minimiser w=0.238693 value=0.0893226537 m^2*value=1.42916 instance exists: True
+m= 5 minimiser w=0.251321 value=0.0593425408 m^2*value=1.48356 instance exists: True
+m= 6 minimiser w=0.260611 value=0.0422681719 m^2*value=1.52165 instance exists: True
+m= 7 minimiser w=0.267769 value=0.0316279483 m^2*value=1.54977 instance exists: True
+m= 8 minimiser w=0.273465 value=0.0245524528 m^2*value=1.57136 instance exists: True
+m= 9 minimiser w=0.278107 value=0.0196104420 m^2*value=1.58845 instance exists: True
+m=10 minimiser w=0.281965 value=0.0160230549 m^2*value=1.60231 instance exists: True
+m=11 minimiser w=0.285222 value=0.0133369434 m^2*value=1.61377 instance exists: True
+m=12 minimiser w=0.288008 value=0.0112736802 m^2*value=1.62341 instance exists: True
+m=13 minimiser w=0.290419 value=0.0096546019 m^2*value=1.63163 instance exists: True
+m=14 minimiser w=0.292526 value=0.0083607960 m^2*value=1.63872 instance exists: True
+m=15 minimiser w=0.294382 value=0.0073106329 m^2*value=1.64489 instance exists: True
+m=16 minimiser w=0.296031 value=0.0064465704 m^2*value=1.65032 instance exists: False
+m=17 minimiser w=0.297504 value=0.0057271018 m^2*value=1.65513 instance exists: False
+m=2: ours 0.300996817843661  Wang 0.30099681784366106  quintic residual 0.0
+m=16: lower 0.0064465704, upper 0.0064468663, relative gap 4.59e-05
+m=20: lower 0.0041668804, upper 0.0041720194, relative gap 1.23e-03
+m=30: lower 0.0018766528, upper 0.0018776401, relative gap 5.26e-04
+m=60: lower 0.00047544319, upper 0.00047550319, relative gap 1.26e-04
+m=100: lower 0.00017207421, upper 0.0001720819, relative gap 4.47e-05
+m=1000: lower 1.733183e-06, upper 1.7331838e-06, relative gap 4.88e-07
+largest relative gap for 16 <= m <= 60: 1.233e-03 at m=20
+kappa = 1.7345718448225926 at w = 0.3237608332074675

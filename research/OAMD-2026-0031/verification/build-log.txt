@@ -1,0 +1,32 @@
+$ lean -o Main.olean Main.lean
+Main.lean:477:29: warning: Variable name `hτ` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hτ
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:1067:15: warning: This simp argument is unused:
+  mul_zero
+Hint: Omit it from the simp argument list.
+  [apply] simp only [st, pow_zero, mul_one]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:1298:45: warning: Variable name `hτ` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hτ
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+exit 0
+
+$ lean Audit.lean
+'OAMD.DwellGain.gain_twoSys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DwellGain.gain_twoSys_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DwellGain.gain_not_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DwellGain.gain_jumpSys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DwellGain.gain_not_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DwellGain.twoSys_hurwitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DwellGain.jumpSys_hurwitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

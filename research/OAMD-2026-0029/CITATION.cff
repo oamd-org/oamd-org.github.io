@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "When are the bounds for alpha-convex functions of negative order sharp?"
+abstract: "Alpha-convex functions are analytic functions on the unit disk, on a scale that includes starlike and convex functions. A 2026 preprint leaves open whether three coefficient bounds are sharp for negative alpha. A 2013 paper claimed this for two, with a gap in the proof. We show that all three are sharp when alpha is at most −2, and decide each case between −2 and 0, where the 2013 claim fails. We also complete half of a 2018 problem of Kazantsev and answer a question about a related family."
+version: "OAMD-2026-0029-v1"
+date-released: "2026-12-25"
+keywords:
+  - "geometric-function-theory"
+  - "alpha-convex-functions"
+  - "coefficient-bounds"
+  - "fekete-szego"
+  - "sharp-constants"
+url: "https://oamd-org.github.io/research/OAMD-2026-0029/"

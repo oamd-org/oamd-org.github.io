@@ -1,0 +1,27 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Mocanu.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.nineSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.nineStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.logOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.logTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.logStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.fsOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.fsInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.fsKoebe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.fsMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.ejtSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.ejtBeyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.ejtGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Mocanu.filtration' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

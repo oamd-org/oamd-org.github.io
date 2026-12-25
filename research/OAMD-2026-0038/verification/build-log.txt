@@ -1,0 +1,107 @@
+$ lean -o Main.olean Main.lean
+Main.lean:121:23: warning: This simp argument is unused:
+  vecMulVec_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:377:40: warning: This simp argument is unused:
+  ← Pi.single_star
+Hint: Omit it from the simp argument list.
+  [apply] simp [huv]
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:378:40: warning: This simp argument is unused:
+  ← Pi.single_star
+Hint: Omit it from the simp argument list.
+  [apply] simp [huv]
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:912:81: warning: Variable name `hz` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:1360:24: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1373:26: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1518:29: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1518:38: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1520:29: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1520:38: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1522:29: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1566:78: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1566:87: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1566:78: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1566:87: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1566:78: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1566:87: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1566:78: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1566:87: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1573:32: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1581:34: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1581:43: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1583:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1595:61: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1598:51: warning: `if_false` has been deprecated: Use `ite_false` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Main.lean:1631:10: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+exit 0
+
+$ lean Audit.lean
+'OAMD.EventGraphAudit.labellings_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.incoherent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.quantum_eq_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.quantum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.complete_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.path_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.four_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.EventGraphAudit.diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

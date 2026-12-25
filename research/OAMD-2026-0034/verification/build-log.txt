@@ -1,0 +1,15 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'audit_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

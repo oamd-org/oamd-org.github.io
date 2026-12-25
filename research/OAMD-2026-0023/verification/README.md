@@ -18,7 +18,7 @@ lake env lean -o Main.olean Main.lean
 LEAN_PATH="$(lake env printenv LEAN_PATH):." lake env lean Audit.lean
 ~~~
 
-No output from the last two commands means every statement was accepted. Warnings do not affect correctness.
+If both commands finish without an error, every statement was accepted. If the last one prints lines about axioms, they should name only `propext`, `Classical.choice` and `Quot.sound`. A warning that a declaration uses `sorry` would mean an unfinished proof. Other warnings are about style.
 
 ## What this does not show
 

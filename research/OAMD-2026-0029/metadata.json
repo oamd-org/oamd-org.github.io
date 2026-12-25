@@ -1,0 +1,49 @@
+{
+  "id": "OAMD-2026-0029",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "When are the bounds for alpha-convex functions of negative order sharp?",
+  "field": "Complex analysis",
+  "one_line": "Three published coefficient bounds for alpha-convex functions are sharp when alpha ≤ −2, and none is sharp where defined between −1 and 0.",
+  "summary": "Alpha-convex functions are analytic functions on the unit disk, on a scale that includes starlike and convex functions. A 2026 preprint leaves open whether three coefficient bounds are sharp for negative alpha. A 2013 paper claimed this for two, with a gap in the proof. We show that all three are sharp when alpha is at most −2, and decide each case between −2 and 0, where the 2013 claim fails. We also complete half of a 2018 problem of Kazantsev and answer a question about a related family.",
+  "topics": [
+    "geometric-function-theory",
+    "alpha-convex-functions",
+    "coefficient-bounds",
+    "fekete-szego",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.Mocanu.image",
+    "OAMD.Mocanu.nineSharp",
+    "OAMD.Mocanu.nineStrict",
+    "OAMD.Mocanu.range",
+    "OAMD.Mocanu.logOne",
+    "OAMD.Mocanu.logTwo",
+    "OAMD.Mocanu.logStrict",
+    "OAMD.Mocanu.fsOuter",
+    "OAMD.Mocanu.fsInner",
+    "OAMD.Mocanu.fsKoebe",
+    "OAMD.Mocanu.fsMiddle",
+    "OAMD.Mocanu.ejtSharp",
+    "OAMD.Mocanu.ejtBeyond",
+    "OAMD.Mocanu.ejtGap",
+    "OAMD.Mocanu.filtration"
+  ],
+  "origin": {
+    "text": "Bravo, Carrasco, Hernández and Venegas, arXiv:2606.21574v2, Remarks 3 and 4",
+    "url": "https://arxiv.org/abs/2606.21574v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "318eda2371f2b20e"
+}

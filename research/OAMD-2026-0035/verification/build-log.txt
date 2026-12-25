@@ -1,0 +1,18 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.OreBerge.claim_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.OreBerge.counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.OreBerge.six_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.OreBerge.card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.OreBerge.few_edges_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.OreBerge.sane' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

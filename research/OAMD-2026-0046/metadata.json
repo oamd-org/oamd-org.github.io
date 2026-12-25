@@ -1,0 +1,50 @@
+{
+  "id": "OAMD-2026-0046",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Conserved quantities of a fourth-order max recurrence",
+  "field": "Difference equations",
+  "one_line": "Lean-checked closed formula for a third conserved quantity of a max recurrence (Zixuan He announced one earlier), and no independent continuous fourth on one region.",
+  "summary": "Each new term is the largest of the last three and zero, minus the one before them. Two conserved quantities were known; a 2023 paper left open a third. Zixuan He announced one in December 2026, with its value and continuity on the key region. Zenodo removed the record; we read its abstract. We add a closed formula, continuous everywhere, and the statement that on the region x₁ ≥ x₄ ≥ x₂ ≥ x₃ ≥ 0 no continuous conserved quantity is independent of the three. Elsewhere there can be four.",
+  "topics": [
+    "difference-equations",
+    "max-type-equations",
+    "first-integrals",
+    "piecewise-linear-maps",
+    "discrete-dynamics"
+  ],
+  "targets": [
+    "OAMD.MaxFour.V3_invariant",
+    "OAMD.MaxFour.V3_continuous",
+    "OAMD.MaxFour.V1_value",
+    "OAMD.MaxFour.V2_value",
+    "OAMD.MaxFour.V3_value",
+    "OAMD.MaxFour.independent",
+    "OAMD.MaxFour.image_open_piece",
+    "OAMD.MaxFour.ten_not_enough",
+    "OAMD.MaxFour.no_independent_fourth",
+    "OAMD.MaxFour.two_graphs",
+    "OAMD.MaxFour.no_fourth",
+    "OAMD.MaxFour.function_of_three",
+    "OAMD.MaxFour.function_of_three'",
+    "OAMD.MaxFour.V1_invariant",
+    "OAMD.MaxFour.V2_invariant",
+    "OAMD.MaxFour.decreasing_periodic"
+  ],
+  "origin": {
+    "text": "Linero Bas, Mañosa and Nieves Roldán, On the accumulation points of non-periodic orbits of a difference equation of fourth order, arXiv:2306.12061v1, Section 5, pages 25 and 27",
+    "url": "https://arxiv.org/abs/2306.12061v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "111e97bbdf735f9a"
+}

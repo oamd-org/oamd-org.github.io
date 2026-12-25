@@ -1,0 +1,6 @@
+n=6: 4 edges, shadow degrees [4, 4, 4, 4, 4, 4], 3 non-adjacent pairs, least sum 8, required 7, Hamiltonian Berge cycle: no
+n=7: 6 edges, shadow degrees [4, 4, 4, 6, 6, 6, 6], 3 non-adjacent pairs, least sum 8, required 8, Hamiltonian Berge cycle: no
+n=8: 7 edges, shadow degrees [4, 4, 4, 6, 5, 5, 5, 5], 9 non-adjacent pairs, least sum 9, required 9, Hamiltonian Berge cycle: no
+n=9: 8 edges, shadow degrees [4, 4, 4, 6, 6, 6, 6, 6, 6], 12 non-adjacent pairs, least sum 10, required 10, Hamiltonian Berge cycle: no
+control: all triples on 6 vertices: Hamiltonian Berge cycle found
+arithmetic step: solutions [(5, 4)]
