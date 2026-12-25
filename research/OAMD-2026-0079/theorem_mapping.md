@@ -30,6 +30,6 @@ Each row gives a claim of the paper and the Lean declarations that state or prov
 - Part 4, the case of equality, and the remark in Section 8 that games in a dimension below n do not come arbitrarily close to the bound.
 - That dimension n is enough in part 2. The formal game takes place in ℝⁿ⁺¹.
 - That the bound is attained with linear losses. The proof of `exact_regret` uses them, but its statement speaks of convex losses only. The formal statement about linear losses is `audit_unique_leaders`.
-- The worked example, the decimals of Vₙ and the comparison with PEPit. The program `tests/check.py` computes the decimals and the simplex game in floating-point arithmetic. It compares them with the number printed by PEPit, but does not run PEPit.
+- The worked example, the decimals of Vₙ and the comparison with PEPit. The program `tests/check.py` computes the decimals and the simplex game in floating-point arithmetic. It prints the value of the formula for M = 1, D = 1/2 and two rounds next to the number printed by PEPit, but does not run PEPit.
 - That the formal definitions match the wording of the source. An AI system compared them with the source. No human has.
 - Novelty, credit and the text itself.

@@ -1,7 +1,7 @@
 # AI reviews
 
 Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
-The review of the mathematics ran mostly on Claude Opus 5.5, and the independent proof ran on Claude Opus 5.5, and the other review ran on Claude Opus 5.6.
+The review of the mathematics ran mostly on Claude Opus 5.6, and the independent proof ran on Claude Opus 5.5, and the other review ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -10,7 +10,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session derived the theorem again step by step, expanded both inequalities as exact polynomials with its own program and compared every Lean statement with the text. It found no mathematical error. It asked for a more exact headline formula and for a clearer reason in one step. Both are done.
+This session derived the theorem again step by step, expanded both inequalities as exact polynomials with its own program and compared every Lean statement with the text. It found no error in the theorem or its proof. The headline formula that it wrote for version 1 was false, because it left out that the coefficients are not negative. It also accepted that version 1 was called a discovery, and overlooked two faulty comments in the Lean file. Versions 2 to 4 correct these points.
 
 ## Earlier work
 

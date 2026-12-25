@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0072",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -27,6 +27,20 @@
         "The page on the Lean proof said that the lemmas mem_H and mem_K name the pairs with the extreme values. Their statements say only that some pair has the value. The list of what Lean does not check left out the remarks in Section 9 on more coordinates. Both are repaired.",
         "The page on the AI systems said that one session prepared this edition. That is true for the first version only, and the page now says so.",
         "Theorem 1, its proof and the Lean files did not change."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The first comment in the Lean file Audit.lean said that all statements in this file use only notions of the library Mathlib. That was false: the check audit_hilbert uses the two formulas H and K of this study. The comment now names this exception.",
+        "The introduction of the Lean file Main.lean called two theorems max_k and min_k. Their names are max_K and min_K, and the introduction now says so.",
+        "The list of what Lean does not check left out the remark in Section 8 that a classical theorem on rearrangements gives the two cases with the value H(p, q). This remark has a written argument only, as Section 7 says, and the list now names it.",
+        "Section 8 and the page on earlier work now name a place where this classical theorem can be read, Theorem 3.1 of Puccetti and Wang (2015). Before, the reader had to look it up in our earlier study. They also say that we know the paper of Lorentz only through Puccetti and Wang.",
+        "The page on earlier work left out two limits on p. The theorem gives the largest value for 2 ≤ p < ∞ and the smallest for 1 ≤ p ≤ 2, and the page now says so.",
+        "The page on the AI systems now lists the corrections made before and after the first publication in two separate lines.",
+        "The page on the AI systems called the reviewing models closely related to the ones that wrote and corrected this text. One of them, Claude Opus 5.6, is the same model. The page now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -62,5 +76,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "141f55ea53744dde"
+  "content_digest": "93f07321c1b4755b"
 }

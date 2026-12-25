@@ -132,8 +132,8 @@ every such μ, and <code>exists_<wbr>uniform</code> proves that there is one: th
 <li><code>width K x</code> is the supremum minus the infimum of y·x over y in K. It is the width for unit vectors x, and only these matter.</li>
 <li><code>Regular u</code> has three conditions: one positive length for all vectors, Σᵢ uᵢₖuᵢₗ = c if k = l and 0 otherwise, and one value of abs(uᵢ·uⱼ) for all i ≠ j. With equal lengths the
 last condition says that the lines enclose equal angles.</li>
-<li><code>linhart</code> and <code>linhart_<wbr>mean_<wbr>width</code> need d ≥ 2 and a regular system u of n vectors. They say that the variance for u is at most the variance for v, and that the
-two are equal exactly if v is regular. That n ≥ d for n &gt; 0 is proved and not assumed.</li>
+<li><code>linhart</code> and <code>linhart_<wbr>mean_<wbr>width</code> need d ≥ 2, a regular system u of n vectors, and a second system v of n vectors in the same space. In <code>linhart</code> the two systems have the same sum of lengths, in <code>linhart_<wbr>mean_<wbr>width</code> the same mean width.
+They say that the variance for u is at most the variance for v, and that the two are equal exactly if v is regular. That n ≥ d for n &gt; 0 is proved and not assumed.</li>
 <li><code>mean_<wbr>square_<wbr>bound</code> needs n ≥ d ≥ 2 and a positive sum of lengths. In Lean the bound is 2/(πd)·(S²·K), where K = (1 − 1/n)·h(√σ) + π/2/n.</li>
 <li><code>lean/Audit.<wbr>lean</code> restates the theorem, the corollary and the existence of the measure without definitions of this study. It also proves that the three directions of the regular hexagon
 form a regular system, so that the case n &gt; d is not empty, and prints the axioms used.</li>

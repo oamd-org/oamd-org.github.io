@@ -135,7 +135,7 @@ theorem profile_lower {x z : E} (hx : ‖x‖ = 1) (h : ‖z - x‖ = ‖z + x�
       (by linarith)
     rwa [neg_smul_neg] at this
 
-/-- The same bound without normalisation: a sharp form of an inequality of James. -/
+/-- A linear bound, weaker than the one with `φ` if `‖z‖ < (2 - √2) * ‖x‖`. It implies a bound of James. -/
 theorem iso_lower {x z : E} (h : ‖z - x‖ = ‖z + x‖) (t : ℝ) :
     ‖z‖ - (3 - 2 * √2) * ‖x‖ ≤ ‖z + t • x‖ := by
   rcases eq_or_ne x 0 with rfl | hx
@@ -198,7 +198,7 @@ theorem dunkl_williams_phi {u v : E} (hu : ‖u‖ = 1) (hv : ‖v‖ = 1) (huv 
   rw [h2]
   exact mul_le_mul_of_nonneg_left (iso_lower_phi huv h1 _) (by linarith)
 
-/-- The linear form of the same bound. -/
+/-- A linear bound. It is weaker than the one above if `‖u - v‖ < (2 - √2) * ‖u + v‖`. -/
 theorem dunkl_williams_linear {u v : E} (hu : ‖u‖ = 1) (hv : ‖v‖ = 1) {a b : ℝ} (ha : 0 ≤ a)
     (hb : 0 ≤ b) :
     (a + b) / 2 * (‖u - v‖ - (3 - 2 * √2) * ‖u + v‖) ≤ ‖a • u - b • v‖ := by

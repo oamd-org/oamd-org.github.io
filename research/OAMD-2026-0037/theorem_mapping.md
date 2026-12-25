@@ -18,7 +18,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | Lemma 1(a) | [OAMD.SylowTwist.translate_family](lean/Main.lean#L82) (line 82), [OAMD.SylowTwist.translate_card](lean/Main.lean#L69) (line 69) |
 | Lemma 1(b) | [OAMD.SylowTwist.translate_one](lean/Main.lean#L95) (line 95) |
 | Lemma 1(c), and the same for the version up to scalars | [OAMD.SylowTwist.HasTwist.not_sylowExtremal](lean/Main.lean#L126) (line 126), [OAMD.SylowTwist.HasScalarTwist.not_scalarSylowExtremal](lean/Main.lean#L851) (line 851) |
-| Step 1, for a central element of any finite group, and for scalar matrices | [OAMD.SylowTwist.hasTwist_of_central](lean/Main.lean#L138) (line 138), [OAMD.SylowTwist.hasTwist_of_three_le](lean/Main.lean#L621) (line 621) |
+| Step 1, for a central element z ≠ 1 of order prime to p in any finite group whose order is divisible by p, and for scalar matrices | [OAMD.SylowTwist.hasTwist_of_central](lean/Main.lean#L138) (line 138), [OAMD.SylowTwist.hasTwist_of_three_le](lean/Main.lean#L621) (line 621) |
 | Step 2, the group L and the map c | [OAMD.SylowTwist.flagStab](lean/Main.lean#L495) (line 495), [OAMD.SylowTwist.corner](lean/Main.lean#L528) (line 528) |
 | Step 3, in an abstract form that also gives Proposition 4, and for matrices | [OAMD.SylowTwist.hasTwist_of_block](lean/Main.lean#L213) (line 213), [OAMD.SylowTwist.hasTwist_of_four_le](lean/Main.lean#L559) (line 559) |
 | Step 4, in an abstract form, and for matrices | [OAMD.SylowTwist.rightTwist_family](lean/Main.lean#L283) (line 283), [OAMD.SylowTwist.hasScalarTwist_of_three_le](lean/Main.lean#L699) (line 699) |
@@ -44,7 +44,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - Theorem 3 and all of Section 8: the largest size q and the families of that size for n = 2, and the counts for q = 3. They are written proofs. `tests/check.py` confirms them for q = 2, 3, 5, 7.
-- Lemma 2 for a general matrix, and the remark after it that rescaling keeps families and their size. The case that Step 1 uses, a central element times a nontrivial element of a Sylow p-subgroup, is
+- Lemma 2 for a general matrix, and the remark after it that rescaling keeps families and their size. The case that Step 1 uses, a central element of order prime to p times a nontrivial element of a Sylow p-subgroup, is
   proved inside `hasTwist_of_central`.
 - The number 21 of largest families through 1 in Step 8. `tests/check.py` confirms it.
 - The entries "up to scalars" for n = 2 in the table of Section 3.

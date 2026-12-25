@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0038",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -13,6 +13,16 @@
         "A third paper is now named that describes the values of incoherent states differently from Theorem 1.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the use of AI did not say that other AI sessions wrote the corrections in version 2, or that reviewers proposed the wording of some passages of version 1. It now says so. It also said that no reviewing session had a part in the research, and the page with the AI reviews said that none of them wrote the study. There is one exception: the last step in the derivation of Theorem 2 from published results, the one for density matrices, came from the session that reviews the mathematics. Both pages now name it.",
+        "The page with the AI reviews said that the label \"candidate discovery\" stays. That was out of date. The study has been a verified note since version 2, because its main theorem follows in a few lines from published results. The page now says so, and it says that the review of earlier work and the review of the mathematics had both missed this at first.",
+        "The page with the AI reviews also said that two papers state the opposite of Theorem 1. That was worded too strongly. The page now says that they describe the possible values differently, and the text explains the difference.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -52,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e129676f66e38fe5"
+  "content_digest": "9f6740c174cecfc7"
 }

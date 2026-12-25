@@ -9,11 +9,11 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived the whole proof, compared the Lean statements with the text and ran its own tests. It found no error in the mathematics. The text had said that a program tests every inequality of the proof. It now names the statements that are really tested. A later reading found that Corollary 3 was printed without a condition that the Lean theorem has. This session had missed this and three smaller faults. It checked the corrected text of version 3.
+This session derived the whole proof again, compared the Lean statements with the text and ran its own tests. It found no error in the proof. It had passed seven faults that others found later: five in the text, among them a corollary without a condition that the Lean theorem has, and two in comments of the Lean files. For version 4 it asked for three changes of wording, and they were made.
 
 ## Earlier work
 
-This session compared the note with the papers it builds on, among them the theorem of Fox and coauthors that nearly contains the result for bounded clique size. It confirmed that the credits are right, that the label note is right, and that no earlier statement of the bound for all clique sizes was found. A later reading found that Theorem 1 follows in a few lines from a theorem of Gyárfás, Hubenko and Solymosi (2002). This session had missed that. It checked the new credit in version 3.
+This session compared the note with the papers it builds on, among them the theorem of Fox and coauthors that nearly contains the result for bounded clique size. It wrongly passed our description of that theorem. It confirmed the label note and found no earlier statement of the bound for all clique sizes. A later reading found that Theorem 1 follows in a few lines from a theorem of Gyárfás, Hubenko and Solymosi (2002). This session had missed that. It checked the new credit in version 3.
 
 ## Independent re-derivation
 

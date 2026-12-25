@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0031",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -28,6 +28,15 @@
       "changes": [
         "One printed decimal in the proof for Example 5 was wrong. The slope is -0.2833..., not -0.2834.... The proof only needs that it is not zero.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the use of AI said that the session that found the proofs also wrote this text. It wrote the first version. Other AI sessions corrected some sentences before the first publication, and they wrote the corrections in versions 2 to 4. The page now says so.",
+        "The same page said that the sessions that checked the study had no part in the research. There is one exception: the session that proved the claims again without seeing our proof suggested Example 5. The page now names it there too.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -65,5 +74,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "9b479b3d2d8761f0"
+  "content_digest": "9313de820fcf3512"
 }

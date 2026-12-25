@@ -91,7 +91,7 @@
 <td><a href="lean.html#L126">OAMD.SylowTwist.HasTwist.not_sylowExtremal</a> (line 126), <a href="lean.html#L851">OAMD.SylowTwist.HasScalarTwist.not_scalarSylowExtremal</a> (line 851)</td>
 </tr>
 <tr>
-<td>Step 1, for a central element of any finite group, and for scalar matrices</td>
+<td>Step 1, for a central element z ≠ 1 of order prime to p in any finite group whose order is divisible by p, and for scalar matrices</td>
 <td><a href="lean.html#L138">OAMD.SylowTwist.hasTwist_of_central</a> (line 138), <a href="lean.html#L621">OAMD.SylowTwist.hasTwist_of_three_le</a> (line 621)</td>
 </tr>
 <tr>
@@ -141,7 +141,7 @@ the declarations above.</li>
 <ul>
 <li>That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.</li>
 <li>Theorem 3 and all of Section 8: the largest size q and the families of that size for n = 2, and the counts for q = 3. They are written proofs. <code>tests/check.<wbr>py</code> confirms them for q = 2, 3, 5, 7.</li>
-<li>Lemma 2 for a general matrix, and the remark after it that rescaling keeps families and their size. The case that Step 1 uses, a central element times a nontrivial element of a Sylow p-subgroup, is
+<li>Lemma 2 for a general matrix, and the remark after it that rescaling keeps families and their size. The case that Step 1 uses, a central element of order prime to p times a nontrivial element of a Sylow p-subgroup, is
 proved inside <code>hasTwist_<wbr>of_<wbr>central</code>.</li>
 <li>The number 21 of largest families through 1 in Step 8. <code>tests/check.<wbr>py</code> confirms it.</li>
 <li>The entries “up to scalars” for n = 2 in the table of Section 3.</li>

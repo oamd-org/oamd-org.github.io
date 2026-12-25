@@ -86,7 +86,7 @@ lemma int_pi {α : ℝ} (h0 : 0 ≤ α) (h1 : α ≤ π/2) (ψ : ℝ) :
   rw [show 0 - ψ + π = π - ψ by ring, show -(π/2) + π = π/2 by ring] at this
   rw [this, int_half h0 h1]
 
-/-- the average over all rotations of one plane -/
+/-- the integral over the rotations of one plane by the angles from `0` to `π` -/
 lemma plane {α : ℝ} (h0 : 0 ≤ α) (h1 : α ≤ π/2) (A B : ℝ) :
     ∫ φ in (0:ℝ)..π, |cos φ * A + sin φ * B| *
       |cos α * (cos φ * A + sin φ * B) + sin α * (-sin φ * A + cos φ * B)| = (A^2+B^2) * h (cos α) := by
@@ -781,7 +781,7 @@ theorem energy_bound {n : ℕ} (hd : 2 ≤ d) (hdn : d ≤ n) (v : Fin n → E d
       rw [this, hlen]; field_simp; ring
     rw [hQv, e1, e2, e3]; ring
 
-/-- the mean square of the width, for any `n ≥ d` segments; equality holds only for regular zonotopes -/
+/-- the mean square of the width, for any `n ≥ d ≥ 2` segments that are not all zero; equality holds only for regular zonotopes -/
 theorem mean_square_bound {n : ℕ} (hd : 2 ≤ d) (hdn : d ≤ n) (hμ : IsUniform μ) (v : Fin n → E d)
     (hS : 0 < ∑ i, ‖v i‖) :
     2/(π*d) * ((∑ i, ‖v i‖)^2 * K n d) ≤ ∫ x, (width (zonotope v) x)^2 ∂μ ∧

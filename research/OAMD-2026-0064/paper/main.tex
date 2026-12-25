@@ -19,7 +19,7 @@
 \makeatletter
 \def\@listi{\leftmargin\leftmargini\parsep 0pt\topsep 1pt\itemsep 1pt}\let\@listI\@listi
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0064, version 3\hfill PROBABILITY THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0064, version 4\hfill PROBABILITY THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip\vskip 0pt plus 12mm\penalty-200\vskip 0pt plus -12mm{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak[4]}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -153,7 +153,7 @@ stationarity. Let $\mu$ be the spectral measure of $f$ for $P$. It is a positive
 \[
 \langle f,P^kf\rangle=\int x^k\,d\mu(x)\qquad(k=0,1,2,\dots).
 \]
-For a finite chain this is elementary. Write $f$ as a sum of orthogonal eigenvectors of $P$. Then $\mu$ puts the mass
+For a finite chain in which every state has positive mass this is elementary. Write $f$ as a sum of orthogonal eigenvectors of $P$. Then $\mu$ puts the mass
 $\langle v,v\rangle$ of each part $v$ at its eigenvalue.
 
 By stationarity $E[X_sX_t]=\int x^{|s-t|}\,d\mu$. Among the pairs $(s,t)$ with $1\le s,t\le n$ the difference
@@ -221,7 +221,7 @@ the zeros are $x_n$, and in addition $-1$ if $n$ is even. That $\mu$ is concentr
 Conversely, let $f=g+h$ be of this form. Eigenfunctions of a self-adjoint operator for different eigenvalues are orthogonal, so $\mu$ has mass
 $\langle g,g\rangle$ at $x_n$ and mass $\langle h,h\rangle$ at $-1$. The second part contributes nothing to either variance, because it occurs only for even $n$, where
 $V_n(-1)=D_n(-1)=0$. So $\operatorname{Var}X=V_n(x_n)\langle g,g\rangle$ and $\operatorname{Var}Y=D_n(x_n)\langle g,g\rangle$, and
-equality holds. Also $\operatorname{Var}Y>0$ exactly when $g\ne0$.
+equality holds. Also $\operatorname{Var}Y>0$ exactly when $\langle g,g\rangle>0$.
 
 For the two-state chain with change probability $q=(1-x_n)/2$ and $f=\pm1$ we get
 $Pf=(1-q)f-qf=x_nf$, so equality holds, with $\operatorname{Var}Y=D_n(x_n)>0$. This proves (c).
@@ -260,7 +260,7 @@ $C_n=2-\frac4{3n}+O(n^{-2})$. This proves (d). \qed
 \item \textbf{Distance to the factor two.} It is about $4/(3n)$ for reversible chains and about $1/(2n)$ for all
 stationary processes with a fully known past.
 \item \textbf{Sign of the eigenvalues.} If the spectral measure $\mu$ of $\bar f$ is carried by $[-1,0]$, then $\operatorname{Var}X\le\operatorname{Var}Y$
-by Step 2. For a finite chain this means that $\bar f$ is a sum of eigenvectors of $P$ with eigenvalues in $[-1,0]$. If $\mu$ is
+by Step 2. For a finite chain in which every state has positive mass this means that $\bar f$ is a sum of eigenvectors of $P$ with eigenvalues in $[-1,0]$. If $\mu$ is
 carried by $[0,1]$, then $\operatorname{Var}X\ge\operatorname{Var}Y$.
 \item \textbf{Chains without negative eigenvalues.} The chain in (c) has the eigenvalues $1$ and $x_n>0$. So the best factor does not become smaller if one
 allows only reversible chains without negative eigenvalues.
@@ -284,7 +284,7 @@ positive mass. For even $n$ it holds exactly when $P^2\bar f+(1-x_n)P\bar f-x_n\
 \end{itemize}
 
 Written only, and not checked by Lean: the theorem for infinite state spaces, including Step 1 there; the translation of the last equation into the decomposition
-$\bar f=g+h$, and that $\operatorname{Var}Y>0$ exactly when $g\ne0$; the worked example of Sections 1 and 3; the identity of Section 4; in (d), the location $x_2=1/2$, the monotonicity, the comparison with $1+\sqrt{1-1/n}$, which rests on [3], and the expansion;
+$\bar f=g+h$, and that $\operatorname{Var}Y>0$ exactly when $\langle g,g\rangle>0$; the worked example of Sections 1 and 3; the identity of Section 4; in (d), the location $x_2=1/2$, the monotonicity, the comparison with $1+\sqrt{1-1/n}$, which rests on [3], and the expansion;
 the table and the lower bound at $x=1/2$; the equation for $x_3$ in Section 9; the remarks of Section 6; and all statements about other papers. The table, the identity and the
 lower bound were also tested by exact or high-precision computation for small cases, see \texttt{tests/}.
 

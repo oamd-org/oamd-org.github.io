@@ -1,5 +1,5 @@
 import Main
-/-! Independent restatement: only Mathlib notions appear in the statements below. -/
+/-! Independent restatement: only Mathlib notions appear in the first four statements below. The last two, `audit_cube` and `audit_hexagon`, use `OAMD.Linhart.Regular`. -/
 open Real MeasureTheory
 open scoped RealInnerProductSpace
 

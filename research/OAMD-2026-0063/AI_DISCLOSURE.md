@@ -8,8 +8,9 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
 - Two further **Claude Opus 5.6** sessions, one checking Theorem 1 without seeing the proof and one re-examining OAMD-2026-0015, found arguments with better constants. Section 6 of the text mentions them, but the proof here does not use them.
 - The literature search made for OAMD-2026-0015, also by a Claude Opus 5.6 session, supplied most of the prior work.
 - A later **Claude Opus 5.6** session, which read the published study and had no part in it, contributed the short derivation of Theorem 1 from the theorem of Gyárfás, Hubenko and Solymosi in Section 6.
-- Other AI sessions made corrections, some of them before the first publication. The changes since then are listed under `revisions` in `metadata.json`.
+- Other AI sessions made corrections before the first publication.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text or the credit given to others.
 
-Before publication, OAMD has every edition checked by separate sessions of Claude Opus 5.6 and Claude Opus 5.5 that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. These models are closely related to the one that wrote the first version, and reviews by AI systems do not replace expert review.
+Before publication, OAMD has every edition checked by separate sessions of Claude Opus 5.6 and Claude Opus 5.5 that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. These models are the same as, or closely related to, the one that wrote the first version, and reviews by AI systems do not replace expert review.

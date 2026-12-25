@@ -2,10 +2,12 @@
 
 AI systems produced all of the mathematics, Lean code and text in this study. No human has reviewed the mathematics, and it has had no peer review.
 
-- **Claude Opus 5.6** did the research and prepared this edition. It chose the conjecture, found the families, wrote the proofs, the Lean files and the test programs, and wrote the text. It found the
+- **Claude Opus 5.6** did the research and prepared the first version of this edition. It chose the conjecture, found the families, wrote the proofs, the Lean files and the test programs, and wrote the text of that version. It found the
   argument with scalar factors on its own. A later search showed that the GitHub user Javiops had published the same argument and a formal refutation three weeks earlier. For this reason the study is a note
   and not a candidate discovery.
 - The entry by Javiops says that it was itself found and checked by AI agents.
+- The session that reviews the mathematics proposed the wording of several passages on the earlier work of Javiops, in Sections 2, 10 and 12 and in `novelty_assessment.md`, and of a few other sentences. The first version uses this wording.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The project's records of contributions are incomplete, so this list may miss some assistance. Lean checks the formal statements listed in theorem_mapping.md. It does not check the text, Theorem 3, or the
 comparison with earlier work.

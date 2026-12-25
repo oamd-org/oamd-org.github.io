@@ -15,7 +15,7 @@ import Mathlib.Tactic.Positivity
 # Triangles in graphs with small cliques and no induced four-cycle
 
 If a finite graph has no induced four-cycle, `n` vertices, `E` edges, `T` triangles and clique
-number `ω`, then `T ≤ 9 ω^(3/4) n^(1/4) E`.
+number `ω`, then `T ≤ 9 ω^(3/4) n^(1/4) E`. The comments on the lemmas and theorems below are about such graphs.
 -/
 
 namespace OAMD.CliqueTriangles
@@ -763,8 +763,8 @@ theorem admissible [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
   have h2 : 0 ≤ 27 * kap G ^ (3 / 4 : ℝ) * eps G := by unfold kap eps; positivity
   linarith [mul_le_mul_of_nonneg_left h1 h2]
 
-/-- **Corollary 3.** If an edge lies in `t = 3T/E` triangles on average, there is a clique with at
-least `t^(4/3) / (81 n^(1/3))` vertices. -/
+/-- **Corollary 3.** If a graph has no induced four-cycle and its `E ≥ 1` edges lie in `t = 3T/E`
+triangles on average, it has a clique with at least `t^(4/3) / (81 n^(1/3))` vertices. -/
 theorem clique_ge [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
     (hE : 0 < G.edgeSet.ncard) :
     (3 * ((G.cliqueSet 3).ncard : ℝ) / (G.edgeSet.ncard : ℝ)) ^ (4 / 3 : ℝ)

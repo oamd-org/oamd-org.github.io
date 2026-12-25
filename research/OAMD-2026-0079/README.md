@@ -1,6 +1,6 @@
 # The exact worst-case regret of follow the leader
 
-**Candidate discovery** · Online learning · OAMD-2026-0079 · version 3 · 2026-12-25
+**Candidate discovery** · Online learning · OAMD-2026-0079 · version 4 · 2026-12-25
 
 Follow the leader plays, in each round, a point that would have been best so far. Its regret, the loss compared with the best fixed point, can grow linearly. The library PEPit computes the worst case numerically, without a formula. We prove the exact value for every number of rounds, for convex Lipschitz losses on convex sets of bounded diameter, taken over all dimensions; n rounds need n dimensions. The worst game uses the corners of a regular simplex. No paper that we know asks for this value.
 
@@ -15,6 +15,13 @@ Motivated by: [PEPit, a Python library for worst-case analysis: its example for 
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The page on the AI systems said that one session prepared this edition and that, as far as its records show, no other AI system contributed to the proof. That was not exact. Other sessions had written some sentences of the first version, two of them in the proof, and later sessions made the corrections of versions 2 and 3. The page now says so. It also says that the blind check was not given the argument on games in fewer than n dimensions.
+- The page on the Lean files said that the test program compares its decimals and the simplex game with the number printed by PEPit. It compares one value only: the formula for two rounds with M = 1 and D = 1/2. The page now says so.
+- The page on earlier work and the entry for version 3 said that none of the 79 papers that cite the PEPit paper is about follow the leader. This was concluded from the titles alone: no title names the rule. The page now says this, and that most of these papers were not opened.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -31,4 +38,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The regret of the game was defined as a largest value. If the set is not closed there may be none. The text now says what the bound means in that case.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v2/research/OAMD-2026-0079), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v1/research/OAMD-2026-0079)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v3/research/OAMD-2026-0079), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v2/research/OAMD-2026-0079), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0079-v1/research/OAMD-2026-0079)

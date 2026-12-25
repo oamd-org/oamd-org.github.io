@@ -1,6 +1,6 @@
 # Circular means of any exponent in the complex ℓₚ plane
 
-**Verified note** · Functional analysis · OAMD-2026-0072 · version 3 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0072 · version 4 · 2026-12-25
 
 Take vectors x, y of two complex numbers, with the ℓₚ norm. Rotate y through a full turn and average the q-th power of the length of x+y. How large or small is this for fixed ‖x‖²+‖y‖²? For every q>0 we give the largest value if 2≤p<∞ and the smallest if 1≤p≤2. The pair (1,1), (1,−1) is extreme on one side of q=p, and (1,0), (1,0) on the other. The second pair's cases and q=2 are known or standard; the first pair's follow quickly from a classical theorem on rearrangements.
 
@@ -15,6 +15,17 @@ Motivated by: [Li, Zhao and Li, arXiv:2611.29266v1, Section 11 (Open problems fo
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The first comment in the Lean file Audit.lean said that all statements in this file use only notions of the library Mathlib. That was false: the check audit_hilbert uses the two formulas H and K of this study. The comment now names this exception.
+- The introduction of the Lean file Main.lean called two theorems max_k and min_k. Their names are max_K and min_K, and the introduction now says so.
+- The list of what Lean does not check left out the remark in Section 8 that a classical theorem on rearrangements gives the two cases with the value H(p, q). This remark has a written argument only, as Section 7 says, and the list now names it.
+- Section 8 and the page on earlier work now name a place where this classical theorem can be read, Theorem 3.1 of Puccetti and Wang (2015). Before, the reader had to look it up in our earlier study. They also say that we know the paper of Lorentz only through Puccetti and Wang.
+- The page on earlier work left out two limits on p. The theorem gives the largest value for 2 ≤ p < ∞ and the smallest for 1 ≤ p ≤ 2, and the page now says so.
+- The page on the AI systems now lists the corrections made before and after the first publication in two separate lines.
+- The page on the AI systems called the reviewing models closely related to the ones that wrote and corrected this text. One of them, Claude Opus 5.6, is the same model. The page now says so.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -35,4 +46,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The credit to Pavlović (1988) now names the remark that extends the theorem to exponents up to 2.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v2/research/OAMD-2026-0072), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v1/research/OAMD-2026-0072)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v3/research/OAMD-2026-0072), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v2/research/OAMD-2026-0072), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0072-v1/research/OAMD-2026-0072)

@@ -35,8 +35,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - `width K x` is the supremum minus the infimum of y·x over y in K. It is the width for unit vectors x, and only these matter.
 - `Regular u` has three conditions: one positive length for all vectors, Σᵢ uᵢₖuᵢₗ = c if k = l and 0 otherwise, and one value of abs(uᵢ·uⱼ) for all i ≠ j. With equal lengths the
   last condition says that the lines enclose equal angles.
-- `linhart` and `linhart_mean_width` need d ≥ 2 and a regular system u of n vectors. They say that the variance for u is at most the variance for v, and that the
-  two are equal exactly if v is regular. That n ≥ d for n > 0 is proved and not assumed.
+- `linhart` and `linhart_mean_width` need d ≥ 2, a regular system u of n vectors, and a second system v of n vectors in the same space. In `linhart` the two systems have the same sum of lengths, in `linhart_mean_width` the same mean width.
+  They say that the variance for u is at most the variance for v, and that the two are equal exactly if v is regular. That n ≥ d for n > 0 is proved and not assumed.
 - `mean_square_bound` needs n ≥ d ≥ 2 and a positive sum of lengths. In Lean the bound is 2/(πd)·(S²·K), where K = (1 − 1/n)·h(√σ) + π/2/n.
 - `lean/Audit.lean` restates the theorem, the corollary and the existence of the measure without definitions of this study. It also proves that the three directions of the regular hexagon
   form a regular system, so that the case n > d is not empty, and prints the axioms used.

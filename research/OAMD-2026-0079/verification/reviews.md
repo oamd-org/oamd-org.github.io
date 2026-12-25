@@ -1,7 +1,7 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
-The review of the mathematics ran mostly on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+Three separate AI sessions examined this study. None of them wrote it, with one exception: the session that reviewed the mathematics also wrote the comparison with the setting of PEPit in Section 1 and two explaining sentences in the proofs in Section 5. Some sentences may use wording that they proposed.
+The review of the mathematics ran mostly on Claude Opus 5.6, and the other two reviews ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -10,11 +10,11 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived every step and every constant, compared the Lean statements with the text and confirmed all numbers with its own exact program. It found no error. It asked for two changes in the text: the study allows slightly more general costs and sets than the software example it starts from, and the text now says so and explains why the worst case is the same.
+This session re-derived every step and every constant, compared the Lean statements with the text and confirmed all numbers with its own programs. It found no error in the mathematics. It asked for two changes in the text. The study allows slightly more general costs and sets than the software example it starts from; the text now says so and explains why the worst case is the same. The summary now says that the value is the largest over all dimensions. Two explaining sentences in the proofs also come from this session. Other sessions later found smaller faults that it had missed, for example that the rule may have no point to play if the set is not closed.
 
 ## Earlier work
 
-This session found no earlier text with the exact value or with the regular simplex as the worst case. That the regret can grow with the number of rounds is classical, and the study says so. No paper asks for the value. Two textbooks were not opened, and the list of papers that cite the software library could not be used, so an earlier source may exist.
+This session found no earlier text with the exact value or with the regular simplex as the worst case. That the regret can grow with the number of rounds is classical, and the study says so. No paper asks for the value. Two textbooks were not opened, and of the 79 entries in the list of papers that cite the software library mostly only the titles were read, so an earlier source may exist.
 
 ## Independent re-derivation
 

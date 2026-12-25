@@ -10,7 +10,7 @@ J. Linhart, *Über die Varianz der Breite von Zonotopen*, Beiträge zur Algebra 
 |---|---|
 | Definition of regular zonotopes | p. 56 |
 | Lemma on angles, probably due to Sidelnikov according to Linhart | p. 57 |
-| Theorem: regular zonotopes are best among zonotopes with n segments of the same length | p. 58 |
+| Theorem: in each dimension, regular zonotopes are best among zonotopes with n segments of the same length | p. 58 |
 | The mean of a product for two segments, and its convexity | pp. 59–60 |
 | For equal lengths: a lower bound for the variance for all n ≥ d, reached only by regular zonotopes | p. 60 |
 | Conjecture: the same for different lengths and equal mean width | p. 61 |

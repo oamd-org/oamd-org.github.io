@@ -783,7 +783,7 @@ theorem V3_continuous : Continuous V3 := by
   fun_prop
 
 /-- The triple `(V1, V2, V3)` maps the set `x > w > y > z > 0` onto a set that contains a
-nonempty open subset of `ℝ³`; hence no relation `R (V1, V2, V3) = 0` holds there. -/
+nonempty open subset of `ℝ³`; a relation `R (V1, V2, V3) = 0` there forces `R = 0` on it. -/
 theorem independent (a b c : ℝ) (h1 : a < b) (h2 : b + c < 2 * a) (h3 : 2 * a - b < 2 * c) :
     ∃ x y z w : ℝ, 0 < z ∧ z < y ∧ y < w ∧ w < x ∧
       V1 (x, y, z, w) = a ∧ V2 (x, y, z, w) = b ∧ V3 (x, y, z, w) = c := by
@@ -796,7 +796,7 @@ theorem independent (a b c : ℝ) (h1 : a < b) (h2 : b + c < 2 * a) (h3 : 2 * a 
   · rw [V2_value k1 k2 k3 k4]; ring
   · rw [V3_value k1 k2 k3 k4]; exact max_eq_left (by linarith)
 
-/-! ### There is no fourth continuous first integral on this set -/
+/-! ### There is no independent fourth continuous first integral on this set -/
 
 lemma periodic_const {P : ℝ → ℝ} (hP : Continuous P) {a c : ℝ} (hc : c ≠ 0)
     (ha : ∀ q : ℚ, a ≠ q * c) (h1 : ∀ t, P (t + a) = P t) (h2 : ∀ t, P (t + c) = P t) :
@@ -933,8 +933,8 @@ lemma const_of_good (hc : Continuous H) (hF : ∀ p, H (F p) = H p) {x z w : ℝ
   rw [hB' y h1 (by linarith), hB' y' h1' (by linarith)]
   exact periodic_const hQc hc0.ne' hx hQx hQ1 y y'
 
-/-- **No fourth integral.** On `x ≥ w ≥ y ≥ z ≥ 0` a continuous first integral of `F` does not
-depend on `y`. -/
+/-- **Main step for "no independent fourth".** On `x ≥ w ≥ y ≥ z ≥ 0` a continuous first integral
+of `F` does not depend on `y`. -/
 theorem no_fourth (hc : Continuous H) (hF : ∀ p, H (F p) = H p) {x y y' z w : ℝ} (hz : 0 ≤ z)
     (h1 : z ≤ y) (h2 : y ≤ w) (h1' : z ≤ y') (h2' : y' ≤ w) (hwx : w ≤ x) :
     H (x, y, z, w) = H (x, y', z, w) := by
@@ -961,7 +961,7 @@ theorem no_fourth (hc : Continuous H) (hF : ∀ p, H (F p) = H p) {x y y' z w : 
   rw [hcl.closure_eq] at hmem
   exact hmem
 
-/-- Where `x - w ≤ z`, every continuous first integral is an explicit function of `V1, V2, V3`. -/
+/-- On `x ≥ w ≥ y ≥ z ≥ 0` with `x - w ≤ z`, a continuous first integral is an explicit function of `V1, V2, V3`. -/
 theorem function_of_three (hc : Continuous H) (hF : ∀ p, H (F p) = H p) {x y z w : ℝ}
     (hz : 0 ≤ z) (h1 : z ≤ y) (h2 : y ≤ w) (hwx : w ≤ x) (h : x - w ≤ z) :
     H (x, y, z, w) = H (V1 (x, y, z, w), V3 (x, y, z, w), V3 (x, y, z, w),
@@ -1003,8 +1003,8 @@ theorem two_graphs (hc : Continuous H) (hF : ∀ p, H (F p) = H p) :
   · exact Or.inl (function_of_three hc hF h1 h2 h3 h4 h)
   · exact Or.inr (function_of_three' hc hF h1 h2 h3 h4 h)
 
-/-- There is no fourth: for a continuous first integral `H` the values `(V1, V2, V3, H)` on the
-region contain no open subset of `ℝ⁴`. -/
+/-- No independent fourth: for a continuous first integral `H` the values `(V1, V2, V3, H)` on the
+region contain no nonempty open subset of `ℝ⁴`. -/
 theorem no_independent_fourth (hc : Continuous H) (hF : ∀ p, H (F p) = H p) :
     interior ((fun p => (V1 p, V2 p, V3 p, H p)) '' Region) = ∅ := by
   obtain ⟨g, g', -, -, hg⟩ := two_graphs hc hF

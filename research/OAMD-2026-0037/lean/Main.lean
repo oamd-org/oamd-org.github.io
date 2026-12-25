@@ -27,7 +27,7 @@ published by the GitHub user Javiops on 4 December 2026. This file proves:
 * `hasTwist_GL`: in all other cases some family of the size of `P` is not a double translate;
 * `scalarSylowExtremal_GL_iff`: for `n ≥ 3`, allowing the members to be multiplied by scalars
   does not help: that version is true if and only if `q = 2` and `n = 3`;
-* `hasTwist_perm`: the construction also works in the symmetric group on `n ≥ 5` points.
+* `hasTwist_perm`: for `p = 2` the construction also works in the symmetric group on `n ≥ 5` points.
 -/
 
 namespace OAMD.SylowTwist
@@ -134,7 +134,7 @@ lemma HasTwist.not_sylowExtremal [Finite G] [Fact p.Prime] (h : HasTwist p G) :
   have hcE := translate_card P 1 1 E hE
   exact hn ((H F).1 ⟨hF, fun F' h' => by rw [hc P, ← hcE]; exact hex.2 F' h'⟩)
 
-/-- Scalar twist: a central element `z ≠ 1` with `z ^ m = 1`, `p ∤ m`, gives a twisted family. -/
+/-- Scalar twist: if `p ∣ |G|`, a central `z ≠ 1` with `z ^ m = 1`, `p ∤ m`, gives a twisted family. -/
 theorem hasTwist_of_central [Finite G] [Fact p.Prime] (z : G) (hz : ∀ g, z * g = g * z)
     (hz1 : z ≠ 1) (m : ℕ) (hm : ¬ p ∣ m) (hzm : z ^ m = 1) (hp : p ∣ Nat.card G) :
     HasTwist p G := by
@@ -810,7 +810,7 @@ theorem hasScalarTwist_of_three_le (m : ℕ) (hq : 3 ≤ Fintype.card K) :
   exact hc (orderOf_eq_one_iff.1 (Nat.dvd_one.1 h7))
 
 omit [Fact p.Prime] [CharP K p] in
-/-- Over the two-element field the only scalar is `1`. -/
+/-- Over the two-element field the only nonzero scalar is `1`. -/
 lemma rescales_iff_of_two (hq : Fintype.card K = 2) {n : ℕ} (F : Finset (GL (Fin n) K)) :
     Rescales p F ↔ IsDoubleTranslate p F := by
   classical
@@ -988,7 +988,7 @@ end M3
 end OAMD.SylowTwist
 
 
-/-! ### The two true cases: `q = 2`, `n = 2, 3` -/
+/-! ### The two true cases with `n ≥ 2`: `q = 2`, `n = 2, 3` -/
 
 namespace OAMD.SylowTwist
 open Matrix
@@ -1257,8 +1257,8 @@ lemma sylowExtremal_two (n N : ℕ) [CharP K 2] (hq : Fintype.card K = 2)
     have : z = x * y := e.injective (by rw [map_mul]; exact hz')
     rwa [← this]
 
-/-- In all other cases there is a `p`-singular family of Sylow size which is not a double translate
-of a Sylow `p`-subgroup. -/
+/-- For `n ≥ 2`, except `|K| = 2`, `n ≤ 3`, there is a `p`-singular family of Sylow size which is
+not a double translate of a Sylow `p`-subgroup. -/
 theorem hasTwist_GL (p : ℕ) [Fact p.Prime] [CharP K p] (n : ℕ) (hn : 2 ≤ n)
     (h : ¬ (Fintype.card K = 2 ∧ n ≤ 3)) : HasTwist p (GL (Fin n) K) := by
   have hq : 1 < Fintype.card K := Fintype.one_lt_card

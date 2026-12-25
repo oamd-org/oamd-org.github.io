@@ -1,6 +1,6 @@
 # When are the largest p-singular families of GL(n,q) Sylow translates?
 
-**Verified note** · Finite groups · OAMD-2026-0037 · version 5 · 2026-12-25
+**Verified note** · Finite groups · OAMD-2026-0037 · version 6 · 2026-12-25
 
 Lindzey conjectured that the largest sets of invertible matrices whose pairwise quotients have order divisible by the characteristic p are the double translates of Sylow p-subgroups. As a description of all largest sets, this was refuted for q ≥ 3 by Javiops (December 2026). We show: for n ≥ 2 it is true exactly for q = 2, n ≤ 3. Scalar factors repair it only for n = 2, q ≥ 4. The size claim holds for n = 2 and is open in general for n ≥ 3.
 
@@ -15,6 +15,14 @@ Motivated by: [N. Lindzey, An eventown result for permutations, arXiv:2601.12613
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- The page on the use of AI listed only the work on the first version. It did not say that other AI sessions wrote the corrections in versions 2 to 5. It now says so. It also says that the session that reviews the mathematics proposed the wording of some passages of the first version.
+- In the table of what Lean checks, the row for Step 1 spoke of a central element of any finite group. As worded this was false. The Lean theorem needs a central element that is not 1 and whose order is not divisible by p, in a group whose order is divisible by p. The table now says so. The paper uses this step only for scalar matrices other than 1 with n at least 2. They always meet these conditions, so Theorem 1 is not affected.
+- The list of what Lean does not check now names the same condition on the order of the central element.
+- Five places in the comments of the file Main.lean left out a condition and were false as worded. The comment above the theorem for Step 1 left out that p must divide the order of the group. Another one called 1 the only scalar over the field with two elements. It is the only one that is not zero. The comment above the theorem on all other cases and one heading left out that n must be at least 2. The introduction of the file left out that p is 2 in the line on symmetric groups.
+- No theorem, proof or Lean statement changed.
 
 **Version 5, 2026-12-25**
 
@@ -39,4 +47,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v4/research/OAMD-2026-0037), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v3/research/OAMD-2026-0037), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v2/research/OAMD-2026-0037), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v1/research/OAMD-2026-0037)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v5/research/OAMD-2026-0037), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v4/research/OAMD-2026-0037), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v3/research/OAMD-2026-0037), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v2/research/OAMD-2026-0037), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0037-v1/research/OAMD-2026-0037)

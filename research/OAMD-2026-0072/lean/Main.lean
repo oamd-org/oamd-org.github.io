@@ -18,8 +18,8 @@ import Mathlib.Tactic.GCongr
 
 For `q > 0` the quotient is `(mean of ‖x + e^{it} y‖^q) / (‖x‖² + ‖y‖²)^(q/2)`.
 
-* `max_H`, `max_k`: its largest value for `2 ≤ p < ∞`, for `q ≤ p` and for `q ≥ p`.
-* `min_H`, `min_k`: its smallest value for `1 ≤ p ≤ 2`, for `q ≥ p` and for `q ≤ p`.
+* `max_H`, `max_K`: its largest value for `2 ≤ p < ∞`, for `q ≤ p` and for `q ≥ p`.
+* `min_H`, `min_K`: its smallest value for `1 ≤ p ≤ 2`, for `q ≥ p` and for `q ≤ p`.
 
 A sign `ε = 1` or `ε = -1` treats the two directions together. Throughout `r = p/2`, `s = q/p`.
 -/

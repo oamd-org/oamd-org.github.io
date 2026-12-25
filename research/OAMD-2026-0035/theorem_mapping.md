@@ -37,6 +37,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The descriptions of the examples as faces of an octahedron and as part of the Fano plane.
 - The single shadow degrees, and that the least sums listed for n = 7, 8 and 9 are attained. `tests/check.py` computes them.
 - That the six-vertex example has the same adjacent pairs as the one in [2], up to names.
+- The remark in Section 2 that the bound on the size of the edges is needed.
 - The random search for n = 10, 11 and 12. It is not exhaustive and proves nothing.
 - Anything about whether the conjecture holds for n ≥ 10.
 - Novelty, credit and the text itself.

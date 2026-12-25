@@ -100,7 +100,7 @@ $d(u)+d(v)$ for non-adjacent $u$ and $v$.
 
 ## 5. Proof of Theorem 2
 
-Let $n\ge10$, let $H$ satisfy the degree condition, and suppose that $|H|\le n-1$. We look for a
+Let $n\ge10$, let $H$ be a $[3]$-graph on $n$ vertices that satisfies the degree condition, and suppose that $|H|\le n-1$. We look for a
 contradiction.
 
 **Step 1. An upper bound.** Count ordered pairs of adjacent vertices. Each such pair lies in an edge, and
@@ -144,7 +144,7 @@ of all triples on six vertices satisfies the degree condition and has a Hamilton
 Lean does not check that these definitions match the words of [1], the descriptions of the examples by the
 octahedron and the Fano plane, the comparison of the six-vertex example with the one in [2], the credit, or
 the search in Section 7. Of the degrees in Sections 3 and 4 it checks only that the sums meet the
-condition, and that they are all $8$ for $n=6$. The program `tests/check.py` computes the degrees and the
+condition, and that they are all $8$ for $n=6$. Lean also does not check the remark in Section 2 that the bound on the size of the edges is needed. The program `tests/check.py` computes the degrees and the
 least sums, and tests the four examples a second time by trying all possible cycles.
 
 ## 7. Credit and limits

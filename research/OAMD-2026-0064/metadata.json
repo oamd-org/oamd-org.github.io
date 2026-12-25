@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0064",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,17 @@
         "The weather example and the chain with two states now say that they start in their stationary law, and the identity for two terms now says that it is for stationary reversible chains. Without a stationary start the numbers of the example would be different.",
         "The reference list now names all the places in the cited texts that are used here. The statement on the AI systems now makes clear that one session prepared the first version only.",
         "Apart from the added condition in Step 6, no proof changed. No Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Two sentences on finite chains left out a condition: every state must have positive mass in the stationary law. One stands in Step 1 of the proof, the other in the remark on the sign of the eigenvalues in Section 6. Both write a function as a sum of eigenvectors of the chain. If some state has mass zero, this can be false at that state. Both sentences now have the condition.",
+        "The theorem does not depend on these two sentences. The proof uses the spectral measure, which exists for every stationary reversible chain. The two sentences only explain it for finite chains.",
+        "Step 6 of the proof said that the variance of the sum of the copies is positive exactly when the function g is not zero. This is false if g differs from zero only on a set of states with mass zero, because the variance is then zero. The text now says: exactly when ⟨g, g⟩, the mean of g squared, is positive. The two lists of what Lean does not check now say the same. The theorem does not use this sentence.",
+        "The page on the AI systems called the reviewing models closely related to the one that prepared this edition. One of them, Claude Opus 5.6, is the same model. The page now says so.",
+        "Apart from the added condition in Step 1 and the corrected sentence in Step 6, no proof changed. No theorem and no Lean file changed."
       ]
     }
   ],
@@ -59,5 +70,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "668fb534b6e5d5a0"
+  "content_digest": "529899edfbf990a2"
 }

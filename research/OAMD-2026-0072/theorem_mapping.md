@@ -44,5 +44,5 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The remarks at the end of Section 5, in particular the range 0 < p < 1.
 - All of Section 6: Proposition 2 and Corollaries 3 and 4 have written proofs only.
 - That the formal definitions match those of the source. An AI system compared them. No human has.
-- The mathematical remarks in Sections 8 and 9: the case of one coordinate as stated there, the argument with two applications of Minkowski's inequality, the remark on p = 2, the values at the pair (1,0), (0,1), and the remarks on more coordinates (the largest value for even p = 2d, q ≤ p and at least d + 1 coordinates, and the smallest value for p = 2 and q ≥ 2).
+- The mathematical remarks in Sections 8 and 9: the case of one coordinate as stated there, the argument with two applications of Minkowski's inequality, the remark on p = 2, how the classical theorem on rearrangements gives the cases with H(p, q), the values at the pair (1,0), (0,1), and the remarks on more coordinates (the largest value for even p = 2d, q ≤ p and at least d + 1 coordinates, and the smallest value for p = 2 and q ≥ 2).
 - Every statement about the work of others, novelty, credit and the text itself.

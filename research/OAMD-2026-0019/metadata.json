@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0019",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -28,6 +28,14 @@
         "The worked example credited the theorem with more than it says. That no smaller disconnected host exists for this pattern follows from Lemma 2, and the statements on orders 16 and 17 are about connected patterns. The text now says so.",
         "The text now says that the file with the restated theorems, Audit.lean, covers the value 2h−2s only for edges of four or more vertices. For edges of three vertices it is proved in Main.lean only.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the use of AI said that the session that led the study wrote the text. That session wrote only the first version, and some passages on earlier work in it were worded by the session that checked the literature. Other AI sessions wrote the corrections in versions 2 to 4. The page now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -64,5 +72,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "24b9b2daf6671dd7"
+  "content_digest": "c0bb7117254beba4"
 }

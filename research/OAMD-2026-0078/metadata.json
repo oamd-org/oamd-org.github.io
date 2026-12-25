@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0078",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,16 @@
         "One sentence said that Corollary 3 is best possible. This is true for its second bound only. For the first bound it is false when the length of u - v is less than 0.585 times the length of u + v. The sentence, the page on the Lean files, the page on earlier work and the test program now name the second bound.",
         "The list of the tools used in our direct proofs left out the intermediate value theorem. It is used to show that the bisector contains suitable points.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the AI systems said that one session wrote this text. That was not exact. Two of the reviewing sessions had written a few passages of the first version, and other sessions made the corrections of versions 2 and 3. The page now says so.",
+        "The entry for version 3 left something out. Three places had also said that Corollary 3 is stronger than the Dunkl–Williams inequality. This is true for its second bound only: the first bound is weaker when the length of u - v is less than 0.343 times the length of u + v. Version 3 corrected these places too.",
+        "Two comments in the Lean file called a simpler, linear bound the same bound as the one with the function φ. This was false: for some lengths the linear bound is weaker. The comments now say for which.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -57,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "127e72ae330d5c76"
+  "content_digest": "90ab9bfe5adf9b6d"
 }

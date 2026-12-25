@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0086",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -25,6 +25,17 @@
         "The summary now says that the distance shrinks within two steps unless it is zero, and the subtitle speaks of positive solutions.",
         "A comment at the top of the Lean file still says that equation 11 is treated for all parameters. That is wrong: the theorem there needs A to be smaller than α, as the text and the Lean statement say.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The comment at the top of the Lean file was false for equation 11. It said that this equation is treated for all parameters. The theorem there needs A to be smaller than α, and the comment now says so. The text and the Lean statement always had this condition.",
+        "A second comment in that file, at an auxiliary theorem on positive solutions, left out that β must be positive. Without this condition the statement is false: if each new number is one divided by the product of the last two, the numbers repeat with period three. The Lean statement always had the condition, and the comment now names it.",
+        "The entry for version 3 left out some small changes of that version. Step 1 of the proof says that the numbers u and v are positive, which it needs. Section 7 speaks of any two positive solutions, where it had said any two solutions, and gives the journal and the pages of the paper by Ladas, Lugo and Palladino. The page on Lean says that the audit file restates the main Lean theorems, where it had said the theorem and the corollary. The page on the AI systems says that only the sections on these equations were read in the two papers of Amleh, Camouzis and Ladas, that the named session prepared the first version, and that later versions contain corrections by other sessions.",
+        "The page on the AI systems called the reviewing models closely related to the one that prepared this study. One of them, Claude Opus 5.6, is the same model. The page now says so.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -69,5 +80,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "4b15e271d4494a9f"
+  "content_digest": "d7d6d45dc00c9487"
 }

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0046",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,6 +14,21 @@
         "An earlier paper by M. Csörnyei and M. Laczkovich, which the source names, was missing. The text now credits it.",
         "Some statements on open sets left out the word nonempty or open. The four relations in Section 6 now say which state becomes which. The page on Lean now says that some comments in the Lean files are too strong.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Some comments in the Lean files said too much. Such comments are notes for human readers, and Lean does not check them. One said that no relation between the three quantities holds on a certain set. That was false: V₁ is smaller than V₂ there, so max(0, V₁ − V₂) = 0 is a relation that holds. The comment now says what is true: a relation that holds on this set must be zero at all values in a nonempty open set.",
+        "A heading and two comments said that there is no fourth quantity. That was false too, because the sum V₁ + V₂ is another one. The word independent was missing, and all three now have it.",
+        "A comment said, without naming the region, that wherever x − w is at most z every continuous conserved quantity is a function of the three. Outside the region this can be false, for example near the start (10, 9, 8, 7). The comment now names the region. Two comments spoke of open sets where nonempty open sets are meant, and they now say so.",
+        "The page on Lean warned the reader about most of these comments. The warning is no longer needed and was taken out.",
+        "In Section 9, a sentence on the source spoke of the density of these values. After the example before it, this could be read as the values of z and w. The second entries are meant, and the text now says so.",
+        "The note on version 2 said that the abstract of Zixuan He gives the value of the third quantity only inside the key region. More exactly, the abstract defines this quantity for every start, as minus the lower limit of the sequence, and gives a formula without a limit only inside the region. For starts that are not periodic it also describes a computation in finitely many steps, as Section 2 says, and this includes starts with z = 0 or x = w.",
+        "The page on the AI systems now says that the session named there wrote the first version of the text. The word independent was missing there too.",
+        "The same page said that separate Claude Opus 5.6 sessions check every edition of OAMD, and that they had no part in the research. Neither was exact. Some checks of other studies ran as Claude Opus 5.5. The page now names the model for the checks of this study only. In this study the session that proved the claims again supplied a start, the precise form of one statement and a remark, the session that checked the literature supplied a start in Section 3, and the session that checked the proofs supplied one explaining sentence in Section 7. The page now names all three sessions.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -61,5 +76,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "23a315500c29da82"
+  "content_digest": "e07d7f76f968ac10"
 }

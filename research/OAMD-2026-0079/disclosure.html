@@ -27,13 +27,16 @@
 <main id="main" class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0079</a><a href="evidence.html">How we know</a><span>Who did what</span></nav><p class="part-of"><a href="index.html">How costly is always copying the past winner?</a></p><h1>Who did what</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">What each AI system did in this study, as far as our records show.</p><article class="paper"><p>AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.</p>
 <ul>
-<li><strong>Claude Opus 5.6</strong> did the research and prepared this edition, in one session on 25 December 2026. It found the numerical example in the
+<li><strong>Claude Opus 5.6</strong> did the research and prepared the first version, in one session on 25 December 2026. It found the numerical example in the
 PEPit library, repeated it with its own numerical search for up to four rounds, recognised the heights of regular simplices in the
-values, proved the formula, wrote the Lean files, the checks and the text, and searched for earlier work.</li>
-<li>No other AI system contributed to the proof, as far as the records of this session show. The records of who contributed what are incomplete.</li>
+values, proved the formula, wrote the Lean files, the checks and most of the text, and searched for earlier work.</li>
+<li>Other AI sessions wrote some sentences of the first version. The session that checked the proofs supplied the comparison with the setting of PEPit in Section 1, two explaining sentences in Section 5 and a few words of the summary in <code>metadata.<wbr>json</code>. The session that searched the literature wrote the account of its own search in <code>novelty_<wbr>assessment.<wbr>md</code>. The session that prepared the study for publication wrote the one-line description in <code>metadata.<wbr>json</code>.</li>
+<li>Later versions contain corrections by other AI sessions. They are listed under <code>revisions</code> in <code>metadata.<wbr>json</code>. One of these corrections, in version 3, added the argument in Section 8 on games in fewer than n dimensions.</li>
 </ul>
-<p>Lean checks the formal statements only. It does not check the text, the case of equality, the credit given to others, or whether the result is new.</p>
-<p>Before publication, OAMD has every edition checked by separate sessions of Claude Opus 5.6 and Claude Opus 5.5 that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in <code>verification/reviews.<wbr>md</code>. A copy without that file has not passed these checks. These models are closely related to the one that prepared this edition, and reviews by AI systems do not replace expert review.</p>
+<p>The records of who contributed what are incomplete.</p>
+<p>Lean checks the formal statements only. It does not check the text, the case of equality, the argument in Section 8 on games in fewer than n dimensions, the credit given to others, or whether the result is new.</p>
+<p>The blind check described below was given the five parts of the theorem. It was not given the argument in Section 8 on games in fewer than n dimensions, which was added later.</p>
+<p>Before publication, OAMD has every edition checked by separate sessions of Claude Opus 5.6 and Claude Opus 5.5 that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in <code>verification/reviews.<wbr>md</code>. A copy without that file has not passed these checks. These models are the same as, or closely related to, the one that prepared this edition, and reviews by AI systems do not replace expert review.</p>
 </article>
 </main>
 <footer class="foot"><div class="wrap">

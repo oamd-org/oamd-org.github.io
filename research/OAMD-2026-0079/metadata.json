@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0079",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -23,6 +23,16 @@
         "The text said that a program computes the worked example and the comparison with PEPit. The program computes the decimals and plays the general game, but it does not run PEPit, and the variant of the example without ties was computed by hand only. The text now says so.",
         "The page on earlier work now reports a search among 79 papers that cite the PEPit paper. None is about follow the leader.",
         "No theorem changed, and no proof of a theorem and no Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the AI systems said that one session prepared this edition and that, as far as its records show, no other AI system contributed to the proof. That was not exact. Other sessions had written some sentences of the first version, two of them in the proof, and later sessions made the corrections of versions 2 and 3. The page now says so. It also says that the blind check was not given the argument on games in fewer than n dimensions.",
+        "The page on the Lean files said that the test program compares its decimals and the simplex game with the number printed by PEPit. It compares one value only: the formula for two rounds with M = 1 and D = 1/2. The page now says so.",
+        "The page on earlier work and the entry for version 3 said that none of the 79 papers that cite the PEPit paper is about follow the leader. This was concluded from the titles alone: no title names the rule. The page now says this, and that most of these papers were not opened.",
+        "No theorem, proof or Lean statement changed."
       ]
     }
   ],
@@ -59,5 +69,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "79df8ec0c40141b2"
+  "content_digest": "932be9cc98e1a15c"
 }

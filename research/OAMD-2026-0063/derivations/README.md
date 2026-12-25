@@ -79,7 +79,7 @@ pair $(y,z)$:
 - $y$ and $z$ adjacent: each triangle is counted six times, together $6T=120$.
 - $y$ and $z$ different and not adjacent: $60$ ordered pairs with two common neighbours each, together $120$.
 
-Indeed $60+120+120=300$. In a $C_4$-free graph each of these pairs has at most $\omega$ common neighbours, because common neighbours of two
+Indeed $60+120+120=300$. In a $C_4$-free graph each pair of the last kind has at most $\omega$ common neighbours, because common neighbours of two
 non-adjacent vertices form a clique. This is where small cliques enter.
 
 The icosahedron is far too small for Theorem 1 to be useful: it allows more than a thousand triangles. A large
@@ -216,7 +216,7 @@ Corollary 3 of OAMD-2026-0015.
 
 Step 4 balances vertices of small and of large degree. The critical case is a graph with degrees of order
 $\sqrt{\omega n}$ in which the neighbourhoods have about as many edges as Lemma 1 permits. We do not know whether such graphs exist with $\kappa$ tending to $0$, the case that matters for the exponent. Complete graphs have both properties, but for them $\kappa=1$. The graphs
-of OAMD-2026-0015 come from $n=3q^5$ vertices with degrees $2q^2$, which is of order $n^{2/5}$ and not $n^{1/2}$.
+of OAMD-2026-0015 have $n=3q^5$ vertices, all of degree $2q^2$, which is of order $n^{2/5}$ and not $n^{1/2}$.
 
 Any larger admissible exponent would also improve a known bound. Fix a number $r$, and suppose that some $\alpha>\frac34$ is
 admissible. For $C_4$-free graphs with clique number at most $r$ this means $T\le C'n^{1-\alpha}E$, where $C'$ depends on $r$ and $\alpha$ only.
@@ -240,9 +240,9 @@ the best bound we know is the $O(n^{7/4})$ of Fox and coauthors [4, Theorem D.1 
   degree in the graph that is left, and let $d^+(v)$ be the number of neighbours that $v$ still has when it is removed. Just before $v$ is removed, the graph that is
   left is $C_4$-free, has at most $n$ vertices and average degree at least $d^+(v)$, so the theorem gives $d^+(v)\le\sqrt{10\,\omega n}$. Applied to the graph formed by
   these $d^+(v)$ neighbours, it gives at most $\frac12\sqrt{10\,\omega}\,d^+(v)^{3/2}$ edges between them. Every triangle is counted once in this way, at the first of its
-  vertices that is removed, and the numbers $d^+(v)$ add up to $E$. So $T\le\frac12\sqrt{10\,\omega}\,(10\,\omega n)^{1/4}E<2.82\,\omega^{3/4}n^{1/4}E$. In the same
+  vertices that is removed, and the numbers $d^+(v)$ add up to $E$. So $T\le\frac12\sqrt{10\,\omega}\,(10\,\omega n)^{1/4}E\le2.82\,\omega^{3/4}n^{1/4}E$. In the same
   way Holmsen's theorem gives the constant $\sqrt2$, and Lemma 1 gives $\frac32\sqrt3<2.6$ without Steps 2 to 4.
-- **Bounded clique number.** A $C_4$-free graph with clique number at most $r$ satisfies their hypotheses with $c=r$ and $k=r+1$: two
+- **Bounded clique number.** A $C_4$-free graph with clique number at most $r$ satisfies the hypotheses of Fox and coauthors with $c=r$ and $k=r+1$: two
   non-adjacent vertices $x,y$ have at most $r-1$ common neighbours, because these together with $x$ form a clique. If we take their
   two bounds in place of Lemmas 1 and 3, Step 4 gives $T=O(n^{1/4}E)$ for each fixed $r$. So in this case Theorem 1 is a short consequence of their
   theorem. Their constants depend on $c$ and $k$ in a way that is not stated.
@@ -253,7 +253,7 @@ $2^{3/4}<1.69$ in place of $9$. Another one, which re-examined OAMD-2026-0015, f
 Holmsen's theorem. The remark on all clique numbers above shows that this restriction on $\kappa$ is not needed. Both arguments exist in writing only. They are not checked by Lean and we do not give them here. We keep the constant $9$, because the proof above and the Lean
 proof are written for it.
 
-The short derivation of $\frac34$ was found by an AI session that re-checked OAMD-2026-0015 after its publication. We found no earlier place that states
+In this project, the exponent $\frac34$ was first noticed by an AI session that re-checked OAMD-2026-0015 after its publication. We found no earlier place that states
 Theorem 1. Since it follows from [2] in a few lines, we present it as a note.
 
 ## 7. What Lean checks

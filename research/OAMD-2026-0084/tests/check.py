@@ -1,6 +1,6 @@
 """Numerical checks for the note on Linhart's conjecture. Python standard library only, a few seconds.
 
-1. The mean of |e.x||e'.x| over the sphere, computed by integration over the sphere in dimension 3, against 2 f(s)/(pi d).
+1. The mean square of the width for four random segments in dimension 3, computed by integration over the sphere, against formula (1).
 2. The bound of the theorem on random systems of vectors, with equal and with very unequal lengths.
 3. Equality for regular systems in dimensions 2, 3 and 7.
 4. The numbers of the worked examples.

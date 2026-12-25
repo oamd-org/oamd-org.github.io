@@ -1,6 +1,6 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
+Three separate AI sessions examined this study. None of them wrote it, with two exceptions: the session that reviewed the mathematics supplied the argument for the remark on redundant inequalities, and the session that reviewed earlier work wrote the comparison with an older guarantee for polytopes in Sections 9 and 10. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
@@ -9,7 +9,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived every step, restated the guarantee in Lean with plain sums and derived it from the study's theorem, and ran its own simulation, which agrees with the upper bounds. It found no error in the three theorems. A remark on redundant inequalities was wrong in one special case with four inequalities; the session supplied the argument that is now in the text.
+This session checked every step, restated the guarantee in Lean with plain sums and derived it from the study's theorem, and ran its own simulation, which agrees with the upper bounds. It found no error in the three theorems. A remark on redundant inequalities was wrong in one special case with four inequalities; the session supplied the argument that is now in the text.
 
 ## Earlier work
 

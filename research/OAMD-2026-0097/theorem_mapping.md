@@ -43,6 +43,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
+- That the centre is unique and H is positive definite (Section 1). The Lean statements hold for every centre, and the proofs do not use this.
 - That a largest valid α exists (Section 1). In Lean, α(m) is a supremum.
 - The two remarks: "Why m − 1?" in Section 4, and the one on redundant inequalities in Section 5.
 - All of Section 6: the exact guarantee without the line search, and the bound 1/3 for m = 3.

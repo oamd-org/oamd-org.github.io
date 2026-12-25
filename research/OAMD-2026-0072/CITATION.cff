@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Circular means of any exponent in the complex ℓₚ plane"
 abstract: "Take vectors x, y of two complex numbers, with the ℓₚ norm. Rotate y through a full turn and average the q-th power of the length of x+y. How large or small is this for fixed ‖x‖²+‖y‖²? For every q>0 we give the largest value if 2≤p<∞ and the smallest if 1≤p≤2. The pair (1,1), (1,−1) is extreme on one side of q=p, and (1,0), (1,0) on the other. The second pair's cases and q=2 are known or standard; the first pair's follow quickly from a classical theorem on rearrangements."
-version: "OAMD-2026-0072-v3"
+version: "OAMD-2026-0072-v4"
 date-released: "2026-12-25"
 keywords:
   - "banach-spaces"

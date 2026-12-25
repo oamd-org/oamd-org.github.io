@@ -46,7 +46,6 @@ The file also prints the axioms on which the main theorems depend.
 - `V3` takes the maximum over j = 0, ..., 10 of the level of the first three entries of the j-th iterate of `F`. In the paper the blocks are numbered from 1 to 11.
 - `independent` and `image_open_piece` state only which values occur. They do not mention functional independence.
 - The name `no_fourth` belongs to the statement that `H` does not depend on y. The statement that there is no independent fourth is `no_independent_fourth`.
-- Some comments in the Lean files are too strong, but the theorems are right. The comment above `independent` says that no relation R(V₁, V₂, V₃) = 0 holds on the set. In fact such a relation can hold, but only if R is 0 at all values in the open set. The heading before part (c) and the comments above `no_fourth` and `no_independent_fourth` leave out the word "independent". Where a comment says "no open subset", a nonempty one is meant.
 - In the theorems for part (c), `H` is continuous on all of ℝ⁴ and invariant at every point. The lemmas for relations 1 to 4 need only the invariance. The conclusion is about points of R only.
 
 ## What Lean does not check

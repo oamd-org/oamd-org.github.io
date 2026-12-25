@@ -2,7 +2,7 @@
 
 *A question from 1988 that a recent theorem on energies of point sets answers*
 
-**Summary.** In 1988 Johann Linhart conjectured that regular zonotopes have the smallest variance of the width among all zonotopes that are spanned by the same number of segments and have the same mean width. The conjecture is true. It follows from a theorem that S. Borodachov, P. Boyvalenkov, P. Dragnev, D. Hardin, E. Saff and M. Stoyanova published as a preprint in 2024 [2, Theorem 7.1]. Their paper treats energies of weighted point sets on spheres and does not mention Linhart's question. This note makes the link. It also gives a short elementary proof, which we wrote before we knew [2] and which uses the same steps, and a version of it that Lean has checked. We claim no discovery.
+**Summary.** In 1988 Johann Linhart conjectured that regular zonotopes have the smallest variance of the width among all zonotopes in a space of the same dimension that are spanned by the same number of segments and have the same mean width. The conjecture is true. It follows from a theorem that S. Borodachov, P. Boyvalenkov, P. Dragnev, D. Hardin, E. Saff and M. Stoyanova published as a preprint in 2024 [2, Theorem 7.1]. Their paper treats energies of weighted point sets on spheres and does not mention Linhart's question. This note makes the link. It also gives a short elementary proof, which we wrote before we knew [2] and which uses the same steps, and a version of it that Lean has checked. We claim no discovery.
 
 ## 1. The question
 
@@ -22,7 +22,7 @@ The mean width is $E(b)=c_d\,(|u_1|+\dots+|u_n|)$ with a constant $c_d>0$ that d
 
 Examples are the square, the regular hexagon and the cube. In space the four diagonals of the cube and the six diagonals of the icosahedron also give regular zonotopes. Today such a system of vectors is known as an equiangular tight frame. So regular is a property of the $n$ given segments and not of the body alone. The square spanned by its two sides is regular. The same square, spanned by its two sides and a third segment of length zero, is not.
 
-**The conjecture.** Linhart proved that regular zonotopes have the smallest variance of the width among all zonotopes spanned by the same number of segments *of the same length* [1, p. 58]. For different lengths the paper states on p. 61:
+**The conjecture.** Linhart proved that regular zonotopes have the smallest variance of the width among all zonotopes in the same space that are spanned by the same number of segments *of the same length* [1, p. 58]. For different lengths the paper states on p. 61:
 
 "Vermutung: Die regulären d-Zonotope haben die kleinste Varianz der Breite unter allen d-Zonotopen, die von derselben Anzahl von Strecken aufgespannt werden und die gleiche mittlere Breite haben (d.h. die gleiche Summe der Längen der Strecken)."
 
@@ -38,7 +38,7 @@ For $0\le s\le1$ put $f(s)=\sqrt{1-s}+\sqrt s\,\arcsin\sqrt s$. This function in
 
 (b) Equality holds exactly when the zonotope spanned by $u_1,\dots,u_n$ is regular in the sense of Section 1.
 
-**Corollary (Linhart's conjecture, with uniqueness).** Let $d\ge2$, and let $Z$ be a regular zonotope spanned by $n$ segments in $d$-dimensional space. Then every zonotope spanned by $n$ segments with the same mean width has at least the variance of the width of $Z$. The variances are equal only if the other zonotope is regular too.
+**Corollary (Linhart's conjecture, with uniqueness).** Let $d\ge2$, and let $Z$ be a regular zonotope spanned by $n$ segments in $d$-dimensional space. Then every zonotope in this space that is spanned by $n$ segments and has the same mean width has at least the variance of the width of $Z$. The variances are equal only if the other zonotope is regular too.
 
 The lengths may differ. Segments may be parallel or have length zero, and the zonotope may lie in a subspace of lower dimension. For many pairs $(n,d)$ with $n\ge d$ no regular zonotope exists. For example, at most three lines in the plane enclose pairwise equal angles. Then the conjecture says nothing, and (a) is a strict inequality.
 
@@ -110,7 +110,7 @@ Not checked in Lean:
 
 ## 7. Prior work and credit
 
-- The question, the notion of a regular zonotope, the case of equal lengths, Step 1 and the convexity in Step 2 are due to Linhart [1]. For equal lengths his proof (pp. 59–60) also gives the bound (a) for all $n\ge d$, except that he does not compute two constants in it that depend only on $d$. It also shows that only regular zonotopes reach the bound. For equal lengths Step 3 is the lemma on p. 57 there. Linhart writes that it is a special case of an inequality that is probably due to Sidelnikov. With weights, Step 3 is the first case of the weighted Sidelnikov–Welch bound, see for example [6, Corollary 2.1].
+- The question, the notion of a regular zonotope, the case of equal lengths, Step 1 and the convexity in Step 2 are due to Linhart [1]. For equal lengths the proof there (pp. 59–60) also gives the bound (a) for all $n\ge d$, except that two constants in it that depend only on $d$ are not computed. It also shows that only regular zonotopes reach the bound. For equal lengths Step 3 is the lemma on p. 57 there. Linhart writes that it is a special case of an inequality that is probably due to Sidelnikov. With weights, Step 3 is the first case of the weighted Sidelnikov–Welch bound, see for example [6, Corollary 2.1].
 - For equal lengths and $n$ different lines the statement is also a case of a theorem of Cohn and Kumar on sharp configurations in projective spaces [3, Theorem 8.2].
 - For different lengths the conjecture follows from [2], as Section 5 shows. A review of this note by a separate AI session found that paper after our proof was written.
 - Our study [4] contains the planar case, for $n=2$ and $n=3$. For all $n\ge2$ in the plane it shows that the regular polygon with $2n$ sides has the smallest variance among the zonotopes spanned by $n$ segments with the same mean width. That statement, too, follows from [2].

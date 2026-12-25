@@ -48,7 +48,7 @@ example (H : ℝ × ℝ × ℝ × ℝ → ℝ) (hc : Continuous H)
 /-- There is a continuous `V` on `ℝ⁴`, kept by the map, such that
 * `(V1, V2, V)` takes every value `(a, b, c)` of an open set of `ℝ³` at points `x > w > y > z > 0`,
 * for every continuous `H` kept by the map, the values `(V1, V2, V, H)` at the points with
-  `x ≥ w ≥ y ≥ z ≥ 0` contain no open subset of `ℝ⁴`.
+  `x ≥ w ≥ y ≥ z ≥ 0` contain no nonempty open subset of `ℝ⁴`.
 `V1` and `V2`, the two earlier integrals, are written out. -/
 example : ∃ V : ℝ × ℝ × ℝ × ℝ → ℝ, Continuous V ∧
     (∀ x y z w : ℝ, V (y, z, w, max (max (max y z) w) 0 - x) = V (x, y, z, w)) ∧

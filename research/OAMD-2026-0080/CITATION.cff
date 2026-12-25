@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Weak Hardy quasi-arithmetic means are Hardy means near zero"
-abstract: "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known, and for some generating functions the other followed from known results. We prove it for all symmetric, monotone, repetition-invariant means."
-version: "OAMD-2026-0080-v4"
+abstract: "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent, and Hardy if the new sum is at most a fixed constant times the old one. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known; for some generating functions the other followed from known results. We prove the other direction for all symmetric, monotone, repetition-invariant means."
+version: "OAMD-2026-0080-v5"
 date-released: "2026-12-25"
 keywords:
   - "means"

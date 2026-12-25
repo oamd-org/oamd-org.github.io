@@ -1,8 +1,8 @@
 # Weak Hardy quasi-arithmetic means are Hardy means near zero
 
-**Candidate discovery** · Real analysis · OAMD-2026-0080 · version 4 · 2026-12-25
+**Candidate discovery** · Real analysis · OAMD-2026-0080 · version 5 · 2026-12-25
 
-Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known, and for some generating functions the other followed from known results. We prove it for all symmetric, monotone, repetition-invariant means.
+Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent, and Hardy if the new sum is at most a fixed constant times the old one. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known; for some generating functions the other followed from known results. We prove the other direction for all symmetric, monotone, repetition-invariant means.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0080/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -15,6 +15,12 @@ Motivated by: [Paweł Pasteczka, Weakening of the Hardy property for means, Bull
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the AI systems said that all of the work was done in one session. That was not exact. The session that searched the literature had written the direct argument at the end of Section 6, other sessions had supplied the title and a few changes of wording, and later sessions made the corrections of versions 2 to 4. The page now says so. It also says more exactly what the blind check did not cover.
+- The summary said that we prove it for all symmetric, monotone, repetition-invariant means. A reader could take this for the whole equivalence, which the study does not claim for these means in general. What we prove for them is the other direction, from weak Hardy to Hardy for small terms. The summary now says so.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -38,4 +44,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two sentences are now clearer: what the source asks in its Remark 3.7, and for which means the equivalence is routine.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v3/research/OAMD-2026-0080), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v2/research/OAMD-2026-0080), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v1/research/OAMD-2026-0080)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v4/research/OAMD-2026-0080), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v3/research/OAMD-2026-0080), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v2/research/OAMD-2026-0080), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v1/research/OAMD-2026-0080)

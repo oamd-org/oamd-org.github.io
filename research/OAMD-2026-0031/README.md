@@ -1,6 +1,6 @@
 # An exact gain curve for a switched linear system, and a gain jump in the plane
 
-**Verified note** · Control theory · OAMD-2026-0031 · version 4 · 2026-12-25
+**Verified note** · Control theory · OAMD-2026-0031 · version 5 · 2026-12-25
 
 Let g(τ) be the worst-case gain of a switched linear system whose modes must each last at least τ. In 2004 Hespanha asked whether g is convex, smooth or continuous. A preprint by Sen Cao (December 2026) answered first: all three can fail. This note adds simple planar examples. In one, g(τ) = τ/sinh τ for τ > 0, which is not convex. A pocket calculator can confirm this. In the other, g is infinite below a prescribed T and equal to 1 from T on. Lean checks both.
 
@@ -15,6 +15,12 @@ Motivated by: [J. P. Hespanha, L2-induced gains of switched linear systems, Prob
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The page on the use of AI said that the session that found the proofs also wrote this text. It wrote the first version. Other AI sessions corrected some sentences before the first publication, and they wrote the corrections in versions 2 to 4. The page now says so.
+- The same page said that the sessions that checked the study had no part in the research. There is one exception: the session that proved the claims again without seeing our proof suggested Example 5. The page now names it there too.
+- No theorem, proof or Lean statement changed.
 
 **Version 4, 2026-12-25**
 
@@ -33,4 +39,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The text said that one property can be checked "by hand". A reader could think that a person did this. It now says that a pocket calculator is enough to check it.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v3/research/OAMD-2026-0031), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v2/research/OAMD-2026-0031), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v1/research/OAMD-2026-0031)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v4/research/OAMD-2026-0031), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v3/research/OAMD-2026-0031), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v2/research/OAMD-2026-0031), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0031-v1/research/OAMD-2026-0031)

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0097",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,17 @@
         "The summary now says that the lower bound holds for three or more inequalities, as Theorem 1 does.",
         "The text now says why the matrix in the method is positive definite, so that the region of step 2 is an ellipsoid. It used this without saying so.",
         "The page on the AI systems now says that later versions contain corrections by other AI sessions. No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 8 and the page on the Lean proof list what Lean does not check. Both lists left out two statements of Section 1: that the centre is unique, and that the matrix H is positive definite. For these there is only the short argument in the text. The lists now name them. The Lean theorems hold for every centre and do not need them.",
+        "The entry for version 3 did not name one change. Section 10 had said that we have no proof that Theorem 1 is never sharp. Since version 3 it says only that this text has no proof.",
+        "The page on the AI systems named two models for the review sessions. The three review sessions that the page describes ran on Claude Opus 5.6, the same model that prepared this study. The page now says so.",
+        "The same page said that the review sessions had no part in the research. There are exceptions: the session that checked the proofs supplied the present argument for the remark on redundant inequalities, and the session that searched the literature wrote the comparison with an older guarantee for polytopes in Sections 9 and 10. The page now names both there.",
+        "No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -57,5 +68,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "d20408488827c8dd"
+  "content_digest": "80b61c52fcd768ee"
 }

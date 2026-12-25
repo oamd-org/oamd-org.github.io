@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0072, version 3\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0072, version 4\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\pagebreak[2]\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -292,7 +292,7 @@ For numbers $\alpha,\beta\ge0$, not both zero, $E|\alpha+e^{it}\beta|^q\ge k(q)(
 \hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\textbf{Averages of a $q$-th power in this setting} already occur in a second paper of Li, Zhao and Li [5] (23 December 2026), Section 6. For $1\le q<\infty$ it studies the $q$-th root of $E\|x+e^{it}y\|^q$ in connection with another constant. On p. 45 it computes
 $E\|x+re^{it}y\|^4=1+4r^2\int|x|^2|y|^2\,d\mu+r^4\le1+4r^2+r^4$ for unit vectors in $L_4(\mu)$. For $r=1$ this is the bound $k(4)$ of Theorem 1 with $p=q=4$, for unit vectors. Its Proposition 6.6 concerns the smallest value for $p\ge2$; see Section 9.
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}The two cases with the value $H(p,q)$ are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). Section 8 of [2] says this for $q=2$ and names the sources. Let $p\ge2$ and $q\le p$. By the exchange inequality in Section 4, $W(a,b)+W(a',b')\le W(a,b')+W(a',b)$ for $a\ge a'$ and $b\ge b'$. For such functions the theorem says that the average of $W(\cos(t-c_1),\cos(t-c_2))$ is at most that of $W(\cos t,-\cos t)$. The last step of Section 4 (half a turn) then gives $H(p,q)$. For $p\le2$ and $q\ge p$ the inequalities are reversed. We prove directly what is needed of that theorem, by a four-point argument that extends the one in [2]. Exchange arguments, Jensen's inequality and Minkowski's inequality are standard tools. A specialist would call the proof routine once the statement is known.
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}The two cases with the value $H(p,q)$ are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). Section 8 of [2] says this for $q=2$ and names the sources. The form needed here is Theorem 3.1 of Puccetti and Wang [6], and we know the paper of Lorentz only through [6]. Let $p\ge2$ and $q\le p$. By the exchange inequality in Section 4, $W(a,b)+W(a',b')\le W(a,b')+W(a',b)$ for $a\ge a'$ and $b\ge b'$. For such functions the theorem says that the average of $W(\cos(t-c_1),\cos(t-c_2))$ is at most that of $W(\cos t,-\cos t)$. The last step of Section 4 (half a turn) then gives $H(p,q)$. For $p\le2$ and $q\ge p$ the inequalities are reversed. We prove directly what is needed of that theorem, by a four-point argument that extends the one in [2]. Exchange arguments, Jensen's inequality and Minkowski's inequality are standard tools. A specialist would call the proof routine once the statement is known.
 
 We claim no discovery. What we did not find in earlier work are the two cases with the value $H(p,q)$ for $q\ne2$ and $p\ne2$, $q\ne p$. Novelty is not established. Problem (3) of [1] is a project, and this note does not settle it.
 
@@ -325,6 +325,9 @@ arXiv:2207.09122v2, 2022.
 
 [5] H. Li, Y. Zhao and Y. Li. \emph{A circular Dunkl--Williams constant in complex Banach spaces.}
 arXiv:2612.38658v1, 23 December 2026.
+
+[6] G. Puccetti and R. Wang. \emph{Extremal dependence concepts.} Statistical Science 30 (2015), 485--517. We cite the numbering of
+arXiv:1512.03232v3.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 7 and nothing else.

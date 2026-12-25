@@ -4,8 +4,8 @@
  "lean": "leanprover/lean4:v4.37.0",
  "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
  "source_sha256": {
-  "Main.lean": "2e1637d41c44f8b41a8a1e94f4269cdb6c2255e7181e1f4b8960852781d7f1be",
-  "Audit.lean": "6c341173b25a1be1516bb92fd9bdbc02f6a996f663970ab38fa5ee0d474ac4e7"
+  "Main.lean": "23eb4530d483e44bd40062efdf94ef35a2ef270fa62eb7ab933e4bbb5c794393",
+  "Audit.lean": "2bf88802621b7b335c62166fb50967e2d3542f568512a65a101c0cef3b2ce064"
  },
  "placeholders": [],
  "missing_targets": [],
@@ -250,9 +250,9 @@
   ]
  },
  "seconds": {
-  "compile": 20.3,
-  "audit": 6.0,
-  "axioms": 5.2,
-  "replay": 295.8
+  "compile": 5.5,
+  "audit": 0.6,
+  "axioms": 0.7,
+  "replay": 95.8
  }
 }

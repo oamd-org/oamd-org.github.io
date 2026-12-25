@@ -79,7 +79,7 @@ theorem audit_densities {V : Type} [Fintype V] (G : SimpleGraph V) (h4 : NoInduc
   exact ⟨OAMD.CliqueTriangles.density_le G (translate h4) hn3,
     OAMD.CliqueTriangles.admissible G (translate h4) hn3⟩
 
-/-- Corollary 3: a clique whose size is bounded below by the average number of triangles on an edge. -/
+/-- Corollary 3: without induced four-cycles, a clique of size `≥ t^(4/3) / (81 n^(1/3))` for `t = 3T/E`. -/
 theorem audit_clique {V : Type} [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
     (hE : 0 < edges G) :
     ∃ s : Finset V, Clique G s ∧

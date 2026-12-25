@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0084",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,14 +22,29 @@
         "The page on the use of AI now says that later versions contain corrections by other sessions.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary at the top of the paper lacked a third condition: the zonotopes must lie in a space of the same dimension. Without it the sentence is false. The regular hexagon in the plane and the cube in space are both regular zonotopes spanned by three segments, and at the same mean width the width of the cube varies more. The summary now has the condition. The conjecture as quoted in Section 1, the proof and the Lean statement always had it.",
+        "The two short summaries on the study page, the sentence on Linhart's own theorem in Section 1, the corollary in Section 2 and the page on earlier work did not say it either. They now do. The corollary means the same as before.",
+        "A comment at the top of the file Audit.lean was false. It said that only notions of the library Mathlib appear in the statements of that file. The last two statements, on the cube and on the regular hexagon, use the definition of a regular system from this study. The comment now says so.",
+        "A comment at the main bound in the file Main.lean left out two conditions of the theorem: the dimension is at least two, and not all segments have length zero. Without them the sentence on equality is false. The comment now names them.",
+        "The entry for version 3 did not name two changes. The last item of Section 7 had not said what the regular polygon is compared with. Since version 3 it does: with zonotopes in the plane that have the same number of segments, at least two, and the same mean width. And since version 3 the file README.md ends with the notice that the PDF already had: the work is AI-generated and has no human or peer review.",
+        "The page on what Lean checks described the two Lean theorems on the conjecture without their conditions on the second zonotope. In that form the sentence is false. The page now says that both zonotopes are spanned by the same number of segments in the same space and have the same total length or the same mean width. The Lean statements always had these conditions.",
+        "Two comments did not describe exactly what stands below them. In Main.lean, a lemma on the rotations of a plane was said to give an average. It gives the integral over the angles from 0 to π, which is π times the average. At the top of the program tests/check.py, the first check was said to concern a single product. It compares the mean square of the width with formula (1). Both comments are now right, and the program prints the same numbers as before.",
+        "A sentence in Section 7 used a gendered pronoun for the author of a cited paper, whose pronouns we do not know. It now speaks of the proof in that paper. Its content is the same.",
+        "No proof and no Lean statement changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
   "title": "Linhart's conjecture on the variance of the width of zonotopes",
   "field": "Convex geometry",
-  "one_line": "Among zonotopes from n segments with equal mean width, regular ones vary least in width, as Linhart conjectured in 1988; a 2024 theorem implies it.",
-  "summary": "A zonotope is a sum of n segments in d-dimensional space, d≥2. Its width depends on the direction. In 1988 J. Linhart conjectured that regular zonotopes, where they exist, have the smallest variance of the width among all with the same n and mean width. This follows from a 2024 theorem by S. Borodachov and five co-authors on energies of weighted point sets, which does not mention the question. This note makes the link and gives a short proof with uniqueness, checked in Lean.",
+  "one_line": "Among zonotopes from n segments in d-space with equal mean width, regular ones vary least in width: Linhart's 1988 conjecture, implied by a 2024 theorem.",
+  "summary": "A zonotope is a sum of n segments in d-dimensional space, d≥2. Its width depends on the direction. In 1988 J. Linhart conjectured that regular zonotopes, where they exist, have the smallest variance of the width among all with the same n, d and mean width. This follows from a 2024 theorem by S. Borodachov and five co-authors on energies of weighted point sets, which does not mention the question. This note makes the link and gives a short proof with uniqueness, checked in Lean.",
   "topics": [
     "zonotopes",
     "width",
@@ -57,5 +72,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "b24f3d1cadf3ea99"
+  "content_digest": "89354f79b89d5762"
 }

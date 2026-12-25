@@ -1,5 +1,5 @@
 import Main
-/-! Independent restatement: only Mathlib notions appear in the statements below. -/
+/-! Independent restatement: only Mathlib notions appear in the statements below, except in `audit_hilbert`. -/
 open Real
 
 /-- The norm used is the usual `ℓ_p` norm on `ℂ²`. -/

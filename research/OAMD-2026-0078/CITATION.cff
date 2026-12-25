@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "An old answer to a question about bisectors in normed planes"
 abstract: "In 2016 Balestro, Martini and Teixeira introduced a number c_B that estimates how far the bisectors of a normed plane are from lines. They proved c_B ≥ 1/3 and asked for the sharp lower bound and whether it is attained. The answer is 1/2, attained exactly when the unit circle is a parallelogram. This follows from work of James (1945) and Mizuguchi (2016), so we claim no discovery. We give a short direct proof and add the exact bound for vectors of prescribed lengths."
-version: "OAMD-2026-0078-v3"
+version: "OAMD-2026-0078-v4"
 date-released: "2026-12-25"
 keywords:
   - "normed-planes"

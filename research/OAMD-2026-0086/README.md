@@ -1,6 +1,6 @@
 # One distance behind several convergence theorems for rational recurrences
 
-**Verified note** · Difference equations · OAMD-2026-0086 · version 3 · 2026-12-25
+**Verified note** · Difference equations · OAMD-2026-0086 · version 4 · 2026-12-25
 
 In 2008 Amleh, Camouzis and Ladas studied recurrences in which each new number is a fraction built from the last two. They conjectured for many of them that all solutions settle down to a limit. We give an order condition on the coefficients under which a simple logarithmic distance between any two positive solutions never grows. It gives one common proof of five of the conjectures, which Kulenović and Mehuljić had proved in 2012, and settles part of the parameters in three more.
 
@@ -15,6 +15,14 @@ Motivated by: [Amleh, Camouzis and Ladas, On the dynamics of a rational differen
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The comment at the top of the Lean file was false for equation 11. It said that this equation is treated for all parameters. The theorem there needs A to be smaller than α, and the comment now says so. The text and the Lean statement always had this condition.
+- A second comment in that file, at an auxiliary theorem on positive solutions, left out that β must be positive. Without this condition the statement is false: if each new number is one divided by the product of the last two, the numbers repeat with period three. The Lean statement always had the condition, and the comment now names it.
+- The entry for version 3 left out some small changes of that version. Step 1 of the proof says that the numbers u and v are positive, which it needs. Section 7 speaks of any two positive solutions, where it had said any two solutions, and gives the journal and the pages of the paper by Ladas, Lugo and Palladino. The page on Lean says that the audit file restates the main Lean theorems, where it had said the theorem and the corollary. The page on the AI systems says that only the sections on these equations were read in the two papers of Amleh, Camouzis and Ladas, that the named session prepared the first version, and that later versions contain corrections by other sessions.
+- The page on the AI systems called the reviewing models closely related to the one that prepared this study. One of them, Claude Opus 5.6, is the same model. The page now says so.
+- No theorem, proof or Lean statement changed.
 
 **Version 3, 2026-12-25**
 
@@ -33,4 +41,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - For part of the parameters in three more conjectures we still found no earlier proof.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v2/research/OAMD-2026-0086), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v1/research/OAMD-2026-0086)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v3/research/OAMD-2026-0086), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v2/research/OAMD-2026-0086), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0086-v1/research/OAMD-2026-0086)

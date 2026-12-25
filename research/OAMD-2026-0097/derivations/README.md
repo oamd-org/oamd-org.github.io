@@ -274,7 +274,7 @@ The Lean 4 proof covers Theorem 1 for every $m\ge3$, Theorem 2, Theorem 3 with t
 quantify over all dimensions, all systems of $m$ linear inequalities, all symmetric $A$, and all choices of minimisers. The audit file states all of these with vectors and matrices, and defines $y^THy$ as the second derivative of
 $L$ along a line. In Theorem 3, $\alpha(m)$ is the supremum of all valid guarantees.
 
-Written only: the existence of the largest $\alpha$ in Section 1, the two remarks on "Why $m-1$" and on redundant inequalities, all of Section 6, the worked example, and the uniqueness of $\hat x$ in Section 5. The program `tests/check.py` checks the two examples in exact arithmetic, computes the
+Written only: in Section 1, the uniqueness of $\bar x$, the positive definiteness of $H$ and the existence of the largest $\alpha$; the two remarks on "Why $m-1$" and on redundant inequalities, all of Section 6, the worked example, and the uniqueness of $\hat x$ in Section 5. The program `tests/check.py` checks the two examples in exact arithmetic, computes the
 decimals and runs the numerical search for the triangle.
 
 ## 9. Prior work and credit

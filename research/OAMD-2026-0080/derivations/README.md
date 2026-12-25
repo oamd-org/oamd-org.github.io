@@ -7,7 +7,7 @@ the terms up to it. A mean is called *weak Hardy* if the new sum is always finit
 the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two
 properties are different. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy
 exactly when it is Hardy for terms below some $\varepsilon>0$. One direction was known, and for
-some generating functions the other one followed from known results (Section 8). We prove it in general. The proof works for
+some generating functions the other one followed from known results (Section 8). We prove the other direction in general. The proof works for
 every symmetric, nondecreasing, repetition-invariant mean.
 
 ## 1. The question

@@ -350,7 +350,7 @@
   },
   {
     "id": "OAMD-2026-0019",
-    "version": 4,
+    "version": 5,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -368,7 +368,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0019/",
-    "sha256sums": "afa501d29db87e68ce1a77396221fa7e8cd753a9b89bb0fb9130f69828fca442"
+    "sha256sums": "a165a649999078b5fb27ce46ff5c3d99c4eedb798101c801e219c732fa71d6d8"
   },
   {
     "id": "OAMD-2026-0021",
@@ -590,7 +590,7 @@
   },
   {
     "id": "OAMD-2026-0031",
-    "version": 4,
+    "version": 5,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -607,7 +607,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0031/",
-    "sha256sums": "a48bdd9079dc10d2abf0afa93ee2a5bc260f79b6933e338d2d6566a0c40fd432"
+    "sha256sums": "ae6742f80d4a94dac4663b9fff6d55501d52f652b6bb9f24ae05e430e2d8715d"
   },
   {
     "id": "OAMD-2026-0032",
@@ -655,7 +655,7 @@
   },
   {
     "id": "OAMD-2026-0035",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -673,11 +673,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0035/",
-    "sha256sums": "f59d93b4da163dd5f8f8791d8c64304e100c318325ed2c6e7de574eadfb0ef15"
+    "sha256sums": "ec53c65220f45a8cf5d81be67b01f9263160df2b5b9a32a9568f15042226da59"
   },
   {
     "id": "OAMD-2026-0037",
-    "version": 5,
+    "version": 6,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -695,11 +695,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0037/",
-    "sha256sums": "c17dd5687c098f4978226390d4a9f52be6ec835211c9f29d2050fa810c725682"
+    "sha256sums": "5d76d3d5f3fa17cd4a89e282faa9cf90aaf59e91f8efde5a853a266935be7cbb"
   },
   {
     "id": "OAMD-2026-0038",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -718,7 +718,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0038/",
-    "sha256sums": "504863db353ab8938a705883544908a665678047482fcaa9a3951ae71b75a301"
+    "sha256sums": "fa7a739a23f1425f4d6c2f29fb044c7a9af045aea59828d7fe62008ffe6eb577"
   },
   {
     "id": "OAMD-2026-0039",
@@ -810,7 +810,7 @@
   },
   {
     "id": "OAMD-2026-0046",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -828,7 +828,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0046/",
-    "sha256sums": "ef723b24a5e59bcb96aeb5817beb2e169ce0e243b7884e76a5cb5352b196b12e"
+    "sha256sums": "90d917f0741a19eb2fd28c6a7e7a37085ed13e8b56d51f1543e60f74c927ec5c"
   },
   {
     "id": "OAMD-2026-0047",
@@ -1121,7 +1121,7 @@
   },
   {
     "id": "OAMD-2026-0063",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1138,11 +1138,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0063/",
-    "sha256sums": "cf8b93ed8304cb0c39edecce63a081d7bcb56f35180cbc7449fc7d47a0ea9d0d"
+    "sha256sums": "cf023fae4d7918e073dd92102c7b0a3940b91ba6aacc51450474fef5abeac75e"
   },
   {
     "id": "OAMD-2026-0064",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1160,7 +1160,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0064/",
-    "sha256sums": "ffe8561e0326620e2875bace722ef84da3b5a795e7515dbaab21011ac7b751dc"
+    "sha256sums": "be6989a876bbb3dd1fe28997cd97135583c8258e273c8abf7a5105fe84cd0678"
   },
   {
     "id": "OAMD-2026-0065",
@@ -1296,7 +1296,7 @@
   },
   {
     "id": "OAMD-2026-0072",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1314,7 +1314,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0072/",
-    "sha256sums": "ae156324dd7b3b82a0b7cb50dbca8de5dfa44913e8c10f6cff42168c3f5ebc60"
+    "sha256sums": "bd7833d03258734abfd87e153c46c29ed36821fdd1a6c1cca38703aeb665327a"
   },
   {
     "id": "OAMD-2026-0074",
@@ -1406,7 +1406,7 @@
   },
   {
     "id": "OAMD-2026-0078",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1424,11 +1424,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0078/",
-    "sha256sums": "bc53b8f98e980cd264405dbe66b03495489f8d7c40f0f6719d1ccfe72fdb63cf"
+    "sha256sums": "6ba4dce1599377cf93a4ba4cef41084c7ac81c3de4b13cf90f5e26d1b8096a7c"
   },
   {
     "id": "OAMD-2026-0079",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1447,11 +1447,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0079/",
-    "sha256sums": "1489864565e81e069bee8391d235183ae9067f93070df1d3248b97c0072a9e77"
+    "sha256sums": "c71a414585feac73f7e76bf6cdd1f6423afe05e58e43a4259473c0d9cc7337c5"
   },
   {
     "id": "OAMD-2026-0080",
-    "version": 4,
+    "version": 5,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1469,7 +1469,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0080/",
-    "sha256sums": "4648294ed1de7c7932604a7cccb59e644e954792447fb5d1e33da8a13706971a"
+    "sha256sums": "d66167b840baf6c49fc85a25db807f61dead93bf3eb83adab43a22df1d203847"
   },
   {
     "id": "OAMD-2026-0081",
@@ -1539,13 +1539,13 @@
   },
   {
     "id": "OAMD-2026-0084",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
     "title": "Linhart's conjecture on the variance of the width of zonotopes",
     "field": "Convex geometry",
-    "one_line": "Among zonotopes from n segments with equal mean width, regular ones vary least in width, as Linhart conjectured in 1988; a 2024 theorem implies it.",
+    "one_line": "Among zonotopes from n segments in d-space with equal mean width, regular ones vary least in width: Linhart's 1988 conjecture, implied by a 2024 theorem.",
     "topics": [
       "zonotopes",
       "width",
@@ -1558,7 +1558,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0084/",
-    "sha256sums": "014a6b07518d230e786b03ce411b7ed7e5a20ddbfc49b18aeb2bac8ff9db5cc2"
+    "sha256sums": "4785ffae056f85ad8061181355f5105c2dffd6bef39e761bae7dcebe2501279a"
   },
   {
     "id": "OAMD-2026-0085",
@@ -1584,7 +1584,7 @@
   },
   {
     "id": "OAMD-2026-0086",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1602,7 +1602,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0086/",
-    "sha256sums": "0e952a7b360ce86645b360a2a075b07bd11ef746ca227f6e50d9db7ca6ab463e"
+    "sha256sums": "f77624e2af64eeab3dabb1ad0d93bd9a6dccdc80032856257c861d99bc4b72d0"
   },
   {
     "id": "OAMD-2026-0089",
@@ -1672,7 +1672,7 @@
   },
   {
     "id": "OAMD-2026-0092",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1690,7 +1690,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0092/",
-    "sha256sums": "92a15ba8b1d47994c5e363f0fb01b809fe6a959ace99d35bd3fe06a0c15cddb9"
+    "sha256sums": "b479f1c4a1eac93c1258ee3ba839230d95756a50092f0565da55d99bb2a55b24"
   },
   {
     "id": "OAMD-2026-0095",
@@ -1738,7 +1738,7 @@
   },
   {
     "id": "OAMD-2026-0097",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1757,7 +1757,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0097/",
-    "sha256sums": "6f3f59044979d61011686a4cf10bff1f51f8442b5c02f53614a486b3ef8dd0af"
+    "sha256sums": "d61476ed89ddb7a38c275677d944f7634957b5e0a3b647852b81b2039c0fed9f"
   },
   {
     "id": "OAMD-2026-0098",

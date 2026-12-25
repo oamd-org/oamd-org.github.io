@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0037",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -38,6 +38,17 @@
         "The lists of what Lean does not check left out Lemma 2, which says that scalar factors do not matter. Lean proves only the case that Step 1 uses. The lists now name the lemma.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the use of AI listed only the work on the first version. It did not say that other AI sessions wrote the corrections in versions 2 to 5. It now says so. It also says that the session that reviews the mathematics proposed the wording of some passages of the first version.",
+        "In the table of what Lean checks, the row for Step 1 spoke of a central element of any finite group. As worded this was false. The Lean theorem needs a central element that is not 1 and whose order is not divisible by p, in a group whose order is divisible by p. The table now says so. The paper uses this step only for scalar matrices other than 1 with n at least 2. They always meet these conditions, so Theorem 1 is not affected.",
+        "The list of what Lean does not check now names the same condition on the order of the central element.",
+        "Five places in the comments of the file Main.lean left out a condition and were false as worded. The comment above the theorem for Step 1 left out that p must divide the order of the group. Another one called 1 the only scalar over the field with two elements. It is the only one that is not zero. The comment above the theorem on all other cases and one heading left out that n must be at least 2. The introduction of the file left out that p is 2 in the line on symmetric groups.",
+        "No theorem, proof or Lean statement changed."
+      ]
     }
   ],
   "status": "published",
@@ -73,5 +84,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "bfc1523b85243404"
+  "content_digest": "49e5debffd344ab1"
 }

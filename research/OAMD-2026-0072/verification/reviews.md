@@ -14,7 +14,7 @@ This session re-derived all proofs, compiled the Lean files in a copy and tested
 
 ## Earlier work
 
-This session found that half of the main theorem was not new: one case follows from a paper of Pavlović of 1988, another by standard steps. It also named a paper of December 2026 that we had missed. The text now credits both and is called a note. Two older works could not be read. A later reading found that the other two cases are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). This session had not named it. It checked the new credit in version 3.
+This session found that half of the main theorem was not new: one case follows from a paper of Pavlović of 1988, another by standard steps. It also named a paper of December 2026 that we had missed. The text now credits both and is called a note. Several older works were not read. A later reading found that the other two cases are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). This session had not named it. It checked the new credit in version 3.
 
 ## Independent re-derivation
 

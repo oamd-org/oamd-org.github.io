@@ -18,8 +18,8 @@ a positive equilibrium attracts every positive solution and is stable (`global_s
 The proof uses one metric: for the logarithms `p, q` of two consecutive ratios of two solutions,
 `max |p| |q| |p + q|` never grows (`contr`).
 
-Consequences: equations #1, #7, #11, #14, #22 of Amleh, Camouzis and Ladas (Int. J. Difference
-Equ. 3 (2008)) for all parameters, and #25, #27, #30 for part of the parameters.
+Consequences: equations #1, #7, #14, #22 of Amleh, Camouzis and Ladas (Int. J. Difference
+Equ. 3 (2008)) for all parameters, #11 for `A < α`, and #25, #27, #30 for part of the parameters.
 -/
 
 open Filter Topology
@@ -612,7 +612,7 @@ theorem converges (ha : 0 < a) (hb : 0 ≤ b) (hg : 0 ≤ g) (hA : 0 < A) (hB : 
   obtain ⟨e, he, -, h, -⟩ := global_stability_nonneg ha hb hg hA hB hC h1 h2 h3
   exact ⟨e, he, h x hx0 hx1 hrec⟩
 
-/-- Version with positive solutions, for `a, B > 0` and `A = C = 0`. -/
+/-- Version with positive solutions, for `a, b > 0`, `A = C = 0` and `B = 1`. -/
 theorem converges_pos (ha : 0 < a) (hb : 0 < b) (hg : 0 ≤ g) {x : ℕ → ℝ} (hx : ∀ n, 0 < x n)
     (hrec : ∀ n, x (n + 2) = (a + b * x (n + 1) * x n + g * x n) / (x (n + 1) * x n)) :
     ∃ e, 0 < e ∧ Tendsto x atTop (𝓝 e) := by

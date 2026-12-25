@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Irreducible counterexamples to a conjecture on doubly stochastic matrices"
 abstract: "Which symmetric doubly stochastic matrices can be recovered from their eigenvalues, up to renaming the places? Mourad and Abbas conjectured that those with positive trace lie on certain line segments. This was already refuted by matrices that split into blocks, and for odd orders from five by He with irreducible ones. We give irreducible counterexamples in every order from four on, which is the least possible, with a proof in Lean. A second part extends a known answer about graphs. This is not a discovery."
-version: "OAMD-2026-0092-v3"
+version: "OAMD-2026-0092-v4"
 date-released: "2026-12-25"
 keywords:
   - "doubly-stochastic-matrices"

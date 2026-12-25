@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0035, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0035, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 
@@ -134,7 +134,7 @@ $n$ & edges & number of edges & least degree sum\\ \hline
 
 \topic{5. Proof of Theorem 2}
 
-Let $n\ge10$, let $H$ satisfy the degree condition, and suppose that $|H|\le n-1$. We look for a
+Let $n\ge10$, let $H$ be a $[3]$-graph on $n$ vertices that satisfies the degree condition, and suppose that $|H|\le n-1$. We look for a
 contradiction.
 
 \textbf{Step 1. An upper bound.} Count ordered pairs of adjacent vertices. Each such pair lies in an edge, and
@@ -178,7 +178,7 @@ of all triples on six vertices satisfies the degree condition and has a Hamilton
 Lean does not check that these definitions match the words of [1], the descriptions of the examples by the
 octahedron and the Fano plane, the comparison of the six-vertex example with the one in [2], the credit, or
 the search in Section 7. Of the degrees in Sections 3 and 4 it checks only that the sums meet the
-condition, and that they are all $8$ for $n=6$. The program \texttt{tests/check.py} computes the degrees and the
+condition, and that they are all $8$ for $n=6$. Lean also does not check the remark in Section 2 that the bound on the size of the edges is needed. The program \texttt{tests/check.py} computes the degrees and the
 least sums, and tests the four examples a second time by trying all possible cycles.
 
 \topic{7. Credit and limits}
