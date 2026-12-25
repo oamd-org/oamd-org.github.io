@@ -1,0 +1,8 @@
+1. Instance I: best welfare 2
+   the two agents at the ends who want the built facility have total utility 1 at every grid point
+2. Instance I': best welfare 5/2
+   welfare <= 2 + utility at 0 (facility 1) and <= 2 (facility 2) at every grid point
+   ratio (5/2)/(9/4) = 10/9
+3. Optimal rule with a fair coin: truth 1/4  lie 1/2
+4. Random agent in I': welfare ['5/2', '5/2', '2', '3/2', '2', '3/2'] mean 2 ratio 5/4
+two agents of each kind, multiples of 1/10: every strategyproof rule has ratio at least 1.11154 > 10/9

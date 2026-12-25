@@ -1,8 +1,8 @@
 # The random-order bound for permanents is not the best row-by-row bound
 
-**Candidate discovery** · Matrix inequalities · OAMD-2026-0069 · version 1 · 2026-12-25
+**Verified note** · Matrix inequalities · OAMD-2026-0069 · version 2 · 2026-12-25
 
-The permanent of a nonnegative matrix is hard to compute, so one bounds it by a product of one number per row. In December 2026 T. Nguyen asked whether the numbers from a random-order entropy argument are the smallest possible. No: for rows (1,t,t) with 0 < t ≤ 1/20 an explicit rule gives less. For rows with two nonzero entries no rule gives less. A written proof, not checked by Lean, covers all rows: only rows with at most two nonzero entries, or equal nonzero entries, allow no improvement.
+The permanent of a nonnegative matrix is hard to compute, so one bounds it by a product of one number per row. In December 2026 T. Nguyen asked whether the numbers from a random-order entropy argument are the smallest possible. No: for rows (1,t,t) with 0 < t ≤ 1/20 an explicit rule gives less. This part follows quickly from a theorem of MacMahon. A written proof, not checked by Lean, covers all rows: only rows with at most two nonzero entries, or equal nonzero entries, allow no improvement.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0069/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -12,4 +12,16 @@ The permanent of a nonnegative matrix is hard to compute, so one bounds it by a 
 
 Motivated by: [T. Nguyen, Random-order entropy bounds for permanents and two conjectures of Gurvits and Samorodnitsky, arXiv:2612.40351v1, Section 11, open problem 5](https://arxiv.org/abs/2612.40351v1).
 
-AI-generated. No human or peer review. Novelty is not established.
+AI-generated. No human or peer review. No discovery is claimed.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- A later check found that the bound for permanents behind Theorem 1 follows in a few lines from a classical theorem, MacMahon's Master Theorem, and that this gives a slightly smaller value on a longer range of t. Section 4 now says this and gives the argument. The study is now a note and no longer a candidate discovery. What may be new is Theorem 3, which Lean does not check.
+- The text gave no credit to the source for two things. The source also writes down what the entropy method loses and uses it, and it states that the function is strictly concave with a unique maximiser. Both are credited now.
+- Section 3 said that the new value cannot be improved by much. The known room below it is about six times its gain, and the text now gives both numbers.
+- The record of the search now names the later searches.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v1/research/OAMD-2026-0069)

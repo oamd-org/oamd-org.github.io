@@ -262,10 +262,10 @@
   },
   {
     "id": "OAMD-2026-0014",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "When one exact line search step is worst possible",
     "field": "Optimization",
     "one_line": "For smooth strongly convex functions, gradient steps with exact line search are worst-case exactly when the function equals a specific quadratic on a specific rectangle.",
@@ -280,14 +280,14 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0014/",
-    "sha256sums": "9b78f504a118a056cd7c54e7fd628f0ad82694592f33913f34fd17a2334f81dd"
+    "sha256sums": "bcd3e4af39d13b620d46a347a35c393649f7c32b0dde23f7780956e34a5fd9cf"
   },
   {
     "id": "OAMD-2026-0015",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "Many triangles, small cliques, no induced four-cycle",
     "field": "Extremal graph theory",
     "one_line": "Explicit graphs without induced four-cycles have more triangles than a bound known for a special class allows. Known theorems already imply that such graphs exist.",
@@ -302,7 +302,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0015/",
-    "sha256sums": "c2482b0bda4c639bb072bbb7d3d25b8ea6b802afba04a46744c2e85165ada9c0"
+    "sha256sums": "a9323517daced439931bbc2fdf7af3198d5cb13992c5aa181c2e030a2640bf0a"
   },
   {
     "id": "OAMD-2026-0017",
@@ -438,7 +438,7 @@
   },
   {
     "id": "OAMD-2026-0024",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -456,7 +456,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
-    "sha256sums": "6422b8a6409e0bccb790206222ffb59849e9f72c417b160ee857ecd4152be765"
+    "sha256sums": "590529cbaf0b023008ab1828876987cbf516327f1143acb8212a601ea91c097d"
   },
   {
     "id": "OAMD-2026-0025",
@@ -633,10 +633,10 @@
   },
   {
     "id": "OAMD-2026-0034",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "The circular von Neumann–Jordan constant of the complex ℓₚ plane",
     "field": "Functional analysis",
     "one_line": "On the complex ℓₚ plane, the explicit bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant.",
@@ -651,7 +651,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0034/",
-    "sha256sums": "0a134ad73cffcc4fdc6fd19a37738431a04b360cd1de96ceb470bff0222c145e"
+    "sha256sums": "9efbcd4e7e8aac786dc6241fe49b5ca30c9cc804922d40050a202bed588ed766"
   },
   {
     "id": "OAMD-2026-0035",
@@ -699,10 +699,10 @@
   },
   {
     "id": "OAMD-2026-0038",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "Convex sets of state overlaps and graphs without a K4 minor",
     "field": "Quantum information theory",
     "one_line": "For a finite graph, the achievable overlaps of quantum states on its edges form a convex set exactly when the graph has no K4 minor.",
@@ -718,7 +718,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0038/",
-    "sha256sums": "d5bf1515516fc5b67adae58ffc7a1d1372e7ebd930ecbc13d2782c257dd4afe4"
+    "sha256sums": "504863db353ab8938a705883544908a665678047482fcaa9a3951ae71b75a301"
   },
   {
     "id": "OAMD-2026-0039",
@@ -1253,10 +1253,10 @@
   },
   {
     "id": "OAMD-2026-0069",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "The random-order bound for permanents is not the best row-by-row bound",
     "field": "Matrix inequalities",
     "one_line": "For table rows (1,t,t) with 0<t≤1/20, the random-order entropy bound on the permanent is not the smallest possible row-by-row bound.",
@@ -1270,7 +1270,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0069/",
-    "sha256sums": "c1d497f1a399b5eba390502181a1bb97464da6b63008722e91a530399be5ea9d"
+    "sha256sums": "0bf2d10423b7a7f8ba253bad8e532367827cfc7acc45de31d8104216b15d7777"
   },
   {
     "id": "OAMD-2026-0071",
@@ -1315,6 +1315,28 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0072/",
     "sha256sums": "d27390df9e2e55d909560d34a2fdcbe5d4359cb783b9ab282c0f9d815dd306ea"
+  },
+  {
+    "id": "OAMD-2026-0074",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "No tree is worse than the star in the random tree search game",
+    "field": "Probability theory",
+    "one_line": "Two players search a tree at random. For an odd number of vertices, the first player's chance is never below its value on the star.",
+    "topics": [
+      "tree-search-game",
+      "random-cutting-of-trees",
+      "extremal-trees",
+      "games-of-chance",
+      "stars-and-paths"
+    ],
+    "lean_theorems": 103,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0074/",
+    "sha256sums": "219b01a168ed32559f81c483fcc7945067936877e38214513abaf9743a9b43e1"
   },
   {
     "id": "OAMD-2026-0075",
@@ -1627,6 +1649,28 @@
     "sha256sums": "da47d889e6267bb158a2c06aa16e603dabbd48e164f366a4296c21833a00ac94"
   },
   {
+    "id": "OAMD-2026-0091",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The earth mover's correlation of a bivariate normal pair",
+    "field": "Mathematical statistics",
+    "one_line": "A jointly normal pair with equal variances and correlation ϱ has earth mover's correlation 1−√(1−|ϱ|) for the Manhattan distance, less than conjectured if 0<|ϱ|<1.",
+    "topics": [
+      "optimal-transport",
+      "earth-movers-correlation",
+      "dependence-measures",
+      "bivariate-normal",
+      "wasserstein-distance"
+    ],
+    "lean_theorems": 54,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0091/",
+    "sha256sums": "1fcd2ce17b4f666d73456040676ee18c3449f4952c877ff0e772a36ba4e40127"
+  },
+  {
     "id": "OAMD-2026-0092",
     "version": 1,
     "date": "2026-12-25",
@@ -1647,5 +1691,94 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0092/",
     "sha256sums": "c22d28a4f8a6c3b0b7440bf1c0c29efbbc3ff6c8a010ce49ec6eab36558b31f5"
+  },
+  {
+    "id": "OAMD-2026-0096",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Which three-value critical points exist in degree six?",
+    "field": "Symmetric polynomial inequalities",
+    "one_line": "A three-value critical point of h6 on the unit sphere with ordered multiplicities (A,1,C) exists exactly when C ≤ 4A+3 and A ≤ 4C+3.",
+    "topics": [
+      "symmetric-polynomials",
+      "critical-points",
+      "classification",
+      "spherical-optimization",
+      "hunter-conjecture"
+    ],
+    "lean_theorems": 52,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0096/",
+    "sha256sums": "c35f07b34f0bf04334f7cba0dea300c09f1649fac66edc850a2049d8e1270787"
+  },
+  {
+    "id": "OAMD-2026-0097",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case",
+    "field": "Mathematical optimisation",
+    "one_line": "On polytopes with m inequalities, an analytic-centre trust-region step plus one line search has worst-case quality 1.7345…/m² asymptotically, with explicit two-sided bounds for m≥4.",
+    "topics": [
+      "quadratic-optimisation",
+      "analytic-centre",
+      "polytope",
+      "trust-region",
+      "approximation-guarantee",
+      "line-search"
+    ],
+    "lean_theorems": 46,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0097/",
+    "sha256sums": "9a4d740b89e0b3e3d5a6508251797af57b0d0a7a114598cd5ba27043bc880bc6"
+  },
+  {
+    "id": "OAMD-2026-0099",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "One of two facilities: every strategyproof random rule sometimes loses at least a tenth",
+    "field": "Algorithmic mechanism design",
+    "one_line": "Every strategyproof randomized rule building one of two facilities on an interval has welfare approximation ratio at least 10/9, even if only positions are private.",
+    "topics": [
+      "mechanism-design",
+      "facility-location",
+      "strategyproofness",
+      "approximation-ratio",
+      "lower-bounds"
+    ],
+    "lean_theorems": 7,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0099/",
+    "sha256sums": "189af6ee599bdbfe3167031767d8b5a65a86504398e64b9a763f046ab5dc65bc"
+  },
+  {
+    "id": "OAMD-2026-0100",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "When does adding universal vertices repair a triangle-density bound?",
+    "field": "Graph theory and combinatorics",
+    "one_line": "The numbers of universal vertices whose addition makes a graph obey a triangle-density bound have no gaps. An exact condition decides when they are unbounded.",
+    "topics": [
+      "extremal-graph-theory",
+      "triangle-density",
+      "clique-number",
+      "universal-vertices",
+      "graph-joins"
+    ],
+    "lean_theorems": 74,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0100/",
+    "sha256sums": "bdafcba98ceffac3a793897b962549d51cec5c696950cd5bfac281215db6b8d9"
   }
 ]

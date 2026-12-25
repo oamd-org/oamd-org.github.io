@@ -14,11 +14,11 @@ peer reviewed.
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does
 not check the text, the credit given to others, or whether the result is new.
 
-Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research.
+Before publication, OAMD has every edition checked by separate AI sessions that had no part in the research. For this edition they ran as Claude Opus 5.6.
 One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the
 citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in
 `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that
 prepared this edition, and reviews by AI systems do not replace expert review.
 
 The literature check of an earlier draft found that known theorems on finite quotients of buildings already imply the negative
-answer, and it proposed the wording that says so.
+answer, and it proposed the wording that says so. It also found the quotient with 3q⁸ vertices in Section 7 and tested it by computer for q = 3, 5, 7 and 11. A later review session proved it for every prime power q. The literature check of version 3 found the two smaller quotients and their proofs, so that check is not independent of this part of Section 7. Another session checked these proofs.

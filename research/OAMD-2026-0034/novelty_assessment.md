@@ -1,6 +1,6 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery, for Theorem 1 only. We found no earlier proof. Novelty is not established.
+**Status.** A verified note. We claim no discovery. We found no earlier statement of Theorem 1, but it follows in a few lines from a classical theorem on rearrangements (see "What belongs to others"). Earlier versions of this study called it a candidate discovery. Novelty is not established.
 
 ## The source
 
@@ -18,6 +18,9 @@ version 1.
 ## What belongs to others
 
 - The constants, the question, the number Bₚ, the pair of vectors that attains it and one of the two inequalities are due to Li, Zhao and Li.
+- The main inequality in the proof is a case of a classical theorem: for given distributions, the mean of a function of two variables whose mixed second derivative is never positive is largest when one variable falls as the other rises.
+  It goes back to Lorentz (1953); later versions are by Cambanis, Simons and Stout (1976) and Tchen (1980). We read the statement in G. Puccetti and R. Wang, [Extremal dependence concepts](https://arxiv.org/abs/1512.03232v3)
+  (Statistical Science 30, 2015), Theorem 3.1. With Step 1 of our proof and one use of concavity it gives Theorem 1. Our first literature search did not notice this.
 - Proposition 2 is not claimed as new. For p ≤ 2 it follows from Theorem 5 of M. Pavlović,
   [Uniform c-convexity of Lᵖ, 0 < p ≤ 1](http://elib.mi.sanu.ac.rs/files/journals/publ/63/n057p117.pdf) (1988). For p > 2 it is a short consequence of the
   complex Hanner inequality of J. Jenkins and T. Tkocz ([arXiv:2207.09122v2](https://arxiv.org/abs/2207.09122v2)) and the sharp Khinchin inequality of
@@ -35,11 +38,11 @@ complex ℓₚ² with p < 2, this contradicts the second half of Theorem 1. Sect
 smallest average for unit vectors is 1 + 2/π ≈ 1.6366, and not 16/π² ≈ 1.6211. The theorem itself, which is about infinite-dimensional spaces, does not
   conflict. For q ≤ p ≤ 2 the remark is true, so "q ≤ 2" may be a misprint for "q ≤ p". This is our guess.
 
-## The candidate contribution
+## What this study adds
 
 - The inequality that makes Bₚ exact in complex ℓₚ²: the upper bound for 2 ≤ p < ∞ and the lower bound for 1 ≤ p ≤ 2.
 
-The proof is short and uses standard tools. A specialist could have found it. Its value is that it settles the question as asked.
+A specialist in rearrangement or dependence would get this in a few lines from the classical theorem named above. Its value is that it settles the question as asked, with a Lean proof.
 
 ## The search and its limits
 

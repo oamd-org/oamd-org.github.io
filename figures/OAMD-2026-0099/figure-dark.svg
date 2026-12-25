@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0099-figure-dark" role="img" aria-label="Two copies of a street with six residents, three for each of two facilities. In the second copy one resident from the left end has moved to the middle. The best welfare is then 5/2, and the rule reaches at most 9/4." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="44" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">One resident pretends to live in the middle</text>
+<line x1="120" y1="220" x2="680" y2="220" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120" y1="213" x2="120" y2="227" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="176" width="28" height="28" rx="2" fill="#e76624"/>
+<circle cx="120" cy="146" r="16.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400" y1="213" x2="400" y2="227" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386" y="176" width="28" height="28" rx="2" fill="#e76624"/>
+<circle cx="400" cy="146" r="16.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="680" y1="213" x2="680" y2="227" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="666" y="176" width="28" height="28" rx="2" fill="#e76624"/>
+<circle cx="680" cy="146" r="16.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120" y1="440" x2="680" y2="440" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120" y1="433" x2="120" y2="447" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="396" width="28" height="28" rx="2" fill="#e76624"/>
+<line x1="400" y1="433" x2="400" y2="447" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386" y="396" width="28" height="28" rx="2" fill="#e76624"/>
+<circle cx="400" cy="366" r="16.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="400" cy="322" r="16.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="680" y1="433" x2="680" y2="447" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="666" y="396" width="28" height="28" rx="2" fill="#e76624"/>
+<circle cx="680" cy="366" r="16.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="126" y1="250" x2="360.56" y2="318.1" fill="none" stroke="#338ced" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M374 322L358.68 324.55L362.43 311.64Z" fill="#338ced"/>
+<text x="434" y="329" font-size="22" font-weight="400" text-anchor="start" fill="#a3abb5" xml:space="preserve">the liar</text>
+<circle cx="120" cy="146" r="22" fill="none" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="400" cy="322" r="22" fill="none" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="478" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
+<text x="400" y="478" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">1/2</text>
+<text x="680" y="478" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">1</text>
+<text x="740" y="172" font-size="23" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">expects at</text>
+<text x="740" y="202" font-size="23" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">most 1/4</text>
+<text x="740" y="372" font-size="23" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">best: 5/2</text>
+<text x="740" y="404" font-size="23" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">rule: at most 9/4</text>
+<circle cx="130" cy="516" r="12.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="524" font-size="21" font-weight="400" text-anchor="start" fill="#a3abb5" xml:space="preserve">wants facility 1</text>
+<rect x="390" y="506" width="20" height="20" rx="2" fill="#e76624"/>
+<text x="420" y="524" font-size="21" font-weight="400" text-anchor="start" fill="#a3abb5" xml:space="preserve">wants facility 2</text>
+</svg>

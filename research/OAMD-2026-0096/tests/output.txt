@@ -1,0 +1,18 @@
+pairs (A,C) up to 40: 1294 have a critical list, 306 have none, as the theorem says
+all splits occur exactly for n <= 9; the first missing ones are (1,1,8) and (8,1,1)
+polynomial identities: exact at 300 random rational points
+(A,C)=(1,2): c=1, a=-1.4750007, b=0.1284537, Aa+b+C=0.6534531
+(A,C)=(1,7): c=1, a=-4.0463675, b=0.9790950, Aa+b+C=3.9327276
+(A,C)=(2,11): c=1, a=-4.0218881, b=0.9820593, Aa+b+C=3.9382831
+(A,C)=(1,8): smallest kappa/H_4 on the grid: 0.11106
+A=1: b and c merge at C = 4A + 3.1024
+A=2: b and c merge at C = 4A + 3.1432
+A=5: b and c merge at C = 4A + 3.1887
+A=100: b and c merge at C = 4A + 3.2368
+A=10000: b and c merge at C = 4A + 3.2400
+other degrees, C - 4A at the merger for A = 1, 10, 200:
+  degree 4: 1.000, 1.000, 1.000
+  degree 6: 3.102, 3.211, 3.238
+  degree 8: 5.176, 5.406, 5.476
+  degree 10: 7.232, 7.588, 7.712
+  degree 16: 13.346, 14.064, 14.414

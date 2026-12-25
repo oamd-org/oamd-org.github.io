@@ -5,11 +5,11 @@ that prepared this edition, so they may share blind spots with it. No human has 
 
 ## Mathematics and Lean statement
 
-This session re-derived the whole proof, confirmed that it works for every odd prime power, including powers of 3, and rebuilt the graphs for q = 3, 5, 7, 9 and 11 with its own program. It checked the comparison with the source's inequality exactly at q = 9, where the excess is small. It asked for one correction: one inequality holds for every graph in the family but is checked in Lean only for arbitrarily large primes, and the text now says so.
+This session re-derived the whole proof, confirmed that it works for every odd prime power, and rebuilt the graphs for q = 3, 5, 7, 9 and 11 with its own program. For version 3 it checked line by line two new proofs, on smaller quotients of a group that was already published, and confirmed them with a program in small cases.
 
 ## Earlier work
 
-This session found no earlier paper that answers the question. It did find that the negative answer already follows from known theorems on finite quotients of buildings, published by 2007, although nobody seems to have said so. The study now states this prominently and claims only the small explicit family, its elementary proof and the exponent 4/5. The session also corrected the credit for the matrices we started from and added known upper bounds.
+This session found no earlier paper that answers the question, but the negative answer already follows from known theorems on finite quotients of buildings. For version 3 it found that the exponent 4/5 also follows from quotients of a published group. The study is therefore a note now, and no discovery is claimed.
 
 ## Independent re-derivation
 

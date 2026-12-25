@@ -1,0 +1,43 @@
+{
+  "id": "OAMD-2026-0100",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "When does adding universal vertices repair a triangle-density bound?",
+  "field": "Graph theory and combinatorics",
+  "one_line": "The numbers of universal vertices whose addition makes a graph obey a triangle-density bound have no gaps. An exact condition decides when they are unbounded.",
+  "summary": "Fløystad and Holmsen bound the triangle density of certain graphs, and did not know whether the bound survives adding universal vertices, which are joined to all others. Study OAMD-2026-0004 settled this and began the case of arbitrary graphs, continued here. For every graph with at least three vertices that is not complete, the numbers of added vertices for which the bound holds have no gaps. We say exactly when they are unbounded. One graph on 32 vertices obeys the bound only after 9 to 16 additions.",
+  "topics": [
+    "extremal-graph-theory",
+    "triangle-density",
+    "clique-number",
+    "universal-vertices",
+    "graph-joins"
+  ],
+  "targets": [
+    "OAMD.Simple.interval",
+    "OAMD.Simple.repaired",
+    "OAMD.Simple.infinitely",
+    "OAMD.Simple.upward",
+    "OAMD.Simple.neverRepaired",
+    "OAMD.Simple.bounded",
+    "OAMD.Simple.weightMeaning",
+    "OAMD.Examples.hopelessNever",
+    "OAMD.Examples.windowExactly"
+  ],
+  "origin": {
+    "text": "G. Fløystad and A. F. Holmsen, Clique number and triangle densities in C4-free graphs, arXiv:2608.19686, version 1 (20 August 2026): inequality (6) and the paragraph after Lemma 21. The case of arbitrary graphs was begun in OAMD-2026-0004.",
+    "url": "https://arxiv.org/abs/2608.19686v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "1edf70cd2d11a5f8"
+}

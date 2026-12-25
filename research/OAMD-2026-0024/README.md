@@ -1,8 +1,8 @@
 # The zero forcing number of every power of a rectangular grid
 
-**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 3 · 2026-12-25
+**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 4 · 2026-12-25
 
-In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails for the grid with three rows and two columns. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results.
+In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, the printed version fails for some grids. We prove the corrected conjecture, and find the answer for all larger powers. Up to three rows the corrected conjecture was known (J. Budnitz and others). Part of the rest follows from known results.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0024/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -15,6 +15,12 @@ Motivated by: [Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker, arXiv:2610.03892v1,
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- For grids with two rows, and for three rows with k at least 2, J. Budnitz had proved the formula and the result on matrices before us, in a manuscript of 14 December 2026 on GitHub. We had missed it. The text now credits it, and it claims the lower bound as new only for k at least 2 and grids with at least four rows and four columns.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25**
 
@@ -32,4 +38,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v3/research/OAMD-2026-0024), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)

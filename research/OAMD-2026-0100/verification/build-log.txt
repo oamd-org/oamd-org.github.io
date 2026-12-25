@@ -1,0 +1,21 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Simple.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Simple.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Simple.infinitely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Simple.neverRepaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Simple.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Simple.upward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Simple.weightMeaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Examples.hopelessNever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Examples.windowExactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

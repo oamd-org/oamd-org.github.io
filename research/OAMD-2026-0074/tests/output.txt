@@ -1,0 +1,15 @@
+n = 1: 1 trees, Theorem 2 holds, equality in Theorem 1 for 1, all of diameter at most 3
+n = 2: 1 trees, Theorem 2 holds
+n = 3: 1 trees, Theorem 2 holds, equality in Theorem 1 for 1, all of diameter at most 3
+n = 4: 2 trees, Theorem 2 holds
+n = 5: 3 trees, Theorem 2 holds, equality in Theorem 1 for 2, all of diameter at most 3
+n = 6: 6 trees, Theorem 2 holds
+n = 7: 11 trees, Theorem 2 holds, equality in Theorem 1 for 3, all of diameter at most 3
+n = 8: 23 trees, Theorem 2 holds
+n = 9: 47 trees, Theorem 2 holds, equality in Theorem 1 for 4, all of diameter at most 3
+n = 10: 106 trees, Theorem 2 holds
+n = 11: 235 trees, Theorem 2 holds, equality in Theorem 1 for 5, all of diameter at most 3
+n = 12: 551 trees, Theorem 2 holds
+Proposition 3 holds for all double stars with at most 24 vertices
+values for n = 3 and n = 5 confirmed: 5/9; 13/25, 13/25, 8/15
+the claim in Section 4, inequality (6) and the brackets in Section 6 hold in all cases tried

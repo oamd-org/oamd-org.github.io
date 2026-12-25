@@ -1,0 +1,15 @@
+# When does adding universal vertices repair a triangle-density bound?
+
+**Verified note** · Graph theory and combinatorics · OAMD-2026-0100 · version 1 · 2026-12-25
+
+Fløystad and Holmsen bound the triangle density of certain graphs, and did not know whether the bound survives adding universal vertices, which are joined to all others. Study OAMD-2026-0004 settled this and began the case of arbitrary graphs, continued here. For every graph with at least three vertices that is not complete, the numbers of added vertices for which the bound holds have no gaps. We say exactly when they are unbounded. One graph on 32 vertices obeys the bound only after 9 to 16 additions.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0100/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [G. Fløystad and A. F. Holmsen, Clique number and triangle densities in C4-free graphs, arXiv:2608.19686, version 1 (20 August 2026): inequality (6) and the paragraph after Lemma 21. The case of arbitrary graphs was begun in OAMD-2026-0004.](https://arxiv.org/abs/2608.19686v1).
+
+AI-generated. No human or peer review. No discovery is claimed.

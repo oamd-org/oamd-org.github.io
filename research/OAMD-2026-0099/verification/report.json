@@ -1,0 +1,74 @@
+{
+ "id": "OAMD-2026-0099",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "116bc95d0f2e67a6c336d0120199053a42d1e2f1e8260461ca371d8a240a4128",
+  "Audit.lean": "9ea038509222e40ebca2625afcc6ce109d4b0cebc069746937637515f61349e3"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 7,
+ "checked": 11,
+ "axioms": {
+  "OAMD.OneOfTwo.ratio_lower": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.util.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.six_agents": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.util_continuous": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.util_integrable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.after_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.start.eq_1": [
+   "propext"
+  ],
+  "OAMD.OneOfTwo.welfare.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.wish.eq_1": [
+   "propext"
+  ],
+  "OAMD.OneOfTwo.ends_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.OneOfTwo.after_opt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 3.3,
+  "audit": 2.1,
+  "axioms": 2.4,
+  "replay": 322.9
+ }
+}

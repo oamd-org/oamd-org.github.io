@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0074",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "No tree is worse than the star in the random tree search game",
+  "field": "Probability theory",
+  "one_line": "Two players search a tree at random. For an odd number of vertices, the first player's chance is never below its value on the star.",
+  "summary": "A target is hidden at a vertex of a tree. Two players guess in turn, at random, and after each wrong guess they learn which piece contains the target. Boppana and Lewis conjectured that no tree is worse for the first player than the star and none better than the path. Blake Stone proved the path half, and the star half for even order, in December 2026. We prove the star half for odd order. Together with Stone's result this completes the proof of the conjecture.",
+  "topics": [
+    "tree-search-game",
+    "random-cutting-of-trees",
+    "extremal-trees",
+    "games-of-chance",
+    "stars-and-paths"
+  ],
+  "targets": [
+    "OAMD.TreeSearch.odd_lower",
+    "OAMD.TreeSearch.half_le_random",
+    "OAMD.TreeSearch.star_value",
+    "OAMD.TreeSearch.star_le_tree"
+  ],
+  "origin": {
+    "text": "Boppana and Lewis, The tree search game for two players, Australas. J. Combin. 82(2) (2022) 119-145, arXiv:2008.11543v2, Conjecture 5.3 (lower half for odd n, named as open in a note by B. Stone of 23 December 2026)",
+    "url": "https://arxiv.org/abs/2008.11543v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "b0806f1ebbd3a3f3"
+}

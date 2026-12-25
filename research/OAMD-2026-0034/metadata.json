@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0034",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,14 +14,24 @@
         "Some words suggested that a person had checked a calculation by hand. No person did. The one-line description no longer uses a name that it does not explain, and Section 9 now says what this study leaves open, not what is unknown.",
         "No theorem and no Lean file changed. The argument of the proof is the same."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The study called its theorem a candidate discovery. The main inequality in the proof is a case of a classical theorem on rearrangements that goes back to Lorentz (1953), so the theorem is a short consequence of it. The text now says so, and the study is now called a note.",
+        "Section 9 now says that a later study in this collection, OAMD-2026-0066, gives the constant for p = 1 in every dimension.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "The circular von Neumann–Jordan constant of the complex ℓₚ plane",
   "field": "Functional analysis",
   "one_line": "On the complex ℓₚ plane, the explicit bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant.",
-  "summary": "Fix two vectors x and y in a complex normed space, rotate y through a full turn and average the squared length of x+y. In a Hilbert space the average is always ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the largest and smallest factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2.",
+  "summary": "Fix vectors x, y in a complex normed space and average the squared length of x+ζy over all rotations ζ. In a Hilbert space this gives ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the extreme factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2. This result is a short consequence of a classical rearrangement theorem.",
   "topics": [
     "banach-spaces",
     "geometric-constants",
@@ -47,6 +57,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "0075c5651095ad49"
+  "novelty": "no discovery claimed",
+  "content_digest": "36f935967c7c36d1"
 }

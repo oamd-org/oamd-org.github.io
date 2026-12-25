@@ -5,8 +5,7 @@ AI-generated research · No human or peer review · Novelty not established
 **Summary.** In ordinary geometry, the average squared length of $x+\zeta y$ over all rotations
 $\zeta$ of $y$ is $\|x\|^2+\|y\|^2$. In other complex normed spaces the average can be larger or
 smaller. Li, Zhao and Li measured by how much, and found explicit bounds $B_p$ for the spaces
-$\ell_p$. They asked whether $B_p$ is the exact value in two dimensions. We prove that it is, for
-all finite $p$, on the side where the value was unknown. A sentence printed in 1988 can be read as saying
+$\ell_p$. They asked whether $B_p$ is the exact value in two dimensions. We prove that it is, for all finite $p$, on the side where the value was unknown. The proof is short: its main inequality is a case of a classical theorem on rearrangements. A sentence printed in 1988 can be read as saying
 otherwise for $p<2$. We explain why that reading is wrong and give a direct calculation.
 
 ## 1. The question
@@ -260,10 +259,9 @@ larger or smaller quotients. It found none.
 The constants, the bounds $B_p$, the extremal pair and the question are due to Li, Zhao and Li [1]. Our contribution is the other
 inequality in Theorem 1.
 
-A specialist would call the proof short. It uses Minkowski's inequality, one average over four symmetries of the circle and the concavity of one function. The
-proof shows that the two coordinates should be as much out of step as possible.
+**Theorem 1 is a short consequence of a classical theorem.** We noticed this only after the study was first published. Step 1 leaves the question how large the mean of $N(S_1U,S_2V)$ can be when $U$ and $V$ both have the distribution of $1+\cos t$. For $r\ge1$ the mixed second derivative of $N$ is never positive. For such functions a theorem that goes back to Lorentz (1953), with later versions by Cambanis, Simons and Stout (1976) and Tchen (1980), says that the mean is largest when $V$ falls as $U$ rises, that is, for $U=1+\cos t$ and $V=1-\cos t$. We use the statement of Puccetti and Wang [8, Theorem 3.1] and know the older papers only through [8]. Taking the mean over $t$ and $t+\pi$ and using that $t\mapsto t^{1/r}$ is concave then gives the factor $B_p$. For $p\le2$ the inequalities are reversed. Our proof uses these two facts in the other order: the concavity in Step 2, and then the case $S_1=S_2$ of the theorem for $U=1+\cos(t-c)$ and $V=1+\cos(t-d)$, which Steps 3 and 4 prove directly. What this study adds is the remark that this theorem answers the question, the details for both ranges of $p$, and a Lean proof.
 
-We found no earlier proof of either half of Theorem 1. Novelty is not established. The question was one month old at the time of writing, so there
+We found no earlier statement of either half of Theorem 1. Novelty is not established. The question was one month old at the time of writing, so there
 may be parallel work that we cannot see. For the half with $p\le2$ there is one more gap. An earlier paper by Pavlović, *Moduli of
 c-convexity of normed spaces* (Matematički Vesnik, 1982, in Russian), is cited in [2]. We could not open it, and it may treat finite-dimensional
 $\ell_p$. By the definition in [2], a modulus of c-convexity is a smallest value over pairs of vectors, so the paper would bear on $L$ and not on the question for $p>2$.
@@ -279,7 +277,7 @@ Dunkl–Williams constant.
 ## 9. Limits
 
 - For $n\ge3$ and $p>2$ not an even integer this study does not determine $U(\ell_p^n)$. The same holds for even $p=2k$ with $3\le n\le k$, and the first such case is
-  $p=6$, $n=3$. The value lies between $B_p$ and the smaller of $K_p$ and $(1+\frac n\pi\sin\frac\pi n)^{1-2/p}$. For $1\le p<2$ and $n\ge3$ this study does not determine $L(\ell_p^n)$. It lies between $K_p$ and $B_p$.
+  $p=6$, $n=3$. The value lies between $B_p$ and the smaller of $K_p$ and $(1+\frac n\pi\sin\frac\pi n)^{1-2/p}$. For $1\le p<2$ and $n\ge3$ this study does not determine $L(\ell_p^n)$. It lies between $K_p$ and $B_p$. For $p=1$ a later study in this collection, OAMD-2026-0066, gives it for every $n$.
 - Steps 2 and 3 of the proof use that there are only two coordinates.
 - Problems (2) and (3) in Section 11 of [1] and the corresponding question for Schatten classes are not addressed.
 - We used version 1 of [1], the only version listed on 25 December 2026.
@@ -306,3 +304,6 @@ polydisc.* [arXiv:2610.16227v1](https://arxiv.org/abs/2610.16227v1), 2026.
 
 [7] H. Ma and W. Zhang. *Solution of Li, Zhao and Li's finite circular von Neumann–Jordan constant problem.*
 [doi:10.5281/zenodo.25474476](https://doi.org/10.5281/zenodo.25474476), 2026.
+
+[8] G. Puccetti and R. Wang. *Extremal dependence concepts.* Statistical Science 30 (2015), 485–517.
+[arXiv:1512.03232v3](https://arxiv.org/abs/1512.03232v3).

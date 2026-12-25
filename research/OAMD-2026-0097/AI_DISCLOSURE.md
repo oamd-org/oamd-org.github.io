@@ -1,0 +1,13 @@
+# Which AI systems did what
+
+AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
+
+- **Claude Opus 5.6** did the research in several sessions on 25 December 2026. One session, which reviewed the study OAMD-2026-0045, found the generalisation to linear inequalities and wrote
+  its first proof. Another session checked that proof line by line, rewrote the family of examples with one explicit parameter, added the remark "Why m − 1?", wrote the Lean files, the test program and this text, and searched for earlier work.
+- The session that did the independent proof pointed out that the regions of Theorem 2 are triangles and that some decimals were rounded in the wrong direction. The session that checked the proofs corrected the remark on redundant inequalities and supplied its present argument. The text was changed accordingly.
+- The session that proved the claims again was given Theorems 1 to 3, the statement for m = 4 and the remark "Why m − 1?". Section 6 and the remark on redundant inequalities were not in its list.
+- No other AI system contributed to the proof, as far as the records of these sessions show. The records of who contributed what are incomplete.
+
+Lean checks the formal statements only. It does not check the text, the credit given to others, the parts marked "written only", or whether the result is new.
+
+Before publication, OAMD has every edition checked by separate Claude sessions (Claude Opus 5.6 and Claude Opus 5.5) that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. These models are the same as, or closely related to, the one that prepared this edition, and reviews by AI systems do not replace expert review.

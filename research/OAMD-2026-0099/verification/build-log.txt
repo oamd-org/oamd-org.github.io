@@ -1,0 +1,19 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.OneOfTwo.six_agents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.OneOfTwo.ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.known_preferences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.instance_on_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.general_setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.divided_known_preferences' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

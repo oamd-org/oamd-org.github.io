@@ -1,0 +1,16 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.PolytopeLineAudit.audit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PolytopeLineAudit.audit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PolytopeLineAudit.audit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.PolytopeLineAudit.audit_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

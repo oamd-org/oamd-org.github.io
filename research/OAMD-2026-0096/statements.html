@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Which three-value critical points exist in degree six? · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Which three-value critical points exist in degree six?”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0096/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Which three-value critical points exist in degree six?"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Which three-value critical points exist in degree six?”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0096/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0096/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Which three-value critical points exist in degree six?"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0096</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Which suspects for a minimum really exist?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declarations that state or prove it. Names that begin with <code>DegreeSixLevels</code> are in the statement file
+<code>lean/Audit.<wbr>lean</code>. It defines h_j and critical points again from scratch and derives the main statements for them.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definition of h_j by the recursion over the entries (Section 1, first rule of Step 2)</td>
+<td><a href="lean.html#L36">OAMD.Levels.hom</a> (line 36), <a href="audit.html#L14">DegreeSixLevels.h</a> (line 14)</td>
+</tr>
+<tr>
+<td>Critical point: zero derivative along every line with velocity orthogonal to x</td>
+<td><a href="lean.html#L326">OAMD.Levels.Stationary</a> (line 326), <a href="audit.html#L41">DegreeSixLevels.CriticalPoint</a> (line 41)</td>
+</tr>
+<tr>
+<td>A point of type (A,1,C): a &lt; b &lt; c, a rearrangement of the list, unit length, critical</td>
+<td><a href="lean.html#L1125">OAMD.Levels.Arranged</a> (line 1125), <a href="audit.html#L47">DegreeSixLevels.ThreeLevelPoint</a> (line 47)</td>
+</tr>
+<tr>
+<td>Step 1: critical exactly when h_5(z,x) = Lz at the three values (at unit length, with L = 6h_6(x))</td>
+<td><a href="lean.html#L404">OAMD.Levels.stationaryIff</a> (line 404), <a href="lean.html#L347">OAMD.Levels.ofRows</a> (line 347), <a href="lean.html#L367">OAMD.Levels.forced</a> (line 367)</td>
+</tr>
+<tr>
+<td>Step 2: the second rule</td>
+<td><a href="lean.html#L47">OAMD.Levels.peel</a> (line 47)</td>
+</tr>
+<tr>
+<td>Step 2: from the three equations to H_3 = 0 and H_4 = L</td>
+<td><a href="lean.html#L72">OAMD.Levels.balances</a> (line 72)</td>
+</tr>
+<tr>
+<td>Step 2: from H_3 = 0 and H_5 = sH_4 to the three equations</td>
+<td><a href="lean.html#L513">OAMD.Levels.rowsOfSolves</a> (line 513)</td>
+</tr>
+<tr>
+<td>Step 3: Newton’s identities for y, and formula (3)</td>
+<td><a href="lean.html#L479">OAMD.Levels.newton</a> (line 479), <a href="lean.html#L631">OAMD.Levels.cub_eq</a> (line 631), <a href="lean.html#L922">OAMD.Levels.cubicZero</a> (line 922)</td>
+</tr>
+<tr>
+<td>Step 4: H_4 &gt; 0 when H_3 = 0 (used for c = 1), and L &gt; 0 at critical points</td>
+<td><a href="lean.html#L690">OAMD.Levels.n4_pos</a> (line 690), <a href="lean.html#L412">OAMD.Levels.multiplierPos</a> (line 412)</td>
+</tr>
+<tr>
+<td>Step 5: the signs of the slopes</td>
+<td><a href="lean.html#L95">OAMD.Levels.rootSlopes</a> (line 95), <a href="lean.html#L844">OAMD.Levels.slopeSigns</a> (line 844)</td>
+</tr>
+<tr>
+<td>Step 6: Euler’s formula and the relations (4)</td>
+<td><a href="lean.html#L139">OAMD.Levels.eulerSum</a> (line 139), <a href="lean.html#L895">OAMD.Levels.levelLaws</a> (line 895)</td>
+</tr>
+<tr>
+<td>Section 5.1, the case σ &gt; 0</td>
+<td><a href="lean.html#L934">OAMD.Levels.positiveTotal</a> (line 934)</td>
+</tr>
+<tr>
+<td>Section 5.1, the case σ = 0 (by a lemma from OAMD-2026-0005)</td>
+<td><a href="lean.html#L167">OAMD.Levels.zeroRigidity</a> (line 167)</td>
+</tr>
+<tr>
+<td>Section 5.1, all cases, for multiplicities with C ≥ A+1</td>
+<td><a href="lean.html#L1016">OAMD.Levels.shape</a> (line 1016)</td>
+</tr>
+<tr>
+<td>Section 5.2, the polynomial inequality for c = 1</td>
+<td><a href="lean.html#L973">OAMD.Levels.noSolution</a> (line 973)</td>
+</tr>
+<tr>
+<td>Section 5.2, no point for C ≥ 4A+4</td>
+<td><a href="lean.html#L1048">OAMD.Levels.upperBound</a> (line 1048)</td>
+</tr>
+<tr>
+<td>Section 5.3, H_3 increases with a and has a zero a(b) &lt; 0</td>
+<td><a href="lean.html#L634">OAMD.Levels.cub_mono</a> (line 634), <a href="lean.html#L663">OAMD.Levels.cub_root</a> (line 663)</td>
+</tr>
+<tr>
+<td>Section 5.3, the formula at both ends</td>
+<td><a href="lean.html#L711">OAMD.Levels.twoNodes</a> (line 711)</td>
+</tr>
+<tr>
+<td>Section 5.3, a solution with a &lt; 0 &lt; b &lt; 1 = c for A &lt; C ≤ 4A+3</td>
+<td><a href="lean.html#L732">OAMD.Levels.existsLarge</a> (line 732)</td>
+</tr>
+<tr>
+<td>Reflection and scaling to unit length</td>
+<td><a href="lean.html#L536">OAMD.Levels.Solves.flip</a> (line 536), <a href="lean.html#L567">OAMD.Levels.rowsScale</a> (line 567), <a href="lean.html#L596">OAMD.Levels.realise</a> (line 596)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong></td>
+<td><a href="lean.html#L1140">OAMD.Levels.classification</a> (line 1140), <a href="audit.html#L67">DegreeSixLevels.main</a> (line 67)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong></td>
+<td><a href="lean.html#L1151">OAMD.Levels.levels</a> (line 1151), <a href="audit.html#L77">DegreeSixLevels.position</a> (line 77)</td>
+</tr>
+<tr>
+<td>For A &lt; C ≤ 4A+3 there is a point with a &lt; 0 &lt; b &lt; c &lt; −a (Theorems 1 and 2 together)</td>
+<td><a href="audit.html#L84">DegreeSixLevels.existence</a> (line 84)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A point is a list of real numbers. <code>ThreeLevelPoint A C a b c x</code> says that a &lt; b &lt; c, that x is a rearrangement of A copies of a, one b and C copies of c, that the
+squares of its entries add up to one, and that x is critical.</li>
+<li>Critical means: for every list of velocities v orthogonal to x, the function t ↦ h_6(x+tv) has derivative 0 at t = 0. The pairs in the definition are an entry
+of x together with its velocity.</li>
+<li><code>main</code> has the hypotheses A ≥ 1 and C ≥ 1 for natural numbers A, C, and nothing else. <code>position</code> assumes A &lt; C.</li>
+<li>An example at the end of <code>Audit.<wbr>lean</code> derives from <code>main</code> that type (1,1,7) occurs and type (1,1,8) does not.</li>
+<li><code>existsLarge</code> is stated for real A and C, where the multiplicities are only weights. In <code>shape</code> and <code>upperBound</code> the numbers A and C are declared as real too, but the
+hypothesis <code>blocks</code> makes them the actual multiplicities. For integers A and C one of C ≤ 4A+3 and C ≥ 4A+4 always holds, so the two statements leave no gap.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the recursion for h_j gives the sum of all monomials. Two examples in <code>Audit.<wbr>lean</code> show it for two variables in degrees two and six.</li>
+<li>That lines x+tv and curves on the sphere give the same notion of critical point (the chain rule).</li>
+<li>The uniqueness of a(b), its continuity and the limit statements are not stated as separate theorems. They are used inside the proof of <code>existsLarge</code>.</li>
+<li>The short computation for σ = 0 in Section 5.1. Lean uses another proof of the same fact.</li>
+<li>The count of types for a given number of variables in Section 2, the numbers in Section 3, and all of Section 6.</li>
+<li>Uniqueness of the critical point, which we do not claim, and other degrees.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

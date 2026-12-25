@@ -1,8 +1,8 @@
 # When one exact line search step is worst possible
 
-**Candidate discovery** · Optimization · OAMD-2026-0014 · version 2 · 2026-12-25
+**Verified note** · Optimization · OAMD-2026-0014 · version 3 · 2026-12-25
 
-Gradient descent with exact line search moves to the lowest point on each search line. De Klerk, Glineur and Taylor found the exact worst-case progress of one step for smooth strongly convex functions. For quadratic functions it was known when a step is that slow. We answer this for all functions of the class. A step from a point other than the minimum is worst-case exactly when the function agrees with a specific quadratic on an explicit rectangle. No value outside is fixed. Almost worst-case steps are not covered.
+Gradient descent with exact line search moves to the lowest point on each search line. De Klerk, Glineur and Taylor found the exact worst-case progress of one step for smooth strongly convex functions. For all functions of the class, a step from a point other than the minimum is worst-case exactly when the function agrees with a specific quadratic on an explicit rectangle. No value outside is fixed. This follows in about a page from known results, mainly a theorem of Wells (1973). We found no one who said so.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0014/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -12,13 +12,20 @@ Gradient descent with exact line search moves to the lowest point on each search
 
 Motivated by: [de Klerk, Glineur and Taylor, On the worst-case complexity of the gradient method with exact line search for smooth strongly convex functions, Optimization Letters 11 (2017), Theorem 1.2 and Section 4.1. The equality question for general functions is ours.](https://arxiv.org/abs/1606.09365v2).
 
-AI-generated. No human or peer review. Novelty is not established.
+AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 3, 2026-12-25**
+
+- The study called its theorems a candidate discovery. They follow in about a page from known results, the equality relations of the source and a theorem of J. C. Wells of 1973. We found no one who had said so. The study is now called a note, and Section 10 shows the way from these results to the theorems.
+- A paper on the step size of Polyak was described wrongly. Its examples show that the order of the known guarantee cannot be improved, not that the guarantee is reached.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25**
 
 - The text said that a theorem in the thesis of Adrien Taylor gives formulas for the lowest and the highest function with given data. The theorem describes them as solutions of small optimisation problems. The credit is now exact.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v1/research/OAMD-2026-0014)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v2/research/OAMD-2026-0014), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v1/research/OAMD-2026-0014)

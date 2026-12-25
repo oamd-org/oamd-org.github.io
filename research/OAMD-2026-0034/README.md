@@ -1,8 +1,8 @@
 # The circular von Neumann–Jordan constant of the complex ℓₚ plane
 
-**Candidate discovery** · Functional analysis · OAMD-2026-0034 · version 2 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0034 · version 3 · 2026-12-25
 
-Fix two vectors x and y in a complex normed space, rotate y through a full turn and average the squared length of x+y. In a Hilbert space the average is always ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the largest and smallest factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2.
+Fix vectors x, y in a complex normed space and average the squared length of x+ζy over all rotations ζ. In a Hilbert space this gives ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the extreme factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2. This result is a short consequence of a classical rearrangement theorem.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0034/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -12,9 +12,16 @@ Fix two vectors x and y in a complex normed space, rotate y through a full turn 
 
 Motivated by: [Li, Zhao and Li, arXiv:2611.29266v1, Section 11 (Open problems for this work), problem (1), and Remark 7.9](https://arxiv.org/abs/2611.29266v1).
 
-AI-generated. No human or peer review. Novelty is not established.
+AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 3, 2026-12-25**
+
+- The study called its theorem a candidate discovery. The main inequality in the proof is a case of a classical theorem on rearrangements that goes back to Lorentz (1953), so the theorem is a short consequence of it. The text now says so, and the study is now called a note.
+- Section 9 now says that a later study in this collection, OAMD-2026-0066, gives the constant for p = 1 in every dimension.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, proof or Lean file changed.
 
 **Version 2, 2026-12-25**
 
@@ -24,4 +31,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Some words suggested that a person had checked a calculation by hand. No person did. The one-line description no longer uses a name that it does not explain, and Section 9 now says what this study leaves open, not what is unknown.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v2/research/OAMD-2026-0034), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034)

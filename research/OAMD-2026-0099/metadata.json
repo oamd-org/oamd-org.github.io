@@ -1,0 +1,36 @@
+{
+  "id": "OAMD-2026-0099",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "One of two facilities: every strategyproof random rule sometimes loses at least a tenth",
+  "field": "Algorithmic mechanism design",
+  "one_line": "Every strategyproof randomized rule building one of two facilities on an interval has welfare approximation ratio at least 10/9, even if only positions are private.",
+  "summary": "A street can get a library or a sports hall, not both. Residents may lie about where they live. We show that every randomized strategyproof rule has a case with six residents where the expected total benefit is at most nine tenths of the best possible. So its approximation ratio is at least 10/9. The best earlier published lower bound that we found is 24/23, from 2025. A computation shows that 10/9 is not optimal. Our study OAMD-2026-0055 has a rule with ratio 3/2. The proof is checked in Lean.",
+  "topics": [
+    "mechanism-design",
+    "facility-location",
+    "strategyproofness",
+    "approximation-ratio",
+    "lower-bounds"
+  ],
+  "targets": [
+    "OAMD.OneOfTwo.six_agents",
+    "OAMD.OneOfTwo.ratio_lower"
+  ],
+  "origin": {
+    "text": "A. Deligkas, A. Filos-Ratsikas and A. A. Voudouris, arXiv:2105.02712v1, Table 1 and Section 7 (Games and Economic Behavior 139, 2023)",
+    "url": "https://arxiv.org/abs/2105.02712v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "0b58963be7d8fc6e"
+}

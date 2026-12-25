@@ -10,7 +10,7 @@ This session re-derived all three theorems step by step, tested them with its ow
 
 ## Earlier work
 
-This session found no earlier answer to the question, which was one day old. It checked the quotation and the credit, and asked for three corrections. The most important one concerns a record of 22 December 2026 that studies the same entropy function. We had not been able to open it. The session read the parts that matter and found that it treats other questions.
+This session found no earlier answer to the question, which was one day old, and corrected several credits. For version 2 it checked a later finding in the sources: the bound behind Theorem 1 follows from MacMahon's Master Theorem, and the source already has part of the method. It supported the change to a note.
 
 ## Independent re-derivation
 

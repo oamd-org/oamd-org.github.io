@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0096",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Which three-value critical points exist in degree six?",
+  "field": "Symmetric polynomial inequalities",
+  "one_line": "A three-value critical point of h6 on the unit sphere with ordered multiplicities (A,1,C) exists exactly when C ≤ 4A+3 and A ≤ 4C+3.",
+  "summary": "To find the minimum of the degree-six complete homogeneous polynomial on the unit sphere, one studies critical points with three different values, the middle one occurring once. Our study OAMD-2026-0005, which builds on work of Eriksson, proved a sharp bound at such points but left open for which multiplicities they exist. We answer this. If the smallest value occurs A times and the largest C times, such a point exists exactly when C ≤ 4A+3 and A ≤ 4C+3. The proof is elementary and checked in Lean.",
+  "topics": [
+    "symmetric-polynomials",
+    "critical-points",
+    "classification",
+    "spherical-optimization",
+    "hunter-conjecture"
+  ],
+  "targets": [
+    "OAMD.Levels.classification",
+    "OAMD.Levels.levels",
+    "OAMD.Levels.existsLarge",
+    "OAMD.Levels.upperBound"
+  ],
+  "origin": {
+    "text": "OAMD-2026-0005, section Limits: the pairs (A,C) for which critical points exist are not classified there. That study continues L. Eriksson, preprint ARR-2026-378GWFZM8589MAZB, version 1 (9 December 2026), Theorem 1.4 and Conjecture 7.1.",
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0005/"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "07f39ba8b212d4ad"
+}

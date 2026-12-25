@@ -1,9 +1,7 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery. The bare negative answer to the question is already implied by known
-theorems on finite quotients of buildings, although we found no place where this is said. What this study
-offers is an explicit family with only 3q⁵ vertices, an elementary proof checked in Lean, and the exponent
-4/5. Novelty is not established. This page records what AI systems compared.
+**Status.** Verified note. No discovery is claimed. The bare negative answer to the question is already implied by known
+theorems on finite quotients of buildings, although we found no place where this is said. The exponent 4/5 of Corollary 3 also follows from quotients of a published group (Section 7). What this study adds is one explicit family with only 3q⁵ vertices for every odd prime power q, and an elementary proof checked in Lean. Novelty is not established. This page records what AI systems compared.
 
 ## The source
 
@@ -53,15 +51,15 @@ prime power order q. By [Lubotzky and Meshulam, Proposition 3.3](https://doi.org
 these can be chosen without induced four-cycles. They have clique number three and q+1 triangles on each
 edge, so they violate (6) for q ≥ 8 and rule out every bound τ ≤ Cκε. We found no place where this was said.
 
-## The candidate contribution
+## What this note adds
 
 1. An explicit family with only 3q⁵ vertices that answers Question 4, with an elementary written proof that is also checked in Lean. The negative answer alone follows from the known results above.
 2. No bound of the form constant times κ^α ε with α > 4/5 holds for all graphs without induced four-cycles,
-   even with clique number three. We did not find this exponent elsewhere.
+   even with clique number three. We did not find this exponent stated elsewhere, but it also follows, with a short matrix argument (Section 7), from finite quotients of the group in Section 5.3 of Grave de Peralta and Valentiner-Branth. They have 3q⁶ vertices for every prime power q (α > 5/6) and 3q⁵ vertices when q is a power of 3 (α > 4/5). The quotients are not in that paper. Review sessions of this project found them.
 3. The remark that "2-Leray" cannot be replaced by "3-Leray" in Theorem 2 of the source. This also follows
    from the known results.
 4. The remark that G_q is a 3-closed graph with (n/3)^(8/5) maximal cliques, while Fox et al. have examples
-   of order n^(3/2). We found no earlier example above n^(3/2).
+   of order n^(3/2). We found no earlier example above n^(3/2). When q is a power of 3, the quotient with 3q⁵ vertices in item 2 has equally many.
 
 ## Search limits
 

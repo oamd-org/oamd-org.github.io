@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0091-thumb-light" role="img" aria-label="Two pictures of the same four starting points and four end points, in two columns. On the left four vertical arrows join them, total cost 864. On the right two points stay in place and two horizontal arrows join the columns, total cost 776." font-family="Inter, system-ui, sans-serif">
+<circle cx="40" cy="44.22" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="40" cy="212.7" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="249.52" cy="277.5" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="249.52" cy="109.02" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="40" y1="201.7" x2="40" y2="93.47" fill="none" stroke="#14181d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 69.47L51.52 93.47L28.48 93.47Z" fill="#14181d"/>
+<line x1="40" y1="266.5" x2="40" y2="261.95" fill="none" stroke="#14181d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 237.95L51.52 261.95L28.48 261.95Z" fill="#14181d"/>
+<line x1="249.52" y1="120.02" x2="249.52" y2="228.25" fill="none" stroke="#14181d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249.52 252.25L238 228.25L261.04 228.25Z" fill="#14181d"/>
+<line x1="249.52" y1="55.22" x2="249.52" y2="59.77" fill="none" stroke="#14181d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249.52 83.77L238 59.77L261.04 59.77Z" fill="#14181d"/>
+<circle cx="40" cy="212.7" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="40" cy="277.5" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="249.52" cy="109.02" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="249.52" cy="44.22" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="44.22" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="212.7" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="599.52" cy="277.5" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="599.52" cy="109.02" r="19.25" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="401" y1="277.5" x2="550.27" y2="277.5" fill="none" stroke="#14181d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M574.27 277.5L550.27 289.02L550.27 265.98Z" fill="#14181d"/>
+<line x1="588.52" y1="44.22" x2="439.25" y2="44.22" fill="none" stroke="#14181d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415.25 44.22L439.25 32.7L439.25 55.74Z" fill="#14181d"/>
+<circle cx="390" cy="212.7" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="390" cy="277.5" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="599.52" cy="109.02" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="599.52" cy="44.22" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

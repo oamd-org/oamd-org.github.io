@@ -1,6 +1,6 @@
 # Many triangles, small cliques, no induced four-cycle
 
-**Candidate discovery** · Extremal graph theory · OAMD-2026-0015 · version 2 · 2026-12-25
+**Verified note** · Extremal graph theory · OAMD-2026-0015 · version 3 · 2026-12-25
 
 Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. Known theorems on finite quotients of buildings already imply this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.
 
@@ -12,9 +12,16 @@ Fløystad and Holmsen bounded the share of triangles in a graph without induced 
 
 Motivated by: [G. Fløystad and A. F. Holmsen, Clique number and triangle densities in C4-free graphs, arXiv:2608.19686, version 1 (20 August 2026): Question 4, about inequality (6).](https://arxiv.org/abs/2608.19686v1).
 
-AI-generated. No human or peer review. Novelty is not established.
+AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 3, 2026-12-25**
+
+- Finite quotients of a group from a published paper also give graphs that answer the question. They exclude every exponent above 4/5, as Corollary 3 does. Section 7 now says this and gives the proofs. Section 10 and the page on earlier work no longer list the exponent as something that only this family gives.
+- The study is now a note and no longer a candidate discovery. The bare answer and the exponent both follow from groups that were already published. What the study adds is one explicit family of this size for every odd prime power, with an elementary proof checked in Lean.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem, no Lean file and no other proof changed.
 
 **Version 2, 2026-12-25**
 
@@ -24,4 +31,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so. The page on earlier work said that the proof can be checked by hand and by Lean. It now speaks of a written proof that is also checked in Lean.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015)

@@ -37,6 +37,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That R is itself a row factor. This is known from the source, and Section 6, Step 4 repeats the argument.
 - That the supremum in the definition of R is attained.
 - The case of equal entries, which is known from the source.
+- The paragraph after Step 5 in Section 4: the route through MacMahon's Master Theorem, the smaller value and the range t ≤ 1/9.
 - The expansions for small t (end of Section 4), the lower bound from the 3 × 3 matrix, and the decimal numbers in Section 3. The program `tests/check.py` computes such numbers.
 - That the formal definitions match the wording of the source. An AI system compared them by reading both.
 - Novelty, credit and the text itself.

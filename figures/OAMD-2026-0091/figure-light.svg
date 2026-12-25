@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0091-figure-light" role="img" aria-label="Two pictures of the same four starting points and four end points, in two columns. On the left four vertical arrows join them, total cost 864. On the right two points stay in place and two horizontal arrows join the columns, total cost 776." font-family="Inter, system-ui, sans-serif">
+<text x="230.28" y="48" font-size="27" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">Only up and down</text>
+<circle cx="110" cy="105.66" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="299.1" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350.56" cy="373.5" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350.56" cy="180.06" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="110" y1="290.1" x2="110" y2="141.41" fill="none" stroke="#14181d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 125.41L117.68 141.41L102.32 141.41Z" fill="#14181d"/>
+<line x1="110" y1="364.5" x2="110" y2="334.85" fill="none" stroke="#14181d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 318.85L117.68 334.85L102.32 334.85Z" fill="#14181d"/>
+<line x1="350.56" y1="189.06" x2="350.56" y2="337.75" fill="none" stroke="#14181d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.56 353.75L342.88 337.75L358.24 337.75Z" fill="#14181d"/>
+<line x1="350.56" y1="114.66" x2="350.56" y2="144.31" fill="none" stroke="#14181d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.56 160.31L342.88 144.31L358.24 144.31Z" fill="#14181d"/>
+<circle cx="110" cy="299.1" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="373.5" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350.56" cy="180.06" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350.56" cy="105.66" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230.28" y="450" font-size="27" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">cost 864</text>
+<text x="710.28" y="48" font-size="27" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">Around a cycle</text>
+<circle cx="590" cy="105.66" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="590" cy="299.1" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="830.56" cy="373.5" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="830.56" cy="180.06" r="15.75" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="599" y1="373.5" x2="794.81" y2="373.5" fill="none" stroke="#14181d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M810.81 373.5L794.81 381.18L794.81 365.82Z" fill="#14181d"/>
+<line x1="821.56" y1="105.66" x2="625.75" y2="105.66" fill="none" stroke="#14181d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M609.75 105.66L625.75 97.98L625.75 113.34Z" fill="#14181d"/>
+<circle cx="590" cy="299.1" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="590" cy="373.5" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="830.56" cy="180.06" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="830.56" cy="105.66" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="710.28" y="450" font-size="27" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">cost 776</text>
+<circle cx="300" cy="508" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="516" font-size="22" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">start</text>
+<circle cx="440" cy="508" r="13" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464" y="516" font-size="22" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">end</text>
+<text x="560" y="516" font-size="22" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">ring with dot: both</text>
+</svg>

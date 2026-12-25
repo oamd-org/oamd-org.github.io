@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session checked both theorems line by line and restated the main one in Lean in its own words. It found no error in them. With its own linear program and an exact check it found that slightly more than 10/9 is possible, about 1.1115, so 10/9 is not the best bound; the text now says so. It also corrected four sentences, among them the one on earlier lower bounds in the summary.
+
+## Earlier work
+
+This session found no earlier proof of 10/9, or of any bound above 24/23, for public wishes. The method is known: the nearest proof is in the paper of Fang, Fang, Liu and Li, which is now credited for it. A related paper on given candidate places was added. A correction to the former paper from April 2026 could not be opened, and the text says what this leaves uncertain. The study is a note.
+
+## Independent re-derivation
+
+This session was given only the claims and proved them all again: the bad case with six agents, the bound 10/9 in both models with public wishes and in the general setting of the first model, and the version for other spaces. A linear program of its own gives exactly 10/9 for this family of cases. No extra assumption is needed. It could not read the 2026 correction to one of the two papers on the subject.

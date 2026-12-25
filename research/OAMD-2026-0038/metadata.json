@@ -1,13 +1,27 @@
 {
   "id": "OAMD-2026-0038",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Version 1 claimed too much. The main theorem (Theorem 2) follows in a few lines from published results. The text now gives this derivation and says what is left: the inequality for four mixed states (Theorem 3), and the triangle for states with one common eigenbasis. The study is now called a note.",
+        "The abstract of a Zenodo record of Zixuan He of 30 November 2026 announced the test on cycles for pure states (Corollary 4). We had missed it and now credit it.",
+        "A third paper is now named that describes the values of incoherent states differently from Theorem 1.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "Convex sets of state overlaps and graphs without a K4 minor",
   "field": "Quantum information theory",
   "one_line": "For a finite graph, the achievable overlaps of quantum states on its edges form a convex set exactly when the graph has no K4 minor.",
-  "summary": "Put a quantum state on every vertex of a graph and record, on every edge, the overlap of its two states. A 2025 thesis states that the possible lists always form a convex set, and leaves three related conjectures and an open question. We show that the set is convex exactly when the graph has no K4 minor. If all states share one eigenbasis, it is convex exactly when every component is a star or a single vertex. So the conjectures fail in general.",
+  "summary": "Put a quantum state on every vertex of a graph and record, on every edge, the overlap of its two states. A 2025 thesis states that the possible lists always form a convex set, and makes related conjectures. The set is convex exactly when the graph has no K4 minor. This follows quickly from published results, but we have not seen it stated. We add an inequality for four mixed states, and the failure on the triangle for states with one common eigenbasis.",
   "topics": [
     "quantum-information",
     "convexity",
@@ -37,6 +51,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "224aa09bd78c2fa4"
+  "novelty": "no discovery claimed",
+  "content_digest": "e129676f66e38fe5"
 }

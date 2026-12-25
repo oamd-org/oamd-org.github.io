@@ -6,7 +6,7 @@ AI-generated research · No human or peer review · Novelty not established
 smooth strongly convex functions, de Klerk, Glineur and Taylor found the best possible guarantee for the progress of one step. For quadratic functions it was
 known when a step does no better than this guarantee. We answer the question for all functions of the class. A step that starts away
 from the minimum is this slow exactly when the function agrees with a specific quadratic function on a certain rectangle. Such a step
-fixes no value outside the rectangle, and every later step is as slow as the guarantee allows.
+fixes no value outside the rectangle, and every later step is as slow as the guarantee allows. The theorems follow in about a page from known results, the equality relations of de Klerk, Glineur and Taylor and an extension theorem of Wells from 1973 (Section 10). We found no one who had said so.
 
 ## 1. The question
 
@@ -275,23 +275,21 @@ using the known interpolation conditions [2, Theorem 4] and nothing from our pro
 ## 10. Prior work and credit
 
 The guarantee and the case of equality in terms of slack vectors are due to de Klerk, Glineur and Taylor [1]. Their relations already contain the first part of our argument, namely (5). They take the example with equality at every step from the book of Bertsekas (*Nonlinear Programming*, 1999, p. 69). An
-expert could derive Theorem C from (5) with little extra work. The paper does not state which functions attain equality or what happens in later steps for a general function. What we add is the passage from (5) to the
-whole rectangle, the converse, the proof that nothing outside the rectangle is fixed, and Theorem C for functions that need not be quadratic.
+expert could derive Theorem C from (5) with little extra work. The paper does not state which functions attain equality or what happens in later steps for a general function. What we add is the statement for general functions, its deduction and the Lean proof. As the next paragraphs show, a known theorem leads from (5) to the rectangle.
 
 For quadratic functions more was known. Akaike [7, pp. 11–12] proved the guarantee in 1959, with starting points that attain it, and reported that Kantorovich had proved it first. Pronzato, Wynn and Zhigljavsky [8, Section 2.4] show for
 quadratic functions, also in Hilbert space, that the ratio of $f(x_{k+1})-f(x_*)$ to $f(x_k)-f(x_*)$ never decreases with $k$. As it is at most $q^2$, one sharp step makes all later steps sharp. So Theorem C was in essence known for quadratic functions.
 Li, Peng, Pan and Zhao [3, Remark 5] state, for the bound over several steps, that equality holds exactly when the first gradient is a combination of eigenvectors for the largest and the
 smallest eigenvalue with coefficients of equal size. This is what Theorem A says for a quadratic function. Huang, Qi and Yu [4, Remark 2.2] note that equality persists for quadratic functions, and Yu
-[5, Proposition 3.1] gives starting points with equality at every step. He, Gao, Jiang, Udell and Zhang [6] construct functions on which a different step size rule, due to Polyak, is as slow as its known guarantee.
+[5, Proposition 3.1] gives starting points with equality at every step. He, Gao, Jiang, Udell and Zhang [6] construct functions on which a different step size rule, due to Polyak, converges at the order of its known guarantee, so that this order cannot be improved.
 
 The conditions of Taylor, Hendrickx and Glineur [2] decide which finite sets of values and gradients come from a function of our class. Taylor's thesis [9, Theorem 3.14] goes further. It
-describes the lowest and the highest function of the class with given values and gradients at finitely many points of $R^n$, as solutions of small convex optimisation problems. For the points $x_*,x_0,x_1$ of a sharp step, $f(z)$ is fixed exactly where these two functions agree. So in $R^n$ the set $R$ of Theorem B
-can in principle be computed from known results. We found no place where this was done, and our proof does not use them.
+describes the lowest and the highest function of the class with given values and gradients at finitely many points of $R^n$, as solutions of small convex optimisation problems. For the points $x_*,x_0,x_1$ of a sharp step, $f(z)$ is fixed exactly where these two functions agree. There are also explicit formulas. Put $q\psi=\frac12\|z\|^2-F$ with $F$ from Section 5. Then $f$ belongs to the class exactly when $\nabla\psi$ changes at most at rate $1$. For such functions Wells [11] gave the highest function with given values and gradients at finitely many points in closed form. Applied to $-\psi$, his theorem also gives the lowest one. We read both formulas in Le Gruyer and Phan [12, Theorems 38 and 45]. For the three points of a sharp step, the highest and the lowest function $f$ differ at $z$ by exactly $\frac{L-\mu}2\,\mathrm{dist}(z,R)^2$. So Theorem B and one half of Theorem A follow from (5) and the theorem of Wells in a few lines, in a sharper form. The other half and Theorem C need only a few elementary lines more. A lemma of Hirn and Le Gruyer [13, Lemma 10] on two points also gives the rectangle. We found no place where this was said. Our proof does not use these results.
 
 To use the case of equality in a proof to describe worst-case functions is not new either. Rotaru, Glineur and Patrinos [10, Proposition 5.9] derive conditions on the values and gradients at the iterates that every worst-case function must satisfy, for gradient
 descent with step sizes fixed in advance on functions that need not be convex.
 
-We found no earlier proof of Theorems A, B or C for general functions of the class. Novelty is not established.
+We found no earlier statement of Theorems A, B or C for general functions of the class. But they are short consequences of the known results above. Novelty is not established.
 
 ## 11. Limits
 
@@ -330,3 +328,12 @@ PhD thesis, Université catholique de Louvain, 2017, [hdl.handle.net/2078.5/6709
 
 [10] T. Rotaru, F. Glineur and P. Patrinos. *Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions.*
 Mathematical Programming (2026), [doi:10.1007/s10107-025-02313-1](https://doi.org/10.1007/s10107-025-02313-1). We used [arXiv:2406.17506v2](https://arxiv.org/abs/2406.17506v2).
+
+[11] J. C. Wells. *Differentiable functions on Banach spaces with Lipschitz derivatives.*
+Journal of Differential Geometry 8 (1973), 135–152, [doi:10.4310/jdg/1214431488](https://doi.org/10.4310/jdg/1214431488). We know it through [12].
+
+[12] E. Le Gruyer and T.-V. Phan. *Sup-Inf explicit formulas for minimal Lipschitz extensions for 1-fields on $R^n$.*
+Journal of Mathematical Analysis and Applications 424 (2015), 1161–1185, [doi:10.1016/j.jmaa.2014.11.067](https://doi.org/10.1016/j.jmaa.2014.11.067). We used the preprint [arXiv:1402.4276v1](https://arxiv.org/abs/1402.4276v1), which has another title, and its numbering.
+
+[13] M. J. Hirn and E. Le Gruyer. *A general theorem of existence of quasi absolutely minimal Lipschitz extensions.*
+Mathematische Annalen 359 (2014), 595–628, [doi:10.1007/s00208-013-1003-5](https://doi.org/10.1007/s00208-013-1003-5). We used [arXiv:1211.5700](https://arxiv.org/abs/1211.5700).

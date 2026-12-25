@@ -1,0 +1,7 @@
+1. vertical plan 864  cyclic shift 776
+2. cycles checked: 380  largest n: 2948
+3. largest difference between max over q and the stated value: 3.4e-07
+   rho = 1/2, r = 1: conjecture 0.3660, Theorem 2 0.2929
+4. least D(A) over 3000 random unions: 0.0e+00
+   rho = .8, k = 2, r = 3: least D of one triangle -0.0001
+all checks passed

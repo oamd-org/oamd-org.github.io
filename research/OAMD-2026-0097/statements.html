@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0097/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0097/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0097/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0097</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">How good is a quick method on flat-sided regions?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Systems of m linear inequalities, polytope, barrier, centre, norm (Section 1)</td>
+<td><a href="lean.html#L444">OAMD.PolytopeLine.LinSystem</a> (line 444), <a href="lean.html#L452">OAMD.PolytopeLine.LinSystem.slack</a> (line 452), <a href="lean.html#L455">OAMD.PolytopeLine.LinSystem.F</a> (line 455), <a href="lean.html#L458">OAMD.PolytopeLine.LinSystem.barrier</a> (line 458), <a href="lean.html#L461">OAMD.PolytopeLine.LinSystem.IsAnalyticCenter</a> (line 461), <a href="lean.html#L465">OAMD.PolytopeLine.LinSystem.hess</a> (line 465)</td>
+</tr>
+<tr>
+<td>Quadratic objective, one run of the method, guarantee over all dimensions (Section 1)</td>
+<td><a href="lean.html#L470">OAMD.PolytopeLine.Quad</a> (line 470), <a href="lean.html#L481">OAMD.PolytopeLine.IsRun</a> (line 481), <a href="lean.html#L491">OAMD.PolytopeLine.Guarantee</a> (line 491)</td>
+</tr>
+<tr>
+<td>The norm is the second derivative of the barrier along lines</td>
+<td><a href="lean.html#L585">OAMD.PolytopeLine.barrier_second_deriv</a> (line 585)</td>
+</tr>
+<tr>
+<td>The function φ_k (Section 2)</td>
+<td><a href="lean.html#L210">OAMD.PolytopeLine.X</a> (line 210), <a href="lean.html#L212">OAMD.PolytopeLine.φ</a> (line 212)</td>
+</tr>
+<tr>
+<td>The normalised gradients add up to zero (Section 4, Step 0)</td>
+<td><a href="lean.html#L564">OAMD.PolytopeLine.sum_al</a> (line 564)</td>
+</tr>
+<tr>
+<td>The two ellipsoids (Section 4, Step 0)</td>
+<td><a href="lean.html#L649">OAMD.PolytopeLine.inner</a> (line 649), <a href="lean.html#L625">OAMD.PolytopeLine.outer</a> (line 625)</td>
+</tr>
+<tr>
+<td>The numbers p, b, δ (Section 4, Step 1)</td>
+<td><a href="lean.html#L250">OAMD.PolytopeLine.pb_alg</a> (line 250), <a href="lean.html#L338">OAMD.PolytopeLine.pb_facts</a> (line 338)</td>
+</tr>
+<tr>
+<td>The line lemma for linear inequalities (Section 4, Step 2)</td>
+<td><a href="lean.html#L672">OAMD.PolytopeLine.line_lemma</a> (line 672), <a href="lean.html#L710">OAMD.PolytopeLine.line_feasible</a> (line 710)</td>
+</tr>
+<tr>
+<td>Optimality conditions of the trust-region step (Section 4, Step 3)</td>
+<td><a href="lean.html#L54">OAMD.PolytopeLine.trs</a> (line 54)</td>
+</tr>
+<tr>
+<td>Section 4, Step 4</td>
+<td><a href="lean.html#L358">OAMD.PolytopeLine.scalar_lower</a> (line 358)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>: every α with 0 ≤ α ≤ φ_k(w) on [0,1] is a valid guarantee for k+1 linear inequalities, k ≥ 2</td>
+<td><a href="lean.html#L740">OAMD.PolytopeLine.lower_bound</a> (line 740)</td>
+</tr>
+<tr>
+<td>φ_k has a minimum on [0,1]</td>
+<td><a href="lean.html#L1282">OAMD.PolytopeLine.exists_min</a> (line 1282)</td>
+</tr>
+<tr>
+<td>The planar systems, their centre and norm (Section 5, Steps 1 and 2)</td>
+<td><a href="lean.html#L842">OAMD.PolytopeLine.exS</a> (line 842), <a href="lean.html#L847">OAMD.PolytopeLine.exq</a> (line 847), <a href="lean.html#L878">OAMD.PolytopeLine.ex_center</a> (line 878), <a href="lean.html#L894">OAMD.PolytopeLine.ex_hess</a> (line 894)</td>
+</tr>
+<tr>
+<td>Section 5, Steps 3 and 4</td>
+<td><a href="lean.html#L904">OAMD.PolytopeLine.upper_core</a> (line 904)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: the upper bound for m = j+3 ≥ 4</td>
+<td><a href="lean.html#L1033">OAMD.PolytopeLine.upper_bound</a> (line 1033)</td>
+</tr>
+<tr>
+<td>The function h, its bounds and its minimum (Section 7)</td>
+<td><a href="lean.html#L1070">OAMD.PolytopeLine.hlim</a> (line 1070), <a href="lean.html#L1077">OAMD.PolytopeLine.hlim_lt</a> (line 1077), <a href="lean.html#L1083">OAMD.PolytopeLine.hlim_gt</a> (line 1083), <a href="lean.html#L1101">OAMD.PolytopeLine.hlim_min</a> (line 1101)</td>
+</tr>
+<tr>
+<td>The lower bound kκ/((k+1)(k²+1)) (Section 7)</td>
+<td><a href="lean.html#L1121">OAMD.PolytopeLine.lower_explicit</a> (line 1121)</td>
+</tr>
+<tr>
+<td><strong>Theorem 3</strong>: the limit, with 1.7345 &lt; κ &lt; 1.7346</td>
+<td><a href="lean.html#L1164">OAMD.PolytopeLine.limit_exact</a> (line 1164)</td>
+</tr>
+<tr>
+<td>For m = 4, 0.1495 is a valid guarantee and 0.1564 is not</td>
+<td><a href="lean.html#L1292">OAMD.PolytopeLine.four_inequalities</a> (line 1292)</td>
+</tr>
+<tr>
+<td>Theorem 1 with vectors and matrices, without the definitions above</td>
+<td><a href="audit.html#L79">OAMD.PolytopeLineAudit.audit_lower</a> (line 79)</td>
+</tr>
+<tr>
+<td>Theorem 2 with vectors and matrices</td>
+<td><a href="audit.html#L86">OAMD.PolytopeLineAudit.audit_upper</a> (line 86)</td>
+</tr>
+<tr>
+<td>Theorem 3 with vectors and matrices</td>
+<td><a href="audit.html#L96">OAMD.PolytopeLineAudit.audit_limit</a> (line 96)</td>
+</tr>
+<tr>
+<td>The statement for m = 4 with vectors and matrices</td>
+<td><a href="audit.html#L104">OAMD.PolytopeLineAudit.audit_four</a> (line 104)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The vectors c_i and b, the numbers d_i and the symmetric matrix A are arbitrary. <code>Audit.<wbr>lean</code> states everything again without the definitions of <code>Main.<wbr>lean</code>, and proves that the two versions are
+equivalent (<code>spec_<wbr>iff</code>). It defines the norm yᵀHy as the second derivative of the barrier along a line.</li>
+<li>m counts the inequalities and is stored in the type <code>Fin m</code>. In most lemmas m is written as k + 1 or j + 3. The dimension n is quantified inside <code>Guarantee</code>, so one constant has to work for all n.</li>
+<li>A run includes the hypotheses that the region is bounded and that the centre is strictly feasible and minimises the barrier. The minimisers are
+arbitrary, so ties are covered. If the trust-region solution is the centre, the line is a point and the output is the centre.</li>
+<li>The guarantee is stated for a minimum point and a maximum point of q on the region. They exist because that set is compact. This existence is
+not proved in Lean and is not needed there.</li>
+<li>In Theorem 3, α(m) is <code>sSup {α | Guarantee m α}</code>, the supremum of all valid guarantees. The proof shows that this set is nonempty for m ≥ 3 and bounded above for large m, so the supremum is genuine there.</li>
+<li>The statements are not empty. <code>audit_<wbr>four</code> shows for m = 4 that some constants are valid and others are not.</li>
+<li>The scalar lemmas <code>X_<wbr>facts</code> to <code>pb_<wbr>facts</code> and <code>scalar_<wbr>lower</code>, and the lemmas <code>quad_<wbr>near</code> and <code>trs</code>, are taken from the Lean files of OAMD-2026-0045, where k is the number of quadratic constraints.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That a largest valid α exists (Section 1). In Lean, α(m) is a supremum.</li>
+<li>The two remarks: “Why m − 1?” in Section 4, and the one on redundant inequalities in Section 5.</li>
+<li>All of Section 6: the exact guarantee without the line search, and the bound 1/3 for m = 3.</li>
+<li>The worked example. The program <code>tests/check.<wbr>py</code> checks it and the triangle of Section 6 in exact arithmetic. For the extreme values on the region it uses the corners and random points. The proof is in Section 5.</li>
+<li>The uniqueness of the trust-region solution in Section 5.</li>
+<li>The table of values in Section 2, the gaps in Section 10 and the numerical search on the triangle. The program computes them in floating point.</li>
+<li>That the formal definitions match the wording of the text. AI systems compared them. No human has.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

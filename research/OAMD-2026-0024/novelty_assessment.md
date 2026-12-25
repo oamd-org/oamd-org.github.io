@@ -1,6 +1,6 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery. We found no earlier proof of the corrected conjecture. Novelty is not established. Part of the lower bound follows
+**Status.** Candidate discovery, for k ≥ 2 and grids with at least four rows and four columns. For these we found no earlier proof of the corrected conjecture. For smaller grids it was known, the main part by J. Budnitz (see below). For k = 1 it was known for all grids. Novelty is not established. Part of the lower bound follows
 quickly from known results, as described below.
 
 ## The source
@@ -28,6 +28,9 @@ listed on 25 December 2026. An [SSRN record](https://doi.org/10.2139/ssrn.738066
   ([page](https://github.com/lean4human/L4H-20261209-003359-DA54-AbiadFlaggGhasemiNezhadZeijlemakerGridPowerZeroForcing), December 2026).
 - The trureturing project proved the source's Conjecture 10 on spiders ([pull request 16437](https://github.com/the-omega-institute/trureturing/pull/16437), and
   [24526](https://github.com/the-omega-institute/trureturing/pull/24526) for legs of different lengths). We do not claim it.
+- J. Budnitz, [Maximum nullity of powers of narrow grids](https://github.com/budnitzjacob-design/portfolio/blob/9f62eb1b2aa5463ab7ff6d77951b7e204c237a90/manuscripts/grid-gram.pdf), a manuscript of 14 December 2026 on GitHub,
+  proves the corrected formula and the largest kernel dimension for two rows (Theorem 2) and for three rows with k ≥ 2 (Theorem 3). The matrices there are different from ours. Theorem 1 there shows that the printed
+  conjecture fails whenever b > ℓ ≥ k+1. This was ten days before our first version. We learned of it after publishing version 3.
 - **The polynomial method.** Section 4 of the source applies a polynomial of degree k to a matrix of the base graph in order to bound Z of the k-th power (Theorem 20).
 - **First known route to a part of the lower bound.** Z is at least the pathwidth ([arXiv:2508.18104](https://arxiv.org/abs/2508.18104), Lemma 4.20 and the text before it, credited
   there to Aazami and to Barioli et al.). The pathwidth is bounded below by the vertex-isoperimetric function, which is known for grids
@@ -39,10 +42,10 @@ We found no place that states either consequence for grid powers.
 
 ## The candidate contribution
 
-- A complete proof of the corrected Conjecture 12: Z = bk for all b ≤ ℓ and 1 ≤ k < ℓ. The cases that neither known route reaches are those with b ≥ 4 and k ≥ ℓ−b+3
+- A proof of the corrected Conjecture 12, Z = bk for all b ≤ ℓ and 1 ≤ k < ℓ. New here are only the cases with b ≥ 4 and k ≥ 2. The cases that neither known route reaches are those with b ≥ 4 and k ≥ ℓ−b+3
   (as far as computed). The smallest is b = ℓ = 4, k = 3.
 - The value of Z for the larger powers, max(b, ℓ) − 1 ≤ k ≤ b + ℓ − 2. The source does not ask for it. The first route gives part of these cases too.
-- The matching largest kernel dimension and smallest rank of real symmetric matrices (written proof only). For b = 1 and k ≤ ℓ − 2 this is Proposition 7 of the source. For k = ℓ − 1 the power is a complete graph and the case is immediate.
+- The matching largest kernel dimension and smallest rank of real symmetric matrices (written proof only). For b = 1 and k ≤ ℓ − 2 this is Proposition 7 of the source. For b = 1 and k = ℓ − 1 the power is a complete graph and the case is immediate. For k ≤ ℓ − 1 with b = 2, or with b = 3 and k ≥ 2, it is due to Budnitz.
 
 A specialist would find the upper bounds, the kernel argument and the two known routes routine. The construction of the matrix in full generality is the part that may be new.
 
@@ -51,4 +54,4 @@ A specialist would find the upper bounds, the kernel argument and the two known 
 On 25 December 2026 we searched the web, arXiv, GitHub and Zenodo for the source, its conjecture numbers, and zero forcing, minimum rank, maximum nullity and pathwidth of powers
 of grids. Among the 29 arXiv papers since 15 September 2026 with "zero forcing" in the abstract we searched the full texts of 15. None cites the source or mentions
 grid powers. Semantic Scholar and Crossref listed no citation of the source. We did not use MathSciNet or Google Scholar, and zbMATH gave no usable answer. We have not
-contacted the authors. Unindexed work and results in other terminology may have been missed.
+contacted the authors. Unindexed work and results in other terminology may have been missed. This search did miss the manuscript of J. Budnitz. A later search of public GitHub collections found it.

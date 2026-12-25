@@ -1,0 +1,28 @@
+$ lean -o Main.olean Main.lean
+Main.lean:1504:27: warning: Variable name `hZ` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hZ
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+exit 0
+
+$ lean Audit.lean
+Audit.lean:118:4: warning: Try this: 
+  haveI̵
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'audit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_star_le_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_star_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

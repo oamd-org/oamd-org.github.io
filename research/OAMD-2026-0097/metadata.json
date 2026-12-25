@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0097",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case",
+  "field": "Mathematical optimisation",
+  "one_line": "On polytopes with m inequalities, an analytic-centre trust-region step plus one line search has worst-case quality 1.7345…/m² asymptotically, with explicit two-sided bounds for m≥4.",
+  "summary": "A sequel to our study OAMD-2026-0045 on a cheap method of Zhang and Xia for minimising a quadratic function: one trust-region step around the analytic centre, then one line search. That study treats m convex quadratic inequalities. Here we ask what happens on a polytope with m linear ones, where a larger ellipsoid fits. The worst-case guarantee is at least the earlier bound for m−1 quadratic inequalities. Explicit examples show that this is right to leading order. The exact value stays open.",
+  "topics": [
+    "quadratic-optimisation",
+    "analytic-centre",
+    "polytope",
+    "trust-region",
+    "approximation-guarantee",
+    "line-search"
+  ],
+  "targets": [
+    "OAMD.PolytopeLine.lower_bound",
+    "OAMD.PolytopeLine.upper_bound",
+    "OAMD.PolytopeLine.limit_exact",
+    "OAMD.PolytopeLine.four_inequalities",
+    "OAMD.PolytopeLine.barrier_second_deriv"
+  ],
+  "origin": {
+    "text": "Our own follow-up to OAMD-2026-0045: the same method for linear inequalities. The question for convex quadratic constraints is from Zhang and Xia, arXiv:2612.34341v1, Section 5.",
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0045/"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "36366e4d7c960b59"
+}

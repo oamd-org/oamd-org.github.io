@@ -7,7 +7,7 @@ neighbour, that neighbour turns black. The zero forcing number is the smallest n
 vertices that turns the whole graph black. In October 2026 Abiad, Flagg, Ghasemi Nezhad and
 Zeijlemaker asked for this number when the graph is a power of a rectangular grid, and conjectured a
 simple formula. As printed, it fails for grids with more rows than columns. Others recorded the smallest such case
-within two weeks. We prove the corrected conjecture: the formula holds for all remaining grids. We also find
+within two weeks. We prove the corrected conjecture: the formula holds for all remaining grids. For grids with at most three rows it was known before, the main part by J. Budnitz [7] in December 2026. We also find
 the number for all larger powers.
 
 ## 1. The game and the question
@@ -54,7 +54,7 @@ quotes the known value $\min\{b,\ell\}$ for $k=1$, which agrees with this. The t
 of the reported computation, where it is the only one with $b>\ell$. So the remark that the bound is attained in
 every case considered cannot be right exactly as printed. We suppose that $b\le\ell$ was intended. The failure at $(3,2,1)$ was
 recorded in October 2026 by the GitHub project trureturing [3], which also states that the
-corrected version for $b\le\ell$ remained unresolved. That version is the subject of this note.
+corrected version for $b\le\ell$ remained unresolved. That version is the subject of this study.
 We prove it: **the conjectured formula holds whenever $b\le\ell$.**
 
 ## 2. The theorems
@@ -326,10 +326,11 @@ A second program, `tests/known_bound.py`, computes the first lower bound discuss
 - The failure of the printed conjecture for $(b,k,\ell)=(3,1,2)$ was recorded and checked in Lean by the GitHub project trureturing [3] on 13 and 14 October 2026. The Corollary
   explains it, but the observation is theirs. The project Lean4Human also lists the printed conjecture as disproved. Conjecture 10 of [1], a similar
   statement about star-shaped trees, was proved by trureturing [4]. We do not treat it here.
+- For grids with two rows, and for grids with three rows and $k\ge2$, the corrected formula and the largest kernel dimension were proved before us by J. Budnitz [7, Theorems 2 and 3], in a manuscript of 14 December 2026. Theorem 1 there also shows that the printed conjecture fails whenever $b>\ell\ge k+1$. The matrices there are different from ours. We learned of this work after publishing version 3.
 - Applying a polynomial of degree $k$ to a matrix of the original graph, so as to obtain a matrix for the $k$-th power, is the method of Section 4 of [1]. The source credits the
   idea to earlier work on independent sets in graph powers.
 
-**What we add** is the lower bound in full. Part of it follows quickly from known results, although we found no place that says so.
+**What we add** is the lower bound for $k\ge2$ and all grids with at least four rows and four columns. Part of it follows quickly from known results, although we found no place that says so.
 
 - The zero forcing number is at least the pathwidth [6, Lemma 4.20 and the text before it, credited there to Aazami and to Barioli et al.]. The pathwidth is at least the smallest number of outside neighbours of a set of $m$ vertices, for
   each $m$ [5, Theorem 2.2]. In a grid the sets with fewest neighbours are known and nested [5, Theorem 2.5, credited there to Moghadam and to Bollobás and
@@ -338,7 +339,7 @@ A second program, `tests/known_bound.py`, computes the first lower bound discuss
 
 For $b\ge4$ neither route reaches the largest values of $k$, those with $\ell-b+3\le k<\ell$, as far as we computed. The first missing case is $b=\ell=4$ and $k=3$, where the first route gives $11$ and the truth is $12$.
 
-We found no earlier proof of the corrected conjecture. Novelty is not established.
+We found no earlier proof of the corrected conjecture for $k\ge2$ and grids with at least four rows and four columns. Novelty is not established.
 
 **What a specialist would find routine.** The upper bounds, Lemma 1, and the lower bound in the ranges just named. The part that may be new is the matrix for the remaining cases: the
 use of moment functionals that vanish beyond a given degree, and the two choices of $F$.
@@ -369,3 +370,6 @@ use of moment functionals that vanish beyond a given degree, and the two choices
 [5] Y. Otachi and R. Suda. *Bandwidth and pathwidth of three-dimensional grids.* [arXiv:1101.0964](https://arxiv.org/abs/1101.0964), 2011.
 
 [6] R. Scheffler. *On the parameterized complexity of Grundy domination and zero forcing problems.* [arXiv:2508.18104](https://arxiv.org/abs/2508.18104), 2025.
+
+[7] J. Budnitz. *Maximum nullity of powers of narrow grids.* Manuscript, 14 December 2026.
+[github.com/budnitzjacob-design/portfolio](https://github.com/budnitzjacob-design/portfolio/blob/9f62eb1b2aa5463ab7ff6d77951b7e204c237a90/manuscripts/grid-gram.pdf), file manuscripts/grid-gram.pdf, commit 9f62eb1b2aa5.

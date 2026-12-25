@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0015",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,10 +14,20 @@
         "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so. The page on earlier work said that the proof can be checked by hand and by Lean. It now speaks of a written proof that is also checked in Lean.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Finite quotients of a group from a published paper also give graphs that answer the question. They exclude every exponent above 4/5, as Corollary 3 does. Section 7 now says this and gives the proofs. Section 10 and the page on earlier work no longer list the exponent as something that only this family gives.",
+        "The study is now a note and no longer a candidate discovery. The bare answer and the exponent both follow from groups that were already published. What the study adds is one explicit family of this size for every odd prime power, with an elementary proof checked in Lean.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, no Lean file and no other proof changed."
+      ]
     }
   ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "Many triangles, small cliques, no induced four-cycle",
   "field": "Extremal graph theory",
   "one_line": "Explicit graphs without induced four-cycles have more triangles than a bound known for a special class allows. Known theorems already imply that such graphs exist.",
@@ -49,6 +59,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "190c18aedfa4565a"
+  "novelty": "no discovery claimed",
+  "content_digest": "edeca8ff7a47346f"
 }

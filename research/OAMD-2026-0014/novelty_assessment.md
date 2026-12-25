@@ -1,7 +1,6 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery. We found no earlier proof of Theorems A, B or C for general functions of the class. Novelty is not
-established.
+**Status.** A verified note. We claim no discovery. The theorems are implied by known results. They follow in about a page from the equality relations in the source and a theorem of J. C. Wells (1973) on functions with Lipschitz gradient. We found no one who had said so, and no earlier statement of Theorems A, B or C for general functions of the class. Earlier versions of this study called them a candidate discovery. Novelty is not established.
 
 ## The source
 
@@ -34,12 +33,14 @@ The paper does not pose the question which functions attain equality. The questi
 - The conditions that decide whether values and gradients at finitely many points come from a function of the class are due to A. B. Taylor, J. M. Hendrickx and
   F. Glineur, [arXiv:1502.05666](https://arxiv.org/abs/1502.05666), Theorem 4. We use them only in a numerical test.
 - A. B. Taylor's [thesis (2017)](https://hdl.handle.net/2078.5/67094), Theorem 3.14, describes the lowest and the highest function of the class with given values and gradients at finitely many points of $R^n$, as solutions of small convex optimisation problems. The function is fixed
-  exactly where the two agree. So the rectangle can in principle be computed from known results. A reviewing AI session did this numerically for three pairs $\mu,L$ and found the same rectangle. We found no earlier place where it was done.
+  exactly where the two agree. J. C. Wells ([J. Differential Geom. 8 (1973), 135–152](https://doi.org/10.4310/jdg/1214431488)) had already given a closed formula for the highest function with Lipschitz gradient that has given values and gradients at finitely many points. Applied also to the negative function, and after the change of variables in Section 10, it gives both functions here. We read the two formulas in E. Le Gruyer and T.-V. Phan, [arXiv:1402.4276v1](https://arxiv.org/abs/1402.4276v1), Theorems 38 and 45. For a sharp step the two functions differ at $z$ by $\frac{L-\mu}2$ times the squared distance from $z$ to the rectangle. This gives Theorem B and one half of Theorem A at once. M. J. Hirn and E. Le Gruyer, [arXiv:1211.5700](https://arxiv.org/abs/1211.5700), Lemma 10, also leads to the rectangle. We found no earlier place where this was said. A reviewing AI session had computed the rectangle numerically from these two functions for three pairs $\mu,L$.
 - T. Rotaru, F. Glineur and P. Patrinos, [arXiv:2406.17506v2](https://arxiv.org/abs/2406.17506v2), Proposition 5.9, use cases of equality to derive what every worst-case function must satisfy at the iterates, for step sizes fixed in advance.
   D. Eloi's [master's thesis (2022)](https://thesis.dial.uclouvain.be/entities/masterthesis/607c2689-f89c-4d26-891d-56391d694604), p. 24, observes for fixed step sizes in one dimension that worst-case functions are not unique away from the iterates.
 - C. He, W. Gao, B. Jiang, M. Udell and S. Zhang, [arXiv:2512.06231v3](https://arxiv.org/abs/2512.06231v3), study worst cases that persist for the Polyak step size. We found no statement there about exact line search.
 
-## The candidate contribution
+## What this study adds
+
+The following statements for general functions, which we did not find in print, although they are short consequences of the results above:
 
 - The function is fixed on a whole rectangle, not only at the points of the path or on the triangle they span.
 - This property characterises the worst-case steps.

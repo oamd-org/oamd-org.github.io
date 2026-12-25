@@ -1,0 +1,17 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Levels.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Levels.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeSixLevels.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeSixLevels.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DegreeSixLevels.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0
