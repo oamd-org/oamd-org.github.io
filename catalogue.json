@@ -240,7 +240,7 @@
   },
   {
     "id": "OAMD-2026-0013",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -258,7 +258,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0013/",
-    "sha256sums": "c11625162d63ec0be2c7a9894602f339aee670a1da78325683304f07042c1e84"
+    "sha256sums": "789d5c6418980c05250f1b9d63b9b0f544a4ab78ef32e06aea6e5eb906da5b51"
   },
   {
     "id": "OAMD-2026-0014",
@@ -525,13 +525,13 @@
   },
   {
     "id": "OAMD-2026-0028",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
     "title": "Frobenius monoid algebras whose character sets are not ideals",
     "field": "Semigroup theory",
-    "one_line": "Every finite group is the unit group of a finite monoid whose contracted algebra is Frobenius although no nontrivial character’s set is an ideal.",
+    "one_line": "Every finite group with nontrivial characters is the unit group of a finite monoid with Frobenius contracted algebra in which these characters give no ideals.",
     "topics": [
       "semigroup-algebras",
       "frobenius-algebras",
@@ -542,7 +542,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0028/",
-    "sha256sums": "9917c2435b6eb928189126f30072c5b709185536fbfa958980c2334af9e33ecb"
+    "sha256sums": "ca1319a0a00bd0276cb115a5842889aa352281f4cb42461aec0c18e6aa995d9c"
   },
   {
     "id": "OAMD-2026-0029",
@@ -568,7 +568,7 @@
   },
   {
     "id": "OAMD-2026-0030",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -586,7 +586,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0030/",
-    "sha256sums": "1e73331d6de1a92144b6cf1f641d79d3d72c8ed3b721860f2108ae66c88ddbc8"
+    "sha256sums": "aab9a68c4183dbc8392066c78e787086f86fcf004ff6c1b2516a111e28afefdf"
   },
   {
     "id": "OAMD-2026-0031",
@@ -611,13 +611,13 @@
   },
   {
     "id": "OAMD-2026-0032",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "For universally free numerical semigroups the Graver basis is the universal Markov basis",
     "field": "Combinatorial commutative algebra",
-    "one_line": "For universally free numerical semigroups the Graver basis equals the universal Markov basis; with a second equality, this settles a conjecture that four families coincide.",
+    "one_line": "For universally free numerical semigroups the Graver basis equals the universal Markov basis; with earlier results, this settles a conjecture that four families coincide.",
     "topics": [
       "numerical-semigroups",
       "toric-ideals",
@@ -629,7 +629,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0032/",
-    "sha256sums": "78bfb8c40777aadfa63bf866196cead5d691f1ef820698339073bba7b9f4c9e2"
+    "sha256sums": "036173fd0732f2d4ad7c35635e39428983af82baf991ce597284190680972ece"
   },
   {
     "id": "OAMD-2026-0034",
@@ -677,7 +677,7 @@
   },
   {
     "id": "OAMD-2026-0037",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -695,7 +695,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0037/",
-    "sha256sums": "acda7b2ba8316b78145a5ce3639e6811840263c7ec345224cf8595e265ff5edc"
+    "sha256sums": "92ceb48ed987babb063c76c649627240dc5e775b2955191970273b82fc9a8a43"
   },
   {
     "id": "OAMD-2026-0038",
@@ -744,7 +744,7 @@
   },
   {
     "id": "OAMD-2026-0042",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -762,11 +762,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0042/",
-    "sha256sums": "dc6363773780c9e399c61ec99b3c26f4d54f0dbdb944b9ce12143e10e4ae50d3"
+    "sha256sums": "738573bffa33361c41e1088ce015f0a5dd3b10b079f9531f59e17616b922ce09"
   },
   {
     "id": "OAMD-2026-0043",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -784,7 +784,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0043/",
-    "sha256sums": "a3d4000202c1f64ceb1134a4691c0f5b76f6c8a4778bd241219071a26cbc5b3c"
+    "sha256sums": "30e05bb1925fa47d6137c7fc09aa395fcf71a431cada424ea6fd812c420c3e57"
   },
   {
     "id": "OAMD-2026-0045",
@@ -855,7 +855,7 @@
   },
   {
     "id": "OAMD-2026-0048",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -874,7 +874,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0048/",
-    "sha256sums": "5bfa8385e7f1c29ee106ebae4f19a09901b983a2c30d4e877e1789cd41fda137"
+    "sha256sums": "979154eae6482ad2c3ac0fbae08528721159d4f9df5a671a8b6233f0dce934c2"
   },
   {
     "id": "OAMD-2026-0049",
@@ -1011,13 +1011,13 @@
   },
   {
     "id": "OAMD-2026-0056",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "Sharp constants for an operator Wielandt inequality, with a golden-ratio threshold",
     "field": "Matrix inequalities",
-    "one_line": "For isometries and unital 2-positive maps, Lin's norm bound holds exactly when the spectral ratio M/m is at most 8.352…; we find sharp constants beyond.",
+    "one_line": "For isometries with orthogonal ranges and unital 2-positive maps, Lin's norm bound holds exactly when the spectral ratio is at most 8.352…; sharp constants beyond.",
     "topics": [
       "matrix-inequalities",
       "wielandt-inequality",
@@ -1029,7 +1029,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0056/",
-    "sha256sums": "b5dcf1dd61439971465e556f432cd8712a90b2fa56da2987d288c14fe8419ccf"
+    "sha256sums": "e5d310634a88882e01c9d9fb34413f7e33457b502774cd184f520e35cc8a524c"
   },
   {
     "id": "OAMD-2026-0058",
@@ -1077,7 +1077,7 @@
   },
   {
     "id": "OAMD-2026-0061",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1095,7 +1095,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0061/",
-    "sha256sums": "e044ff692d8f4ba11308bffa9e0d04498d82db4292fba34790818257497d117a"
+    "sha256sums": "6e380768c76773e984e3ae9c84db6be7b2e537f3e93df586b15fec9a6ae30e30"
   },
   {
     "id": "OAMD-2026-0062",
@@ -1121,7 +1121,7 @@
   },
   {
     "id": "OAMD-2026-0063",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1138,11 +1138,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0063/",
-    "sha256sums": "a06e142fb89a002657c95ef88e90ac265239edfd72f01466e13f7b79992b0c2f"
+    "sha256sums": "54ad5c0028799a535d93e3278e96bac778883de249054dfe7e5195c3c99e82d5"
   },
   {
     "id": "OAMD-2026-0064",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1160,7 +1160,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0064/",
-    "sha256sums": "9dae4b62a564d67b1ff4b0274f57871c6b69de8af64b2f3c40f2f26be920e0d4"
+    "sha256sums": "b65156713c30f0ad212976a8e8ff555d65453b1adaf98467293077346c254c40"
   },
   {
     "id": "OAMD-2026-0065",
@@ -1209,7 +1209,7 @@
   },
   {
     "id": "OAMD-2026-0067",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1227,11 +1227,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0067/",
-    "sha256sums": "05d53d0c75c58b7828e6033e8d2944046ca59230977edb2b4514fccdcae776dd"
+    "sha256sums": "e884862cd0e10550aced8179ea903d5494f4d20fb3ebe1b2f86dcec634da5da0"
   },
   {
     "id": "OAMD-2026-0068",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1249,7 +1249,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0068/",
-    "sha256sums": "8e26ef9d1cb68bd568789cfbeaf8688ae614b70ab62e3bff1f37f93b2269a4b9"
+    "sha256sums": "bc51a4d1f5f1790e0ed7b483ebe4f822e33da00154dfe151fa55ebcabd2724de"
   },
   {
     "id": "OAMD-2026-0069",
@@ -1406,7 +1406,7 @@
   },
   {
     "id": "OAMD-2026-0079",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1425,17 +1425,17 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0079/",
-    "sha256sums": "dc0ca834621cbb00ff3644a2728bb877b2ce90d01b9c5d01bdea8215d7985797"
+    "sha256sums": "9d2a5dd7533b3e6345d0422464dcba1b7bb3d48a124fc5a0f1c834155d158ffe"
   },
   {
     "id": "OAMD-2026-0080",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "Weak Hardy quasi-arithmetic means are Hardy means near zero",
     "field": "Real analysis",
-    "one_line": "We prove a 2020 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
+    "one_line": "We prove a 2018 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
     "topics": [
       "means",
       "hardy-inequality",
@@ -1447,7 +1447,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0080/",
-    "sha256sums": "3f99b660a1eab6d02e0b2d365be760ac472d75bea59b3aaa8a415bb03f3be682"
+    "sha256sums": "f0fe3a297266b3d7c7ddcd58094678383c8736d5b3e46d0811e8cb0e2a7fbae2"
   },
   {
     "id": "OAMD-2026-0081",
@@ -1495,7 +1495,7 @@
   },
   {
     "id": "OAMD-2026-0083",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1513,7 +1513,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0083/",
-    "sha256sums": "48fd47a9902f4bd21c6044883f9fa29b4d92964db37f40b96166eefa718ad05f"
+    "sha256sums": "ecbb01b3af35e85fe56f79123d4c427cfb3c1d2c62f1e5e1937364a088713b5c"
   },
   {
     "id": "OAMD-2026-0084",

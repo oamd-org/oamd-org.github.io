@@ -21,7 +21,7 @@ with the Lean files was still to come. A further check of Theorem 1 with starts 
 claim, had been started and was not finished. A literature session found the papers on border-collision bifurcations and on robust cycles that
 the text now credits.
 
-Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research.
+Before publication, OAMD has every edition checked by separate AI sessions that had no part in the research. For this edition they ran as Claude Opus 5.6.
 One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the
 citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in
 `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that

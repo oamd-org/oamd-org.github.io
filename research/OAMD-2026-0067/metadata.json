@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0067",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 10 gave the question to Xu, Xu and Zhang. Xia, Xu and Xu asked it, as Section 1 and the page on earlier work already said. Section 10 now says so too.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "The most stable frames for phase retrieval: tight in the plane, icosahedral in space",
@@ -34,5 +45,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "51a28602b799cc3b"
+  "content_digest": "3685d91666f58ac7"
 }

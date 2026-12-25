@@ -13,7 +13,7 @@ E. Abbe, J. Li and M. Madiman, *Entropies of weighted sums in cyclic groups and 
 - The fact that there is no example in the group with three elements (Theorem 1 of the source). Its proof also starts from the equality of the sums of squares. Our proof of the second half is
   different and shorter, but the statement is theirs.
 - The statement, in the introduction of the source, that every cyclic group of order at least 21 has an example.
-- Examples with eight integers and an example in the remainders modulo 12 (Section 2.1 of the source). They are uniform on sets. The first of the two sets with eight integers is due to Conway, as the source reports.
+- Examples with eight integers and an example with six values in the remainders modulo 12 (Section 2.1 of the source). They are uniform on sets. The first of the two sets with eight integers is due to Conway, as the source reports.
 - For uniform choices from a set, the *number* of sums and differences has a large literature. The source cites P. V. Hegarty for the fact that seven integers never have more sums than differences.
 - That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is a theorem of A. Lapidoth and G. Pete, which we know through the source.
 - The bound $2\sqrt{p(1-p)}$, in bits, for the entropy of a biased coin is well known.

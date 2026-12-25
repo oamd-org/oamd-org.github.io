@@ -62,7 +62,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The remark at the end of Step 2, that the relaxation to walks loses nothing for given energies.
 - The table of energies in the worked example. The family itself, its comparisons and its growth are checked.
 - That (7) holds with equality at $e=1/3$, $\tau=0$.
-- In the section on limits: the rate 1 along a directed cycle with at most $d$ arcs in $\mathbf R^d$.
+- In the section on limits: the effect of another factor or of other bounds on the energies, and the rate 1 along a directed cycle with at most $d$ arcs in $\mathbf R^d$.
 - That the formal definitions say what the text says. AI systems compared them by reading both. No human has.
 - Every statement about earlier work.
 

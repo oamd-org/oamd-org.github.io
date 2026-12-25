@@ -322,7 +322,7 @@ Lean checks these statements for the definitions above.
 
 The Lean proof follows the steps above with three differences. It treats the second and third rows of the table by the same shortening of walks. It builds the numbers $p_j$ of Lemma 3 by adding one direction at a time instead of using a projection. In the proof of Lemma 5 it uses another proof of (7), a longer certificate valid for all $\tau\ge0$. The argument of Step 7 is checked as a separate theorem.
 
-The following are written arguments only: the link to the joint spectral radius, the remark at the end of Step 2, the energies listed in the worked example, the case of equality in (7), and everything about earlier work. A separate [numeric check](../tests/check.py) confirms the families of Step 10 and searches over energies for larger rates with the formula of the remark. It found none. Such a search is not a proof.
+The following are written arguments only: the link to the joint spectral radius, the remark at the end of Step 2, the energies listed in the worked example, the case of equality in (7), the remarks under Limits, and everything in the section on prior work. A separate [numeric check](../tests/check.py) confirms the families of Step 10 and searches over energies for larger rates with the formula of the remark. It found none. Such a search is not a proof.
 
 ## Prior work and credit
 
@@ -344,7 +344,7 @@ The following are written arguments only: the link to the joint spectral radius,
 
 ## Limits
 
-- The setting is our own. Another factor or another range for the energies changes at least some of the five numbers, and we have not computed the new ones. We know of no application that asks for these five.
+- The setting is our own. Multiplying both bounds on the energies by the same number changes nothing, and a factor $c>0$ in place of $2$ multiplies all five numbers by $2/c$. Another ratio between the two bounds changes at least some of the numbers, and we have not computed the new ones. We know of no application that asks for these five.
 - The theorem is about the plane. In $\mathbf R^d$, orthonormal vectors along a directed cycle with at most $d$ arcs support the rate $1$, so the table changes with the dimension.
 - Each mode may omit at most one comparison. The proof uses this in Step 2. Graphs with more arcs out of a mode are not covered.
 - We do not describe all families that attain the values.

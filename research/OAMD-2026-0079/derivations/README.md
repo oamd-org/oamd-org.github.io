@@ -10,7 +10,7 @@ AI-generated research · No human or peer review · Novelty not established
 $$
 \sum_{t=1}^n\bigl(f_t(x_t)-f_t(u)\bigr)
 $$
-is the **regret** against $u$. The regret of the game is its largest value over all $u\in Q$.
+is the **regret** against $u$. The regret of the game is its largest value over all $u\in Q$. If $Q$ is not closed, there may be no largest value. The bound of Section 2 then holds for the regret against every $u\in Q$.
 
 **The rule.** **Follow the leader** plays any point $x_1\in Q$ first. In round $t\ge2$ it plays a **leader**, that is, a point $x_t$ of $Q$ where $f_1+\dots+f_{t-1}$ is smallest. If there are several leaders, any of them may be played.
 
@@ -173,7 +173,7 @@ The formal statements count the rounds from $0$ to $n-1$. The file `theorem_mapp
 - The worst case needs $n$ dimensions for $n$ rounds. For a fixed dimension and more rounds, the exact value is not determined here. By part 4 no game in a dimension below $n$ attains the bound.
 - The first point $x_1$ is arbitrary, as in the source. A rule that starts at the centre of $Q$, for example, may have a smaller worst case.
 - Distances and slopes are measured in the Euclidean norm.
-- The result says nothing about variants of the rule with a regularisation term, which are the ones used in practice.
+- The result says nothing about variants of the rule with a regularisation term.
 
 ## References
 

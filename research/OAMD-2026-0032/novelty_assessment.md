@@ -3,10 +3,9 @@
 **Status.** Candidate discovery. The result we put forward as ours is Theorem A: for every
 universally free numerical semigroup, the Graver basis equals the universal Markov basis. The
 inclusion of the Graver basis in the universal Markov basis was an open step of Conjecture 5.4 of
-the source, known only for subfamilies such as Betti divisible semigroups. Together with
-$\mathcal U_A=\mathcal C_A$, the other half of Theorem A, and published results, it gives Conjecture 5.4. Theorem B, which answers the source's question on four generators, is also ours. Two
+the source, known only for subfamilies such as Betti divisible semigroups. Together with published results and the triple criterion it gives Conjecture 5.4. The other half of Theorem A, $\mathcal U_A=\mathcal C_A$, is for numerical semigroups a short consequence of the source's Theorem 3.17. Theorem B, which answers the source's question on four generators, is also ours. Two
 results that the proofs use, the triple criterion and the gluing theorem, were proved earlier by
-others in a public GitHub issue, and Conjecture 3.15 follows quickly from published work. We found
+others in a public GitHub issue, and with the triple criterion Conjecture 3.15 follows quickly from published work. We found
 no earlier proof of Theorem A or Theorem B; novelty is not established.
 
 ## The source
@@ -30,7 +29,8 @@ numbers here refer to v2.
 | Theorem 1: universally free iff the triple condition (T) | known | GitHub issue #45835, the-omega-institute/trureturing, 19 December 2026 |
 | Theorem 2: Conjecture 5.5 in normalised form | known | same issue, which also notes that the printed form fails for $\{2,3\}$ |
 | Theorem 3: Conjecture 3.15 | a short consequence | Theorem 1 with García-Marco and Tatakis, arXiv:2204.13136, Proposition 4.15, and the source's Theorem 4.2 and Proposition 2.5 |
-| Theorem A: $\mathrm{Gr}_A=\mathcal M_A$ and $\mathcal U_A=\mathcal C_A$ for universally free $A$ | no earlier proof found | known before for Betti divisible semigroups (source, Theorem 3.21) |
+| Theorem A, first part: $\mathrm{Gr}_A=\mathcal M_A$ for universally free $A$ | no earlier proof found | known before for Betti divisible semigroups (source, Theorem 3.21) |
+| Theorem A, second part: $\mathcal U_A=\mathcal C_A$ | a short consequence, not stated in the source | source, Theorem 3.17 and Proposition 2.2 |
 | Conjecture 5.4 | follows from Theorem A, Theorem 3 and two cited inclusions | source, Proposition 5.3(b) and (c); part (c) rests on the source's Theorem 3.17, whose proof uses arXiv:2204.13136, Proposition 4.5 |
 | Theorem B: conditions (a)–(d) suffice in embedding dimension four | no earlier answer found | |
 
@@ -67,8 +67,8 @@ numbers here refer to v2.
    proof is an induction along the gluing of Theorem 2. It uses a lemma that removes pieces of
    degree $\operatorname{lcm}A$ from a factorization, and a projection of fibre graphs onto one side
    of the gluing.
-2. The same induction gives $\mathcal U_A=\mathcal C_A$ (written proof only), and with it
-   Conjecture 5.4.
+2. The same induction gives $\mathcal U_A=\mathcal C_A$ (written proof only), and with it Conjecture 5.4. For numerical
+   semigroups this equality also follows in a few lines from the source's Theorem 3.17, so we do not count it as a new result.
 3. Theorem B, by a reduction to the cofactors $f_i$ of the source's Lemma 3.19 (written proof only).
 
 An expert who knows Theorems 1 and 2 would probably find these steps routine.

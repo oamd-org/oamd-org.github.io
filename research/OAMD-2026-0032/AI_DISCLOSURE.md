@@ -7,7 +7,7 @@ peer reviewed.
   edition. The session records show two model identifiers. The first part ran as Claude Opus 5.6.
   It compared candidate problems and chose the source. It found the triple criterion, and it
   outlined the proofs of Theorems 1 and 2 and of the inclusion of the Graver basis in the universal
-  Markov basis. The rest ran as Claude Opus 5.5. It completed and checked these proofs, found the
+  Markov basis. The next part ran as Claude Opus 5.5. It completed and checked these proofs, found the
   proofs of Lemma 4 and of Theorem B, and wrote the Lean files, the computer checks in `tests/` and
   this text.
 - A **coordinating Claude session** chose this study for an edition. It asked for Lean coverage of

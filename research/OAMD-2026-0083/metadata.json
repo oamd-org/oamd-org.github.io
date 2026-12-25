@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0083",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The text did not say that the third example of the source has only six values. It does now. The number eight holds for whole numbers.",
+        "One remark could be read as if the case of more than three values were settled. It concerns only some sets of four integers, and the text now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "When can the entropy of a sum exceed the entropy of a difference?",
@@ -36,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "3492ffe9e00ccdbe"
+  "content_digest": "920f1a872fa67dfd"
 }

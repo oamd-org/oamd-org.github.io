@@ -252,7 +252,7 @@ copies, with no hidden conditional expectation. For these it proves the followin
 
 Written only, and not checked by Lean: the theorem for infinite state spaces, including Step 1 there; the translation of the last equation into the decomposition
 $\bar f=g+h$, and that $\operatorname{Var}Y>0$ exactly when $g\ne0$; the worked example of Sections 1 and 3; the identity of Section 4; in (d), the location $x_2=1/2$, the monotonicity, the comparison with $1+\sqrt{1-1/n}$, which rests on [3], and the expansion;
-the table and the lower bound at $x=1/2$; the remarks of Section 6; and all statements about other papers. The table, the identity and the
+the table and the lower bound at $x=1/2$; the equation for $x_3$ in Section 9; the remarks of Section 6; and all statements about other papers. The table, the identity and the
 lower bound were also tested by exact or high-precision computation for small cases, see `tests/`.
 
 ## 8. Prior work and credit

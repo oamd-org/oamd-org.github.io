@@ -1,13 +1,26 @@
 {
   "id": "OAMD-2026-0056",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The section on limits said that we do not study how the constants change when the sizes are prescribed. The examples of the study already show that they do not change, apart from the case in which the product is a number. The section now says this, with the reason.",
+        "The short texts left out the condition that the two isometries have orthogonal ranges. It is in Theorem 1, and the short texts now have it too.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only, and it says that a review session supplied the remark on sizes.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "Sharp constants for an operator Wielandt inequality, with a golden-ratio threshold",
   "field": "Matrix inequalities",
-  "one_line": "For isometries and unital 2-positive maps, Lin's norm bound holds exactly when the spectral ratio M/m is at most 8.352…; we find sharp constants beyond.",
-  "summary": "For a positive matrix with spectrum in [m, M], Lin (2013) conjectured a norm form of Wielandt's inequality with constant ((M−m)/(M+m))². The trureturing project refuted it with an example where M/m = 325. For isometries X, Y and unital 2-positive maps we find the best constant for every ratio M/m. Lin's constant is right exactly when (M+m)/(2√(Mm)) is at most the golden ratio. For the real part the limit is 2. For partial isometries, the original wording, no constant depending only on m and M works.",
+  "one_line": "For isometries with orthogonal ranges and unital 2-positive maps, Lin's norm bound holds exactly when the spectral ratio is at most 8.352…; sharp constants beyond.",
+  "summary": "For a positive matrix with spectrum in [m, M], Lin (2013) conjectured a norm form of Wielandt's inequality with constant ((M−m)/(M+m))². The trureturing project refuted it with an example where M/m = 325. For isometries X, Y with orthogonal ranges and unital 2-positive maps we find the best constant for every ratio M/m. Lin's constant is right exactly when (M+m)/(2√(Mm)) is at most the golden ratio. For the real part the limit is 2. For partial isometries, the original wording, no constant depending only on m and M works.",
   "topics": [
     "matrix-inequalities",
     "wielandt-inequality",
@@ -37,5 +50,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "edb20265ff0081eb"
+  "content_digest": "59c6b3f8fbd86cef"
 }

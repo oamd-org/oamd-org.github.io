@@ -1,6 +1,6 @@
 # What is known and what is not claimed
 
-**No discovery is claimed.** The question is our own. We know of no paper that asks which growth rates remain when each mode omits one comparison. The five numbers belong to one normalization: the energy must halve, and energies lie between one and two times the squared length. Another factor or another range changes at least some of the numbers, and we see no reason to prefer ours except simplicity. We publish the result as a note because the classification is complete, the values are explicit, the proof is self-contained, and a machine has checked it.
+**No discovery is claimed.** The question is our own. We know of no paper that asks which growth rates remain when each mode omits one comparison. The five numbers belong to one normalization: the energy must halve, and energies lie between one and two times the squared length. Another factor, or another ratio between the two bounds, changes at least some of the numbers, and we see no reason to prefer ours except simplicity. We publish the result as a note because the classification is complete, the values are explicit, the proof is self-contained, and a machine has checked it.
 
 ## What belongs to others
 

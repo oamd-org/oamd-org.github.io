@@ -2,6 +2,12 @@
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const fold = (text) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+// The words of a search. "matrix" also finds "matrices", "graphs" also finds "graph".
+const terms = (text) => fold(text).split(/\s+/).filter(Boolean).map((word) => {
+  const root = word.replace(/(ices|ix|ex|ies|es|s|y)$/, "");
+  return root.length > 3 ? root : word;
+});
 const make = (tag, props = {}, ...children) => {
   const node = Object.assign(document.createElement(tag), props);
   node.append(...children);
@@ -51,7 +57,7 @@ if (filters) {
   const more = $("button.all"), narrow = matchMedia("(max-width: 640px)");
   let all = false;
   const apply = (event) => {
-    const words = fold(query.value).split(/\s+/).filter(Boolean);
+    const words = terms(query.value);
     const short = narrow.matches && !all && !kind && !area.value && !words.length && rows.length > 16;
     let shown = 0;
     for (const { node, text } of rows) {
@@ -99,7 +105,7 @@ async function openSearch() {
     box.setAttribute("aria-label", "Search");
     document.body.append(box);
     const show = () => {
-      const words = fold(input.value).split(/\s+/).filter(Boolean);
+      const words = terms(input.value);
       const found = entries
         .map((entry) => {
           const inHead = words.every((w) => entry.head.includes(w));

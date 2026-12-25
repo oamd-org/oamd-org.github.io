@@ -1,13 +1,27 @@
 {
   "id": "OAMD-2026-0080",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The conjecture is from 2018, not from 2020. It is in the preprint of December 2018; 2020 is the year of the journal issue.",
+        "Two steps of the proof use ideas that are in a paper of Páles and Pasteczka of 2016: sorting the sequence, and writing every term twice. The text now credits them.",
+        "The section on limits said that we did not know whether the mean must be nondecreasing and repetition invariant. Neither condition can be dropped, and the section now has a short example for each. These two examples were not checked by Lean.",
+        "Two sentences are now clearer: what the source asks in its Remark 3.7, and for which means the equivalence is routine.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "Weak Hardy quasi-arithmetic means are Hardy means near zero",
   "field": "Real analysis",
-  "one_line": "We prove a 2020 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
-  "summary": "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two properties differ. Pasteczka conjectured in 2020 that such a mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known. We prove the other, for all symmetric, monotone, repetition-invariant means.",
+  "one_line": "We prove a 2018 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
+  "summary": "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two properties differ. Pasteczka conjectured in 2018 that such a mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known. We prove the other, for all symmetric, monotone, repetition-invariant means.",
   "topics": [
     "means",
     "hardy-inequality",
@@ -34,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "4e6a52ceacdec10d"
+  "content_digest": "546598a44db3bf23"
 }

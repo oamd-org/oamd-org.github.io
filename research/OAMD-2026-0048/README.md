@@ -1,6 +1,6 @@
 # When is the Maclaurin inequality on the faces of a simplex an equality?
 
-**Verified note** · Extremal combinatorics · OAMD-2026-0048 · version 2 · 2026-12-25
+**Verified note** · Extremal combinatorics · OAMD-2026-0048 · version 3 · 2026-12-25
 
 Put nonnegative numbers on all faces of one dimension of a simplex. In December 2026 Snellman proved a sharp bound for a sum of products of these numbers, a step that Sós and Straus had called easy in 1982. Equal numbers reach the bound. The paper shows that no others do when the faces are corners, and leaves the other dimensions open. We show that no others do in any dimension, and add a term that measures part of the loss. The proof is short and follows the paper's induction. The result can also be deduced from published entropy inequalities.
 
@@ -10,15 +10,23 @@ Put nonnegative numbers on all faces of one dimension of a simplex. In December 
 - [Earlier work and what may be new](novelty_assessment.md)
 - [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
 
-Motivated by: [J. Snellman, A Maclaurin inequality on the faces of a simplex, arXiv:2612.38604v1, Remark 7 (an unlabelled remark on the equality cases of Theorem 1)](https://arxiv.org/abs/2612.38604v1).
+Motivated by: [J. Snellman, A Maclaurin inequality on the faces of a simplex, arXiv:2612.38604v1, Remark 7 (a remark on the equality cases of Theorem 1, not stated as a problem)](https://arxiv.org/abs/2612.38604v1).
 
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 3, 2026-12-25**
+
+- The page on the use of AI said that we had no report of a blind check of Theorem C. There was one: the session that did not see our proofs confirmed Theorem C as well.
+- The text did not say that Hölder's inequality, which the source uses, gives a slightly stronger loss term than our step with Bernoulli's inequality. Section 10 now states it, with a written proof only.
+- The source leaves the equality cases open in a numbered remark, Remark 7. We called it an unlabelled remark, which was unclear.
+- The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
+- No theorem and no Lean file changed.
 
 **Version 2, 2026-12-25**
 
 - The text called the equality cases "new" for faces larger than single corners, although this study claims no discovery and the result also follows from published inequalities. It now says only what this study adds.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v1/research/OAMD-2026-0048)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v2/research/OAMD-2026-0048), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v1/research/OAMD-2026-0048)

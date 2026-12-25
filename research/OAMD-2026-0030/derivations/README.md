@@ -373,9 +373,9 @@ A small program checks the certificate for $r^2=1.2961$ in exact arithmetic, and
 
 ## 8. Prior work and credit
 
-The certificates in the form used here, the inequality (2) and the question are from Ahmadi, Jungers, Parrilo and Roozbehani [1]. They point
-out that the inequalities for path length one appeared before in work of others, which we know only through [1]. The matrices $P_w$ in Step 3 of Section 5 and the inequality
-$\hat\rho_1(\mathcal A)^2\le\hat\rho_0(\mathcal A^2)$ are also theirs. Philippe, Essick, Dullerud and Jungers [2] extend (2) to restricted switching (Corollary 3.6),
+The inequality (2) and the question are from Ahmadi, Jungers, Parrilo and Roozbehani [1]. The certificates are older. According to [1], the inequalities (1) for every path length
+appear in a paper of Lee and Khargonekar of 2009, the path-dependent functions of the kind (3) in a paper of Lee and Dullerud of 2006, and (1) for path length one also in a paper of Daafouz and Bernussou of 2001. We know these three papers only through [1]. The matrices $P_w$ in Step 3 of Section 5 and the inequality
+$\hat\rho_1(\mathcal A)^2\le\hat\rho_0(\mathcal A^2)$ are from [1]. Philippe, Essick, Dullerud and Jungers [2] extend (2) to restricted switching (Corollary 3.6),
 and Philippe [3] repeats the question. Since free switching is a special case, the factor in [2] cannot be lowered for all such systems at once either.
 
 **Path length zero was known.** Gurvits and Samorodnitsky [7] proved in 2005 that real matrices attain the factor
@@ -385,6 +385,8 @@ $n\times n$ matrices can attain $\sqrt n$ only if a real Hadamard matrix of orde
 theirs. The source [1] calls the factor $\sqrt n$ tight with a reference to Ando and Shih [4], whose full text we did
 not see. The thesis [3, Example 2.23] says that the real case with $n\ge3$ had not been proved to the author's
 knowledge, but [7] had done so.
+
+**Step 2 of Section 6 is classical.** It says that a convex body in the plane that is symmetric about the origin and is not a parallelogram lies between an ellipse and a multiple of it by a factor below $\sqrt2$. Grundbacher and Kobos [8, p. 3] trace this to John (1936) and Behrend (1937), whose papers we did not open. We give a proof so that the text can be read alone.
 
 **What we add** is Theorem 1, Theorem 2 for $M\ge1$, and Theorem 3.
 
@@ -438,3 +440,6 @@ as a source for the continuity of the joint spectral radius and the existence of
 results and open problems.* Proceedings of the 44th IEEE Conference on Decision and Control, and the European Control
 Conference 2005, 2350–2355, [doi:10.1109/CDC.2005.1582513](https://doi.org/10.1109/CDC.2005.1582513). We used the
 [proceedings text](https://skoge.folk.ntnu.no/prost/proceedings/cdc-ecc05/pdffiles/papers/2081.pdf).
+
+[8] F. Grundbacher and T. Kobos. *On certain extremal Banach–Mazur distances and Ader's characterization of distance ellipsoids.* Mathematika,
+2026, [doi:10.1112/mtk.70062](https://doi.org/10.1112/mtk.70062). We used [arXiv:2407.08829](https://arxiv.org/abs/2407.08829).

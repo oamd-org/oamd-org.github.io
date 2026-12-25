@@ -33,7 +33,11 @@ A separate search (see below) also found the question in the conference version 
   Proposition 1.7 uses all matrices formed from a sign vector and a unit vector, shows that n(n+1)/2 of them are enough, and treats Hadamard matrices.
   Lemma 2.6 has the same construction for complex Hadamard matrices. Theorem 3.1 shows that n real matrices suffice only if a real Hadamard matrix of order n exists.
   Parts C and D of its appendix study extremal sets and are related to Step 3 of our proof of Theorem 3(b).
-- The certificates, the factor and its proof, and the question: the source and the works it builds on.
+- The factor and its proof, and the question: the source. The certificates are older. According to the source, the inequalities for every path length appear in J. W. Lee and P. P. Khargonekar,
+  IEEE Transactions on Automatic Control 54(3) (2009), 424-437, their dual form in J. W. Lee and G. E. Dullerud, Automatica 42(2) (2006), 205-218, and the case M = 1 also in
+  J. Daafouz and J. Bernussou, Systems and Control Letters 43(5) (2001), 355-359. We know these papers only through the source.
+- Step 2 of our proof of Theorem 3(b), that only parallelograms have the largest distance √2 from an ellipse, is a theorem of John (1936) and Behrend (1937). We know this from
+  F. Grundbacher and T. Kobos, [arXiv:2407.08829](https://arxiv.org/abs/2407.08829), p. 3.
 - The certificate that we use to show that the rate is attained: the construction in the proof of Theorem 6.1 of the source.
 - The pair X, Y, with its values for M = 0 and M = 1: the source, Example 5.2, which refers to earlier work.
 - For the related method that uses a common quadratic function for all products of a fixed length, the pair X, Y attains the factor for every length when n = 2. This is

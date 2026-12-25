@@ -11,7 +11,7 @@ J. Snellman, [A Maclaurin inequality on the faces of a simplex](https://arxiv.or
 > Every inequality in the proof is an equality when u is constant, as it must be. We have not determined the equality cases
 > in general.
 
-This is an unlabelled remark: the paper does not present it as a problem, a question or a conjecture.
+The paper states this as a remark, not as a problem, a question or a conjecture.
 
 ## What belongs to others
 

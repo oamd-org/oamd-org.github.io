@@ -49,5 +49,5 @@ of equality, the existence of a chain that reaches the factor, the bound 4/3 for
 - The translation of the equations for equality into the decomposition f̄ = g + h of part (c), and that Var Y > 0 exactly when g ≠ 0.
 - In part (d): that C_n increases, that C_n < 1 + √(1 − 1/n), which rests on OAMD-2026-0011, and the expansion 2 − 4/(3n) + O(1/n²).
 - The location x₂ = 1/2 as a separate statement. Lean proves the value 4/3 and, for every n ≥ 2, that the maximum is taken once.
-- The identity of Section 4, the worked example of Section 3, the table, the lower bound at x = 1/2, and the remarks of Section 6.
+- The identity of Section 4, the worked example of Section 3, the table, the lower bound at x = 1/2, the equation for x₃ in Section 9, and the remarks of Section 6.
 - All statements about other papers.

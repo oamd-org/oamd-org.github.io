@@ -37,6 +37,6 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - **Theorem B** (extremal weights of Sós and Straus) and **Theorem C** (extremal coloured families). They have written proofs only.
 - The table in Section 3 and the example in Section 5. The program `tests/check.py` recomputes them.
-- That (2) is an equality for k = 2, and the remark on a shorter route in Section 4.
+- That (2) is an equality for k = 2, the remark on a shorter route in Section 4, and the stronger loss term in Section 10.
 - That the formal definitions match the wording of the source. AI systems compared them with the source. No human has.
 - Novelty, credit and the text itself.

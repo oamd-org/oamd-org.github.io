@@ -24,6 +24,8 @@ We read the relevant sections of both texts. The conjecture has no number in eit
   symmetric, repetition-invariant, Jensen concave means ([arXiv:2112.10216v1](https://arxiv.org/abs/2112.10216v1), Proposition 4; published in
   Colloquium Mathematicum 171 (2023), 153–158, [doi:10.4064/cm8749-4-2022](https://doi.org/10.4064/cm8749-4-2022), which we did not open).
 - Comparing two means by repeating the arguments until both lists have the same length is used in the source, in the proof of Proposition 2.4.
+- Sorting the sequence (Step 4) and writing every term twice (Step 2 with p = 2) are in the proof of Proposition 3.2 of Zs. Páles and P. Pasteczka,
+  Math. Inequal. Appl. 19 (2016), 1141–1158, preprint [arXiv:1512.07265v1](https://arxiv.org/abs/1512.07265v1). The source refers to that proposition for the sorting.
 - Building one bad sequence from many is a classical idea, known from the uniform boundedness principle.
 - The description of Hardy quasi-arithmetic means is due to P. Mulholland (1932). We know it through the source.
 

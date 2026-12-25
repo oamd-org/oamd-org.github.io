@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0083\hfill INFORMATION THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0083, version 2\hfill INFORMATION THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -207,7 +207,7 @@ This proves (3) and Part 3. The program \texttt{tests/three\_values.py} checks t
 
 \topic{7. What stays open}
 
-\textbf{Four integers.} Step 1 of Part 3 settles more than three values. A set of four integers with a free point is covered as well. What remains are the sets with the same coincidences $x+y=z+w$ among their elements as $\{0,1,3,4\}$, $\{0,1,2,3\}$ or $\{0,1,2,4\}$. To see this, suppose that no element is free. Then every element takes part in a coincidence.
+\textbf{Four integers.} Step 1 of Part 3 also settles some sets of four integers, namely those with a free point. Without this point three integers are left, and Part 3 covers them. What remains are the sets with the same coincidences $x+y=z+w$ among their elements as $\{0,1,3,4\}$, $\{0,1,2,3\}$ or $\{0,1,2,4\}$. To see this, suppose that no element is free. Then every element takes part in a coincidence.
 
 \begin{itemize}\itemsep1pt
 \item If there is one with four different elements, the set is $\{k,\ k+u,\ k+v,\ k+u+v\}$ with $0<u<v$. A further coincidence can only be an arithmetic progression of three elements, and that forces $v=2u$. So the set is like $\{0,1,3,4\}$ or like $\{0,1,2,3\}$.
@@ -226,7 +226,7 @@ The file \texttt{lean/Main.lean} contains full proofs of Theorem 1, Corollary 2 
 
 \topic{9. Earlier work and credit}
 
-The question, the first three examples and the case of $\mathbf Z/3\mathbf Z$ are due to Abbe, Li and Madiman [1]. Their third example lies in $\mathbf Z/12\mathbf Z$, and their introduction states that every cyclic group of order at least $21$ has an example. So Corollary 2 adds the moduli from $4$ to $20$ other than $12$. Their first example is uniform on a set of eight integers due to Conway, and their second is uniform on another set of eight integers. They report that Hegarty [2] proved that no set of seven integers has more sums than differences. Such sets concern the \textit{number} of sums and differences, not the entropy, and our examples are not uniform. That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is a theorem of Lapidoth and Pete [3], which we know through [1]. Inequality (2) is a well-known bound for the entropy of a biased coin: with natural logarithms, a coin that shows heads with probability $p$ has entropy at most $2\log2\sqrt{p(1-p)}$. We prove it here to keep the text complete.
+The question, the first three examples and the case of $\mathbf Z/3\mathbf Z$ are due to Abbe, Li and Madiman [1]. Their third example lies in $\mathbf Z/12\mathbf Z$ and has six values, and their introduction states that every cyclic group of order at least $21$ has an example. So Corollary 2 adds the moduli from $4$ to $20$ other than $12$. Their first example is uniform on a set of eight integers due to Conway, and their second is uniform on another set of eight integers. They report that Hegarty [2] proved that no set of seven integers has more sums than differences. Such sets concern the \textit{number} of sums and differences, not the entropy, and our examples are not uniform. That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is a theorem of Lapidoth and Pete [3], which we know through [1]. Inequality (2) is a well-known bound for the entropy of a biased coin: with natural logarithms, a coin that shows heads with probability $p$ has entropy at most $2\log2\sqrt{p(1-p)}$. We prove it here to keep the text complete.
 
 We found no earlier answer to Remark 3 and no example with fewer than eight integers. Novelty is not established. The file \texttt{novelty\_assessment.md} lists the searches.
 

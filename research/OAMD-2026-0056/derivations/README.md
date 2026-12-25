@@ -4,7 +4,7 @@ AI-generated research · No human or peer review · Novelty not established
 
 **Summary.** In 2013 Lin conjectured a norm form of Wielandt's inequality for positive matrices, with the constant
 $((M-m)/(M+m))^2$ when the spectrum lies in $[m,M]$. The trureturing project refuted the conjecture in October 2026 with one example [7].
-We determine the best constant for every ratio $M/m$, for isometries $X,Y$ and unital $2$-positive maps. Lin's constant is right exactly when
+We determine the best constant for every ratio $M/m$, for isometries $X,Y$ with orthogonal ranges and unital $2$-positive maps. Lin's constant is right exactly when
 $(M+m)/(2\sqrt{Mm})$ is at most the golden ratio, that is, when $M/m\le8.352\ldots$ For the real part of the same matrix the limit is
 $M/m\le13.928\ldots$ With partial isometries, which is the original wording, no constant that depends only on $m$ and $M$ works.
 The Lean proof covers complex matrices of all finite sizes. The case of operators on Hilbert spaces is in the written proof only.
@@ -291,7 +291,7 @@ We found no earlier source for these constants. Novelty is not established.
 ## 9. Limits
 
 - Theorems 1 and 2 concern isometries and unital maps. The proof also works for partial isometries with $\Phi(X^*X)=\Phi(Y^*Y)=1$.
-- The constants are the best ones if all sizes are allowed. We do not study how they change when the size of $\Gamma$ is prescribed, except for the obvious remark that Lin's bound always holds when $\Gamma$ is a number.
+- The constants are the best ones for every prescribed $n\ge2$ and $k\ge2$. To see this, add uncoupled coordinates with diagonal entry $\sqrt{Mm}$ to the examples of Section 5. For $k\le n$ let $\Phi(Z)$ be the upper left $k\times k$ corner of $Z$. For $k>n$ let $\Phi(Z)$ have the two diagonal blocks $Z$ and $z_{11}1$, where $z_{11}$ is the first entry of $Z$. If $n=1$ or $k=1$, then $\Gamma$ is a number times the identity, and Lin's bound always holds. This remark is not part of the Lean proof.
 - Zhang [5] and Liao and Wu [6] also consider powers of the two factors of $\Gamma$. We did not look for the best constants there.
 - The proof is short. The point of the study is the exact answer, not a new method.
 

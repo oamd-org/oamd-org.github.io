@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "When is the Maclaurin inequality on the faces of a simplex an equality?"
 abstract: "Put nonnegative numbers on all faces of one dimension of a simplex. In December 2026 Snellman proved a sharp bound for a sum of products of these numbers, a step that Sós and Straus had called easy in 1982. Equal numbers reach the bound. The paper shows that no others do when the faces are corners, and leaves the other dimensions open. We show that no others do in any dimension, and add a term that measures part of the loss. The proof is short and follows the paper's induction. The result can also be deduced from published entropy inequalities."
-version: "OAMD-2026-0048-v2"
+version: "OAMD-2026-0048-v3"
 date-released: "2026-12-25"
 keywords:
   - "maclaurin-inequality"

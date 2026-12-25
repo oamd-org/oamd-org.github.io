@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0042",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "For p = 2, Section 10 gave only a numerical estimate. Another study of this collection, OAMD-2026-0053, determines the best coefficient, and the section now says so.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "The best block coefficient for the average modulus of a sectorial matrix",
@@ -35,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "5023ea21ceee78b3"
+  "content_digest": "04277a456a0a931e"
 }

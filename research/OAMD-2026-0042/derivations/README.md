@@ -333,7 +333,7 @@ is not established. An expert would find each step of the proof routine.
 ## 10. Limits
 
 - The exact value is for $p=1$ only. For $p=2$ a numerical search that is not part of this study suggests that
-  the best coefficient is smaller than $\sqrt{1+\sin^2\alpha}$, about $1.086$ instead of $1.118$ at $30^\circ$. This note does not prove it.
+  the best coefficient is smaller than $\sqrt{1+\sin^2\alpha}$, about $1.086$ instead of $1.118$ at $30^\circ$. This note does not prove it. The study OAMD-2026-0053 determines the best coefficient for $p=2$.
 - For sums, "best" means that one coefficient has to work for every number and every size of the matrices.
   It refers to inequality (3) of [1] and to the operator norm. For the trace norm the coefficient $1$ is enough,
   because $|T|$ and $|T^*|$ have the same trace and the trace norm satisfies the triangle inequality. For a single

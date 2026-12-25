@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0079",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The section on limits said that variants of the rule with a regularisation term are the ones used in practice. That is not true in general, and we had no source for it. The words are removed.",
+        "The regret of the game was defined as a largest value. If the set is not closed there may be none. The text now says what the bound means in that case.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "The exact worst-case regret of follow the leader",
@@ -35,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "6ad21fd68c75f5fb"
+  "content_digest": "0eef6125d48e595b"
 }

@@ -39,7 +39,7 @@ On the equality cases in general the paper says this (Remark 7, p. 8, at the end
 > Every inequality in the proof is an equality when u is constant, as it must be. We have not
 > determined the equality cases in general.
 
-This is an unlabelled remark: the paper does not present it as a problem, a question or a conjecture.
+The paper states this as a remark, not as a problem, a question or a conjecture.
 For $k=2$ the paper does settle the point. Its Example 2 says that equality holds exactly for constant $u$. We determine the
 equality cases for all $k$, and this adds something only for $k\ge3$.
 
@@ -99,7 +99,7 @@ imply Theorem A by itself. The proof of Theorem A needs one more use of the indu
 
 The proof is short. It follows the induction in Section 2 of [1], which goes through the faces that
 contain a given vertex. There are two differences. We keep track of where equality can be lost, and in the last step we
-use Bernoulli's inequality instead of Hölder's inequality, which produces the term $\lambda$.
+use Bernoulli's inequality instead of Hölder's inequality, which produces the term $\lambda$. Hölder's inequality, together with the exact value of $\sum_id_i^2$ in place of the Cauchy–Schwarz inequality, gives a slightly stronger term (Section 10).
 
 **Notation.** Put $m=k-1\ge1$ and $v(B)=u(B)^m$. Then $S=\sum_Bv(B)$, and $K$ is the sum over the
 $(m+1)$-sets $A$ of $\prod_{B\subset A}v(B)^{1/m}$. Let
@@ -337,7 +337,7 @@ Lean's three standard axioms.
 
 Inequality (1) is Snellman's, and the paper reports a Lean proof of it. Those files are public in the author's repository. We did not use them. We wrote our own, because the equality cases need every step of the induction.
 
-**Not checked in Lean:** Theorems B and C, the numbers in Section 3, the remark on the shorter route in Section 4, the statement that (2) is an equality for $k=2$, and everything said about
+**Not checked in Lean:** Theorems B and C, the numbers in Section 3, the remark on the shorter route in Section 4, the stronger loss term in Section 10, the statement that (2) is an equality for $k=2$, and everything said about
 other papers.
 
 ## 8. Computer checks
@@ -364,7 +364,7 @@ We found no earlier determination of the equality cases of (1). Novelty is not e
 This is a modest result. It settles a remark, not a stated conjecture, and the proof is close to the one in [1]. For $k=2$ the source already has the equality case. An expert would probably call Theorem A routine once (1) is known, and Theorems A and B a short consequence of the entropy inequalities in [9] and [10].
 
 Formula (2) controls only the numbers $d_i$. The last row of the table in Section 3 shows that it gives no estimate for the distance of $u$ from a constant weight. We do not have such an
-estimate, and we do not claim that $\lambda$ is the best possible loss term for $k\ge3$.
+estimate. Nor is $\lambda$ the best loss term that the method gives. If Step 3 keeps Hölder's inequality from Lemma 5 of [1], $\sum_id_i(S-d_i)^{1/m}\le(\sum_id_i)^{1-1/m}(\sum_id_i(S-d_i))^{1/m}$, and uses the exact value $\sum_id_i(S-d_i)=mS^2-\sum_id_i^2=m\rho S(1-m\lambda)$, then the factor $1-\lambda$ in (2) becomes $(1-(k-1)\lambda)^{1/(k-1)}$. By Bernoulli's inequality this is at most $1-\lambda$, with equality only when $k=2$ or $\lambda=0$. This stronger form has a written proof only. We do not claim that it is best possible for $k\ge3$.
 
 We used version 1 of [1], the only one on arXiv on 25 December 2026.
 

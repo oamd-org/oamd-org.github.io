@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "A sharper guarantee for the random threshold dictator in obnoxious facility location"
 abstract: "Residents of a street report their positions. A rule should place an unwanted facility far away in total, without rewarding false reports. In 2026 Chan, Lin and Wang analysed a lottery and proved that the best total distance is at most 1.47359 times the expected one. They asked whether a sharper certificate can do better. We lower this bound to 1.43534 for their parameter and to 1.43083 for another one, and no parameter gets below 1.4303. This is a sharper analysis of a known mechanism, not a new mechanism."
-version: "OAMD-2026-0068-v1"
+version: "OAMD-2026-0068-v2"
 date-released: "2026-12-25"
 keywords:
   - "mechanism-design"

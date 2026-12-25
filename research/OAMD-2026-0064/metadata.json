@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0064",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The first comment in the Lean file Audit.lean said that its statements use no definition of this study except in the last section. The first two theorems do use them. The comment now says so. No Lean statement and no Lean proof changed.",
+        "The equation for the number x₃ in Section 9 is stated in the text only and is not checked by Lean. The two lists of what Lean does not check left this out, and now name it.",
+        "No theorem and no proof changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "The exact variance factor for tangent copies of a reversible Markov chain",
@@ -36,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "01a12e2cfd96beaf"
+  "content_digest": "bc36d00d98846dce"
 }

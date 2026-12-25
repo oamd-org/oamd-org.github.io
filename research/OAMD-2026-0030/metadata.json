@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0030",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The section on credit said that the certificates come from the paper that asks the question. They are older. That paper itself names a paper of Lee and Khargonekar (2009), one of Lee and Dullerud (2006) and one of Daafouz and Bernussou (2001), and the section now says so.",
+        "One step of the proof of Theorem 3(b), that only parallelograms have the largest distance from an ellipse, is a classical theorem of John (1936) and Behrend (1937). The text had no credit for it. It has one now, with a new reference [8].",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "The accuracy factor of path-dependent quadratic Lyapunov functions is attained",
@@ -39,5 +52,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "4340ad3fd19b81f6"
+  "content_digest": "d70d06fc62d96a9a"
 }

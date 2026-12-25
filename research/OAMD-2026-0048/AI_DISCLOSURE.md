@@ -8,12 +8,14 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
   claims it asked that the text say two things clearly: the case k = 2 of Theorem A was already known, and Theorem B needs l < ω.
 - A separate Claude Opus 5.6 session that checked the literature pointed out the route through the entropy inequalities of Chao and Yu (end of Section 5). It also looked at the source
   author's public repository.
+- The stronger loss term in Section 10 does not come from the session that did the research. The session that worked without seeing our proofs found it. A later review session, which ran as Claude Opus 5.5,
+  proposed it for the text and wrote the words used there.
 - The source paper says that its Theorem 1 and the proof were found by instances of Claude Opus 5.5. Our proof was written after reading that paper and follows its induction. So
   the two proofs are not independent.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check Theorems B and C, the text, the credit given to others, or
 whether the result is new.
 
-The coordinating session reported that the session that worked without seeing our proofs confirmed Theorems A, A′ and B. We have no report that this check covers Theorem C.
+The session that worked without seeing our proofs confirmed Theorems A, A′ and B, and, in a later addition at the coordinator's request, Theorem C.
 
-Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.
+Before publication, OAMD has every edition checked by separate AI sessions that had no part in the research. For this edition they ran as Claude Opus 5.6. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.

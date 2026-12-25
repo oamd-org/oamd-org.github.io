@@ -8,8 +8,7 @@ Graver basis equals the universal Markov basis. A numerical semigroup is *univer
 free for every ordering of its minimal generators. This equality was an open step of a conjecture of
 García-Marco, García-Sánchez, Ojeda and Tatakis: that four families of numerical semigroups, the universally
 free ones and three defined by comparing toric bases, all coincide. Before, it was known for Betti divisible
-semigroups. We also prove that the universal Gröbner basis equals the set of circuits. Together
-with published results, the conjecture follows. Lean checks the first equality, with the universal Markov
+semigroups. The universal Gröbner basis also equals the set of circuits. This second equality follows in a few lines from a theorem of the same authors. Together with earlier results, the conjecture follows. Lean checks the first equality, with the universal Markov
 basis described through connected components of fibres. We also answer the same authors' question
 about semigroups with four generators. **Earlier work by others:** the proofs use two results that
 were proved in a public GitHub issue on 19 December 2026, namely that universal freeness can be read
@@ -154,6 +153,9 @@ $\langle2,3,5\rangle=\langle2,3\rangle$ is universally free.
 **Theorem A (Graver equals Markov; Conjecture 5.4).** If $A$ is universally free, then $\mathrm{Gr}_A=\mathcal M_A$ and
 $\mathcal U_A=\mathcal C_A$. Together with Theorem 3 and [1, Proposition 5.3] this gives
 $\mathcal F_1=\mathcal F_2=\mathcal F_3=\mathcal F_4$.
+
+The new part is $\mathrm{Gr}_A=\mathcal M_A$. For numerical semigroups the equality $\mathcal U_A=\mathcal C_A$ is a short consequence of
+[1, Theorem 3.17]; see Section 6.
 
 The deduction is short. Theorem A gives $\mathcal F_3\subseteq\mathcal F_1$ and
 $\mathcal F_3\subseteq\mathcal F_2$. Theorem 3 gives $\mathcal F_4=\mathcal F_3$. The other two
@@ -579,6 +581,7 @@ the inclusions between the families [1, Proposition 5.3] and their behaviour und
   $\langle390,546,770,1155\rangle$ [1, Example 5.2]. The source leaves the inclusion
   $\mathrm{Gr}_A\subseteq\mathcal M_A$ open in general, and our literature check found no later
   proof.
+- **The equality $\mathcal U_A=\mathcal C_A$** follows for numerical semigroups from [1, Theorem 3.17] alone, which says that every reduced Gröbner basis of $I_A$ has $n-1$ elements. We noticed this after our proof was written. Let $\{x_i^{m_i}-x^{w_i}\}$ be such a basis. Its leading terms are powers of $n-1$ distinct variables, because $I_A$ contains all circuits. The vectors $m_ie_i-w_i$ are linearly independent, so for each $i$ there is a neighbouring monomial order that reverses the $i$-th binomial only. For that order some leading term $x_j^m$ divides $x^{w_i}$. Comparing the two bases shows that $me_j$ is a multiple of $w_i$. So $x^{w_i}$ is a power of $x_j$, and the binomial is a circuit. The source does not draw this conclusion.
 - **Gluing.** García-Sánchez and Herrera-Poyatos (arXiv:1804.00885, Theorem 7.12) proved that a
   Betti divisible semigroup is a gluing along every nontrivial partition of its generators, and so
   is free for every arrangement. [1] shows with $\langle390,546,770,1155\rangle$ that the converse

@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0080\hfill REAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0080, version 2\hfill REAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -29,7 +29,7 @@
 \textbf{Summary.} Take a sequence of positive numbers with a finite sum. Replace each term by a mean of
 the terms up to it. A mean is called \emph{weak Hardy} if the new sum is always finite, and \emph{Hardy} if
 the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two
-properties are different. Pasteczka conjectured in 2020 that a quasi-arithmetic mean is weak Hardy
+properties are different. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy
 exactly when it is Hardy for terms below some $\varepsilon>0$. One direction was known. We prove the
 other one. The proof works for every symmetric, nondecreasing, repetition-invariant mean.
 
@@ -103,8 +103,7 @@ $t>0$.
 $(0,\infty)$ is a weak Hardy mean if and only if it is a Hardy mean.
 
 Pasteczka proved Corollary 3 in a later paper for means that are also Jensen concave ([2],
-Proposition 4 of the preprint). We do not need concavity. For such means
-this is routine, as the end of Section 6 shows.
+Proposition 4 of the preprint). We do not need concavity. For homogeneous means the equivalence is routine, as the end of Section 6 shows.
 
 \topic{3. Two examples}
 
@@ -256,7 +255,7 @@ Corollary 3. The audit file states them again with notions of the library Mathli
 as a test of the definition, that the arithmetic mean is not a weak Hardy mean on $(0,\infty)$.
 
 Lean does not check the direct argument at the end of Section 6, the examples of Section 3, Carleman's inequality, the consequence of Mulholland's
-theorem in Section 8, the example of a symmetric mean in Section 9, the comparison with the literature, or the text. The numbers in Section 3 were computed by a small program. The page on the Lean files has the details.
+theorem in Section 8, the two examples of means in Section 9, the comparison with the literature, or the text. The numbers in Section 3 were computed by a small program. The page on the Lean files has the details.
 
 \topic{8. Earlier work and credit}
 
@@ -267,9 +266,9 @@ the same length is also used there, in the proof of Proposition 2.4. The later p
 proves Corollary 3 for Jensen concave means by another method. Its preprint does not mention the conjecture.
 
 Step 6 is a version of a classical idea, known from the uniform boundedness principle: if no constant works,
-put worse and worse examples together into one. An expert will find this part routine. The specific part
-is Steps 1 to 5. The mean need not be homogeneous, so bad examples cannot simply be multiplied by a small
-number. Repeating and leaving out terms replaces the multiplication.
+put worse and worse examples together into one. An expert will find this part routine. The specific part is Steps 1 to 5. The mean need not be homogeneous, so bad examples cannot simply be multiplied by a small
+number. Repeating and leaving out terms replaces the multiplication. Two of the tools are known: Páles and Pasteczka sort the
+sequence and write every term twice in the proof of Proposition 3.2 of [3], and [1] refers to that proposition for the sorting.
 
 \textbf{Combination with Mulholland's theorem.} Mulholland proved in 1932 that $A^{[f]}$ is a Hardy mean
 if and only if there are $\alpha<1$ and $C>0$ with $A^{[f]}\le C\,P_\alpha$, where $P_\alpha$ is the
@@ -282,15 +281,8 @@ We found no earlier proof of the conjecture. Novelty is not established. The pag
 
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item The proof is by contradiction. It gives no value for $\varepsilon$ or for the constant.
-\item We use that the mean is symmetric, nondecreasing and repetition invariant. Symmetry alone is not
-enough. On $(0,\infty)$ let $M(a_1,\dots,a_n)$ be the maximum of the list if this maximum $x$ satisfies
-$n\le1/x^2$, and the minimum otherwise. This mean is symmetric. It is a weak Hardy mean: for each sequence only the
-$n\le1/a_1^2$ can give the maximum, and all other means are at most $a_n$. But it is not a Hardy
-mean on any $(0,\varepsilon)$. If the first term is $x$ and the others are smaller and have a negligible sum, then the
-means with $n\le1/x^2$ add up to about $1/x$, which is $1/x^2$ times the sum of the sequence. This mean is neither
-nondecreasing nor repetition invariant. We do not know whether one of these two conditions can be dropped.
-\item Remark 3.7 of [1] asks more generally how one can verify that the two properties agree without
-verifying them separately. Corollary 3 answers this for one class of means only. For means that
+\item We use that the mean is symmetric, nondecreasing and repetition invariant. Neither of the last two conditions can be dropped. Each of the next two means on $(0,\infty)$ has the other two properties. Each is a weak Hardy mean, but not a Hardy mean on any $(0,\varepsilon)$. Let $x$ be the maximum and $y$ the minimum of the list $a_1,\dots,a_n$. (1) The mean $\max(y,\min(x,1/n^2))$ is not repetition invariant. It is at most $a_n+1/n^2$, so the sum of the means is finite. If the first term is $x<1$ and the others are smaller and have a negligible sum, then the means with $n\le1/\sqrt x$ are equal to $x$ and add up to about $\sqrt x$, which is $1/\sqrt x$ times the sum of the sequence. (2) Let the mean be $x$ if at least the fraction $x^2$ of the terms is equal to $x$, and $y$ otherwise. This mean is not nondecreasing. If the largest term $X$ of a sequence with a finite sum occurs $k$ times, then for all large $n$ the fraction is at most $k/n<X^2$, and the mean is $y\le a_n$. For the sequence in (1) the means with $n\le1/x^2$ are equal to $x$ and add up to about $1/x$, which is $1/x^2$ times the sum of the sequence. Whether symmetry can be dropped is not settled here.
+\item Remark 3.7 of [1] asks more generally whether one can verify that the two properties agree without verifying them separately. Corollary 3 answers this for one class of means only. For means that
 are not homogeneous, Theorem 1 gives the Hardy property only near zero, and the example in Section 3 shows
 that more is not true in general.
 \end{itemize}
@@ -305,6 +297,10 @@ doi:10.1017/S0004972719000686. Preprint:
 [2] P. Pasteczka, \emph{On negative results concerning weak-Hardy means}, Colloquium Mathematicum 171
 (2023), 153--158. doi:10.4064/cm8749-4-2022. We read the
 preprint \mbox{arXiv:2112.10216v1}.
+
+[3] Zs. Páles and P. Pasteczka, \emph{Characterization of the Hardy property of means and the best Hardy constants},
+Math. Inequal. Appl. 19 (2016), 1141--1158. We read the
+preprint \mbox{arXiv:1512.07265v1}.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements described in

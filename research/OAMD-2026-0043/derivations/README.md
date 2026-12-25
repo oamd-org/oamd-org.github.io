@@ -45,7 +45,7 @@ A real harmonic frame, described in Section 8, attains this limit.
 
 **Theorem 5 (two extra readings can cost much less).** Let $d=3$ and fix $k\ge3$. There is a constant $C_k$ such that $E_*\le\frac1k+C_kn^{-5}$ for all $n=kL+2$ with $L$ even and large enough.
 
-So the extra damage is of exact order $n^{-3}$ for one extra reading, but for two extra readings, $d=3$ and fixed $k\ge3$, no lower bound of the form constant times $n^{-3}$ can hold for all $L$.
+So, for fixed $d$ and $k$, the extra damage is of exact order $n^{-3}$ for one extra reading, but for two extra readings, $d=3$ and fixed $k\ge3$, no lower bound of the form constant times $n^{-3}$ can hold for all $L$.
 
 The condition $b<k$ in Theorem 1 cannot simply be dropped. If $b=k<d\le L+1$, take an equal-norm Parseval frame with $L+1$ vectors, scale it by $1/\sqrt k$ and repeat it $k$ times. A burst misses exactly one vector of a period, so it has error $\frac1k$ when $d\ge2$. Here $n=kL+k$.
 
@@ -231,7 +231,7 @@ For comparison, the computation of Section 8 with $\sin(2(a-a')x)$ in the numera
 
 ## 10. What Lean checks and what is only written
 
-Lean checks Theorems 1, 2 and 3. The formal statements speak about periodic lists of vectors with real coordinates and equal squared lengths, for which $\sum_i\langle v_i,x\rangle^2=|x|^2$ for all $x$. Theorem 1 is stated as: some burst and some signal $x$ satisfy $\sum_{j<L}\langle v_{i+j},x\rangle^2>\frac1k|x|^2$. Theorems 2 and 3 are stated for every number $E$ that satisfies $\sum_{j<L}\langle v_{i+j},x\rangle^2\le E|x|^2$ for all bursts and signals. The frequency estimate used for Theorem 3 is included, with the Lean proof written for [1].
+Lean checks Theorems 1, 2 and 3. The formal statements speak about periodic lists of vectors with real coordinates and equal squared lengths, for which $\sum_i\langle v_i,x\rangle^2=|x|^2$ for all $x$. Theorem 1 is stated as: some burst and some signal $x$ satisfy $\sum_{j<L}\langle v_{i+j},x\rangle^2>\frac1k|x|^2$. Theorems 2 and 3 are stated for every number $E$ that satisfies $\sum_{j<L}\langle v_{i+j},x\rangle^2\le E|x|^2$ for all bursts and signals. The frequency estimate used for Theorem 3 is included, with the Lean proof written for [1]. That the bound in Theorem 3 is the exact optimum for $d=2$ is checked in the Lean files of [1], not here.
 
 The following parts are written arguments only: the standard fact that the smallest such $E$ is the largest of the norms $\|W_i\|$, that $\sum_iv_iv_i^T=I$ means the same as $\sum_i\langle v_i,x\rangle^2=|x|^2$ for all $x$, the example with $b=k$ in Section 2, the worked example, Section 4, the last paragraph of Section 7 (common factors, $L=1$ and $L=n-1$), and all of Theorems 4 and 5. A program checks the formulas numerically for selected sizes. That is an illustration and not a proof.
 
@@ -249,7 +249,7 @@ We did not have the full texts of Bodmann [6] and Bodmann and Singh [7] and know
 
 ## 12. What remains open
 
-- The exact value of $E_*$ for $d\ge3$. The harmonic frame is not always optimal. For $d=4$, $n=13$, $L=4$ a computer search found a frame with worst error about $0.3704$, and the harmonic frame of Section 8 has $0.3716$. For $d=3$ and $b=1$ our searches with up to $16$ readings found nothing better than the harmonic frame.
+- The exact value of $E_*$ for $d\ge3$ in general. The harmonic frame is not always optimal. For $d=4$, $n=13$, $L=4$ a computer search found a frame with worst error about $0.3704$, and the harmonic frame of Section 8 has $0.3716$. For very short bursts it can be far from optimal. The list $e_1,e_2,e_3$, repeated three times and scaled by $\frac1{\sqrt3}$, has $n=9$ and worst error $\frac13$ for bursts of length $2$. This is optimal, since $E\ge\|v_i\|^2=\frac dn$ always. The harmonic frame of Section 8 has about $0.431$ there. For $d=3$, $b=1$ and $L\ge3$ our searches with up to $16$ readings found nothing better than the harmonic frame.
 - The true size of the extra damage for $b\ge2$. Theorem 2 gives a lower bound that decreases exponentially in $n$. For $d=3$, $b=2$, $k=3$ and even $L$, numerical searches with $n=44$ and $n=62$ found frames with several times less extra damage than the frames of Section 9 with the best choice of $\psi$. We do not know whether it can decrease exponentially.
 - Receivers that know which readings are missing can often do better than putting zeros. Nothing here applies to them.
 

@@ -1,7 +1,8 @@
 import Main
 open Finset OAMD.Reversible
 
-/-! The statements below are written out from scratch. They use no definition of this study,
+/-! The statements below are written out from scratch. The first two theorems link the definitions
+of this study to written-out formulas. The examples after them use no definition of this study,
 except in the last section, where the short names are unfolded for comparison. -/
 
 /-- The polynomial `V n` with the sum written from `1` to `n - 1`. -/

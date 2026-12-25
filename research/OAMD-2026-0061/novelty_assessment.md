@@ -33,12 +33,13 @@ They were not posed by others, as far as we know. OAMD-2026-0021 itself answers 
 | Cycles in two or more dimensions that survive small changes of the starting pair, the parameters and the gradients; they do not start at rest | [Goujaud, Taylor, Dieuleveut](https://arxiv.org/abs/2307.11291), Section 4 |
 | A run from rest that approaches an attracting cycle, for other parameters than Polyak's | [Orvieto](https://arxiv.org/abs/2612.10227), Appendix E |
 | Piecewise-linear maps of the plane that are stable on each side of a line and still have unbounded runs (*dangerous border-collision bifurcations*) | Hassouneh, Abed, Nusse, Phys. Rev. Lett. 92 (2004), 070201; Ganguli, Banerjee, [Phys. Rev. E 71 (2005), 057202](https://doi.org/10.1103/PhysRevE.71.057202); known to us only through [lecture slides of Banerjee](https://www.icts.res.in/sites/default/files/dcs2018-2018-06-17-Soumitro-Banerjee-Talk5.pdf), slides 23 to 31 |
+| Growth of all runs, except from a few rays of starting pairs, for the piecewise-linear maps of a certain family that have exactly two cycles of directions; after a change of scale, the map of Theorem 2 is one of them | J. C. Lagarias, E. Rains, J. Difference Equ. Appl. 11 (2005), 1089–1108, [arXiv:math/0301294](https://arxiv.org/abs/math/0301294), Theorem 2.4(ii) |
 | At κ = 9+4√5 the solution of Badithela and Seiler gives a rate of at most 1 | remark after Theorem 2.2 of Pasechnyuk-Vilensky and Takáč |
 
 ## What may be new
 
 - For every κ ≥ 9+4√5 and every distance δ > 0, one function of one variable that fails from every start at rest at distance at least δ from its minimiser (Theorem 1).
-- For every κ ≥ 73.0040…, one function made of two parabolas that fails from every start at rest except the minimiser, with unbounded runs above this number (Theorem 2). What may be new is the link to Polyak's parameters, the constant, and the statement for every start. The constant and the proof come from a separate AI session that checked an earlier version, in which the constant was 75.596….
+- For every κ ≥ 73.0040…, one function made of two parabolas that fails from every start at rest except the minimiser, with unbounded runs above this number (Theorem 2). What may be new is the link to Polyak's parameters and the constant. For a given slope, the growth from almost every start follows from a theorem of Lagarias and Rains (see the table). The constant and the proof come from a separate AI session that checked an earlier version, in which the constant was 75.596….
 
 Theorem 3 is not counted here. Boundedness at the end point κ = 9+4√5 is close to the remark in the last line of the table.
 

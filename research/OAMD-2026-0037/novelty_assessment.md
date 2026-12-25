@@ -29,8 +29,8 @@ We did not find these points elsewhere:
 3. A proof of Theorem 3 for every q. The small cases listed above were known by computer.
 4. Proposition 4 for all n ≥ 5. For n = 8, 16, 32 and so on it gives largest families in the symmetric group that are not double translates.
 
-We found no earlier proof of these points. Novelty is not established. For n = 2 the statement is about sets of permutations of the projective line any two of which agree in exactly one point. Such sets
-may have been studied under another name.
+We found no earlier proof of these points. Novelty is not established. For n = 2 the statement is about sets of elements of PGL(2,q), acting on the projective line, any two of which agree in exactly one point. Such sets
+may have been studied under another name. For arbitrary permutations of the projective line the bound q of Theorem 3 does not hold: for q = 5 there are 10 permutations of its 6 points any two of which agree in exactly one point.
 
 ## Limits of the search
 

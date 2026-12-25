@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0048",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -10,6 +10,17 @@
       "changes": [
         "The text called the equality cases \"new\" for faces larger than single corners, although this study claims no discovery and the result also follows from published inequalities. It now says only what this study adds.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the use of AI said that we had no report of a blind check of Theorem C. There was one: the session that did not see our proofs confirmed Theorem C as well.",
+        "The text did not say that Hölder's inequality, which the source uses, gives a slightly stronger loss term than our step with Bernoulli's inequality. Section 10 now states it, with a written proof only.",
+        "The source leaves the equality cases open in a numbered remark, Remark 7. We called it an unlabelled remark, which was unclear.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem and no Lean file changed."
       ]
     }
   ],
@@ -32,7 +43,7 @@
     "OAMD.FaceMaclaurin.maclaurin_with_loss"
   ],
   "origin": {
-    "text": "J. Snellman, A Maclaurin inequality on the faces of a simplex, arXiv:2612.38604v1, Remark 7 (an unlabelled remark on the equality cases of Theorem 1)",
+    "text": "J. Snellman, A Maclaurin inequality on the faces of a simplex, arXiv:2612.38604v1, Remark 7 (a remark on the equality cases of Theorem 1, not stated as a problem)",
     "url": "https://arxiv.org/abs/2612.38604v1"
   },
   "lead_models": [
@@ -44,5 +55,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "9f1af29fa364d77d"
+  "content_digest": "351f770ed4bf788b"
 }

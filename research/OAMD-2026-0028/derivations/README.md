@@ -270,7 +270,7 @@ associativity, the units, the idempotents, the powers of $N$ and the rank of the
 - **The first answer to Open Problem 3.10 is in issue 45195** [2], created on 17 December 2026 by the account ElonSG, one day after the paper. It attributes its 14-element monoid to a "Nyx algebra follow-up". In it $N^4=\{0\}$ and the orbit product is well defined. The issue also
   proves Proposition 3 for abelian $G$. It reports a Lean proof, which we have not seen. We had Theorem 2 and a first version of Theorem 1, with larger monoids, before we knew the issue. This gives us no priority.
 - The sets $I_\chi$ go back to Steinberg [3], who shows in Proposition 6.8 that they are ideals for commutative monoids.
-- Step 2 in the proof of Theorem 2 is close to the proof of Proposition 3.9 of [1], which uses $Gx=xG$ in the same way under other assumptions.
+- Step 2 in the proof of Theorem 2 is close to the proof of Proposition 3.9 of [1], which uses $Gx=xG$ in the same way under other assumptions. The use of a cyclic group is in [1] too: for $G=\langle w\rangle\cong C_4$ the proofs of Proposition 3.19 and Corollary 3.20 write $dw=w^td$, a unit moved past an element as a power of the generator. There the orbit condition gives this directly. Step 2 needs the other direction, $gx=xg^t$, and Step 1 provides it.
 
 For groups other than $C_2\times C_2$ we did not find an example in earlier work, and we did not find Theorem 2. Novelty is not established.
 

@@ -32,12 +32,12 @@ The ISAAC version has no conclusion section, and the question is not in it.
 - One profile that shows a ratio of at least 1.4303 for every λ in [0,1]. So the family is settled up to about 0.0005.
 - A Lean proof of these statements and of strategyproofness in expectation, from the definition of the mechanism.
 
-The value 1.43083 is the best upper bound that we found for randomised strategyproof mechanisms in this game with social utility.
+The value 1.43083 is smaller than every upper bound that we found in the literature for randomised strategyproof mechanisms in this game with social utility.
 
 ## The search and its limits
 
 On 25 December 2026 we searched the arXiv listing for "obnoxious facility", newest first. The source was the newest entry. DataCite lists only the ISAAC version as related to the
 arXiv number. Zenodo, the alphaXiv page of the source and the site map of isitsolved.com had nothing on the question. Public GitHub repositories, issues and code were
-searched for the arXiv number, for "obnoxious facility" and for "random threshold dictator". Only news feeds and a list of publications came up. One general web search returned older papers only.
+searched for the arXiv number, for "obnoxious facility" and for "random threshold dictator". News feeds and a list of publications came up, and three pull requests of 21 December 2026 (201, 256 and 297) in the public project BoundlessResearch/OpenProblems. They are about the other question of the source, on the minimum utility, and not about social utility. One general web search returned older papers only.
 
 We did not search MathSciNet, zbMATH or Google Scholar, and we have not contacted the authors. The source was less than four months old, so parallel work may exist that is not visible yet.
