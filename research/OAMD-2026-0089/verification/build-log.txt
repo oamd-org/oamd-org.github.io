@@ -1,0 +1,19 @@
+$ lean -o Main.olean Main.lean
+Main.lean:140:22: warning: Variable name `hb` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+exit 0
+
+$ lean Audit.lean
+'OAMD.DigitMul.iterate_digitSum_mul_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DigitMul.iterate_digitSum_mul_eq_iff_of_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DigitMul.question_as_printed_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

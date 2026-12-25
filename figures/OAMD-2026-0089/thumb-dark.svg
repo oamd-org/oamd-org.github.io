@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0089-thumb-dark" role="img" aria-label="Bar chart with five pairs of bars for n = 4, 34, 334, 3334 and 33334. The blue bars, digit sums of 3n, all have height 3. The orange bars, digit sums of 4n, have heights 7, 10, 13, 16 and 19." font-family="Inter, system-ui, sans-serif">
+<rect x="50" y="278" width="40" height="42" rx="4" fill="#338ced"/>
+<rect x="95" y="222" width="40" height="98" rx="4" fill="#e76624"/>
+<rect x="165" y="278" width="40" height="42" rx="4" fill="#338ced"/>
+<rect x="210" y="180" width="40" height="140" rx="4" fill="#e76624"/>
+<rect x="280" y="278" width="40" height="42" rx="4" fill="#338ced"/>
+<rect x="325" y="138" width="40" height="182" rx="4" fill="#e76624"/>
+<rect x="395" y="278" width="40" height="42" rx="4" fill="#338ced"/>
+<rect x="440" y="96" width="40" height="224" rx="4" fill="#e76624"/>
+<rect x="510" y="278" width="40" height="42" rx="4" fill="#338ced"/>
+<rect x="555" y="54" width="40" height="266" rx="4" fill="#e76624"/>
+<line x1="30" y1="321" x2="610" y2="321" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,8 +1,8 @@
 # A sharp residue bound for three-value critical points in degree six
 
-**Candidate discovery** · Symmetric polynomial inequalities · OAMD-2026-0005 · version 2 · 2026-12-25
+**Candidate discovery** · Symmetric polynomial inequalities · OAMD-2026-0005 · version 3 · 2026-12-25
 
-Where is the degree-six complete homogeneous polynomial smallest on the unit sphere? Critical points with three different values are the hard case. When the middle value occurs once, such a point is a saddle if one number is positive, and the uncertain part of that number is a sum of three reciprocal slopes. We prove Eriksson's numerically predicted bound of -1/2 for that sum. The saddle property itself was announced earlier by Zixuan He. The candidate contribution is the proof of the bound and that only symmetric points attain it.
+Where is the degree-six complete homogeneous polynomial smallest on the unit sphere? Critical points with three different values are the hard case. When the middle value occurs once, such a point is a saddle if one number is positive, and the uncertain part of that number is a scaled sum of three reciprocal slopes. We prove Eriksson's numerically predicted bound of -1/2 for that sum. The saddle property was announced earlier by Zixuan He. The candidate contribution is the proof of the bound and that only symmetric points attain it.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0005/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -16,9 +16,16 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The summary left out a factor. The bound -1/2 is for the scaled sum of three reciprocal slopes, not for the plain sum. The paper itself was right.
+- Two credits went to later papers. That a critical point has at most three different values, and the method with which Step 2 begins, were already in a paper of S. Brazitikos and C. Pandis of 2025. The text and the page on earlier work now say so.
+- The page on Lean said that only one statement allows weights that are not integers. This is true only among the main statements.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - One sentence said as a fact that some pairs of multiplicities have no critical point of the kind studied here. Only a numerical search supports this, and the text now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v1/research/OAMD-2026-0005)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v2/research/OAMD-2026-0005), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0005-v1/research/OAMD-2026-0005)

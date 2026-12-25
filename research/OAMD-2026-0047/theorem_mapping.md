@@ -55,6 +55,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That the formal definitions match the wording of the source. AI systems compared them with the source.
   No human has.
 - That the two series give the usual variance of a random variable. This is a standard fact.
+- The shorter proof for even n ≥ 6 in Section 6, with its bound (n+2)(n−4)/12.
 - The orders n ≤ 3.
 - The intermediate steps of the worked example and the table in Section 3. The program `tests/check.py` confirms the table.
 - That n−3 is attained for n = 4, 5, 6 but not for n = 7, 8, 9 (Section 8), and that the complete graph and the star are the

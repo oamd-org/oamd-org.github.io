@@ -13,7 +13,7 @@ related family.
 ## In plain words
 
 
-Take an analytic function on the unit disk of the plane, normalized so that its power series starts $z+a_2z^2+a_3z^3+\cdots$. If its image is a
+Take a one-to-one analytic function on the unit disk of the plane, normalized so that its power series starts $z+a_2z^2+a_3z^3+\cdots$. If its image is a
 region of a special shape, the coefficients cannot be large. For starlike regions, those that contain the segment from the image of $0$ to each
 of their points, we have $|a_2|\le2$ and $|a_3|\le3$. For convex regions both are at most $1$. In 1969 Mocanu placed the two cases on
 one scale with a real parameter $\alpha$: the value $\alpha=0$ gives starlike and $\alpha=1$ gives convex functions.
@@ -357,7 +357,7 @@ Multiply $(\ast)$ by $1-yz^2$ and compare coefficients of $Q=\sum q_nz^n$. This 
 $$
 (1-2r)\,q_2=-(1-r)\,y,\qquad(1-nr)\,q_n=-r(n-3)\,y\,q_{n-2}\quad(n\ge3).\qquad(6)
 $$
-As $f$ is starlike, $\operatorname{Re}Q>0$. Carathéodory's inequality gives $|q_n|\le2$ for all $n\ge1$. Let $s_j=|q_{2j}|$. By (6) none of the $s_j$ is zero.
+As $f$ is starlike, $\operatorname{Re}Q>0$. Carathéodory's inequality gives $|q_n|\le2$ for all $n\ge1$. Let $s_j=|q_{2j}|$. By (6) none of the $s_j$ is zero: by induction on $j$ the right side for $n=2j$ is not zero, so neither factor on the left is zero.
 
 *If $r>\frac13$,* then $s_1=\frac{1-r}{1-2r}>2$, a contradiction.
 
@@ -421,7 +421,7 @@ We found no earlier proof of the parts called new above. Novelty is not establis
 ## What remains open
 
 
-- **A window in Theorem 4.** For $-2<\alpha<-1$ we do not know $m_\alpha(\lambda)$ when $\lambda$ is real and $(2\alpha^2+4\alpha+1)/|1+2\alpha|<3-4\lambda<1$, nor when $\lambda$ is not real and $|3-4\lambda|<1$. Steps 5 and 6 only give
+- **A window in Theorem 4.** For $-2<\alpha<-1$ we do not know $m_\alpha(\lambda)$ when $\lambda$ is real and $(2\alpha^2+4\alpha+1)/|1+2\alpha|<3-4\lambda<1$, nor when $\lambda$ is not real and $|3-4\lambda|<1$. Steps 5 and 6 give
   $\max(1/|1+2\alpha|,|3-4\lambda|)\le m_\alpha(\lambda)\le1$.
 - **Question A, first half.** We do not describe $J_\alpha(M_\alpha)$ for $-2<\alpha<0$.
 - **Question C.** We do not find the supremum for $1<\beta<\frac32$ and $|1-\lambda|<m$. We also do not treat the other classes in [3] and [4].

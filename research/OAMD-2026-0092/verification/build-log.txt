@@ -1,0 +1,18 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'Audit.question_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.every_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.odd_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.even_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.order_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

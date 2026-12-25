@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The best randomized voting rule for the median voter"
 abstract: "Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A December 2026 preprint placed the best guarantee of a randomized rule with m candidates between 4 − 3/m and 4 − 1/m for odd m, and asked to close the gap. Some lottery achieves 4 − 3/m for every m ≥ 3, the exact answer for odd m. For odd m ≤ 9 an earlier computer result implies this. OAMD-2026-0065 treats even m."
-version: "OAMD-2026-0039-v2"
+version: "OAMD-2026-0039-v3"
 date-released: "2026-12-25"
 keywords:
   - "voting"

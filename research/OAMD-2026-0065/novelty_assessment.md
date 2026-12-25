@@ -42,7 +42,7 @@ Section 9 of this study is a statement of the same type for the median and for m
 - The exact values 29/9 for four and 547/157 for six candidates.
 - With a different status: the values for eight and ten candidates (computed), the bound for rules that see only the majority tournament (written proof), and the question whether D(m) = L(m) for every even m.
 
-An expert would find these parts routine: the bounds along paths, the use of the minimax theorem, and the finite check for four candidates. The new steps are the election with a shadow candidate and its weights, the analysis of equality in the key lemma, and
+An expert would find these parts routine: the bounds along paths, the use of the minimax theorem, and the finite check for four candidates. The tournament with a shadow candidate also occurs in the source (Section 4 and Lemma 7), with our costs for the case that the shadow is the best candidate. The source uses it only against its own lotteries, and only for percentiles from 2/3 on. Its Corollary 5 has the lower bound 4 − 3/m for the median, for rules that use only the majority relation, when m is a power of 3. The new steps are the metrics for the other candidates together with the weights, the analysis of equality in the key lemma, and
 the observation that one ballot fits at most half of the worst cases.
 
 ## The search and its limits

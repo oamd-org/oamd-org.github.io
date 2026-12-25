@@ -1,6 +1,6 @@
 # The best randomized voting rule for the median voter
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 2 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 3 · 2026-12-25
 
 Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A December 2026 preprint placed the best guarantee of a randomized rule with m candidates between 4 − 3/m and 4 − 1/m for odd m, and asked to close the gap. Some lottery achieves 4 − 3/m for every m ≥ 3, the exact answer for odd m. For odd m ≤ 9 an earlier computer result implies this. OAMD-2026-0065 treats even m.
 
@@ -16,6 +16,11 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The text credited the definitions, among them the median cost, to the paper that asks the question. That paper itself credits them to Anshelevich, Bhardwaj, Elkind, Postl and Skowron. The text now does the same.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - The source has better bounds than ours for high percentiles, and the factor 4 − 1/m of one of its rules holds for all higher percentiles too, not only for the median. The text left this out. It now gives both facts.
@@ -26,4 +31,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)

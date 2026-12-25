@@ -41,7 +41,7 @@ Remark 5.1 of [1], which looks at the case $p=2$ first, ends with the sentence:
 finding. A Zenodo record of Z. He [6] of 5 December 2026, now removed, gave the smaller coefficient
 $d_p(\alpha)=(2/(1+\cos^{2p}\alpha))^{1/p}$. We know only its abstract, which adds: "The result does not determine the least coefficient at
 positive angles". A public note [2] of 17 December 2026 proposed the same $d_p(\alpha)$, with a sketch of a proof, and called the best
-coefficient "a separate question". A theorem of Drury [7] shows that $\sqrt{1+\sin^2\alpha}$ is a valid coefficient for every $p\ge1$ (Section 9).
+coefficient "a separate question". Section 7 of our note [3] gives a full written proof that $d_p(\alpha)$ is a valid coefficient for every $p\ge1$. A theorem of Drury [7] shows that $\sqrt{1+\sin^2\alpha}$ is a valid coefficient for every $p\ge1$ (Section 9).
 For $p=1$ it cannot be lowered. That is shown in our verified note [3], which is not claimed as a discovery.
 
 **What this study adds.** For $p=2$ we find the best coefficient exactly. For every angle with $0<\alpha<\pi/2$ it is smaller than $c_2(\alpha)$, $d_2(\alpha)$ and

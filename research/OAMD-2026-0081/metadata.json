@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0081",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Five quantum states whose overlaps no pure states have",
+  "field": "Quantum information theory",
+  "one_line": "Five quantum states can have ten overlaps, on the boundary of what is possible, that no five pure states have. This refutes a 2025 conjecture.",
+  "summary": "A 2025 thesis conjectures that every list of overlaps on the boundary of the possible lists comes from pure quantum states. This is false for five states: one overlap 0 and nine overlaps ½ are possible, but not for pure states. The same happens in every graph with five pairwise adjacent vertices. Lean checks these two statements. If each state is compared with at most three others, pure states are always enough, so five is the smallest number. This part is only written and follows quickly from a known theorem.",
+  "topics": [
+    "quantum-information",
+    "counterexample",
+    "pure-states",
+    "gram-matrices",
+    "joint-numerical-range"
+  ],
+  "targets": [
+    "OAMD.FiveStates.complete_five",
+    "OAMD.FiveStates.boundary_not_pure",
+    "OAMD.FiveStates.no_five_pure",
+    "OAMD.FiveStates.two_overlaps_le"
+  ],
+  "origin": {
+    "text": "R. Wagner, Coherence and contextuality as quantum resources, PhD thesis, arXiv:2511.16785v1, Conjecture 7.21 (p. 164)",
+    "url": "https://arxiv.org/abs/2511.16785v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "13bd4380b902b3ff"
+}

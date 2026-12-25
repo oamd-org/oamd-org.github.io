@@ -1,0 +1,36 @@
+{
+  "id": "OAMD-2026-0076",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The zero forcing number of powers of a graph times a long path",
+  "field": "Graph theory",
+  "one_line": "The k-th power of H □ P_ℓ has zero forcing number kn for every n-vertex graph H, if 1≤k<ℓ and n≤ℓ.",
+  "summary": "In a colouring game, a black vertex with exactly one white neighbour turns that neighbour black. How many starting vertices are needed to turn everything black? Stack ℓ copies of any graph with n ≤ ℓ vertices, and let every vertex see everything within k steps, 1 ≤ k < ℓ. The number is always kn, whatever the graph. Lean checks this. For k ≤ ℓ−n+1 it follows quickly from known theorems. We know no source that asks the general question. A version for boxes has a written proof only.",
+  "topics": [
+    "zero-forcing",
+    "graph-powers",
+    "cartesian-products",
+    "minimum-rank",
+    "roots-of-unity"
+  ],
+  "targets": [
+    "OAMD.GraphPathPowers.zeroForcingNumber_graphPathPower",
+    "OAMD.GraphPathPowers.maxNullity_graphPathPower"
+  ],
+  "origin": {
+    "text": "Our own question, not posed in a paper as far as we know. It generalises the study OAMD-2026-0024 on rectangular grids, which starts from Conjecture 12 of Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker, arXiv:2610.03892v1.",
+    "url": "https://arxiv.org/abs/2610.03892v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "e3b27fbe5b4fb62a"
+}

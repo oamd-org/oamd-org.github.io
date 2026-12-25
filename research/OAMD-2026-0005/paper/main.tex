@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0005, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0005, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
 \def\@listi{\leftmargin\leftmargini\topsep 2pt\parsep 2pt\itemsep 2pt}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
@@ -37,7 +37,7 @@ H_x(w)=\prod_{i=1}^n\frac1{1-x_iw}=\sum_{j\ge0}h_j(x)\,w^j .
 \]
 We write $h_j(z,x)$ for the value on the list with one extra entry $z$, and $h_j(z,z',x)$ for two extra entries.
 
-Hunter [2] proved in 1977 that $h_{2k}$ is positive away from the origin, and conjectured its minimum on the unit sphere for even $n$. Brazitikos and Pandis [3] proved that conjecture. With odd $n$ in mind, Eriksson [1] studied the critical points. Theorem 1.4 of [1] shows that a critical point has at most three distinct values, and it computes the second-order behaviour at such a point. If the middle value occurs once, the second derivative is negative in some direction along the sphere exactly when a certain number $\Delta$, the \emph{determinant factor} defined below, is positive. Such a point is a saddle.
+Hunter [2] proved in 1977 that $h_{2k}$ is positive away from the origin, and conjectured its minimum on the unit sphere for even $n$. Brazitikos and Pandis [3] proved that conjecture. The proof of their Proposition 3.3 shows that a critical point has at most three distinct values. With odd $n$ in mind, Eriksson [1] studied the critical points further. Theorem 1.4 of [1] proves the same fact in another way. It also computes the second-order behaviour at such a point. If the middle value occurs once, the second derivative is negative in some direction along the sphere exactly when a certain number $\Delta$, the \emph{determinant factor} defined below, is positive. Such a point is a saddle.
 
 Eriksson proves $\Delta>0$ in degree four, and in every even degree when the smallest and largest values occur equally often. In that symmetric case, with multiplicities $(r,1,r)$, Theorem 1.4(4) of [1] gives the exact values $-(k-2)/(k-1)$ for the scaled sum of reciprocal slopes and $\frac12+\frac r{2k-2}$ for $\Delta$ in degree $2k$. Conjecture 7.1 of [1] asserts $\Delta>0$ for all degrees $2k\ge6$, all $n\ge4$ and unequal outer multiplicities. The text after the conjecture reports two stronger patterns seen in numerical tests. The second one says that the scaled sum $LR$ defined below is at least $-(k-2)/(k-1)$. In degree six, where $k=3$, this value is $-1/2$. This study proves that second pattern in degree six, and shows that only symmetric points attain the value.
 
@@ -258,7 +258,7 @@ The written proof and the Lean proof use the same key identity. Lean proves it i
 \]
 with a Schur polynomial in the numerator that is nonnegative for even $q$. This yields $LR\ge-1$. The abstract states $\Delta>\frac12$ in every even degree, while in degree six the theorem above gives the stronger $LR\ge-\frac12$ and $\Delta\ge\frac34$ with their equality cases. The abstract does not mention the bound $LR\ge-\frac12$. We checked the identity numerically in degree six at 15 critical points. The saddle property in degree six should be credited to Eriksson for equal outer multiplicities and to He's announcement for unequal ones, not to this study.
 
-\textbf{Methods.} Brazitikos, Tang and Tkocz [5, Lemma 7 and equation (8)] already append extra variables and take divided differences at critical points of moments of exponential sums. Step 2 uses the same idea.
+\textbf{Methods.} Brazitikos and Pandis [3, equations (3.4) and (3.5)] already append entries of a critical point as extra variables and take divided differences. In degree six their two equations are $h_4(z,z',x)=L$ and $H_3=0$, with which Step 2 begins. Brazitikos, Tang and Tkocz [5, Lemma 7 and equation (8)] use the same idea for moments of exponential sums.
 
 We found no earlier proof of the bound $-\frac12$ in degree six, or of the fact that only symmetric points attain it. Novelty is not established.
 

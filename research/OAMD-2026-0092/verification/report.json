@@ -1,0 +1,364 @@
+{
+ "id": "OAMD-2026-0092",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "5dcae5a5efd24a6880e9ac498a659214bace0136cadad77aea99e1d24ff0faab",
+  "Audit.lean": "96e1514bb464e5d84332cdfc6b6dae55a5dae61502cbd594bb76e2d768cf5131"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 48,
+ "checked": 73,
+ "axioms": {
+  "DSGraph.B_apply": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.fam_perm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.T_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.every_order": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.A5_counterexample": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.B_SDS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.K_connected": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.W.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.adj_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.wodd.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.T.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.fam_trace": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.Cn.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.Fam.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.wodd.match_1.congr_eq_1": [],
+  "DSGraph.wodd.eq_3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.T_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.adj.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.key": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.Cn.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.N_apply": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.N_similar_B": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.Fam.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.T_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.transfer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.adj_le_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.A4_counterexample": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.iso_of_key": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.adj_nonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.odd_counts": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.odd_half": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.A4.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.TT": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.adj_sq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.odd_DS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.Q.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.w5.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.perm_of_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.wodd.match_1.congr_eq_3": [],
+  "DSGraph.K_regular": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.wodd.match_1.congr_eq_2": [],
+  "DSGraph.w4.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.sq_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.weven.match_1.congr_eq_2": [],
+  "DSGraph.K_graphDS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.fam_off": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.sq_sum_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.even_DS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.K_diam": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.wodd.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.even_counts": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.A5.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.fam_SDS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.question_one_negative": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.K.eq_1": [],
+  "DSGraph.even_vals": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.even_pt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.odd_family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.even_family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.T_sq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.W_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.N_not_MatrixDS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.weven.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.odd_vals": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.sum_W": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.N.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.off_segments": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.not_vertex_of_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.weven.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.K_sq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.weven.match_1.congr_eq_1": [],
+  "DSGraph.adj.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "DSGraph.W_sq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 9.8,
+  "audit": 2.7,
+  "axioms": 1.5,
+  "replay": 172.0
+ }
+}

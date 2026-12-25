@@ -1,8 +1,8 @@
 # The median voter and an even number of candidates
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0065 · version 1 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0065 · version 2 · 2026-12-25
 
-Voters rank candidates by distance, but a voting rule sees only the rankings. How well can a lottery do for the median voter? A December 2026 preprint asked for the best guarantee with m candidates. For odd m ≥ 3 it is 4−3/m, by an earlier study here. For even m ≥ 4 it is strictly smaller, and at least an explicit number L(m). It equals L(m) for four and six candidates (29/9, 547/157) and, by computer search outside Lean, for eight and ten. Even m ≥ 12 stay open.
+Voters rank candidates by distance, but a voting rule sees only the rankings. How well can a lottery do for the median voter? A December 2026 preprint asked for the best guarantee with m candidates. For odd m ≥ 3 it is 4−3/m, by that preprint and an earlier study here. For even m ≥ 4 it is smaller, and at least an explicit L(m). It equals L(m) for four and six (29/9, 547/157) and, by computer search outside Lean, for eight and ten. Even m ≥ 12 stay open.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0065/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -13,3 +13,17 @@ Voters rank candidates by distance, but a voting rule sees only the rankings. Ho
 Motivated by: [Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 8 (Conclusion and Open Problems), last paragraph](https://arxiv.org/abs/2612.20914v1).
 
 AI-generated. No human or peer review. Novelty is not established.
+
+## What changed
+
+**Version 2, 2026-12-25**
+
+- Section 1 said that a few extreme voters cannot change the median distance much. That is wrong. One voter who moves far away can change it a lot. True is that it does not matter how far away the voters beyond the median are.
+- The text credited the definitions, among them the median cost, to the paper that asks the question. That paper itself credits them to Anshelevich, Bhardwaj, Elkind, Postl and Skowron. The text now does the same.
+- The summary credited the case of an odd number of candidates to our earlier study alone. The lower bound is from the preprint that asks the question. The summary now says so.
+- Section 11 said that Frank and Lederer reduce the best rule to a game. They describe the best rule as the one that makes the largest expected path length as small as possible, and they do not call this a game. The text now says so.
+- The text called our tournament with a shadow candidate a new step. The paper that asks the question already has this tournament, with our median distances for the case that the shadow is best. Section 11 and the page on earlier work now say so.
+- Section 11 and the page on earlier work now also name a bound of the same paper for rules that see only who wins each duel. It covers the numbers of candidates that are powers of 3. Section 9 has such a bound for other numbers.
+- No theorem, proof or Lean file changed.
+
+Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v1/research/OAMD-2026-0065)

@@ -26,12 +26,13 @@ We read the relevant sections of the preprint and Section 7 of the journal versi
   the lower bound 3/2 for every tie-breaking rule at once.
 - The type of instance that is worst for p-RD (Lemma 7.2 of the source, with 15 : 10 where the best proportion is slightly different).
 - Proposition 3, which the source calls easy. The remark on groups of agents in Section 8 is as easy, and we claim no novelty for it.
+- That some strategyproof randomized rule has ratio 3/2 instead of 2 in the general setting. The source does not say this, but it follows in a few lines from its
+  Theorem 5.6, for a rule that draws a random pair (agent, approved facility). Section 2 of the paper gives the argument. We do not claim it as a discovery.
 - The idea of writing a distance as an average over thresholds. It is a standard tool.
 
 ## The candidate contribution
 
-- The upper bound 3/2 for the proportional rule when some agents approve both facilities. With it the conjecture is a theorem, and the general
-  setting has a strategyproof randomized rule with ratio 3/2 instead of 2.
+- The upper bound 3/2 for the proportional rule when some agents approve both facilities. With it the conjecture is a theorem.
 - The exact ratio of p-RD for every p, and the best p.
 
 The proofs use elementary algebra. An expert would find the method routine once the threshold step is made.
@@ -39,7 +40,7 @@ The proofs use elementary algebra. An expert would find the method routine once 
 ## What remains open
 
 3/2 is optimal only among random dictatorships. The best ratio of all randomized strategyproof rules in the general setting remains open. We
-prove no lower bound for them.
+prove no lower bound for them. Theorem 3.6 of Fang, Fang, Liu and Li (2025) gives the lower bound 24/23 for a related model, and its proof also holds here.
 
 ## The search and its limits
 

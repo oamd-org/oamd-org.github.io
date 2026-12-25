@@ -30,8 +30,7 @@ Two examples cover the version without unit length and the version for real weig
 A third example shows that $(-r,0,r)$ with $r^2=\frac12$ meets every hypothesis of `main`, so the statement is not empty.
 
 In `Main.lean` the numbers $A,C$ are declared as real numbers at least one. The hypothesis `blocks`
-on sums of all functions over the list makes them the actual multiplicities. Only `interpolateSix`
-allows weights that are not integers.
+on sums of all functions over the list makes them the actual multiplicities. Among the main statements only `interpolateSix` allows weights that are not integers.
 
 ## Claims that Lean does not check
 

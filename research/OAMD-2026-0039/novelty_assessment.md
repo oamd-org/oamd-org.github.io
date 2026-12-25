@@ -33,7 +33,7 @@ after we had our proof. An expert who knows both papers may see the median resul
 
 ## What else belongs to others
 
-- The question about the median, the definitions, the lower bound for odd m with its construction, and the bound 4 − 1/m belong to the source.
+- The question about the median, the lower bound for odd m with its construction, and the bound 4 − 1/m belong to the source. The definitions are older. The source credits the median cost in this setting to Anshelevich, Bhardwaj, Elkind, Postl and Skowron (2018).
 - E. Anshelevich and J. Postl, [Randomized Social Choice Functions Under Metric Preferences](https://arxiv.org/abs/1512.07590),
   proved the bounds 3 (Theorem 12) and 4 (Theorem 16) for randomized rules and the median. Their rule draws from the uncovered set by a linear program.
   The proof of their Theorem 15 counts the costs 1, 3 and 5, with 1 for the best candidate.

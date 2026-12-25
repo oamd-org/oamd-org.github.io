@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0055",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said that for the best strategyproof rule of any kind only the upper bound 3/2 is known. That was wrong. A lower bound of 24/23 is in a paper that this study cites, by Fang, Fang, Liu and Li. The text and the page on earlier work now say so.",
+        "Version 1 presented it as new that some strategyproof rule has ratio 3/2 in the general setting, where 2 was known. This already follows in a few lines from Theorem 5.6 of the source, for a slightly different rule. Section 2 now says so and gives the argument. The conjecture about the proportional rule and the formula for a fixed probability do not follow in this way.",
+        "The page on Lean now says who compared the formal definitions with the source: AI systems, and no human.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "Drawing one resident at random: the exact loss when only one of two facilities can be built",
@@ -35,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "b2d3a7785b0889f6"
+  "content_digest": "3c5dd3946b330e98"
 }

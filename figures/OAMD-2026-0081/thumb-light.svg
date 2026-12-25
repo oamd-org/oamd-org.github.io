@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0081"><title id="t0081">Three drawings: five dots joined in all ten ways, one line dashed; a circle with two poles and one dot at its centre that stands for three mixed states; and a circle on which two arrows form a right angle and a third arrow does not fit.</title>
+<path d="M237.7 308.3L186.9 151.7" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M237.7 308.3L320.0 55.0" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M237.7 308.3L453.1 151.7" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M402.3 308.3L186.9 151.7" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M402.3 308.3L320.0 55.0" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M402.3 308.3L453.1 151.7" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M186.9 151.7L320.0 55.0" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M186.9 151.7L453.1 151.7" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M320.0 55.0L453.1 151.7" stroke="#257de0" stroke-width="6" stroke-linecap="round"/>
+<path d="M237.7 308.3L402.3 308.3" stroke="#f47230" stroke-width="7.800000000000001" stroke-linecap="round" stroke-dasharray="14.4 15.6"/>
+<circle cx="320.0" cy="55.0" r="13" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="453.1" cy="151.7" r="13" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="402.3" cy="308.3" r="13" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="237.7" cy="308.3" r="13" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+<circle cx="186.9" cy="151.7" r="13" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
+</svg>

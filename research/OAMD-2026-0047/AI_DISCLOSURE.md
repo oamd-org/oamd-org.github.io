@@ -15,6 +15,8 @@ peer reviewed.
   exhaustive computation for n = 4 and n = 6. The session that wrote this edition had finished its own
   proof for even n before it was told, and has not read that report. The edge version (Theorem 2) and
   Theorem 3 were not among the claims given to the third session.
+- **A later Claude Opus 5.6 session** asked whether a known theorem already implies the results. It found the counting argument of 2013 and
+  supplied the shorter proof in Section 6.
 - **A fourth Claude Opus 5.6 session** was given Theorems 2 and 3 without proofs, while this edition was being finished.
   It proved both in its own way. Its proof of Theorem 3 is different from ours and shorter. Our proof is
   the one printed here and checked in Lean.

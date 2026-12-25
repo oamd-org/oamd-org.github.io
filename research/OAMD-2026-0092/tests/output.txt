@@ -1,0 +1,8 @@
+Theorem 1: nonnegative, row sums 1, trace, spectrum, irreducible, comparison of Step 6: right for n = 4, ..., 11 and several parameters
+Theorem 1: the two printed matrices and their spectra are right
+Remark: for n = 8, rho = 2 there is a second matrix with the same spectrum
+Section 5: both printed matrices are symmetric doubly stochastic with spectrum 1, 0, 0, 0, -1/2, -1/2
+Section 5: turning by 0, 5, ..., 60 degrees keeps the spectrum (floating point)
+Theorem 2: N and B have the same spectrum and different entries for (m, r) = (3,2), (3,3), (4,2), (5,2), (4,3)
+Theorem 2: 15 labelled graphs with the spectrum of the octahedron; all are octahedra (6!/48 = 15 )
+Theorem 3(b): regular graphs (vertices, degree): [(2, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 2), (5, 4)]

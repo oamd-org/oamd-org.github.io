@@ -130,7 +130,7 @@ reaches this gain. Start at $x=(1,\ 0.6261)$.
   $0.6261$ while it is read off as output.
 
 The state is back where it started, so this can be repeated for ever. Each round uses the input energy $2(1-e^{-2})=1.7293$ and
-delivers the output energy $1.2521$. The ratio is $0.7241=0.8509^2$. The start needs some energy too, but only once, so
+delivers the output energy $1.2521$. The ratio is $1/\sinh^21=0.7241$, the square of the gain. The start needs some energy too, but only once, so
 its share tends to zero.
 
 The proof below shows that no other signal and no other input do better. The reason is a stored energy
@@ -269,7 +269,7 @@ holds only if the unforced minimal system with dwell time $\tau$ is uniformly ex
 $g(\tau_0)<\infty$. If $g(\tau_0)=\infty$, then $g=\infty$ on $[0,\tau_0]$ because $g$ does not increase, so $g$ is continuous from the left. Continuity from the right, also at $\tau_0=0$,
 is Proposition 32 of [2]. $\square$
 
-In Theorem 2 the modes 2 and 3 are not observable. By Proposition 3, a jump is impossible without at least one such mode. At the dwell time $T$ the unforced system is only marginally stable, but the marginal motion
+In Theorem 2 no mode is observable: modes 2 and 3 have no output, and the output of mode 1 does not show $x_2$. By Proposition 3, a jump is impossible without at least one mode that is not observable. At the dwell time $T$ the unforced system is only marginally stable, but the marginal motion
 passes unseen through the two modes that have no output.
 
 **Proof of Proposition 4.** In Theorem 1 every product of transition matrices satisfies $\|\Phi_\sigma(t,s)\|\le(1+4(t-s))e^{-(t-s)}$, for every signal, because $A_1$ and $A_2$ commute. The perturbation

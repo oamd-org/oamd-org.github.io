@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0092",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Irreducible counterexamples to a conjecture on doubly stochastic matrices",
+  "field": "Matrix analysis",
+  "one_line": "For every n≥4 some irreducible symmetric doubly stochastic matrix with positive trace is determined by its spectrum but lies outside the conjectured segments.",
+  "summary": "Which symmetric doubly stochastic matrices can be recovered from their eigenvalues, up to renaming the places? Mourad and Abbas conjectured that those with positive trace lie on certain line segments. This was already refuted by matrices that split into blocks, and for odd orders from five by He with irreducible ones. We give irreducible counterexamples in every order from four on, which is the least possible, with a proof in Lean. A second part extends a known answer about graphs. This is not a discovery.",
+  "topics": [
+    "doubly-stochastic-matrices",
+    "inverse-eigenvalue-problem",
+    "cospectral-graphs",
+    "random-walks",
+    "counterexample"
+  ],
+  "targets": [
+    "DSGraph.every_order",
+    "DSGraph.odd_family",
+    "DSGraph.even_family",
+    "DSGraph.question_one_negative"
+  ],
+  "origin": {
+    "text": "B. Mourad and H. Abbas, arXiv:1310.1273v1 (2013), Section 5, Conjecture 5.1 and open question (1); published in Linear and Multilinear Algebra 63 (2015), 869–881",
+    "url": "https://arxiv.org/abs/1310.1273v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "2513ebe25a0731ea"
+}

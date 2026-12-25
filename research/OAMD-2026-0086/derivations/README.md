@@ -1,8 +1,8 @@
-# One distance that settles several conjectures on rational recurrences
+# One distance behind several convergence theorems for rational recurrences
 
 AI-generated research · No human or peer review · Novelty not established
 
-**Summary.** In 2008 Amleh, Camouzis and Ladas studied thirty recurrences in which the next number is a fraction built from the last two. For many of them they conjectured that every solution settles down to a limit. We give one condition on the coefficients under which a certain distance between any two positive solutions never grows, and shrinks strictly within two steps. This proves three of their conjectures for which we found no earlier proof, gives a new proof of two more, and covers part of the parameters in another three.
+**Summary.** In 2008 Amleh, Camouzis and Ladas studied thirty recurrences in which the next number is a fraction built from the last two. For many of them they conjectured that every solution settles down to a limit. We give one condition on the coefficients under which a certain distance between any two positive solutions never grows, and shrinks strictly within two steps. This gives one common new proof of five of their conjectures. All five were proved before, by Kulenović and Mehuljić in 2012. It also covers part of the parameters in another three.
 
 ## 1. The question
 
@@ -14,7 +14,7 @@ The coefficients are nonnegative. The two starting values $x_{-1},x_0$ are nonne
 
 Such a recurrence is a simple model of feedback with memory: each new value reacts to the last two. The basic question is whether the values settle down. A number $e>0$ is an **equilibrium** if the constant sequence $e,e,e,\dots$ is a solution. An equilibrium is **stable** if solutions that start close to it stay close, and **globally asymptotically stable** if it is stable and all solutions converge to it.
 
-For the equations below, the source proves convergence on part of the parameters and conjectures the rest. We quote the conjectures.
+For #1, #11, #14 and #22 below, the source proves convergence on part of the parameters. We quote its conjectures. The first five were proved in 2012 (Section 7).
 
 - **#1**, $x_{n+1}=\dfrac{\alpha}{1+x_nx_{n-1}}$. Conjecture 2.2 of Part 1, page 8: "Show that every positive solution of Eq. (2.1) has a finite limit." The source proves this for $\alpha\le2$.
 - **#7**, $x_{n+1}=\beta+\dfrac1{x_nx_{n-1}}$. Conjecture 8.1 of Part 1, page 21: "Every positive solution of Eq. (8.1) has a finite limit." A change of variables turns this equation into #1.
@@ -49,7 +49,7 @@ never increases with $n$. If $N_n>0$, then $N_{n+2}<N_n$.
 
 **Corollary.** The equilibrium is globally asymptotically stable, for positive solutions,
 
-- for #1, #7, #14 and #22 with all positive parameters, and for #11 with $0<A<\alpha$. So Conjectures 2.2, 8.1 and 12.1 of Part 1 and Conjectures 3.7 and 11.1 of Part 2 are true;
+- for #1, #7, #14 and #22 with all positive parameters, and for #11 with $0<A<\alpha$. This proves again Conjectures 2.2, 8.1 and 12.1 of Part 1 and Conjectures 3.7 and 11.1 of Part 2, which are theorems of [12];
 - for #25 if $\alpha\le\gamma$, for #27 if $\beta A\le\alpha$, and for #30 if $\beta/B\le\alpha/A\le1$. This is a part of Conjectures 14.1, 16.1 and 19.1.
 
 In #1, #11, #14, #25, #27 and #30 the starting values may also be zero.
@@ -167,11 +167,13 @@ Only written, not checked by Lean:
 
 The equations, the numbering, the partial results and the conjectures are due to Amleh, Camouzis and Ladas [1, 2].
 
-**Conjectures 8.1 and 2.2 are not new here.** A. Anisimova's paper [3] of 2016 treats equation #7. Only its abstract was available to us. It says that the main goal is "to confirm Conjecture 8.1 and to solve Open Problem 8.2" of the source, and it names no restriction on $\beta$ and no other conjecture. We take this as a proof of Conjecture 8.1, and by the change of variables in the source also of Conjecture 2.2. For these two we add only the short common proof. We cannot compare it with the one in [3].
+**Conjectures 2.2, 8.1, 12.1, 3.7 and 11.1 are not new here.** M. R. S. Kulenović and M. Mehuljić [12] proved all five in 2012. Their proof is short and different from ours. They insert the recurrence into itself once and write $x_{n+2}$ as a weighted mean of $x_{n+1}$, $x_n$ and $x_{n-1}$. For Conjectures 2.2 and 8.1 they credit an earlier proof to Ladas, Lugo and Palladino, and for Conjecture 12.1 they mention another proof by E. Drymonis. A. Anisimova's paper [3] of 2016 treats equation #7 again. Only its abstract was available to us. For these five conjectures we add only one common proof, and a distance that works for any two solutions.
+
+The first version of this study said that we had found no earlier proof of Conjectures 12.1, 3.7 and 11.1. We had overlooked [12], although [4] names it.
 
 Anisimova and Bula [4] treat #24 and #25. For #25 they prove convergence if $\gamma\le\alpha$ and $(\alpha B-1-\gamma)^2<4B(1+\gamma)$. Our range $\alpha\le\gamma$ lies on the other side. For #25 the two results leave open $\gamma<\alpha$ with $(\alpha B-1-\gamma)^2\ge4B(1+\gamma)$.
 
-We found no earlier proof of Conjectures 12.1, 3.7 and 11.1. Novelty is not established. We could not read these papers, which may contain related results: Kostrov and Kudlak [5] (of Part I [6] we read the opening pages, and it treats a different equation); Hu and Xia [7]; Camouzis and Ladas [8]; and DiPippo, Janowski and Kulenović [11]. The last one gives, by its abstract, explicit conditions for global stability for a general fraction of quadratic expressions that contains our recurrence (1). We do not know whether they cover some of our cases.
+For the partial results on Conjectures 14.1, 16.1 and 19.1 we found no earlier proof. Novelty is not established. We could not read these papers, which may contain related results: Kostrov and Kudlak [5] (of Part I [6] we read the opening pages, and it treats a different equation); Hu and Xia [7]; Camouzis and Ladas [8]; and DiPippo, Janowski and Kulenović [11]. The last one gives, by its abstract, explicit conditions for global stability for a general fraction of quadratic expressions that contains our recurrence (1). We do not know whether they cover some of our cases.
 
 Logarithmic distances between positive solutions are a known tool for rational recurrences, under the names part metric and Thompson metric. Our distance is the part metric of the triples $(x_{n-1},x_n,x_{n-1}x_n)$. The passage from such a distance to convergence, our Step 4, is a known general principle. Kruse and Nesemann [10] prove global asymptotic stability in metric spaces under natural conditions, and apply it with the part metric to a rational recurrence. Chen [9] treats special quotients of polynomials with equilibrium $1$ in a similar way. We know both papers only through their reviews in zbMATH. An expert would find each step of the proof routine. What we have not seen elsewhere is the third entry $|p_{n-1}+p_n|$ and the order condition on the coefficients.
 
@@ -194,3 +196,4 @@ Logarithmic distances between positive solutions are a known tool for rational r
 9. Y.-Z. Chen, Thompson's metric and global stability of difference equations, Positivity 16 (2012), 97–106. [doi:10.1007/s11117-011-0113-0](https://doi.org/10.1007/s11117-011-0113-0). Not read.
 10. N. Kruse, T. Nesemann, Global asymptotic stability in some discrete dynamical systems, Journal of Mathematical Analysis and Applications 235 (1999), 151–158. [doi:10.1006/jmaa.1999.6384](https://doi.org/10.1006/jmaa.1999.6384). Not read.
 11. M. DiPippo, E. J. Janowski, M. R. S. Kulenović, Global asymptotic stability for quadratic fractional difference equation, Advances in Difference Equations 2015, 179. [doi:10.1186/s13662-015-0525-4](https://doi.org/10.1186/s13662-015-0525-4). Only the abstract was read.
+12. M. R. S. Kulenović, M. Mehuljić, Global behavior of some rational second order difference equations, International Journal of Difference Equations 7 (2012), 153–162. [Text](http://campus.mst.edu/ijde/contents/v7n2p3.pdf)

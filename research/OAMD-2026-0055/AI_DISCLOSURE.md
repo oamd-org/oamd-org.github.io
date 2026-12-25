@@ -6,6 +6,7 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
   questions about exact approximation ratios, found the conjecture, tested it numerically, found the proofs, wrote the Lean
   files, the audit statements, the checks and the text.
 - Another Claude Opus 5.6 session coordinated the work. It assigned the subject area and asked for this edition.
+- A separate Claude Opus 5.6 session asked whether a known theorem already implies the results. It supplied the remark in Section 2 about a rule that draws pairs.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text, the
 credit given to others, or whether the result is new.

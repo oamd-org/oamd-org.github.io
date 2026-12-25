@@ -264,7 +264,7 @@ lottery depends only on the tournament, and the consequence after the theorem, w
 
 ## 8. Prior work and credit
 
-The question about the median, the definitions, the lower bound for odd $m$ with its construction, and the bound $4-1/m$ are due to Kizilkaya, Kalayci, Kempe and Micha [1].
+The question about the median, the lower bound for odd $m$ with its construction, and the bound $4-1/m$ are due to Kizilkaya, Kalayci, Kempe and Micha [1]. The definitions are older. According to [1], the median cost was already studied in this setting by Anshelevich, Bhardwaj, Elkind, Postl and Skowron [3].
 
 Frank and Lederer [4] treat the total distance. They bound the cost of $a$ by $1+2\ell$ times the cost of $o$, where $\ell$ is the length of a shortest path in the majority relation, and they show that the best rule that uses only this relation makes the largest expected cost of this kind as small as possible. This is the game behind our payoff $S$, although they do not call it a game. The only difference is that we do not count paths with more than three arrows. The lower bounds for the total distance and the cases $m=3,5,7,9$ are also theirs.
 

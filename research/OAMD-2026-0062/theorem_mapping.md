@@ -32,11 +32,11 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That order at least two, as defined with smooth F and a starting procedure in Section 1, implies the two order equations. Section 4 gives a written proof.
-- The argument in Section 8 that derives Theorem 1 from the Runge–Kutta theorem. The program checks one composite method in exact arithmetic.
+- The two arguments in Section 8 that derive Theorem 1 from the theorem of Aldous and Shepp and from the Runge–Kutta theorem. The program checks one composite method in exact arithmetic.
 - The two examples in Section 2 that show why the conventions matter, and the convention that every new evaluation of F counts as a stage. In Lean s is the size of A.
 - That the four matrices of Section 1 write a step as averages of old values and Euler steps, and that this keeps a size of the solution from growing. Lean takes the signs of these matrices as the definition of SSP at r.
 - Corollary 2 on multistep Runge–Kutta methods, and the translation of such methods into the matrices A, U, B, V.
-- The remark on zero-stability in Section 5.
+- The remark on zero-stability in Section 5, and the statements in Section 9, among them the one on order three.
 - That r = 1 is the largest possible value for the two-step method, and that this method has order three. The program `tests/check.py` checks order three on monomials, and SSP at r = 1/2, 1 and 1.01.
 - That the formal definitions match those of the literature. AI systems compared them. No human has.
 - Novelty, credit and the text itself.

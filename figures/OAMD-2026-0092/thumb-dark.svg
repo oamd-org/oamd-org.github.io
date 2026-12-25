@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0092-thumb-dark" role="img" aria-label="Two squares of four dots: on the left the top pair and the bottom pair are joined by separate orange lines, on the right all four sides are joined by blue lines of different thickness; the two bottom dots of each square have a loop." font-family="Inter, system-ui, sans-serif">
+<circle cx="265.33" cy="252.33" r="25.92" fill="none" stroke="#e76624" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="84.67" cy="252.33" r="25.92" fill="none" stroke="#e76624" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="247" y1="90" x2="103" y2="90" fill="none" stroke="#e76624" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="103" y1="234" x2="247" y2="234" fill="none" stroke="#e76624" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="103" cy="90" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="247" cy="90" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="247" cy="234" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="103" cy="234" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="555.33" cy="252.33" r="25.92" fill="none" stroke="#338ced" stroke-width="7.56" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="374.67" cy="252.33" r="25.92" fill="none" stroke="#338ced" stroke-width="7.56" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="537" y1="90" x2="393" y2="90" fill="none" stroke="#338ced" stroke-width="11.33" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="537" y1="234" x2="537" y2="90" fill="none" stroke="#338ced" stroke-width="5.67" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="393" y1="234" x2="393" y2="90" fill="none" stroke="#338ced" stroke-width="5.67" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="393" y1="234" x2="537" y2="234" fill="none" stroke="#338ced" stroke-width="3.78" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="393" cy="90" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="537" cy="90" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="537" cy="234" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="393" cy="234" r="12.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

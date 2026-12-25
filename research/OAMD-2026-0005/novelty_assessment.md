@@ -25,7 +25,8 @@ The abstract does not mention $LR\ge-\frac12$ in degree six, an equality case, o
 
 That symmetric points attain both constants is not new. Eriksson's Theorem 1.4(4) gives $LR=-(k-2)/(k-1)$ and $\Delta=\frac12+\frac r{2k-2}$ at every point with multiplicities $(r,1,r)$. In degree six these are $-\frac12$, and $\frac34$ for $r=1$.
 
-**Methods with earlier sources.** [Brazitikos, Tang and Tkocz](https://arxiv.org/abs/2602.03058), Lemma 7 and equation (8), append
+**Methods with earlier sources.** [Brazitikos and Pandis](https://arxiv.org/abs/2512.12254), Proposition 3.3 with equations (3.4) and (3.5), show that a critical point has at most three
+distinct values, and obtain the equations $h_4(z,z',x)=L$ and $H_3=0$ of Step 2. [Brazitikos, Tang and Tkocz](https://arxiv.org/abs/2602.03058), Lemma 7 and equation (8), also append
 variables and take divided differences at critical points. Lagrange interpolation, Newton's identities and the
 comparison of $A/(A+1)$ with $\frac12$ are standard or due to Eriksson. For even $n$ the minimum itself was found by
 [Brazitikos and Pandis](https://arxiv.org/abs/2512.12254).

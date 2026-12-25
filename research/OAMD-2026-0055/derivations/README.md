@@ -41,7 +41,9 @@ The smallest of these values is $\rho(\tfrac12)=\tfrac27(2+\sqrt{11})\approx1.51
 
 **Proposition 3 (easy, included for completeness).** The proportional rule is strategyproof in the general setting.
 
-The source calls Proposition 3 "quite easy to observe". Together with Theorem 1 it gives a strategyproof randomized rule with ratio $3/2$ in the general setting, where the source had $2$.
+The source calls Proposition 3 "quite easy to observe". Together with Theorem 1 it shows that the rule conjectured in the source is strategyproof with ratio $3/2$ in the general setting.
+
+**That some strategyproof rule has this ratio is not a new result of this study.** The source states only the bound $2$, but $3/2$ follows quickly from its Theorem 5.6, for another rule. Draw one of the $n_1+n_2$ pairs (agent, facility approved by this agent) uniformly at random, and build that facility at that agent's position. Now replace every agent who approves both facilities by two agents at the same place, one for each facility. This changes neither $W_1$ nor $W_2$, and the rule becomes random dictatorship without ties. So its ratio is $3/2$ by Theorem 5.6. Lying does not help. Let $M$ be the number of pairs of the other agents, and let $U\le M$ be the sum of the utilities that agent $i$ gets from these pairs. If $i$ approves one facility, the truth gives $\frac{1+U}{M+1}$, and no lie gives more. If $i$ approves both, the truth gives $\frac{2+U}{M+2}$. Naming only one gives at most $\frac{1+U}{M+1}$, which is not larger because $U\le M$. This rule is not the proportional rule of Conjecture 7.3, and it does not prove the conjecture. For some instances its expected welfare is larger than that of the proportional rule, and for others it is smaller.
 
 **What "optimal" means here.** The number $3/2$ is the best possible only among random dictatorships. A strategyproof rule of a different kind might do better. The best ratio of all randomized strategyproof rules in the general setting is still open.
 
@@ -200,7 +202,7 @@ The Lean 4 file covers all finite sets of agents and all real positions in $[0,1
 - The formula of Theorem 2 as the least constant, for every $p$ in $[0,1]$ (`fixed_ratio`). Also that the value at $\frac12$ is $\frac27(2+\sqrt{11})$ and no $p$ gives less (`fixed_half`, `fixed_best`).
 - Proposition 3 (`proportional_strategyproof`).
 
-Written only: that $p=\frac12$ is the *only* best probability, that the ratio for $p=\frac12$ is not attained, the remark on groups in Section 8, that $\rho(p)$ is largest at $p=0$ and $p=1$, with its value there, the worked example with $50$ agents, and the comparison with the source. The program `tests/check.py` recomputes the example, tests the identities of Sections 5 and 7 at random rational points, and tries random instances and random lies.
+Written only: that $p=\frac12$ is the *only* best probability, that the ratio for $p=\frac12$ is not attained, the remark on groups in Section 8, that $\rho(p)$ is largest at $p=0$ and $p=1$, with its value there, the worked example with $50$ agents, the remark on another rule in Section 2, and the comparison with the source. The program `tests/check.py` recomputes the example, tests the identities of Sections 5 and 7 at random rational points, and tries random instances and random lies.
 
 ## 10. Prior work and credit
 
@@ -218,7 +220,7 @@ We found no earlier proof. Novelty is not established.
 
 ## 11. Limits
 
-- $3/2$ is optimal only among random dictatorships. We prove no lower bound for other strategyproof rules, and the best randomized ratio in the general setting remains open. We only know that it is at most $3/2$.
+- $3/2$ is optimal only among random dictatorships. We prove no lower bound for other strategyproof rules, and the best randomized ratio in the general setting remains open. It is at most $3/2$, and at least $\frac{24}{23}\approx1.043$ by Theorem 3.6 of [4]. That theorem is about divided approval, but in its proof every agent wants exactly one facility and only positions are misreported, so the proof holds here too.
 - The theorems are about two facilities of which one is built, on an interval, with utility $1-|x_i-y|$. The source also discusses choosing $k$ of $m$ facilities. We do not.
 - Every agent must approve at least one facility.
 - Lean checks strategyproofness for single agents and in expectation. The remark on groups is proved in writing only.

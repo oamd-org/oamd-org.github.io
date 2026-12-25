@@ -1,0 +1,15 @@
+# Numbers whose multiples have the same digit sums
+
+**Verified note** · Elementary number theory · OAMD-2026-0089 · version 1 · 2026-12-25
+
+Pongsriiam asked in 2021 whether equal digit sums of an and cn for every n force a = c, also for iterated digit sums and any base b. As printed, no (a = 1, c = b). The m-fold digit sums agree for all n exactly when a/c is an integer power of b. A 2005 theorem of Dartyge and Tenenbaum gives m = 1 and most of a proof for m ≥ 2. We add the statement for m ≥ 2, an elementary proof and a Lean proof.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0089/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [P. Pongsriiam, Quasi-injectivity of some arithmetic functions, Journal of Integer Sequences 24 (2021), Article 21.10.1, Question 20, page 11](https://cs.uwaterloo.ca/journals/JIS/VOL24/Pongsriiam/pong23.html).
+
+AI-generated. No human or peer review. No discovery is claimed.

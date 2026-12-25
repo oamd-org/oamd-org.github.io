@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0047\hfill GRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0047, version 2\hfill GRAPH THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -31,8 +31,7 @@ to the drawn vertices tell all vertices apart. Geneson, Lu and Worley asked whic
 $n$ minimise and maximise the variance of the number of draws. We answer the first half for all
 $n\ge4$. For $n=4,6,8,10$ the path is the only minimiser. For every other $n\ge4$ the cycle is the
 only minimiser. The same holds when edges have to be told apart instead of vertices. The mixed version, in which
-vertices and edges must all be told apart, stays open. For odd $n$ in the vertex version, and for the edge version,
-the proof is a short combination of known facts. Much of the
+vertices and edges must all be told apart, stays open. The proof is a short combination of known facts. For even $n$ in the vertex version, the main step says that many pairs of vertices do not tell all vertices apart. For $n\ge6$ it follows from a counting argument that Garijo, Gonz\'alez and M\'arquez published in 2013. Much of the
 second half, the maximum, was already answered in public by Blake Stone.
 
 \topic{1. The question}
@@ -92,6 +91,8 @@ call a pair of different vertices \textbf{bad} if it does not resolve $G$.
 
 \textbf{Theorem 3 (many bad pairs).} A connected graph with $n$ vertices and a vertex of degree at least
 three has at least $n-3$ bad pairs.
+
+For $n\ge11$ this is not new in substance. A counting argument from the proof of [3, Proposition 3.5] gives it in a few lines. For large $n$ it gives much more, at least $(n+2)(n-4)/12$ bad pairs. That argument also suffices for Theorem 1 when $n\ge6$ is even (Section 6). Our own proof, in Sections 7 and 8, is needed only for the bound $n-3$ when $n\le10$.
 
 \topic{3. A worked example}
 
@@ -205,6 +206,12 @@ $G$ is strictly larger than the claimed minimum. By Theorem 3 there are $N\ge n-
   least $4/9+8/9=4/3$. The path has $2/3$. \qed
 \end{itemize}
 
+\textbf{A shorter proof for even $n\ge6$, from known facts.} This argument is written only. Let $a$ have three neighbours $y_1,y_2,y_3$, and let $t$ be any vertex. The three distances $d(t,y_i)$ differ from $d(t,a)$ by at most one. So two of them are equal, or one of them equals $d(t,a)$. Hence $t$ does not resolve one of the six pairs of vertices of $\{a,y_1,y_2,y_3\}$. The vertex $a$ itself does not resolve three of them, the pairs $y_i,y_j$. This is the covering that Garijo, Gonz\'alez and M\'arquez use in Case 5 of the proof of [3, Proposition 3.5]. They state it for girth above five and maximum degree three, but it needs neither condition. They use it to bound $n$. The count of bad pairs that follows is not in their paper. Assign each $t\ne a$ to one pair that it does not resolve, and $a$ to its three pairs. This gives six classes with $n+2$ members in total. Two vertices in the same class form a bad pair, and no two vertices are together in more than one class. By convexity
+\[
+N\ge6\cdot\frac12\cdot\frac{n+2}6\left(\frac{n+2}6-1\right)=\frac{(n+2)(n-4)}{12}.
+\]
+For even $n\ge10$ this is larger than $n/2$. For $n=8$ and $n=6$ the class sizes are integers, and we get $N\ge4$ and $N\ge2$. For $n\ge10$ the proof ends as above, because $p>p_0$. For $n=8$ we have $p\ge p_0$, so the variance is at least the value of the cycle, which is larger than that of the path. For $n=6$ we have $p\ge\frac2{15}$. Here $g$ is concave with $g(\frac2{15})=\frac9{25}$ and $g(1)=\frac34$, so the variance is at least $\frac6{25}+\frac9{25}=\frac35$. The path has $\frac{12}{25}$.
+
 \emph{For odd $n$ one bad pair is enough,} and there is a short argument for it. Suppose $x$ has neighbours $y_1,y_2,y_3$ and
 there is no bad pair. Since $x$ and $y_a$ resolve $G$, the distances from $y_a$ to the other two are different. The three distances among
 $y_1,y_2,y_3$ would then be pairwise different, but each of them is $1$ or $2$. So a graph without bad pairs is a path or an odd cycle.
@@ -298,7 +305,7 @@ We show $U_j=V_j$ for $1\le j\le E$. This holds for $j=1$. Suppose it holds for 
 So $V_E=U_E$ is a neighbour of $u$, and $g(u)=E$. If $E<T$, this contradicts (F3) for $v$. If $E=T$, then $V_E=v$, so $u$ and $t$ are both neighbours of $v$ with $g=T$. By (F1) $u=t$, a contradiction. So there are at most two exceptional vertices, and Theorem 3 is proved. \qed
 
 \emph{How sharp is it?} An exhaustive computation over all connected graphs with a vertex of degree at least three gives the least number of bad pairs as $1,2,3,5,7,9$ for
-$n=4,\dots,9$. So $n-3$ is the exact minimum for $n=4,5,6$ and not for $n=7,8,9$. We do not know the exact minimum in general.
+$n=4,\dots,9$. So $n-3$ is the exact minimum for $n=4,5,6$ and not for $n=7,8,9$. For large $n$ the bound $n-3$ is weak. By Section 6 the least number is at least $(n+2)(n-4)/12$, so it grows at least like a constant times $n^2$. We do not know the exact minimum in general.
 
 \topic{9. Proof of Theorem 2, the edge version}
 
@@ -335,9 +342,9 @@ like the waiting time for the single vertex $c$, whose variance is $n^2-n$. For 
 \[P(M>t)\le q^t+n^2\left(\tfrac35\right)^t\ \ (t\ge0),\qquad
 P(M>t)\ge\tfrac{32}{33}\,q^t\ \ (t<4n),\]
 
-and summing them gives $\frac45n^2$. For $K_n$ the variance is $\sum_{j=2}^n(n^2/j^2-n/j)\le\frac34n^2$. The full calculation is in the Lean file.
+and they give $\frac45n^2$ through $\mathrm{Var}(M)=\sum_{s,t\ge0}\mathrm{Cov}(1_{\{M>s\}},1_{\{M>t\}})\ge2\sum_{0\le s<t<4n}P(M>t)\,P(M\le s)$. Inserted into $E(M^2)-E(M)^2$ directly, the same bounds give only about $0.76n^2$. For $K_n$ the variance is $\sum_{j=2}^n(n^2/j^2-n/j)\le\frac34n^2$. The full calculation is in the Lean file.
 
-For small orders the remark in the source is right. Exhaustive computation over all connected graphs shows that for $4\le n\le9$ the maximisers in the standard version are exactly $K_n$ and $K_{1,n-1}$. (In the edge version this fails already for $n=5$, where another graph has a larger variance.) We have not located the order at which this stops. The bound $r\ge22$ is chosen for a simple proof and is far from the true crossover. For $n=1025$, that is $r=9$, simulation and a numerical computation give a variance of about $0.75n^2$ for $G_9$, against $0.64n^2$ for $K_n$.
+For small orders the remark in the source is right. Exhaustive computation over all connected graphs shows that for $4\le n\le9$ the maximisers in the standard version are exactly $K_n$ and $K_{1,n-1}$. (In the edge version this fails already for $n=4$, where the triangle with a pendant edge and $K_4$ minus an edge also have the largest variance $22/9$. For $n=5$ another graph has a larger variance than $K_5$ and $K_{1,4}$.) We have not located the order at which this stops. The bound $r\ge22$ is chosen for a simple proof and is far from the true crossover. For $n=1025$, that is $r=9$, simulation and a numerical computation give a variance of about $0.75n^2$ for $G_9$, against $0.64n^2$ for $K_n$.
 
 \topic{11. What Lean checks}
 
@@ -366,13 +373,14 @@ computations for $4\le n\le9$.
 \item[$\bullet$] The random resolving time, the splitting into the times $T_k$, the variances of paths and cycles in both versions, and the question are due to Geneson, Lu and Worley [1]. The inequality $\mathrm{Var}(M)\ge n/(n-1)^2$ for graphs other than paths is one line from their formulas.
 \item[$\bullet$] The graphs without bad pairs were known. Garijo, Gonz\'alez and M\'arquez [3], Theorem 2.5, state that every two vertices resolve $G$ if and only if $G$ is a path or an odd cycle. Jannesari and Omoomi [4] attribute the case of graphs other than paths to Chartrand and Zhang [5], which we have not read. So for odd $n$ and the standard version, Theorem 1 is a short combination of known facts. An expert would find it routine.
 \item[$\bullet$] Theorem 4.4 of [3] lists the graphs for which three is the least $k$ such that every $k$ vertices resolve. They are the even cycles, the star $K_{1,3}$ and two finite families. This is related to the even case, but it does not count bad pairs.
+\item[$\bullet$] More important for the even case is Proposition 3.5 of [3]. It bounds the number of vertices of a graph that is neither a path nor a cycle by a linear function of the least $k$ such that every $k$ vertices resolve. The covering in its proof gives the short proof of Theorem 1 for even $n\ge6$ in Section 6, and Theorem 3 for $n\ge11$. So the even case, too, is a short combination of known facts with Lemmas 4 and 5.
 \item[$\bullet$] Two facts about the edge version are due to Kelenc, Tratnik and Yero [6]. One vertex tells all edges apart only on a path (Remark 1, stated there without proof). A smallest set that tells all edges apart, with $k$ vertices, contains no vertex of degree greater than $2^{k-1}$ (Proposition 24). For $k=2$ the second fact gives the bad pairs of Section 9. So Theorem 2 is a short combination of known facts with Lemmas 4 and 5.
 \item[$\bullet$] Waiting times of this kind for arbitrary families of sets are studied by Wild, Janson, Wagner and Laurie [7], who give a formula for the variance.
 \item[$\bullet$] The asymptotic maximum is due to Stone [2].
 \item[$\bullet$] The variances of paths, cycles and complete graphs, in both versions, had already been proved in Lean in the repository that accompanies the source [8]. Its status page lists the extrema of the variance among the open questions.
 \end{itemize}
 
-We found no earlier statement of Theorem 3, of the minimisers for even $n$, or of the minimisers in the edge version. Novelty is not established.
+We found no earlier statement of the minimisers for even $n$, of the minimisers in the edge version, or of the bound $n-3$ for $n\le10$. An expert who knows [3] would find Theorems 1 and 2 routine. This is a verified note, and we claim no discovery. Novelty is not established.
 
 \topic{13. Limits}
 \begin{itemize}\setlength{\itemsep}{1pt}

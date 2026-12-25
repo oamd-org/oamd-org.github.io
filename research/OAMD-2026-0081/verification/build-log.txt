@@ -1,0 +1,17 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.FiveStatesAudit.pure_subset_quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.FiveStatesAudit.five_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.FiveStatesAudit.contains_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.FiveStatesAudit.conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.FiveStatesAudit.belief_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

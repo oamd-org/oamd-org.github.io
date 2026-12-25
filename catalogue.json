@@ -87,7 +87,7 @@
   },
   {
     "id": "OAMD-2026-0005",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -105,7 +105,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0005/",
-    "sha256sums": "f20ab4107bc2de693166458300f627e3aa4769d0543c53aaf75bc7e60d31fa83"
+    "sha256sums": "42d36184c2d7a3131304e2e738d887174be376f5b2207c2ec6ab7e28d74ebf01"
   },
   {
     "id": "OAMD-2026-0006",
@@ -196,7 +196,7 @@
   },
   {
     "id": "OAMD-2026-0010",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -214,7 +214,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0010/",
-    "sha256sums": "6f94745127590b5273d5fbf9515dbaef1de38d05e1280859257d6890cdd99167"
+    "sha256sums": "5d7aba58715ab12af64d857a0e7fc1a2d2f55812dc0557ba9d2ebf478d9dd9c1"
   },
   {
     "id": "OAMD-2026-0011",
@@ -306,7 +306,7 @@
   },
   {
     "id": "OAMD-2026-0017",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -324,7 +324,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
-    "sha256sums": "5954396d7ef839c7af7cd4345ac345e316ac049de65328e44e7425b9328c8389"
+    "sha256sums": "f9df385f89dd455ed70452030c66acc73533dac39fc13f4209e630cba34a2b9c"
   },
   {
     "id": "OAMD-2026-0018",
@@ -546,7 +546,7 @@
   },
   {
     "id": "OAMD-2026-0029",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -564,7 +564,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0029/",
-    "sha256sums": "48603a03fcb7a7d8c96c973bedea8ec0380f103276380f3dc4abc595930748e5"
+    "sha256sums": "0df46eae6239464d1ae782cd1ad408388830ae5c3e49ec38f443e0fc3e55e766"
   },
   {
     "id": "OAMD-2026-0030",
@@ -590,7 +590,7 @@
   },
   {
     "id": "OAMD-2026-0031",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -607,7 +607,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0031/",
-    "sha256sums": "16e6dcba25d0db1e79feee9c0cc3e441fa2f123370f737baf915cb374f05c68d"
+    "sha256sums": "7dc75f6317ee80c9b09c908a296993fe0d48b44c71059f2d2cf2361593eb87f5"
   },
   {
     "id": "OAMD-2026-0032",
@@ -722,7 +722,7 @@
   },
   {
     "id": "OAMD-2026-0039",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -740,7 +740,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0039/",
-    "sha256sums": "cf05cde306d28a7c5e242898b0e509d7d4029b10e4339aae82e03140f505667f"
+    "sha256sums": "cc5c531a5aca1235ec469b98a54f7dbcb0fd1daf8631911bda1cb092aa8847d5"
   },
   {
     "id": "OAMD-2026-0042",
@@ -832,10 +832,10 @@
   },
   {
     "id": "OAMD-2026-0047",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "Cycles and short paths minimise the variance of the random resolving time",
     "field": "Graph theory",
     "one_line": "Among connected graphs on n≥4 vertices, the random resolving time has least variance only for the cycle, or only for the path when n=4,6,8,10.",
@@ -851,7 +851,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0047/",
-    "sha256sums": "9396102eabe06edccf06845c4048faf6b01fa1347826be3595219ec3894f9977"
+    "sha256sums": "3a10ba7a194568ffd90ed44a460c010deed1406a8dce17c15f772f8784849d48"
   },
   {
     "id": "OAMD-2026-0048",
@@ -945,7 +945,7 @@
   },
   {
     "id": "OAMD-2026-0053",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -963,7 +963,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0053/",
-    "sha256sums": "349f00570085b97f88c5850069eac640548dff05a5005fb0e76c15ce9c859a4c"
+    "sha256sums": "5e9a3a796e43daa0dc31c61f235052fd2762b3820dd7572c077c6f35e271a50d"
   },
   {
     "id": "OAMD-2026-0054",
@@ -989,7 +989,7 @@
   },
   {
     "id": "OAMD-2026-0055",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1007,7 +1007,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0055/",
-    "sha256sums": "26cffcafd85d07636e50677d198fee35955b1e58c916a54707a85dfef0b7dfb3"
+    "sha256sums": "d4f77a1e93b2e125c403b0bc8d046e37ee00f59b7d6f4a3077202e2afd77bb8b"
   },
   {
     "id": "OAMD-2026-0056",
@@ -1099,10 +1099,10 @@
   },
   {
     "id": "OAMD-2026-0062",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "General linear methods of order two: the SSP coefficient is at most twice the number of stages",
     "field": "Numerical analysis",
     "one_line": "General linear methods with s function evaluations per step and order ≥2, without post-processing, have strong-stability-preserving (SSP) coefficient at most 2s, which is attained.",
@@ -1117,7 +1117,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0062/",
-    "sha256sums": "014b6b8e21e86ecf2c0820938c896e123d48414d33d40e1d2187b840da473e99"
+    "sha256sums": "c5974f20fe82926a31110de4efbff196a08932676783492eb220b83a93d5de2a"
   },
   {
     "id": "OAMD-2026-0063",
@@ -1164,7 +1164,7 @@
   },
   {
     "id": "OAMD-2026-0065",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1182,7 +1182,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0065/",
-    "sha256sums": "d9aa9788240dbc88ed2bc01398cb420565ccd1bfd06fb84d4ff32fa2abab2a02"
+    "sha256sums": "22d2bbe6cf4f0c85c0a050dc085ae83e6e122339f7a4b723625676115d922cae"
   },
   {
     "id": "OAMD-2026-0066",
@@ -1339,6 +1339,28 @@
     "sha256sums": "e59865b54f3e9bdfb070c2ffce98d523ae08711ed3a47fb926e53b5d93893fca"
   },
   {
+    "id": "OAMD-2026-0076",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The zero forcing number of powers of a graph times a long path",
+    "field": "Graph theory",
+    "one_line": "The k-th power of H □ P_ℓ has zero forcing number kn for every n-vertex graph H, if 1≤k<ℓ and n≤ℓ.",
+    "topics": [
+      "zero-forcing",
+      "graph-powers",
+      "cartesian-products",
+      "minimum-rank",
+      "roots-of-unity"
+    ],
+    "lean_theorems": 81,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0076/",
+    "sha256sums": "e00b4ee38328909aecca95f493d16b1f51df779080cc9389309b941759ccf6e5"
+  },
+  {
     "id": "OAMD-2026-0077",
     "version": 1,
     "date": "2026-12-25",
@@ -1426,6 +1448,28 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0080/",
     "sha256sums": "3f99b660a1eab6d02e0b2d365be760ac472d75bea59b3aaa8a415bb03f3be682"
+  },
+  {
+    "id": "OAMD-2026-0081",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Five quantum states whose overlaps no pure states have",
+    "field": "Quantum information theory",
+    "one_line": "Five quantum states can have ten overlaps, on the boundary of what is possible, that no five pure states have. This refutes a 2025 conjecture.",
+    "topics": [
+      "quantum-information",
+      "counterexample",
+      "pure-states",
+      "gram-matrices",
+      "joint-numerical-range"
+    ],
+    "lean_theorems": 25,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0081/",
+    "sha256sums": "4dfd5af4d3584a4484bed3b084b9dc10537e90850d09dc0b147c12619bde6948"
   },
   {
     "id": "OAMD-2026-0082",
@@ -1518,13 +1562,13 @@
   },
   {
     "id": "OAMD-2026-0086",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
-    "title": "One distance that settles several conjectures on rational recurrences",
+    "kind": "note",
+    "title": "One distance behind several convergence theorems for rational recurrences",
     "field": "Difference equations",
-    "one_line": "Three convergence conjectures from 2008 on rational recurrences are true: for these equations, one distance between any two positive solutions never grows.",
+    "one_line": "For some rational recurrences one distance between positive solutions never grows. This reproves five convergence theorems of 2012 and covers part of three more conjectures.",
     "topics": [
       "difference-equations",
       "rational-recurrences",
@@ -1536,11 +1580,33 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0086/",
-    "sha256sums": "96546a34cd0172af535f5aed13d22883dc2a2bee10aa22d7e4d66118776572e6"
+    "sha256sums": "2f1b90baab2f6eba03ff4f59a53521c8f0c6a3d1d4bf121fd65d2a7f1c95b1e3"
+  },
+  {
+    "id": "OAMD-2026-0089",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Numbers whose multiples have the same digit sums",
+    "field": "Elementary number theory",
+    "one_line": "For m ≥ 1, m-fold base-b digit sums of an and cn agree for all n exactly when a/c is an integer power of b.",
+    "topics": [
+      "digit-sums",
+      "quasi-injectivity",
+      "iterated-functions",
+      "elementary-number-theory",
+      "open-question"
+    ],
+    "lean_theorems": 27,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0089/",
+    "sha256sums": "69d5d3218fff267979dde62062a106ea41cb33a89d7b3ead2de1a48dace5f456"
   },
   {
     "id": "OAMD-2026-0090",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -1558,6 +1624,28 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0090/",
-    "sha256sums": "cd5c76078ab528c9bb7c1adb8bf94b785e5e1ccbcc296a9561a371e108014307"
+    "sha256sums": "da47d889e6267bb158a2c06aa16e603dabbd48e164f366a4296c21833a00ac94"
+  },
+  {
+    "id": "OAMD-2026-0092",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Irreducible counterexamples to a conjecture on doubly stochastic matrices",
+    "field": "Matrix analysis",
+    "one_line": "For every n≥4 some irreducible symmetric doubly stochastic matrix with positive trace is determined by its spectrum but lies outside the conjectured segments.",
+    "topics": [
+      "doubly-stochastic-matrices",
+      "inverse-eigenvalue-problem",
+      "cospectral-graphs",
+      "random-walks",
+      "counterexample"
+    ],
+    "lean_theorems": 48,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0092/",
+    "sha256sums": "c22d28a4f8a6c3b0b7440bf1c0c29efbbc3ff6c8a010ce49ec6eab36558b31f5"
   }
 ]

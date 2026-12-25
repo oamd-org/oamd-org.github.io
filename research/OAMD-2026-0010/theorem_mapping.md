@@ -45,7 +45,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal definitions match the wording of the source. We compared them by reading both.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - That 1-tight and connected mean the same for hosts with an edge (Section 1).
 - The counts 210, 200, 100 and 100 in the worked example, and the statement which added edges
   create a copy. The program `tests/check.py` checks them.

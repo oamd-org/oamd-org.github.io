@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0017",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,15 @@
       "changes": [
         "The line under the title of the paper asked how much the farthest distance can drop. The study answers another question: how far it can fall below what a Hilbert space guarantees. The summary was corrected in version 2, but this line was overlooked.",
         "The page on Lean said that the program checks all decimals. It does not check three of them, namely 1.2578, 0.7808 and 2.2222.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on Lean said that \"we\" compared the formal definition with the source. AI systems did this, and no human. The page now says so.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -56,5 +65,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "c53f1447bc961856"
+  "content_digest": "cc0db2313c4f0165"
 }

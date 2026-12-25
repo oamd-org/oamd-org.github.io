@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Numbers whose multiples have the same digit sums · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Numbers whose multiples have the same digit sums”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0089/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Numbers whose multiples have the same digit sums"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Numbers whose multiples have the same digit sums”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0089/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0089/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Numbers whose multiples have the same digit sums"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0089</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Can digit sums tell two numbers apart?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digit sum and block sums (Section 4.1)</td>
+<td><a href="lean.html#L16">OAMD.DigitMul.S</a> (line 16), <a href="lean.html#L19">OAMD.DigitMul.rep</a> (line 19)</td>
+</tr>
+<tr>
+<td>Lemma A, blocks</td>
+<td><a href="lean.html#L33">OAMD.DigitMul.S_add_mul_pow</a> (line 33), <a href="lean.html#L102">OAMD.DigitMul.S_mul_rep</a> (line 102)</td>
+</tr>
+<tr>
+<td>Lemma B</td>
+<td><a href="lean.html#L45">OAMD.DigitMul.S_pow_mul</a> (line 45), <a href="lean.html#L57">OAMD.DigitMul.S_pow</a> (line 57), <a href="lean.html#L67">OAMD.DigitMul.S_pos</a> (line 67), <a href="lean.html#L83">OAMD.DigitMul.S_eq_one</a> (line 83)</td>
+</tr>
+<tr>
+<td>Lemma C</td>
+<td><a href="lean.html#L129">OAMD.DigitMul.exists_exp</a> (line 129)</td>
+</tr>
+<tr>
+<td>Lemma D</td>
+<td><a href="lean.html#L420">OAMD.DigitMul.iter_step</a> (line 420)</td>
+</tr>
+<tr>
+<td>The relation x ≈ y (Section 2)</td>
+<td><a href="lean.html#L267">OAMD.DigitMul.Rel</a> (line 267)</td>
+</tr>
+<tr>
+<td>Proposition E, Step 1, the comparison of exponents</td>
+<td><a href="lean.html#L270">OAMD.DigitMul.ratio_lt</a> (line 270), <a href="lean.html#L294">OAMD.DigitMul.ratio</a> (line 294)</td>
+</tr>
+<tr>
+<td>Proposition E, Step 1</td>
+<td><a href="lean.html#L316">OAMD.DigitMul.strong_of_weak</a> (line 316)</td>
+</tr>
+<tr>
+<td>Proposition E, Step 2, the multipliers n_r</td>
+<td><a href="lean.html#L159">OAMD.DigitMul.key</a> (line 159)</td>
+</tr>
+<tr>
+<td>Proposition E, Step 3</td>
+<td><a href="lean.html#L242">OAMD.DigitMul.cancel</a> (line 242)</td>
+</tr>
+<tr>
+<td>Proposition E, Steps 2 to 4 together</td>
+<td><a href="lean.html#L336">OAMD.DigitMul.main_of_strong</a> (line 336)</td>
+</tr>
+<tr>
+<td>The decomposition a = a1 a2 (Step 2)</td>
+<td><a href="lean.html#L140">OAMD.DigitMul.decomp</a> (line 140)</td>
+</tr>
+<tr>
+<td>The induction on m (Section 4.2)</td>
+<td><a href="lean.html#L435">OAMD.DigitMul.iter_main</a> (line 435)</td>
+</tr>
+<tr>
+<td>Theorem 1</td>
+<td><a href="lean.html#L453">OAMD.DigitMul.iterate_digitSum_mul_eq_iff</a> (line 453)</td>
+</tr>
+<tr>
+<td>Theorem 1 for m = 1</td>
+<td><a href="lean.html#L468">OAMD.DigitMul.digitSum_mul_eq_iff</a> (line 468)</td>
+</tr>
+<tr>
+<td>Corollary 2</td>
+<td><a href="lean.html#L484">OAMD.DigitMul.iterate_digitSum_mul_eq_iff_of_not_dvd</a> (line 484)</td>
+</tr>
+<tr>
+<td>The question as printed has the answer no (Section 1)</td>
+<td><a href="lean.html#L475">OAMD.DigitMul.question_as_printed_false</a> (line 475)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The digit sum of <code>x</code> in base <code>b</code> is <code>(Nat.digits b x).sum</code>, where <code>Nat.<wbr>digits</code> is Mathlib’s list of
+base-<code>b</code> digits. The <code>m</code>-fold iterate is Mathlib’s <code>Nat.<wbr>iterate</code>, written <code>f^[m]</code>.</li>
+<li>“For all <code>n</code>” means all <code>n</code> with <code>0 &lt; n</code>, as in the source, where <code>N</code> is the set of positive integers.</li>
+<li><code>a ≈ c</code> is written <code>∃ i j, a * b ^ i = c * b ^ j</code>.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates Theorem 1, the case <code>m = 1</code>, Corollary 2 and the failure of the printed
+question with Mathlib’s definitions only, and derives them from the declarations above. It also proves that
+the right side of Theorem 1 fails for <code>a = 2</code>, <code>c = 3</code>, <code>b = 10</code>, and hence that some <code>n</code> separates the
+iterated digit sums of <code>2n</code> and <code>3n</code> for every <code>m ≥ 1</code>.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal statements match the wording of the source. We compared them by reading both.</li>
+<li>The worked example of Section 3, the example with <code>a = 9</code>, <code>c = 18</code> and the search over small pairs.
+The program <code>tests/check.<wbr>py</code> computes them.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

@@ -54,8 +54,9 @@ only version 1. We read Sections 1 and 2 in part and Section 5 up to Remark 5.2.
   Lemma 5.1 of the source, for every angle between 0 and 90 degrees.
 - The 2×2 matrix that needs this coefficient.
 - The reduction to size two through the inequality ½(T⊗T* + T*⊗T) ≤ |T|₂⊗|T|₂, and the sharp inequality in size two.
-- As a consequence, the same number is best in the operator norm triangle inequality for sums of any number of matrices of
-  one angle. This part is a written proof only.
+- As a consequence, the same number is best in the operator norm triangle inequality, if the inequality must hold for all
+  finite sums of matrices of one angle, of every number and every size. For a fixed number of matrices the best constant is
+  open. This part is a written proof only.
 
 The inequality ½(T⊗T* + T*⊗T) ≤ |T|₂⊗|T|₂ follows quickly from the known extremal property of the geometric mean. We do not
 claim it as new.

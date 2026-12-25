@@ -1,13 +1,26 @@
 {
   "id": "OAMD-2026-0086",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Version 1 was wrong about what is new. It called the proofs of three conjectures a candidate discovery, and a paper of 2016 the probable proof of two more. M. R. S. Kulenović and M. Mehuljić had proved all five in 2012. We had overlooked their paper, although a paper that we cite names it.",
+        "The study is now called a note. The title, the summary, the text and the page on earlier work say that the five conjectures were settled before. This study gives another proof of them, with one distance for all.",
+        "For part of the parameters in three more conjectures we still found no earlier proof.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
-  "kind": "discovery",
-  "title": "One distance that settles several conjectures on rational recurrences",
+  "kind": "note",
+  "title": "One distance behind several convergence theorems for rational recurrences",
   "field": "Difference equations",
-  "one_line": "Three convergence conjectures from 2008 on rational recurrences are true: for these equations, one distance between any two positive solutions never grows.",
-  "summary": "In 2008 Amleh, Camouzis and Ladas studied recurrences in which each new number is a fraction built from the last two. They conjectured for many of them that all solutions settle down to a limit. We give an order condition on the coefficients under which a simple logarithmic distance between any two positive solutions never grows. It proves three of the conjectures for all parameters, with no earlier proof found, and gives a new short proof of two others that a 2016 paper apparently settled.",
+  "one_line": "For some rational recurrences one distance between positive solutions never grows. This reproves five convergence theorems of 2012 and covers part of three more conjectures.",
+  "summary": "In 2008 Amleh, Camouzis and Ladas studied recurrences in which each new number is a fraction built from the last two. They conjectured for many of them that all solutions settle down to a limit. We give an order condition on the coefficients under which a simple logarithmic distance between any two positive solutions never grows. It gives one common proof of five of the conjectures, which Kulenović and Mehuljić had proved in 2012, and settles part of the parameters in three more.",
   "topics": [
     "difference-equations",
     "rational-recurrences",
@@ -42,6 +55,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "1645e6590005ba17"
+  "novelty": "no discovery claimed",
+  "content_digest": "05fe55c21b9fb702"
 }

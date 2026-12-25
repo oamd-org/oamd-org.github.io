@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0053",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on earlier work could be read as if the best constant were known for sums of a fixed number of matrices. It is known only for all finite sums together. For a fixed number it is open.",
+        "Section 1 now says where a full proof stands that an earlier coefficient is valid for every p.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "The best block coefficient for the quadratic mean of a sectorial matrix",
@@ -36,5 +49,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "7996ebc2031332cf"
+  "content_digest": "fc025146ae176475"
 }

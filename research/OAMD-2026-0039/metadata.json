@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0039",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -15,6 +15,14 @@
         "The study OAMD-2026-0065, which came later, treats an even number of candidates. The summary and Section 9 now point to it.",
         "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.",
         "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The text credited the definitions, among them the median cost, to the paper that asks the question. That paper itself credits them to Anshelevich, Bhardwaj, Elkind, Postl and Skowron. The text now does the same.",
+        "No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -54,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "9a55889ac480625d"
+  "content_digest": "ad4fab3e5b57267f"
 }

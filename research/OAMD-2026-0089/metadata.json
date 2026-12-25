@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0089",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Numbers whose multiples have the same digit sums",
+  "field": "Elementary number theory",
+  "one_line": "For m ≥ 1, m-fold base-b digit sums of an and cn agree for all n exactly when a/c is an integer power of b.",
+  "summary": "Pongsriiam asked in 2021 whether equal digit sums of an and cn for every n force a = c, also for iterated digit sums and any base b. As printed, no (a = 1, c = b). The m-fold digit sums agree for all n exactly when a/c is an integer power of b. A 2005 theorem of Dartyge and Tenenbaum gives m = 1 and most of a proof for m ≥ 2. We add the statement for m ≥ 2, an elementary proof and a Lean proof.",
+  "topics": [
+    "digit-sums",
+    "quasi-injectivity",
+    "iterated-functions",
+    "elementary-number-theory",
+    "open-question"
+  ],
+  "targets": [
+    "OAMD.DigitMul.iterate_digitSum_mul_eq_iff",
+    "OAMD.DigitMul.digitSum_mul_eq_iff",
+    "OAMD.DigitMul.iterate_digitSum_mul_eq_iff_of_not_dvd",
+    "OAMD.DigitMul.question_as_printed_false"
+  ],
+  "origin": {
+    "text": "P. Pongsriiam, Quasi-injectivity of some arithmetic functions, Journal of Integer Sequences 24 (2021), Article 21.10.1, Question 20, page 11",
+    "url": "https://cs.uwaterloo.ca/journals/JIS/VOL24/Pongsriiam/pong23.html"
+  },
+  "lead_models": [
+    "Claude Opus 5.5",
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "1b4bc9b5ba6223a0"
+}

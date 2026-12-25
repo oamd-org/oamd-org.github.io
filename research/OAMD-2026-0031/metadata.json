@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0031",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,16 @@
       "date": "2026-12-25",
       "changes": [
         "The text said that one property can be checked \"by hand\". A reader could think that a person did this. It now says that a pocket calculator is enough to check it.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "One sentence was wrong and one was misleading. The worked example said that 0.7241 is the square of 0.8509. The last digit of the rounded numbers does not agree. The text now says that the ratio is one over the square of the hyperbolic sine of 1, which is the square of the gain.",
+        "The text said that two of the three modes of Theorem 2 are not observable. In fact none of the three is.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -47,5 +57,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "3eaca5bbf39c62e6"
+  "content_digest": "968373cbbbaacc43"
 }

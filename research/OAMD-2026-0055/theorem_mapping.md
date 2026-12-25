@@ -39,9 +39,10 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal definitions match those of the source. We compared them by reading both side by side.
+- That the formal definitions match those of the source. AI systems compared them by reading both. No human has.
 - That p = 1/2 is the only best probability. This is proved in the text only.
 - That the ratio for p = 1/2 is a supremum that no instance attains. This is proved in the text only.
+- The remark in Section 2 about a rule that draws a pair of an agent and a facility. It is proved in the text only.
 - The remark in Section 8 about groups of agents who lie together. It is proved in the text only.
 - The value of ρ(p) at p = 0 and p = 1, and the worked example with 50 agents. The program `tests/check.py` recomputes the example.
 - Anything about rules that are not random dictatorships.

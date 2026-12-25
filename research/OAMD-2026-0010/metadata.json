@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0010",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,14 @@
         "The summary said that what matters is which splits occur among the bridges. That is still too much: two hypergraphs can have the same splits and different hosts. The summary now says only that the existence of a bridge does not decide the question.",
         "One sentence in Section 5 spoke of what a single bridge does. Our lemma is about all bridges together, and the sentence now says what the lemma gives.",
         "Section 11 said that we do not claim ten to be the smallest number of vertices of a counterexample. A reader could take this for an open question. This study does not look at the question, and the text now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on Lean said that \"we\" compared the formal definition with the source. AI systems did this, and no human. The page now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -63,5 +71,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "f48b0b12c51ff868"
+  "content_digest": "8fc3be4529de2b9a"
 }

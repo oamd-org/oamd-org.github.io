@@ -1,0 +1,25 @@
+n=1: 1 connected graphs
+n=2: 1 connected graphs
+n=3: 2 connected graphs
+n=4: 6 connected graphs
+  edges 01 02 03 l=4 k=3: counting 11, pathwidth 12, kn 12
+  edges 01 02 13 l=4 k=3: counting 11, pathwidth 11, kn 12
+  edges 01 02 03 12 l=4 k=3: counting 11, pathwidth 12, kn 12
+  edges 01 02 03 l=5 k=4: counting 15, pathwidth 16, kn 16
+  edges 01 02 13 l=5 k=4: counting 15, pathwidth 15, kn 16
+  edges 01 02 03 12 l=5 k=4: counting 15, pathwidth 16, kn 16
+n=5: 21 connected graphs
+  edges 01 02 03 04 l=5 k=4: counting 19, pathwidth 20, kn 20
+  edges 01 02 03 14 l=5 k=3: counting 14, pathwidth 15, kn 15
+  edges 01 02 03 14 l=5 k=4: counting 18, pathwidth 19, kn 20
+  edges 01 02 13 24 l=5 k=3: counting 14, pathwidth 14, kn 15
+  edges 01 02 13 24 l=5 k=4: counting 18, pathwidth 18, kn 20
+  edges 01 02 03 04 12 l=5 k=4: counting 19, pathwidth 20, kn 20
+  edges 01 02 03 12 14 l=5 k=4: counting 19, pathwidth 19, kn 20
+  edges 01 02 03 12 34 l=5 k=3: counting 14, pathwidth 15, kn 15
+  edges 01 02 03 12 34 l=5 k=4: counting 18, pathwidth 19, kn 20
+  edges 01 02 03 14 24 l=5 k=4: counting 19, pathwidth 19, kn 20
+  edges 01 02 03 04 12 13 l=5 k=4: counting 19, pathwidth 20, kn 20
+  edges 01 02 03 12 13 24 l=5 k=4: counting 19, pathwidth 19, kn 20
+  edges 01 02 03 04 12 13 23 l=5 k=4: counting 19, pathwidth 20, kn 20
+164 cases: counting gives kn in 145, pathwidth in 155

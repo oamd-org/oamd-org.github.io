@@ -23,9 +23,9 @@
 <a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
 <details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
 </div></header>
-<p class="notice"><span class="wrap">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
 <main id="main" class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0047</a><span>Earlier work</span></nav><p class="part-of"><a href="index.html">In which networks are random landmarks most predictable?</a></p><h1>Earlier work</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html" aria-current="page">Earlier work</a></nav><p class="intro">What was known before, what may be new, and how far our search went.</p><article class="paper"><p><strong>Status.</strong> Candidate discovery. We found no earlier answer to the “minimise” half of the question.
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0047</a><span>Earlier work</span></nav><p class="part-of"><a href="index.html">In which networks are random landmarks most predictable?</a></p><h1>Earlier work</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html" aria-current="page">Earlier work</a></nav><p class="intro">What was known before, what may be new, and how far our search went.</p><article class="paper"><p><strong>Status.</strong> A verified note. We claim no discovery. We found no earlier answer to the “minimise” half of the question, but it follows from known facts by a short argument.
 Novelty is not established.</p>
 <h2 id="the-source">The source<a class="anchor" href="#the-source" aria-label="Link to this section">#</a></h2>
 <p>J. Geneson, H. Lu and K. Worley, <a href="https://arxiv.org/abs/2612.35538v1">Probabilistic metric dimension of graphs</a>,
@@ -44,6 +44,10 @@ bound n/(n−1)² for graphs other than paths is one line from these formulas.</
 Zhang (Congressus Numerantium 145, 2000), which we have not read. This is the equality case for odd n
 in the vertex version. So that part of Theorem 1 is a short combination of known facts, and an expert
 would find it routine.</li>
+<li><strong>Graphs of even order.</strong> The proof of Proposition 3.5 of the paper by Garijo, González and Márquez contains a counting argument (Case 5). The paper states it for
+graphs of girth above five and maximum degree three, and uses it to bound the number of vertices. It does not count pairs that do not resolve. But the argument works at every vertex
+of degree at least three, and with a convexity estimate it gives at least (n+2)(n−4)/12 such pairs for a graph with n vertices. This is enough for all even n ≥ 6. For n = 4 the theorem on graphs in which
+every two vertices resolve is enough. So the even case of Theorem 1 is also a short combination of known facts. Our first literature check missed this. It used the statement of Proposition 3.5 but not its proof.</li>
 <li><strong>The maximum, for large n.</strong> Blake Stone published a
 <a href="https://github.com/blakestone-x/math/tree/0502a6a4242b2a6d9bfda9443e1b007bc8535beb/Graph-Theory/Geneson-Lu-Worley-Q86-Maximal-Variance-Asymptotic-20261224">manuscript</a>
 on 24 December 2026. It proves that the variance plus the mean is at most n² times the sum of 1/j² for
@@ -55,12 +59,13 @@ credit for them. The manuscript says that the minimum is not determined there.</
 variances of paths, complete graphs and cycles. Its status page lists the extrema of the variance among
 the open questions.</li>
 </ul>
-<h2 id="the-candidate-contribution">The candidate contribution<a class="anchor" href="#the-candidate-contribution" aria-label="Link to this section">#</a></h2>
+<h2 id="what-this-study-adds">What this study adds<a class="anchor" href="#what-this-study-adds" aria-label="Link to this section">#</a></h2>
 <ul>
-<li><strong>Even orders, vertex version.</strong> The path is the only minimiser for n = 4, 6, 8, 10, and the cycle for
-even n ≥ 12.</li>
+<li><strong>The answer for every order n ≥ 4, vertex version.</strong> The path is the only minimiser for n = 4, 6, 8, 10, and the cycle for all other n. We found no earlier
+statement of it. The proof is a short combination of published facts with an estimate of the variance.</li>
 <li><strong>Theorem 3.</strong> A connected graph with n vertices and a vertex of degree at least three has at least n−3 pairs
-of vertices that do not resolve it. This is the main step. Our proof is long. Another AI session, given only the statement, found a shorter elementary proof.</li>
+of vertices that do not resolve it. For n ≥ 11 this follows from the published counting argument named above, which gives much more for large n. Only the cases n ≤ 10 need a further argument.
+Our proof is long. Another AI session, given only the statement, found a shorter elementary proof.</li>
 <li><strong>The edge version, for every n ≥ 4.</strong> The proof is short, and its main step is known:
 <a href="https://arxiv.org/abs/1602.00291v1">Kelenc, Tratnik and Yero</a>, Proposition 24, with k = 2.</li>
 <li><strong>Lean proofs</strong> of these statements, including the odd orders.</li>
@@ -77,7 +82,7 @@ the works above, and it made no separate web search for the edge version.
 We could not open the thesis of K. Worley. Its abstract lists results on expectations and does not
 mention the variance. We did not search MathSciNet, zbMATH or Google Scholar. The source is a few days
 old, so other answers may exist that are not indexed yet. We have not contacted the authors.</p>
-</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0047%2C%20version%201%3A%20">Tell us on GitHub</a>.</p>
+</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0047%2C%20version%202%3A%20">Tell us on GitHub</a>.</p>
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
