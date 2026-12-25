@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The circular Dunkl–Williams constant of the complex ℓ₁ plane"
+abstract: "Shrink a circle in a complex normed space and ask how much its farthest distance from the origin can drop. The circular Dunkl–Williams constant measures the worst case. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on the complex plane of pairs with norm |x₁|+|x₂|, and whether their lower bound is sharp. It is: the value is √((71+17√17)/32), about 2.0998, and it is attained. For triples the constant is larger than 2.1."
+version: "OAMD-2026-0017-v1"
+date-released: "2026-12-25"
+keywords:
+  - "banach-spaces"
+  - "geometric-constants"
+  - "norm-inequalities"
+  - "functional-analysis"
+  - "sharp-constants"
+url: "https://oamd-org.github.io/research/OAMD-2026-0017/"

@@ -281,5 +281,27 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0015/",
     "sha256sums": "de8e397eef605c817a59c91f5a845ed716b47a155a7169c402ef6c983a653cfb"
+  },
+  {
+    "id": "OAMD-2026-0017",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The circular Dunkl–Williams constant of the complex ℓ₁ plane",
+    "field": "Functional analysis",
+    "one_line": "The circular Dunkl–Williams constant of the complex ℓ₁ plane is √((71+17√17)/32) ≈ 2.0998, so the lower bound of Li, Zhao and Li is sharp.",
+    "topics": [
+      "banach-spaces",
+      "geometric-constants",
+      "norm-inequalities",
+      "functional-analysis",
+      "sharp-constants"
+    ],
+    "lean_theorems": 32,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
+    "sha256sums": "3ce9e097217d98351216cc5745784e08f9d726d3a2cc646275d8019da581c81c"
   }
 ]

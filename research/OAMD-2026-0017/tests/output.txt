@@ -1,0 +1,15 @@
+1. Search on l_1^2
+   largest of 4000 random quotients: 2.081256
+   best after hill climbing:         2.099777
+   claimed value:                    2.099798
+2. Explicit pairs on l_1^2
+   d = (sqrt17-1)/4: r = 0.390388, M(1) = 1.780776, M(r) = 1.179147, quotient = 2.099798
+   d = 3/4: r = 0.437500, M(1) = 1.750000, M(r) = 1.198958, quotient = 2.098176
+3. Interpolation step
+   failures in 20000 random cases: 0
+4. The example on l_1^3
+   M(1) = 1.736322, M(2/5) = 1.152260, quotient = 2.109638
+   x from 15/17 to 1: smallest slack 0.002262 (exact arithmetic, positive)
+   x from 3/5 to 15/17: smallest slack 0.003509 (exact arithmetic, positive)
+   x from -1 to 3/5: smallest slack 0.001399 (exact arithmetic, positive)
+All checks passed.
