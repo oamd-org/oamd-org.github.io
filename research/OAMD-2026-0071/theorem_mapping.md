@@ -9,7 +9,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | **Theorem A**, first inequality in (2) | [OAMD.SetTuples.tupleSum_le](lean/Main.lean#L662) (line 662) |
 | **Theorem A**, the bound 1/2 | [OAMD.SetTuples.tupleSum_le_half](lean/Main.lean#L690) (line 690) |
 | Σ < 1/2 for m ≥ 4 | [OAMD.SetTuples.tupleSum_lt_half](lean/Main.lean#L699) (line 699) |
-| **Theorem B**, part: Σ = 1/2 forces t = m = 3 | [OAMD.SetTuples.eq_half_only](lean/Main.lean#L708) (line 708) |
+| **Theorem B**, part: for t ≥ 3, Σ = 1/2 forces t = m = 3 | [OAMD.SetTuples.eq_half_only](lean/Main.lean#L708) (line 708) |
 | **Theorem B**, part: the six permutations form a Bollobás (3,3)-tuple with Σ = 1/2 (Section 3) | [OAMD.SetTuples.perms_tuple](lean/Main.lean#L724) (line 724), [OAMD.SetTuples.perms_sum](lean/Main.lean#L726) (line 726) |
 | Theorem A restated without the definitions of this study | [audit_bound](lean/Audit.lean#L10) (line 10) |
 | m/((m−1)²+2) ≤ 1/2 for m ≥ 3 | [audit_half](lean/Audit.lean#L46) (line 46) |

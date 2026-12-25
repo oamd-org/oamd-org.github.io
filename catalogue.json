@@ -590,7 +590,7 @@
   },
   {
     "id": "OAMD-2026-0031",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -607,11 +607,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0031/",
-    "sha256sums": "7dc75f6317ee80c9b09c908a296993fe0d48b44c71059f2d2cf2361593eb87f5"
+    "sha256sums": "a48bdd9079dc10d2abf0afa93ee2a5bc260f79b6933e338d2d6566a0c40fd432"
   },
   {
     "id": "OAMD-2026-0032",
-    "version": 3,
+    "version": 4,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -629,7 +629,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0032/",
-    "sha256sums": "036173fd0732f2d4ad7c35635e39428983af82baf991ce597284190680972ece"
+    "sha256sums": "0a98c1b1e6836ca3e383bb5571e4cfe6996ce712bea305f9dfc1198ad8bdd8f1"
   },
   {
     "id": "OAMD-2026-0034",
@@ -901,7 +901,7 @@
   },
   {
     "id": "OAMD-2026-0050",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -919,7 +919,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0050/",
-    "sha256sums": "0b018db914d2ba0856128c92a98b578650943a89ee6869f0877a1ee2e28a92b3"
+    "sha256sums": "010e4abf256daf84c188604b679361b81f9b7964fab4b3b45b39b6bff61e191f"
   },
   {
     "id": "OAMD-2026-0052",
@@ -1209,11 +1209,11 @@
   },
   {
     "id": "OAMD-2026-0067",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
-    "title": "The most stable frames for phase retrieval: tight in the plane, icosahedral in space",
+    "title": "The most stable frames for phase retrieval: tight in the plane, icosahedral for six vectors in space",
     "field": "Signal processing",
     "one_line": "The most stable planar frames for real phase retrieval are always tight, and in space the best six measuring directions are the icosahedron's axes.",
     "topics": [
@@ -1227,7 +1227,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0067/",
-    "sha256sums": "e884862cd0e10550aced8179ea903d5494f4d20fb3ebe1b2f86dcec634da5da0"
+    "sha256sums": "85572404783bde107b70b6cb2e281466f9f2be07c7950d5663f33a7fe4cd56ee"
   },
   {
     "id": "OAMD-2026-0068",
@@ -1274,7 +1274,7 @@
   },
   {
     "id": "OAMD-2026-0071",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -1292,7 +1292,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0071/",
-    "sha256sums": "b5b882a22fcedc636efe148ee360838d218f559840c730e414635f7d011fce5e"
+    "sha256sums": "d203bc0698a9945c7eb5ee60680ce3fc95ee14561398c4b919845f1182e73e7a"
   },
   {
     "id": "OAMD-2026-0072",

@@ -507,8 +507,7 @@ $f_3\in\langle m,f_4\rangle$. So either $f_3=f_4$, or $f_3<f_4$, $m\mid f_3$ and
 In all cases $A$ is universally free by Theorem 1. $\square$
 
 For the five-generator example of [1], the same writing gives $F=(1,1,4,3,12)$. Condition (a)
-holds and the triple $1,4,3$ fails (T). The argument above breaks because with five entries the
-two copies of the minimum no longer force the remaining entries into a chain.
+holds and the triple $1,4,3$ fails (T). The argument above breaks because with five entries the least common multiple of two entries can be a fifth entry. Here $\operatorname{lcm}(4,3)=12$ is one, so it is a Betti degree of $F$ although neither of $4$ and $3$ divides the other.
 
 ## 5. What Lean checks and what is only written
 

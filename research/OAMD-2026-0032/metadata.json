@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0032",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,14 @@
         "The equality of the universal Gröbner basis with the set of circuits was presented as new. For numerical semigroups it is a short consequence of Theorem 3.17 of the source, and the text now says so.",
         "The page on earlier work said that Conjecture 3.15 follows quickly from published work, and the summary said that Conjecture 5.4 follows with published results. Both also need the triple criterion, which was proved in a public GitHub issue. The wording is now corrected.",
         "The page on the use of AI said that everything after the first part of the research ran as Claude Opus 5.5. The last corrections ran as Claude Opus 5.6 again. The page now agrees with the records.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The last remark of Section 4.7 gave a wrong reason why the four-generator argument fails for five generators. The chain comes from the condition on the Betti degrees, not from the two equal smallest entries.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -58,5 +66,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "6349b90e27889eb8"
+  "content_digest": "ed34b6d3d65a92e3"
 }

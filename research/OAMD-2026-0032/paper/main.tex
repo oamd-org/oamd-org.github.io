@@ -19,7 +19,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0032, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0032, version 4\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \sloppy
@@ -538,8 +538,7 @@ Then (T) holds.
 In all cases $A$ is universally free by Theorem 1. $\square$
 
 For the five-generator example of [1], the same writing gives $F=(1,1,4,3,12)$. Condition (a)
-holds and the triple $1,4,3$ fails (T). The argument above breaks because with five entries the
-two copies of the minimum no longer force the remaining entries into a chain.
+holds and the triple $1,4,3$ fails (T). The argument above breaks because with five entries the least common multiple of two entries can be a fifth entry. Here $\operatorname{lcm}(4,3)=12$ is one, so it is a Betti degree of $F$ although neither of $4$ and $3$ divides the other.
 
 \topic{5. What Lean checks and what is only written}
 

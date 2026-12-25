@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0031, version 3\hfill CONTROL THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0031, version 4\hfill CONTROL THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -313,7 +313,7 @@ gains of the two parts. The old part has the gain of Theorem 1. For the new part
 \]
 and in mode 2, where $y_2=0$ and $u_2$ has no effect, $V$ decreases. So the gain of the new part is at most $\frac12$. Staying in mode 1 with the input $u_2=1$ for a long time shows that it is exactly $\frac12$, for every dwell time.
 
-By Lemma B the function $\tau/\sinh\tau$ decreases strictly, from values near $1$ towards $0$, so it takes the value $\frac12$ exactly once, at $\tau^*$. Its derivative there is $(\sinh\tau^*-\tau^*\cosh\tau^*)/\sinh^2\tau^*=-0.2834\ldots$, while $g$ is constant to the right of $\tau^*$. The one-sided slopes differ. \qed
+By Lemma B the function $\tau/\sinh\tau$ decreases strictly, from values near $1$ towards $0$, so it takes the value $\frac12$ exactly once, at $\tau^*$. Its derivative there is $(\sinh\tau^*-\tau^*\cosh\tau^*)/\sinh^2\tau^*=-0.2833\ldots$, while $g$ is constant to the right of $\tau^*$. The one-sided slopes differ. \qed
 
 \topic{8. What Lean checks and what is only written}
 

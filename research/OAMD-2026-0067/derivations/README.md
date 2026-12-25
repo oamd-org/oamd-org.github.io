@@ -1,4 +1,4 @@
-# The most stable frames for phase retrieval: tight in the plane, icosahedral in space
+# The most stable frames for phase retrieval: tight in the plane, icosahedral for six vectors in space
 
 ## 1. The question
 
@@ -82,7 +82,7 @@ Then $B_t^TB_t=I$, because $(1-t(1-h))h+(1+th)(1-h)=1$ and $\sum_{i\notin H}p_iq
 $$f_{B_t}(S)=1-(1-t\ell)(1-\ell)=\ell+t\ell(1-\ell)>\ell.$$
 For small $t>0$ all splittings give more than $\ell$, so $\beta_{B_t}<\beta_A$. This contradicts the optimality of $A$. $\square$
 
-**A consequence.** By [1, Theorem 3.1], the optimal frames that are tight correspond to the convex $m$-gons with the largest perimeter for given diameter. By Theorem 1 this now describes all optimal frames in the plane. For $m=4$ the best quadrilateral is unique, as recalled in [1, Remark 3.2]. So the frame of four vectors given there is the only optimal one, up to rotation, reflection, order, signs and a common factor. For $m=16,32,64$ J. Guo and Y. Luo identify the best polygon and prove with computer assistance that it is unique [10]. We did not check their proofs. For $m=2^s$ with $s\ge7$ we know of no solution.
+**A consequence.** By [1, Theorem 3.1], the optimal frames that are tight correspond to the convex $m$-gons with the largest perimeter for given diameter. By Theorem 1 this now describes all optimal frames in the plane. For $m=4$ the best quadrilateral is unique, as recalled in [1, Remark 3.2]. So the frame of four vectors given there is the only optimal one, up to rotation, reflection, order, signs and a common factor. For $m=16,32,64$ J. Guo and Y. Luo identify the best polygon and prove with computer assistance that it is unique [10]. We did not check their proofs. For $m=8$ the best polygons are also known, as [1] says after Theorem 2.3. We did not check this. For $m=2^s$ with $s\ge7$ we know of no solution.
 
 ## 6. Leaving out two vectors in space
 

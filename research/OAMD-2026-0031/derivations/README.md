@@ -285,7 +285,7 @@ $$
 $$
 and in mode 2, where $y_2=0$ and $u_2$ has no effect, $V$ decreases. So the gain of the new part is at most $\frac12$. Staying in mode 1 with the input $u_2=1$ for a long time shows that it is exactly $\frac12$, for every dwell time.
 
-By Lemma B the function $\tau/\sinh\tau$ decreases strictly, from values near $1$ towards $0$, so it takes the value $\frac12$ exactly once, at $\tau^*$. Its derivative there is $(\sinh\tau^*-\tau^*\cosh\tau^*)/\sinh^2\tau^*=-0.2834\ldots$, while $g$ is constant to the right of $\tau^*$. The one-sided slopes differ. $\square$
+By Lemma B the function $\tau/\sinh\tau$ decreases strictly, from values near $1$ towards $0$, so it takes the value $\frac12$ exactly once, at $\tau^*$. Its derivative there is $(\sinh\tau^*-\tau^*\cosh\tau^*)/\sinh^2\tau^*=-0.2833\ldots$, while $g$ is constant to the right of $\tau^*$. The one-sided slopes differ. $\square$
 
 ## 8. What Lean checks and what is only written
 

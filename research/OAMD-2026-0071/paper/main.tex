@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0071, version 2\hfill EXTREMAL COMBINATORICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0071, version 3\hfill EXTREMAL COMBINATORICS\qquad \thepage}
 \def\@listi{\leftmargin1.4em\topsep2pt\itemsep2pt\parsep0pt}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
@@ -66,7 +66,7 @@ And in the concluding remarks (Section 4, p. 11):
 
 So (1) is not tight for any $t\ge3$, not even approximately, and $\Sigma$ tends to 0 when $m$ grows. For $m\ge4$ the sum is less than $1/2$; since $m\ge t$, this includes every case with $t\ge4$.
 
-\textbf{Theorem B.} The sum is equal to $1/2$ exactly when $k=t=m=3$ and the sets come from the six permutations as in the small case above. In detail: there are six different points $x_{abc}$, one for each order $(a,b,c)$ of $1,2,3$, such that $A_{1,a}(\varphi)$, $A_{2,b}(\varphi)$ and $A_{3,c}(\varphi)$ consist of the points with $a$ in first, $b$ in second and $c$ in third place.
+\textbf{Theorem B.} Let $k$, $t$, $m$, $\varphi$ and the sets be as in Theorem A, so $t\ge3$. The sum is equal to $1/2$ exactly when $k=t=m=3$ and the sets come from the six permutations as in the small case above. In detail: there are six different points $x_{abc}$, one for each order $(a,b,c)$ of $1,2,3$, such that $A_{1,a}(\varphi)$, $A_{2,b}(\varphi)$ and $A_{3,c}(\varphi)$ consist of the points with $a$ in first, $b$ in second and $c$ in third place.
 
 So $1/2$ is the best constant in the first open case $t=k=3$. That (1) is never an equality for $t\ge3$ is the easy part of the answer: it follows in a few lines from the proof in the source, as the end of Section 4 shows. The contribution of this study is the bound (2), its decay in $m$, and the exact constant $1/2$ for $t=k=3$. Lean checks Theorem A, that the six permutations give exactly $1/2$, and that the value $1/2$ forces $t=m=3$. That $k=3$ and that there is no other example has only the written proof in Section 5.
 
@@ -76,7 +76,7 @@ Take the six cards, so $k=t=m=3$, and $\sigma=(1,2)$. Then $\sigma(3)=1$. The fi
 
 Now add a seventh card that belongs to $A_{1,1}$ and to no other set. The defining property still holds. The two sequences that start with 1 now have $|D_1|=3$ and the coefficient $5!/3!=20$. So $\Sigma=2/20+4/12=13/30$, less than $1/2$.
 
-With one point for each sequence of distinct indices the sum drops quickly: it is $2/35035$ for $t=3$, $m=4$ and $1/1401400$ for $t=m=4$. The bound (2) is $4/11$ in both cases, so it is far from the value in these examples.
+With one point for each sequence of $t$ distinct indices the sum drops quickly: it is $2/35035$ for $t=3$, $m=4$ and $1/1401400$ for $t=m=4$. The bound (2) is $4/11$ in both cases, so it is far from the value in these examples.
 
 \topic{4. Proof of Theorem A}
 
@@ -135,7 +135,7 @@ The file \texttt{lean/Main.lean} proves the following in Lean 4 with Mathlib:
 
 \begin{itemize}
 \item the first inequality in (2) for all $k\ge t\ge3$, all $m\ge t$ and all surjective $\varphi$ (\texttt{tupleSum\_\allowbreak le}), the bound $1/2$ (\texttt{tupleSum\_\allowbreak le\_\allowbreak half}), and $\Sigma<1/2$ for $m\ge4$ (\texttt{tupleSum\_\allowbreak lt\_\allowbreak half});
-\item that $\Sigma=1/2$ implies $t=m=3$ (\texttt{eq\_\allowbreak half\_\allowbreak only});
+\item that for $t\ge3$ the value $\Sigma=1/2$ implies $t=m=3$ (\texttt{eq\_\allowbreak half\_\allowbreak only});
 \item that the six permutations form a Bollob\'as $(3,3)$-tuple with $\Sigma=1/2$ (\texttt{perms\_\allowbreak tuple}, \texttt{perms\_\allowbreak sum}).
 \end{itemize}
 

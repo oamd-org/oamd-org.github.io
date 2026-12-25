@@ -28,7 +28,7 @@ Both passages are also in version 2 on arXiv. This is a remark in the conclusion
 
 - Theorem A: for t ≥ 3 the sum is at most m/((m−1)²+2). So it is at most 1/2, and it tends to 0 when m grows. This answers the question in the negative for every t ≥ 3, with a bound for the gap.
 - The six permutations of 1, 2, 3 give exactly 1/2. So 1/2 is the best constant in the first open case t = k = 3.
-- Theorem B: no other example reaches 1/2. This has a written proof only, except for the statement t = m = 3.
+- Theorem B: for t ≥ 3 no other example reaches 1/2. This has a written proof only, except for the statement t = m = 3.
 
 The proof is short. An expert would probably call it routine once the question is taken up. The authors or readers of the paper may have noticed the answer without publishing it.
 

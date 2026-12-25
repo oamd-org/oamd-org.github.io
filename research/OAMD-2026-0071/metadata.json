@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0071",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -10,6 +10,15 @@
       "changes": [
         "The subtitle and the one-line description said that six permutations reach the bound 1/2, without saying for which t. This holds for t = 3 only. For larger t the sum is at most 4/11. Both now say so.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Theorem B says which examples reach the value 1/2. Its statement did not repeat the condition t ≥ 3. Without that condition it is false: for t = 2 other examples also reach 1/2. The condition is now in the theorem and wherever it is repeated. The proof always used it, and the Lean statement always had it.",
+        "Section 3 now says that the sequences in its last examples have t distinct indices.",
+        "No proof, number or Lean file changed."
       ]
     }
   ],
@@ -46,5 +55,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "b84bb53c79b6dfc1"
+  "content_digest": "0880f53a0150aef0"
 }

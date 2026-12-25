@@ -1,6 +1,6 @@
-# The most stable frames for phase retrieval: tight in the plane, icosahedral in space
+# The most stable frames for phase retrieval: tight in the plane, icosahedral for six vectors in space
 
-**Verified note** · Signal processing · OAMD-2026-0067 · version 2 · 2026-12-25
+**Verified note** · Signal processing · OAMD-2026-0067 · version 3 · 2026-12-25
 
 Some detectors record the size of a signal but not its sign. Which m measuring vectors make small errors do the least harm? In 2025 Z. Xu, Z. Xu and X. Zhang conjectured that every best choice is a tight frame, and proved it in the plane when m has an odd factor. We prove it in the plane for every m ≥ 3, and in space for five and six vectors. The best six lie along the axes of an icosahedron. The matrix bounds used in space were known.
 
@@ -16,9 +16,15 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The title now says that the icosahedral answer in space is for six vectors. The theorem always said so.
+- The text on polygons left out eight vectors in the plane without saying so. It now says that this case is known, according to the source.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - Section 10 gave the question to Xu, Xu and Zhang. Xia, Xu and Xu asked it, as Section 1 and the page on earlier work already said. Section 10 now says so too.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0067-v1/research/OAMD-2026-0067)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0067-v2/research/OAMD-2026-0067), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0067-v1/research/OAMD-2026-0067)

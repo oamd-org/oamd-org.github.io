@@ -1,6 +1,6 @@
 # The best constant in an integral stability test with several delays
 
-**Candidate discovery** · Delay differential equations · OAMD-2026-0050 · version 2 · 2026-12-25
+**Candidate discovery** · Delay differential equations · OAMD-2026-0050 · version 3 · 2026-12-25
 
 For equations with n delayed terms, add up the strength each term gathers during its delay. A 2026 review asked whether solutions must decay when this total stays below 1, and for the best constant. For nonnegative bounded coefficients that do not fade out, and bounded delays, the answer is yes for n=1 and no for n≥2. The best constants for n=1,2,3 are 3/2, about 0.7483 and about 0.4845; for n≥4 it is 1/(n−1). Lean checks n≥4 for normalised equations.
 
@@ -16,10 +16,16 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The definition of the decay in Section 1 now says that solutions start at a time zero or later. The conditions of Theorem 1 only speak about these times, and without these words the first part of the theorem would not be true.
+- Section 5 now says what happens at the times at which all coefficients are zero.
+- The argument of the proof is the same, and no Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - A remark in Section 8 said that the coefficients jump in the example on the border. For an equation with one term it is the delay that jumps. The remark now covers both cases.
 - A proof step is now explained more precisely. Section 6 used a formula for a solution without saying why it holds.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v1/research/OAMD-2026-0050)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v2/research/OAMD-2026-0050), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0050-v1/research/OAMD-2026-0050)

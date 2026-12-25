@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "An exact gain curve for a switched linear system, and a gain jump in the plane"
 abstract: "Let g(τ) be the worst-case gain of a switched linear system whose modes must each last at least τ. In 2004 Hespanha asked whether g is convex, smooth or continuous. A preprint by Sen Cao (December 2026) answered first: all three can fail. This note adds simple planar examples. In one, g(τ) = τ/sinh τ for τ > 0, which is not convex. A pocket calculator can confirm this. In the other, g is infinite below a prescribed T and equal to 1 from T on. Lean checks both."
-version: "OAMD-2026-0031-v3"
+version: "OAMD-2026-0031-v4"
 date-released: "2026-12-25"
 keywords:
   - "switched-systems"

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0050",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,15 @@
         "A remark in Section 8 said that the coefficients jump in the example on the border. For an equation with one term it is the delay that jumps. The remark now covers both cases.",
         "A proof step is now explained more precisely. Section 6 used a formula for a solution without saying why it holds.",
         "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The definition of the decay in Section 1 now says that solutions start at a time zero or later. The conditions of Theorem 1 only speak about these times, and without these words the first part of the theorem would not be true.",
+        "Section 5 now says what happens at the times at which all coefficients are zero.",
+        "The argument of the proof is the same, and no Lean file changed."
       ]
     }
   ],
@@ -49,5 +58,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "c13173dcf9b66f71"
+  "content_digest": "c307590ffc40e66f"
 }

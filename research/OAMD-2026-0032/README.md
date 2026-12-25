@@ -1,6 +1,6 @@
 # For universally free numerical semigroups the Graver basis is the universal Markov basis
 
-**Candidate discovery** · Combinatorial commutative algebra · OAMD-2026-0032 · version 3 · 2026-12-25
+**Candidate discovery** · Combinatorial commutative algebra · OAMD-2026-0032 · version 4 · 2026-12-25
 
 For universally free numerical semigroups (free for every ordering of the minimal generators) we prove that the Graver basis of the toric ideal equals the universal Markov basis. With earlier results, this proves a conjecture of García-Marco, García-Sánchez, Ojeda and Tatakis on four families of semigroups. Its Gröbner basis part follows quickly from their own theorem. Lean checks the new equality in a fibre-graph form. We also answer their four-generator question. The triple criterion and gluing theorem we use were proved in a GitHub issue of 19 December 2026.
 
@@ -16,6 +16,11 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 4, 2026-12-25**
+
+- The last remark of Section 4.7 gave a wrong reason why the four-generator argument fails for five generators. The chain comes from the condition on the Betti degrees, not from the two equal smallest entries.
+- No theorem, proof or Lean file changed.
+
 **Version 3, 2026-12-25**
 
 - The equality of the universal Gröbner basis with the set of circuits was presented as new. For numerical semigroups it is a short consequence of Theorem 3.17 of the source, and the text now says so.
@@ -28,4 +33,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on the use of AI said that all reviews ran on Claude Opus 5.6. The session that proved the claims again without seeing our proof ran mostly on Claude Opus 5.5. The page now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v1/research/OAMD-2026-0032)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v3/research/OAMD-2026-0032), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v1/research/OAMD-2026-0032)

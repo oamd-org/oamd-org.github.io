@@ -28,7 +28,7 @@ Such equations are used for populations, blood cells and control systems. The fi
 whether every solution dies out.
 
 **The decay we ask for.** Equation (1) is **uniformly exponentially stable** if there are constants $K$ and $\nu>0$
-such that every solution that starts at a time $t_0$ with values at most $B$ in absolute value up to and including $t_0$ satisfies
+such that every solution that starts at a time $t_0\ge0$ with values at most $B$ in absolute value up to and including $t_0$ satisfies
 $|x(t)|\le KBe^{-\nu(t-t_0)}$ for $t\ge t_0$. The constants must not depend on $t_0$ or on the solution.
 
 **The test.** Put
@@ -147,7 +147,7 @@ otherwise the integral in (4) would be unbounded. Then (4) gives $\int_{-M}^{\in
 ## 5. The key estimate
 
 **Normalisation.** Let $A=\sum_ja_j$ and $F(t)=\int_0^tA$. We use $u=F(t)$ as a new time. Then (1) keeps its form, the new coefficients
-$a_j/A$ have sum $1$, and $Q$ does not change. The new delays $F(t)-F(h_j(t))$ are bounded. Where $F$ is constant, $x$ is constant too, so after one
+$a_j/A$ have sum $1$, and $Q$ does not change. The times with $A=0$ become a set of measure zero in $u$. There we put $a_1=1$, $a_j=0$ for $j\ge2$ and let all $h_j$ look at the present time. The new delays $F(t)-F(h_j(t))$ are bounded. Where $F$ is constant, $x$ is constant too, so after one
 maximal delay $x$ is a function of $u$. By assumption $F(t)-F(s)\ge\frac{\alpha}{w}(t-s)-\alpha$. So exponential decay in $u$
 gives exponential decay in $t$. On a bounded time interval, for example until $Q\le M$ holds, a solution grows at most by a fixed factor. Hence we may assume, for
 the times that we consider,
