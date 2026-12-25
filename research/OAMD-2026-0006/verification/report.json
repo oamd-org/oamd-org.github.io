@@ -1,0 +1,583 @@
+{
+ "id": "OAMD-2026-0006",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "3a5c53b89feaeaf77197f5daaa30c1597de5bf03ca9cbe849ed68fa7118189b4",
+  "Audit.lean": "e35e328d3e692e1e6ec3db991bd57fc3aa3f8380550e45893234ae1ce3227227"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 85,
+ "checked": 112,
+ "axioms": {
+  "OAMD.CoreEnergy.diagonalCutControl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.unitAt.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.laplacianBasis": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.innerTip": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starSpectrum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starCases": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.flatZero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.coords.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.inducedConnected": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.coreBound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.tipVal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.scale_dot": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.diag.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.tip.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.armNorm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.energy": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.modePairing": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.hub.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.branchExact": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.stemNonempty": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.graphMargin": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.goldenPhi": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.cutInterpolation": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.sharpStar": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starLinear": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.nextMode": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.finiteWitness": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starInjective": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.crossingSources": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.gapBounds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.sharpTree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.squareColumns": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.unitDot": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.orderModes": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.secondLeaves.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.hubVal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.attach": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.pathDegree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.residual.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.cb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.cutEnergyControl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.extend": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.innerVal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.rangePhi": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.cutVec.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.matchSpectrum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starAdj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.hubInner": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starDist": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.total.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.leafBound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.eigenRows": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.flatValue.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.flat.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.edgeCuts.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.read.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.dot_scale": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.stem.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.pathStem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.deficit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.nearCoreMargin": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.reduceAll": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.diameterBound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.pathStep": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.weakBound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.inner.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.readLap": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.stemConnected": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.orderedCutoff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.pairSum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.innerNbrs.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.basisEnergyControl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starSurjective": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.inside.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.exhaustOuter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.branchColumn.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.mem_innerNbrs": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starDiagonal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.combine.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.core": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.lap.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.act.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.innerNbrs.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.armVec.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.ca": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.stemLayer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.noLoops": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.cover": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.mem_stem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.diagonalAction": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.singleEdges": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.sharpLeading": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.act_line": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.dot_act": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.prefixEnergyControl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.edgeEnergyControl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.diff.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.flatDiag": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.mix.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.starTree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.stem.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.form.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.stemRadius": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.dot_line": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.twoSecondLeaves": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.dot_self_eq_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.dot.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.NearCore.ab": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.eigenSystem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.branchCap": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.pathInner": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CoreEnergy.disjointGradients": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 17.4,
+  "audit": 5.5,
+  "axioms": 6.2,
+  "replay": 328.7
+ }
+}

@@ -86,6 +86,29 @@
     "sha256sums": "956977d27fe7a1e3ec0230dd1ce215e95ef382f8281f94eb6fab428f1c020bb2"
   },
   {
+    "id": "OAMD-2026-0006",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Laplacian energy of a tree from a connected core",
+    "field": "Spectral graph theory",
+    "one_line": "A known leaf-based lower bound for the Laplacian energy of trees gains an explicit extra term for every tree of diameter at least four.",
+    "topics": [
+      "laplacian-energy",
+      "trees",
+      "graph-eigenvalues",
+      "leaves",
+      "sharp-constants",
+      "golden-ratio"
+    ],
+    "lean_theorems": 85,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0006/",
+    "sha256sums": "09c6820a461e3f7ad58cb3b472e0edd3f7170fc8ba29bd3acd1b87bb185215c0"
+  },
+  {
     "id": "OAMD-2026-0007",
     "version": 1,
     "date": "2026-12-25",

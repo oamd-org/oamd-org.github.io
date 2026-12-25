@@ -1,0 +1,43 @@
+{
+  "id": "OAMD-2026-0006",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Laplacian energy of a tree from a connected core",
+  "field": "Spectral graph theory",
+  "one_line": "A known leaf-based lower bound for the Laplacian energy of trees gains an explicit extra term for every tree of diameter at least four.",
+  "summary": "Laplacian energy measures how widely the eigenvalues of a graph spread around their average. We prove a lower bound for trees of diameter at least four that needs only the number of vertices and two leaf counts: ℓ, and ℓ′ after all leaves are removed. It improves a published leaf bound. For many trees, especially long ones, other known bounds are stronger. So this is a verified note, not a discovery: the bound is correct and machine-checked, and large subdivided stars come arbitrarily close to equality.",
+  "topics": [
+    "laplacian-energy",
+    "trees",
+    "graph-eigenvalues",
+    "leaves",
+    "sharp-constants",
+    "golden-ratio"
+  ],
+  "targets": [
+    "OAMD.CoreEnergy.diameterBound",
+    "OAMD.CoreEnergy.coreBound",
+    "OAMD.CoreEnergy.leafBound",
+    "OAMD.CoreEnergy.weakBound",
+    "OAMD.CoreEnergy.sharpTree",
+    "OAMD.CoreEnergy.sharpLeading",
+    "OAMD.CoreEnergy.laplacianBasis"
+  ],
+  "origin": {
+    "text": "The Radenković–Gutman problem on trees of smallest Laplacian energy, and the lower bounds for trees in Ganie, Rather and Pirzada, On a conjecture of Laplacian energy of trees",
+    "url": "https://arxiv.org/abs/2107.09162"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra (Codex)",
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "b28d98917adcc438"
+}

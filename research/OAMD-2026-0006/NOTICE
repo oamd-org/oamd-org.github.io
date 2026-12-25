@@ -1,0 +1,39 @@
+OAMD mathematical research
+
+The Lean project uses leanprover/lean4:v4.37.0 and the dependencies pinned below.
+Obtain those packages separately. Their respective terms apply.
+The Lean distribution carries its own third-party notices.
+https://github.com/leanprover/lean4/tree/v4.37.0
+
+Cli · MIT, copyright (c) 2021 mhuisi
+https://github.com/leanprover/lean4-cli/blob/34f029c3662d55f9d83b8231c636030769aaa555/LICENSE
+
+LeanSearchClient · Apache-2.0
+https://github.com/leanprover-community/LeanSearchClient/blob/bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c/LICENSE
+
+Qq · Apache-2.0
+https://github.com/leanprover-community/quote4/blob/18f91fdfbd847b5caa9f53cab0431d61a070bb7e/LICENSE
+
+aesop · Apache-2.0
+https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/LICENSE
+
+batteries · Apache-2.0
+https://github.com/leanprover-community/batteries/blob/18769424d1fbdc9c879be31a1c59d2f3aa5622b1/LICENSE
+
+importGraph · Apache-2.0
+https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/LICENSE
+
+mathlib · Apache-2.0
+https://github.com/leanprover-community/mathlib4/blob/b19a33db3379b26e9dd8e640ee93c4f0548fca0a/LICENSE
+
+plausible · Apache-2.0
+https://github.com/leanprover-community/plausible/blob/a8bf4891aaf66ddc65658bd750547a9bf92d24e9/LICENSE
+
+proofwidgets · Apache-2.0
+https://github.com/leanprover-community/ProofWidgets4/blob/b73b2425e20b658d63cd5ae2ed30be6348834470/LICENSE
+
+PDF typesetting uses embedded Computer Modern Type 1 subsets from AMSFonts,
+copyright (c) 1997, 2009 American Mathematical Society, SIL Open Font License 1.1.
+Embedded faces: CMBX10, CMBX12, CMEX10, CMMI10, CMMI8, CMR10, CMR6, CMR8, CMSS10, CMSS8, CMSSBX10, CMSY10, CMSY8, CMTI10, CMTI12, CMTT10
+
+No toolchain, font or upstream library is redistributed here.

@@ -1,0 +1,15 @@
+# Laplacian energy of a tree from a connected core
+
+**Verified note** · Spectral graph theory · OAMD-2026-0006 · version 1 · 2026-12-25
+
+Laplacian energy measures how widely the eigenvalues of a graph spread around their average. We prove a lower bound for trees of diameter at least four that needs only the number of vertices and two leaf counts: ℓ, and ℓ′ after all leaves are removed. It improves a published leaf bound. For many trees, especially long ones, other known bounds are stronger. So this is a verified note, not a discovery: the bound is correct and machine-checked, and large subdivided stars come arbitrarily close to equality.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0006/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [The Radenković–Gutman problem on trees of smallest Laplacian energy, and the lower bounds for trees in Ganie, Rather and Pirzada, On a conjecture of Laplacian energy of trees](https://arxiv.org/abs/2107.09162).
+
+AI-generated. No human or peer review. No discovery is claimed.
