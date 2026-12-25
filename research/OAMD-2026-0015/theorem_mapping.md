@@ -42,7 +42,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal statements match the wording of the source. We compared them by hand.
+- That the formal statements match the wording of the source. AI systems compared them by reading both. No human has.
 - Inequality (2) and the plain-language reading of the bound.
 - That every single edge lies in exactly q triangles. Lean checks the total number.
 - That a field with q elements exists for every odd prime power q. This is a standard fact.

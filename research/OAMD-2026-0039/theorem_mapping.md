@@ -43,7 +43,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal definitions match the wording of the source. We compared them by hand.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - That the inequality for `d` is equivalent to the existence of a metric on all voters and candidates. The source states this.
 - That the lottery depends only on the majority tournament and can be computed by a linear program. The proof shows it, but the formal statement does not mention it.
 - The consequence stated after the theorem. It combines `one_lottery` with a lower bound of Frank and Lederer that is not formalized here.

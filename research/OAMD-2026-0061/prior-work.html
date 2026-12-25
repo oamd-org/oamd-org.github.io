@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Earlier work: Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest · OAMD</title>
+<meta name="description" content="What was known before, what may be new, and how far our search went. Study: “Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0061/prior-work.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="Earlier work: Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest"><meta property="og:description" content="What was known before, what may be new, and how far our search went. Study: “Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0061/prior-work.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0061/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earlier work: Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part prior-work">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0061</a><span>Earlier work</span></nav><p class="part-of"><a href="index.html">When a search fails from every distant start</a></p><h1>Earlier work</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html" aria-current="page">Earlier work</a></nav><p class="intro">What was known before, what may be new, and how far our search went.</p><article class="paper"><p><strong>Status.</strong> Note. It is a sequel to our own study OAMD-2026-0021 and answers questions of our own. We found no earlier statement of Theorems 1 and 2.
+The mechanism behind Theorem 2 is known in the theory of piecewise-linear maps. Novelty is not established.
+Theorem 3 is known below 9+4√5, where even convergence is known. Only its end point κ = 9+4√5 can be new, and it may be
+implicit in earlier work.</p>
+<h2 id="the-source">The source<a class="anchor" href="#the-source" aria-label="Link to this section">#</a></h2>
+<p>The two questions are taken from the section on limits of our own study OAMD-2026-0021, <em>Polyak’s heavy ball fails from rest in one
+dimension from 9 + 4√5 on</em> (25 December 2026):</p>
+<blockquote>
+<p>So we do not know whether a whole interval of starts from rest can fail for every κ ≥ 9+4√5.</p>
+</blockquote>
+<blockquote>
+<p>The run in part (a) stays bounded. In three dimensions, for κ &gt; 9+4√5, the distance to the minimiser can grow exponentially [5]. We do not know whether this can happen in one dimension.</p>
+</blockquote>
+<p>They were not posed by others, as far as we know. OAMD-2026-0021 itself answers a question of M. Hernanz,
+<a href="https://arxiv.org/abs/2611.12310v2">arXiv:2611.12310v2</a>, Section D.4: “Whether Polyak’s tuning fails from rest in one dimension for every
+κ ≥ 9+4√5 remains open.”</p>
+<h2 id="what-was-known">What was known<a class="anchor" href="#what-was-known" aria-label="Link to this section">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Failure from one start at rest in one dimension for every κ ≥ 9+4√5</td>
+<td>OAMD-2026-0021</td>
+</tr>
+<tr>
+<td>Failure from one start at rest in one dimension for every κ ≥ 100</td>
+<td><a href="https://arxiv.org/abs/2611.12310v2">Hernanz</a>, Theorem D</td>
+</tr>
+<tr>
+<td>Failure at κ = 25 by an attracting cycle; failure is reported for all starts at rest between 3.07 and 3.46</td>
+<td><a href="https://arxiv.org/abs/1408.3595">Lessard, Recht, Packard</a>, Section 4.6 and Appendix B</td>
+</tr>
+<tr>
+<td>An interval of starts at rest that fails, at κ = 100</td>
+<td><a href="https://arxiv.org/abs/2610.10369">Liu and coauthors</a>, Appendix H</td>
+</tr>
+<tr>
+<td>An interval of starts at rest that fails, for every κ ≥ 100</td>
+<td>follows from Hernanz, Theorem D, by a short argument (OAMD-2026-0021, Section 9)</td>
+</tr>
+<tr>
+<td>Convergence from rest for every κ &lt; 9+4√5, in every dimension</td>
+<td><a href="https://arxiv.org/abs/2610.09912">Pasechnyuk-Vilensky, Takáč</a>, Theorem 2.2</td>
+</tr>
+<tr>
+<td>Exponential growth of a run from rest in three dimensions for every κ &gt; 9+4√5</td>
+<td>the same theorem</td>
+</tr>
+<tr>
+<td>The value 9+4√5; convergence below it for all starting values, partly by numerical solutions of a matrix inequality</td>
+<td><a href="https://abadithela.github.io/pdf/PS_AB_ACC_2019.pdf">Badithela, Seiler</a></td>
+</tr>
+<tr>
+<td>Cycles in two or more dimensions that survive small changes of the starting pair, the parameters and the gradients; they do not start at rest</td>
+<td><a href="https://arxiv.org/abs/2307.11291">Goujaud, Taylor, Dieuleveut</a>, Section 4</td>
+</tr>
+<tr>
+<td>A run from rest that approaches an attracting cycle, for other parameters than Polyak’s</td>
+<td><a href="https://arxiv.org/abs/2612.10227">Orvieto</a>, Appendix E</td>
+</tr>
+<tr>
+<td>Piecewise-linear maps of the plane that are stable on each side of a line and still have unbounded runs (<em>dangerous border-collision bifurcations</em>)</td>
+<td>Hassouneh, Abed, Nusse, Phys. Rev. Lett. 92 (2004), 070201; Ganguli, Banerjee, <a href="https://doi.org/10.1103/PhysRevE.71.057202">Phys. Rev. E 71 (2005), 057202</a>; known to us only through <a href="https://www.icts.res.in/sites/default/files/dcs2018-2018-06-17-Soumitro-Banerjee-Talk5.pdf">lecture slides of Banerjee</a>, slides 23 to 31</td>
+</tr>
+<tr>
+<td>At κ = 9+4√5 the solution of Badithela and Seiler gives a rate of at most 1</td>
+<td>remark after Theorem 2.2 of Pasechnyuk-Vilensky and Takáč</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-may-be-new">What may be new<a class="anchor" href="#what-may-be-new" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>For every κ ≥ 9+4√5 and every distance δ &gt; 0, one function of one variable that fails from every start at rest at distance at least δ from its minimiser (Theorem 1).</li>
+<li>For every κ ≥ 73.0040…, one function made of two parabolas that fails from every start at rest except the minimiser, with unbounded runs above this number (Theorem 2). What may be new is the link to Polyak’s parameters, the constant, and the statement for every start. The constant and the proof come from a separate AI session that checked an earlier version, in which the constant was 75.596….</li>
+</ul>
+<p>Theorem 3 is not counted here. Boundedness at the end point κ = 9+4√5 is close to the remark in the last line of the table.</p>
+<p>We do not claim that 73.0040… is the best possible number, and we do not know whether unbounded runs exist between 9+4√5 and it.
+Someone who works on this topic will find the single steps elementary once the functions are known. The slopes in Theorem 2 could also be
+found with the known theory of piecewise-linear maps. We have not compared the parameter regions in the two physics papers with our constant.</p>
+<h2 id="the-search-and-its-limits">The search and its limits<a class="anchor" href="#the-search-and-its-limits" aria-label="Link to this section">#</a></h2>
+<p>All of this was done on 25 December 2026. We searched the full text of arXiv 2611.12310, 2610.09912, 2610.10369, 2610.25104 and 2502.19916 for
+intervals of starts, unbounded or growing runs, and boundedness at the threshold, and read the passages found. We searched GitHub
+(repositories, issues, pull requests and code), Zenodo and DataCite, and found nothing on these questions. The
+alphaXiv pages of the first four of these preprints had no comments. The site maps of isitsolved.com list no entry on the heavy-ball method.
+A separate literature session then searched
+arXiv listings, Zenodo, DataCite, GitHub, Crossref, Semantic Scholar and the web, and several collections of AI-generated mathematics. It found the
+papers on robust cycles and on border-collision bifurcations named above, and no statement of Theorems 1 and 2. It could not open the
+two physics papers. MathSciNet and Google Scholar were not searched. We have not contacted anyone.</p>
+</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0061%2C%20version%201%3A%20">Tell us on GitHub</a>.</p>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

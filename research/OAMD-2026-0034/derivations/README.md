@@ -7,7 +7,7 @@ $\zeta$ of $y$ is $\|x\|^2+\|y\|^2$. In other complex normed spaces the average 
 smaller. Li, Zhao and Li measured by how much, and found explicit bounds $B_p$ for the spaces
 $\ell_p$. They asked whether $B_p$ is the exact value in two dimensions. We prove that it is, for
 all finite $p$, on the side where the value was unknown. A sentence printed in 1988 can be read as saying
-otherwise for $p<2$. We explain why that reading is wrong and give a check by hand.
+otherwise for $p<2$. We explain why that reading is wrong and give a direct calculation.
 
 ## 1. The question
 
@@ -51,8 +51,9 @@ $$
 1\le p\le2:&\quad U(\ell_p^n)=2^{2/p-1},& 2^{1-2/p}&\le L(\ell_p^n)\le B_p,
 \end{aligned}
 $$
-and for $p>2$ they improved the upper bound to $(1+\frac n\pi\sin\frac\pi n)^{1-2/p}$ (Corollary 9.2). So one
-constant was known on each side of $p=2$, and the other was not.
+and for $p>2$ they improved the upper bound to $(1+\frac n\pi\sin\frac\pi n)^{1-2/p}$ (Corollary 9.2). At $p=1$ they improved the lower bound to $(1+\frac n\pi\sin\frac\pi n)^{-1}$ (Corollary 7.5).
+Older theorems together give $L(\ell_p^n)\ge K_p$ for $1\le p\le2$ and $U(\ell_p^n)\le K_p$ for $2\le p<\infty$, with the number $K_p$ of Section 6.
+This bound is closer for all $p<2$, and for $n=2$ also when $2<p\le8$. So one constant was known on each side of $p=2$, and the other was not.
 
 **The question.** Section 11 of [1], "Open problems for this work", begins:
 
@@ -79,8 +80,7 @@ $$
 \|x+e^{it}y\|^2=\sqrt{(2+2\cos t)^2+(2-2\cos t)^2}=2\sqrt2\,\sqrt{1+\cos^2t},
 $$
 and $\|x\|^2+\|y\|^2=\sqrt2+\sqrt2=2\sqrt2$. The quotient is therefore the mean of $\sqrt{1+\cos^2t}$ over a full turn,
-which is $B_4\approx1.2160$. Theorem 1 says that no pair in $\ell_4^2$ gives more. The upper bounds known before
-were $\sqrt2\approx1.4142$ and $\sqrt{1+2/\pi}\approx1.2793$.
+which is $B_4\approx1.2160$. Theorem 1 says that no pair in $\ell_4^2$ gives more. The upper bounds in [1] are $\sqrt2\approx1.4142$ and $\sqrt{1+2/\pi}\approx1.2793$. Older theorems together give the closer bound $K_4\approx1.2247$ (Section 6).
 
 ## 4. Proof
 
@@ -134,12 +134,11 @@ This proves $Q(x,y)\le B_p$. For $x=(1,1)$ and $y=(1,-1)$ we have
 $\|x+e^{it}y\|^2=2\,(u(\cos t)+u(-\cos t))^{1/r}$ and $\|x\|^2+\|y\|^2=2\cdot2^{2/p}$, so $Q(x,y)=2^{-2/p}I=B_p$.
 
 **The case $1\le p\le2$.** Now $\frac12\le r\le1$. The function $t\mapsto t^{1/r}$ is convex, and Minkowski's inequality for nonnegative
-pairs is reversed: $N(v+w)\ge N(v)+N(w)$. The angles, the substitutions and the identities are the same, and every
-inequality above changes direction. $\square$
+pairs is reversed: $N(v+w)\ge N(v)+N(w)$. The angles, the substitutions, the identities, the assumptions on $a$ and $b$ and the inequalities $2|x_j||y_j|\le S_j$, $u(a)\ge u(-b)$ and $u(b)\ge u(-a)$ are the same. Every other inequality above changes direction. $\square$
 
 ## 5. A printed remark that seems to say otherwise
 
-**The remark.** In 1988 Pavlović [2] studied averages of this kind. For a complex space $X$, an exponent $q$ and
+**The remark.** In 1988 Pavlović [2] studied averages of this kind. The following modulus is due to W. J. Davis, D. J. H. Garling and N. Tomczak-Jaegermann (J. Funct. Anal. 55 (1984), 110 to 150), whom we know through [2]. For a complex space $X$, an exponent $q$ and
 $\varepsilon\ge0$ put
 $$
 1+H_q^X(\varepsilon)=\inf\left\{\left(\frac1{2\pi}\int_0^{2\pi}\|x+e^{it}y\|^q\,dt\right)^{1/q}:\ \|x\|=1,\ \|y\|=\varepsilon\right\},
@@ -159,7 +158,7 @@ K_p=\left(\frac1{2\pi}\int_0^{2\pi}(1+\cos t)^{p/2}\,dt\right)^{2/p}.
 $$
 This number is smaller than $B_p$ for $p<2$ (Section 6). So the literal reading and Theorem 1 cannot both be true.
 
-**Which is right?** Theorem 1 is. The case $p=1$, $\varepsilon=1$ can be checked by hand, without Theorem 1. The literal reading says that for unit vectors
+**Which is right?** Theorem 1 is. The case $p=1$, $\varepsilon=1$ can be settled by a direct calculation, without Theorem 1. The literal reading says that for unit vectors
 $x,y\in\ell_1^2$ the mean of $\|x+e^{it}y\|^2$ has infimum
 $$
 \bigl(1+F_1(1)\bigr)^2=\left(\frac1{2\pi}\int_0^{2\pi}|1+e^{it}|\,dt\right)^2=\left(\frac4\pi\right)^2=\frac{16}{\pi^2}\approx1.6211 .
@@ -279,9 +278,8 @@ Dunkl–Williams constant.
 
 ## 9. Limits
 
-- For $n\ge3$ and $p>2$ not an even integer we do not know $U(\ell_p^n)$. The same holds for even $p=2k$ with $3\le n\le k$, and the first such case is
-  $p=6$, $n=3$. The value lies between $B_p$ and the smaller of $K_p$ and $(1+\frac n\pi\sin\frac\pi n)^{1-2/p}$. For $1\le p<2$ and $n\ge3$ we do not know
-  $L(\ell_p^n)$. It lies between $K_p$ and $B_p$.
+- For $n\ge3$ and $p>2$ not an even integer this study does not determine $U(\ell_p^n)$. The same holds for even $p=2k$ with $3\le n\le k$, and the first such case is
+  $p=6$, $n=3$. The value lies between $B_p$ and the smaller of $K_p$ and $(1+\frac n\pi\sin\frac\pi n)^{1-2/p}$. For $1\le p<2$ and $n\ge3$ this study does not determine $L(\ell_p^n)$. It lies between $K_p$ and $B_p$.
 - Steps 2 and 3 of the proof use that there are only two coordinates.
 - Problems (2) and (3) in Section 11 of [1] and the corresponding question for Schatten classes are not addressed.
 - We used version 1 of [1], the only version listed on 25 December 2026.

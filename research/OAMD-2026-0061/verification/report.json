@@ -1,0 +1,313 @@
+{
+ "id": "OAMD-2026-0061",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "17b36f2a5da000a17b6c8d999bd8f8a6dc0f8687ca207f4d40271d7575bc30b7",
+  "Audit.lean": "09ee98c0788efc19b5906621500ca3e03c831c33545e70f15b214f8aedd3b8e8"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 47,
+ "checked": 58,
+ "axioms": {
+  "OAMD.HeavyBallFarStarts.h4_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_start": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.parts_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.exists_run": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.lo_of_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.sl_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.start_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.sl.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.hi_mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.pl.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.InClass.strong": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.mid_of_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.bdd_core": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.InClass.diff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.hi_of_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.hi_of_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.threshold_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.bdd0": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.runs_bounded": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.every_start": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.mid_of_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.h4.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.Sq_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.Sq_coer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.params": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.lo_mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.quad_inClass": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_step": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_fails": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.realize": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.lo.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.hi.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.mid_of_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_lip": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.smul_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.interp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.inv_step": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_run": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.mid_mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.pl_lip": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.tangent_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.h4_tent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_neg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.Inv.le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.h4_fails": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.inv_no_limit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.fixed_point": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.h4_right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.start_right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.threshold": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.InClass.smooth": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.two_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.mid.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.far_starts_fail": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.Sq.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.lo_of_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.HeavyBallFarStarts.h4_lip": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 20.8,
+  "audit": 2.8,
+  "axioms": 2.6,
+  "replay": 466.2
+ }
+}

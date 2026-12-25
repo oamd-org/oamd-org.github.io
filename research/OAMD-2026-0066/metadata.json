@@ -1,9 +1,22 @@
 {
   "id": "OAMD-2026-0066",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Version 1 claimed too much. It said that this study adds the polygon statement of Section 4 for segments of different lengths. That statement already follows from a theorem of S. Borodachov, P. Boyvalenkov, P. Dragnev, D. Hardin, E. Saff and M. Stoyanova (arXiv:2412.07442, Theorem 7.1 and Corollary 7.5). We had missed their paper.",
+        "Together with Step 1 of our proof, their theorem also gives the value of the constant. Sections 4 and 8, the references and the page on earlier work now say so.",
+        "The study is now called a note and no longer a candidate discovery.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ",
   "field": "Functional analysis",
   "one_line": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ has a closed formula for every n; all-ones and the n-th roots of unity attain it.",
@@ -35,6 +48,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "7478e44771fe7a0b"
+  "novelty": "no discovery claimed",
+  "content_digest": "bcebdc6b25914b0b"
 }

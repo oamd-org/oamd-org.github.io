@@ -196,7 +196,7 @@
   },
   {
     "id": "OAMD-2026-0010",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -214,7 +214,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0010/",
-    "sha256sums": "4d8818b9e618175df620248069216c506af0c3ddab419beb695995dc93164473"
+    "sha256sums": "6f94745127590b5273d5fbf9515dbaef1de38d05e1280859257d6890cdd99167"
   },
   {
     "id": "OAMD-2026-0011",
@@ -284,13 +284,13 @@
   },
   {
     "id": "OAMD-2026-0015",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "Many triangles, small cliques, no induced four-cycle",
     "field": "Extremal graph theory",
-    "one_line": "Some graphs without induced four-cycles have more triangles than a bound known for a special class allows, answering a 2026 question negatively.",
+    "one_line": "Explicit graphs without induced four-cycles have more triangles than a bound known for a special class allows. Known theorems already imply that such graphs exist.",
     "topics": [
       "extremal-graph-theory",
       "triangle-density",
@@ -302,11 +302,11 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0015/",
-    "sha256sums": "b1c5ec18425fcf7534a8df85da5342b25367c961528dcbf5189c816536485efe"
+    "sha256sums": "c2482b0bda4c639bb072bbb7d3d25b8ea6b802afba04a46744c2e85165ada9c0"
   },
   {
     "id": "OAMD-2026-0017",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -324,7 +324,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
-    "sha256sums": "9795ffa69e145e02d1220d9124b44a544a14f156c17069db9e698144f116609e"
+    "sha256sums": "5954396d7ef839c7af7cd4345ac345e316ac049de65328e44e7425b9328c8389"
   },
   {
     "id": "OAMD-2026-0018",
@@ -438,7 +438,7 @@
   },
   {
     "id": "OAMD-2026-0024",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -456,7 +456,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
-    "sha256sums": "11070418b7787bb1e51f9b970b1b80b01971b0a43484948c2fc9d026829c3aec"
+    "sha256sums": "6422b8a6409e0bccb790206222ffb59849e9f72c417b160ee857ecd4152be765"
   },
   {
     "id": "OAMD-2026-0025",
@@ -590,7 +590,7 @@
   },
   {
     "id": "OAMD-2026-0031",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -607,7 +607,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0031/",
-    "sha256sums": "c48896263723947ce999088cf1ef0cda5b8471c3860b4e65b8085d4ec7bad5d6"
+    "sha256sums": "16e6dcba25d0db1e79feee9c0cc3e441fa2f123370f737baf915cb374f05c68d"
   },
   {
     "id": "OAMD-2026-0032",
@@ -633,13 +633,13 @@
   },
   {
     "id": "OAMD-2026-0034",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
     "title": "The circular von Neumann–Jordan constant of the complex ℓₚ plane",
     "field": "Functional analysis",
-    "one_line": "On the complex ℓₚ plane, the Hadamard bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant.",
+    "one_line": "On the complex ℓₚ plane, the explicit bound of Li, Zhao and Li is the exact upper (2≤p<∞) and lower (1≤p≤2) circular von Neumann–Jordan constant.",
     "topics": [
       "banach-spaces",
       "geometric-constants",
@@ -651,7 +651,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0034/",
-    "sha256sums": "a89b27e2664f68a33ac2bc8a515d6419656da705e782516e033fc3e7365c8b8a"
+    "sha256sums": "0a134ad73cffcc4fdc6fd19a37738431a04b360cd1de96ceb470bff0222c145e"
   },
   {
     "id": "OAMD-2026-0035",
@@ -722,7 +722,7 @@
   },
   {
     "id": "OAMD-2026-0039",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -740,7 +740,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0039/",
-    "sha256sums": "14d0a5037326b67ab38fbfbd4153a5af9b597ba9ef4cd53cc9649fc8042433c2"
+    "sha256sums": "cf05cde306d28a7c5e242898b0e509d7d4029b10e4339aae82e03140f505667f"
   },
   {
     "id": "OAMD-2026-0042",
@@ -788,7 +788,7 @@
   },
   {
     "id": "OAMD-2026-0045",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -806,7 +806,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0045/",
-    "sha256sums": "aec62e965ba4d6396fe1da2a3c340562c0f39a514794bc75afb983478305efc5"
+    "sha256sums": "5779e6cada6e7e58055c7608e8a5762e98d0d7af574a28671465e81fac9cd5b2"
   },
   {
     "id": "OAMD-2026-0046",
@@ -855,7 +855,7 @@
   },
   {
     "id": "OAMD-2026-0048",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -874,7 +874,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0048/",
-    "sha256sums": "d3b7d98772cac1686502aaf61ccf483b2d90c2c353a1c595f45b174cb6f3292a"
+    "sha256sums": "5bfa8385e7f1c29ee106ebae4f19a09901b983a2c30d4e877e1789cd41fda137"
   },
   {
     "id": "OAMD-2026-0049",
@@ -923,7 +923,7 @@
   },
   {
     "id": "OAMD-2026-0052",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "note",
@@ -941,7 +941,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0052/",
-    "sha256sums": "3814422cb588cd53b30beeb58f9ec34c9b747cc4c55bb98cc938e2df6c1f63bd"
+    "sha256sums": "4f95dd5aa143dcc8557af380efead03cdf932ffcd3c0bf812a18a7984e732481"
   },
   {
     "id": "OAMD-2026-0053",
@@ -1054,6 +1054,28 @@
     "sha256sums": "2eed344845d5f0db647a75f0450c7ea3f2036b9ae2fdb473c28b533f17aa8aa0"
   },
   {
+    "id": "OAMD-2026-0061",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Polyak's heavy ball in one dimension can fail from every distant start at rest",
+    "field": "Optimization",
+    "one_line": "For every condition number ≥ 9+4√5, one smooth strongly convex function of one variable makes Polyak's heavy ball fail from all distant starts at rest.",
+    "topics": [
+      "optimization",
+      "heavy-ball-method",
+      "momentum",
+      "limit-cycles",
+      "counterexample"
+    ],
+    "lean_theorems": 47,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0061/",
+    "sha256sums": "e044ff692d8f4ba11308bffa9e0d04498d82db4292fba34790818257497d117a"
+  },
+  {
     "id": "OAMD-2026-0062",
     "version": 1,
     "date": "2026-12-25",
@@ -1142,10 +1164,10 @@
   },
   {
     "id": "OAMD-2026-0066",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
-    "kind": "discovery",
+    "kind": "note",
     "title": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ",
     "field": "Functional analysis",
     "one_line": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ has a closed formula for every n; all-ones and the n-th roots of unity attain it.",
@@ -1161,7 +1183,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0066/",
-    "sha256sums": "a4a92ddbb5952624e13e307692d385c5a578557f9e5a8d637d90fae204650554"
+    "sha256sums": "883087508c85619f715893aec1c7804ef7e239bac458b4b5d316e1ce5799c162"
   },
   {
     "id": "OAMD-2026-0067",

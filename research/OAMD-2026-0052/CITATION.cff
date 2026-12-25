@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The zero forcing number of every power of a cylinder"
 abstract: "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? We answer this for all powers of cylinders, that is, of grids whose rows are closed up to circles. For small powers the number is k·min(2b, ℓ). Lean checks the complete theorem. This naturally continues our study of rectangular grids and a 2026 paper by Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker. We know no source that asks this."
-version: "OAMD-2026-0052-v1"
+version: "OAMD-2026-0052-v2"
 date-released: "2026-12-25"
 keywords:
   - "zero-forcing"

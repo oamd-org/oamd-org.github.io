@@ -16,7 +16,7 @@ This is an unlabelled remark: the paper does not present it as a problem, a ques
 ## What belongs to others
 
 - **The inequality and the induction** are Snellman's. The paper also reports a Lean proof of the inequality.
-- **The equality case for k = 2** is Example 2 of the paper. Theorem A is new only for k ≥ 3, and for k = 2 the loss term is only an
+- **The equality case for k = 2** is Example 2 of the paper. Theorem A adds something only for k ≥ 3, and for k = 2 the loss term is only an
   identity. For k = 3 the paper's second proof, with eigenvalues, leads to the equality cases with little extra work.
 - **The theorem on clique weights** and the description of the set where an extremal weight is positive are due to V. T. Sós and
   E. G. Straus, [Extremals of functions on graphs with applications to graphs and hypergraphs](https://real.mtak.hu/110470/) (1982),

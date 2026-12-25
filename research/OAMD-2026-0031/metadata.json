@@ -1,13 +1,24 @@
 {
   "id": "OAMD-2026-0031",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said that one property can be checked \"by hand\". A reader could think that a person did this. It now says that a pocket calculator is enough to check it.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "An exact gain curve for a switched linear system, and a gain jump in the plane",
   "field": "Control theory",
   "one_line": "One planar switched system has worst-case gain exactly τ/sinh τ at dwell time τ>0; another's gain jumps from infinity to 1.",
-  "summary": "Let g(τ) be the worst-case gain of a switched linear system whose modes must each last at least τ. In 2004 Hespanha asked whether g is convex, smooth or continuous. A preprint by Sen Cao (December 2026) answered first: all three can fail. This note adds simple planar examples. In one, g(τ) = τ/sinh τ for τ > 0, which is not convex, as a hand computation shows. In the other, g is infinite below a prescribed T and equal to 1 from T on. Lean checks both.",
+  "summary": "Let g(τ) be the worst-case gain of a switched linear system whose modes must each last at least τ. In 2004 Hespanha asked whether g is convex, smooth or continuous. A preprint by Sen Cao (December 2026) answered first: all three can fail. This note adds simple planar examples. In one, g(τ) = τ/sinh τ for τ > 0, which is not convex. A pocket calculator can confirm this. In the other, g is infinite below a prescribed T and equal to 1 from T on. Lean checks both.",
   "topics": [
     "switched-systems",
     "dwell-time",
@@ -36,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e2e71d75a793cb61"
+  "content_digest": "3eaca5bbf39c62e6"
 }

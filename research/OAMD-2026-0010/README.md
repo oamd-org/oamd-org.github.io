@@ -1,8 +1,8 @@
 # A counterexample to a conjecture on tight saturated hypergraphs
 
-**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 2 · 2026-12-25
+**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 3 · 2026-12-25
 
-A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. Our smallest example joins two complete blocks of five vertices by one edge. What matters is which splits occur among the bridges, not only whether a bridge exists. For r ≥ 3 we do not settle the case k = r−1.
+A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. One example joins two complete blocks of five vertices by one edge. The existence of a bridge alone does not decide the question. For r ≥ 3 we do not settle the case k = r−1.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0010/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -16,6 +16,13 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The summary said that what matters is which splits occur among the bridges. That is still too much: two hypergraphs can have the same splits and different hosts. The summary now says only that the existence of a bridge does not decide the question.
+- One sentence in Section 5 spoke of what a single bridge does. Our lemma is about all bridges together, and the sentence now says what the lemma gives.
+- Section 11 said that we do not claim ten to be the smallest number of vertices of a counterexample. A reader could take this for an open question. This study does not look at the question, and the text now says so.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - The summary said that what matters is how a bridge is split. That was misleading: in our example a bridge split three against one would not save the conjecture either. What matters is which splits occur among the bridges. The subtitle of the PDF and the page on earlier work are corrected in the same way.
@@ -24,4 +31,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v2/research/OAMD-2026-0010), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)

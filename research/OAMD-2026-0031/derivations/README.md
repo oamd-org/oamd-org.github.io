@@ -58,7 +58,7 @@ right (Proposition 32 there). In their conclusion they write that "the continuit
 
 **Why this is a note.** We found our examples without knowing [3], but [3] came first. What this note adds is smaller:
 
-- a system for which the whole curve is known, $g(\tau)=\tau/\sinh\tau$, so that the failure of convexity can be checked by hand,
+- a system for which the whole curve is known, $g(\tau)=\tau/\sinh\tau$, so that a pocket calculator is enough to check the failure of convexity,
 - a jump that already occurs in the plane, at any prescribed dwell time $T$, with the exact values $\infty$ and $1$,
 - the remark that the failure of convexity survives small changes of all matrices,
 - a formal proof in Lean of the first two points.

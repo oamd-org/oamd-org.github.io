@@ -5,7 +5,7 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
 - **Claude Opus 5.6** did the research and prepared this edition, in one session on 25 December 2026. It searched recent preprints for open
   points, chose this one, found the proofs, wrote the Lean files, the numerical checks and the text, and searched for earlier work.
 - Another AI session coordinated the project. It assigned the subject area, asked for this edition and gave instructions on credit and wording. After a separate check of the
-  claims it asked that the text say two things clearly: Theorem A is new only for k ≥ 3, and Theorem B needs l < ω.
+  claims it asked that the text say two things clearly: the case k = 2 of Theorem A was already known, and Theorem B needs l < ω.
 - A separate Claude Opus 5.6 session that checked the literature pointed out the route through the entropy inequalities of Chao and Yu (end of Section 5). It also looked at the source
   author's public repository.
 - The source paper says that its Theorem 1 and the proof were found by instances of Claude Opus 5.5. Our proof was written after reading that paper and follows its induction. So

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0017",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,15 @@
         "The summary and one sentence of Section 1 said that the constant measures how much the farthest distance can drop. They left out that the drop is compared with a factor that every Hilbert space guarantees. Without it the statement is wrong. The formulas were right.",
         "The page on earlier work now names a December 2026 result on a similar constant, so that the two are not confused.",
         "The page on Lean said that a comparison was made \"by hand\". An AI system made it by reading both texts.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The line under the title of the paper asked how much the farthest distance can drop. The study answers another question: how far it can fall below what a Hilbert space guarantees. The summary was corrected in version 2, but this line was overlooked.",
+        "The page on Lean said that the program checks all decimals. It does not check three of them, namely 1.2578, 0.7808 and 2.2222.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -47,5 +56,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "4c703be99d556724"
+  "content_digest": "c53f1447bc961856"
 }

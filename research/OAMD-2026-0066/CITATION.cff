@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ"
 abstract: "Fix two vectors x and y of n complex numbers, with length the sum of absolute values. Rotate y through a full turn and average the squared length of x+y. In a Hilbert space the average is always ‖x‖²+‖y‖². Here it can be smaller. Li, Zhao and Li bounded the smallest factor from both sides in 2026. They did not pose the exact value as a question. We give it for every n: 1 for n=1, about 0.818 for n=2, then decreasing towards 8/π²≈0.811."
-version: "OAMD-2026-0066-v1"
+version: "OAMD-2026-0066-v2"
 date-released: "2026-12-25"
 keywords:
   - "banach-spaces"

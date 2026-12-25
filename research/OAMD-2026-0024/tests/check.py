@@ -1,8 +1,9 @@
 """Two independent checks for powers of small grids. Python standard library only.
 
 Part 1 finds the zero forcing number by exhaustive search. If u_1 -> w_1, ..., u_m -> w_m are the forces of a complete
-run, then read backwards each u_i has a neighbour (its w_i) outside the closed neighbourhoods of u_m, ..., u_{i+1}.
-Conversely every sequence with this property can be read backwards as a run that starts from the other n - m vertices.
+run in order, then each u_i has a neighbour (its w_i) outside the closed neighbourhoods of u_1, ..., u_{i-1}.
+Conversely, read a sequence with this property backwards and let w_i force u_i. This is a run that starts from the
+n - m vertices other than u_1, ..., u_m.
 So Z = n - (length of a longest such sequence), and the search only needs to remember the union of the
 closed neighbourhoods used so far.
 

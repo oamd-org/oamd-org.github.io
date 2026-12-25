@@ -46,6 +46,6 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - Theorem 3 on real symmetric matrices. It is a written proof.
 - The examples and the matrix with four rows in Sections 3 and 4.
 - The remarks after Theorem 2: that the power is complete from k = b+ℓ−2 on, and that the condition in Theorem 1 cannot be relaxed.
-- That the formal definitions match the wording of the source. We compared them by hand.
+- That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - The search over small grids. The program `tests/check.py` does it.
 - Novelty, credit and the text itself.

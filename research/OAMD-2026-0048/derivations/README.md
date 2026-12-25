@@ -41,7 +41,7 @@ On the equality cases in general the paper says this (Remark 7, p. 8, at the end
 
 This is an unlabelled remark: the paper does not present it as a problem, a question or a conjecture.
 For $k=2$ the paper does settle the point. Its Example 2 says that equality holds exactly for constant $u$. We determine the
-equality cases for all $k$, and this is new only for $k\ge3$.
+equality cases for all $k$, and this adds something only for $k\ge3$.
 
 **Why it matters.** The theorem of Motzkin and Straus [2] links the largest clique of a graph to the
 maximum of a quadratic form, and it gives a short proof of Turán's theorem. In 1982 Sós and Straus [3]
@@ -75,7 +75,7 @@ Theorems B and C are consequences of Theorem A. They are stated in Sections 5 an
 
 | Result | Content | Status |
 |---|---|---|
-| Theorem A | equality cases of (1), new only for $k\ge3$ | written proof, checked in Lean |
+| Theorem A | equality cases of (1), added for $k\ge3$ | written proof, checked in Lean |
 | Theorem A′ | loss term | written proof, checked in Lean |
 | Theorem B | all extremal weights of Sós and Straus | **written proof only** |
 | Theorem C | all extremal coloured families | **written proof only** |

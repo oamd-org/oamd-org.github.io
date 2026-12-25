@@ -219,7 +219,7 @@ $$
 
 **Step 1. The matrix of $g_1$ is positive semidefinite.** This is the case if $\beta>0$ and $\beta\gamma\ge\eta^2$. The second condition is the same as
 $(\beta+\eta)^2\le2m\beta$, where $\beta+\eta=\frac{m+1}m+m(m-1)\delta$. For each $m$ from $2$ to $15$ it follows from a short list of inequalities
-between rational numbers: they confine $w$ to an interval that ends at some $W$, and show that the condition holds for all $w\le W$. They also give $2w\le m-1$, so Step 1 of Section 4 applies. Lean checks all fourteen cases.
+between rational numbers: they confine $w$ to an interval that ends at some $W$, and show that the condition holds for all $w\le W$. They also give $2w\le m-1$, so Step 1 of Section 4 applies. Lean checks all fourteen cases. The numbers are in the lemmas `good_1` (for $m=2$) to `good_14` (for $m=15$) of `lean/Main.lean`.
 
 **Step 2. Centre and norm.** The gradients at $0$ add up to zero. For strictly feasible $y$, $-\log g_i(y)\ge1-g_i(y)$, and the sum of the right
 sides is $\frac12(\beta t^2+2\eta ts+\gamma s^2)\ge0$. So $0$ is the analytic centre. Expanding gives $|y|^2=\frac{m+1}m\big(t^2+(m^2-1)s^2\big)$.
@@ -243,7 +243,7 @@ $$
 $$
 
 **Remark (dimension; written only).** The value is the same in every fixed dimension $n\ge2$: add coordinates $z$, subtract $\frac{m+1}{2m}|z|^2$ from $g_1$ and leave $q$ unchanged.
-For $n=1$ the line search covers all of $F$, so the method is exact.
+For $n=1$ the method is exact: if $\hat x\ne\bar x$, the line search covers all of $F$, and if $\hat x=\bar x$, then $\bar x$ is a minimiser of $q$ inside the ellipsoid, hence on the whole line.
 
 **Why 15.** At the minimiser of $\varphi_m$ the condition of Step 1 fails numerically for $m=16$ and $m=17$. So this instance is no longer available there.
 
@@ -294,7 +294,7 @@ Written only: Theorem 3, the second sentence of Theorem 2 as a separate statemen
   Theorem 3 of [3]. The larger inner ellipsoid, the line search, the bounds $1/m^2$ and $3/10$, and the question are due to Zhang and Xia [1]. Our proof of Theorem 1 follows the plan of their
   Appendix A, which treats $m=2$: multiplier, inequality for the segment, balancing the two ends. What we add is the line lemma and the exact optimisation over $w$ for $m\ge3$. For $m=2$ the inequality for the segment is in [1] and the exact optimisation is in [2].
 - **Two constraints.** Wang [2] keeps the ratio variable in the same plan and obtains the sharp constant for $m=2$. That preprint also gives a planar instance which
-  attains it. It is our instance for $m=2$ in other coordinates. It goes further than we do for $m=2$ in one respect: it shows that the constant is still the infimum, but not attained, when both matrices are positive definite.
+  attains it. It is our instance for $m=2$ in other coordinates. It goes further than we do for $m=2$ in two respects. It writes the constant as a rational expression in a root of an explicit polynomial of degree five. It also shows that the constant is still the infimum, but not attained, when both matrices are positive definite.
   It does not treat $m\ge3$ and has no formal proof.
 - *A remark on a formula.* For a segment whose ends lie on two different constraints, Appendix A of [1] and Lemma 2 of [2] use the term $-2(p-b)\xi$. The formulas given
   there for the two constraints lead to $-2(p+b)\xi$ instead. The inequality they derive is nevertheless true, but it needs the additional fact that the second curvature is nonnegative. Step 2 of Section 4 is a complete proof.

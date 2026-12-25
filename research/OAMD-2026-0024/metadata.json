@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0024",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,17 @@
         "We said that others had noticed that the printed conjecture fails for all grids with more rows than columns. They recorded one such grid, with three rows and two columns, and the text now says so.",
         "Section 10 now credits the bound by the pathwidth to Aazami and to Barioli and coauthors, and it describes correctly which cases two known routes do not reach: the largest values of k, also on long grids.",
         "Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker say that their values for powers of paths and cycles can be read off from earlier work on matrices. We had credited these values to them alone. The text and the page on earlier work now say it as they do.",
+        "The page on earlier work now says that Theorem 3 was known for grids with one row.",
+        "A comment in the check program described the search in the wrong order, and the text called an example \"the smallest case\", which it is not. The program itself and its results were right.",
+        "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -47,5 +58,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "930012b7b6bb8d51"
+  "content_digest": "3877b1a22383dc09"
 }

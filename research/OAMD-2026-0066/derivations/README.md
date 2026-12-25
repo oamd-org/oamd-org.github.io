@@ -103,8 +103,7 @@ to a constant, as it is for a disk. With more sides it comes closer to a disk. T
 
 **A conjecture of Linhart.** In 1988 Linhart [4] studied the variance of the width of zonotopes. A zonotope is a sum of $n$ segments in $d$-dimensional space. He called it *regular* if the segments have equal lengths,
 any two of them span lines at the same angle, and the directions are balanced (they form a so-called eutactic star). He proved that regular zonotopes have the smallest variance among all zonotopes spanned by $n$ segments of the same length. He conjectured
-that this remains true if the lengths may differ and only their sum is fixed. In the plane the only regular zonotopes in his sense are the square ($n=2$) and the regular hexagon ($n=3$). The statement above contains the planar case of his conjecture, and
-for $n\ge4$ it goes beyond it.
+that this remains true if the lengths may differ and only their sum is fixed. In the plane the only regular zonotopes in his sense are the square ($n=2$) and the regular hexagon ($n=3$). The statement above contains the planar case of his conjecture. For all $n$ and all lengths it also follows from a theorem of Borodachov and others [6], see Section 8.
 
 ## 5. Proof of (a)
 
@@ -229,9 +228,9 @@ infinite-dimensional space $L_1(\mu)$, and [2] shows by a direct argument that i
 
 A specialist would find the single steps familiar. Step 1 replaces each coordinate by an extreme one. Steps 2 and 3 are the Cauchy–Schwarz inequality on arcs and the concavity of one function of one variable.
 The polygon statement in Section 4 is known when all segments have the same length: for $n=2,3$ by Linhart [4], and for every $n$ as a short consequence of a theorem of Cohn and Kumar [5, Theorem 1.2] on regular polygons as configurations of least energy. For segments of different lengths
-we found it only as the conjecture of Linhart, for $n=2,3$. What this study adds is the case of different lengths, the exact constant for all $n$, with the pairs that attain it, and a Lean proof of the value.
+it follows from a theorem of Borodachov, Boyvalenkov, Dragnev, Hardin, Saff and Stoyanova [6, Theorem 7.1 and Corollary 7.5] on energies of weighted point sets on spheres. They do not mention zonotopes or Linhart. We learned of [6] after our proof was written. With Step 1 it also gives part (a), by a different proof. What this study adds is the reduction in Step 1 for every $n$ (for $n=2$ the idea is in [2]), the exact constant for all $n$, with the pairs that attain it, a direct proof, and a Lean proof of the value.
 
-We found no earlier statement of the formula. Novelty is not established. There may be parallel work that we cannot see.
+This is a verified note, and we claim no discovery. We found no earlier statement of the formula. Novelty is not established. There may be parallel work that we cannot see.
 
 ## 9. Limits
 
@@ -255,3 +254,6 @@ We found no earlier statement of the formula. Novelty is not established. There 
 
 [5] H. Cohn and A. Kumar. *Universally optimal distribution of points on spheres.* Journal of the American Mathematical Society 20 (2007), 99–148.
 [arXiv:math/0607446](https://arxiv.org/abs/math/0607446).
+
+[6] S. V. Borodachov, P. G. Boyvalenkov, P. D. Dragnev, D. P. Hardin, E. B. Saff and M. M. Stoyanova. *Bounds on energy and potentials of discrete measures on the sphere.* Expositiones Mathematicae 44 (2026), no. 1, 125712,
+[doi:10.1016/j.exmath.2025.125712](https://doi.org/10.1016/j.exmath.2025.125712). We read the preprint [arXiv:2412.07442v1](https://arxiv.org/abs/2412.07442v1).

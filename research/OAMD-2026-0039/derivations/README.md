@@ -48,8 +48,7 @@ median distortion at most $4-1/m$. Their conclusion (Section 8, page 24, version
 > "This leaves a small gap, and closing this gap could be of interest, in particular if it leads to new interesting
 > voting rules or insights."
 
-The main subject of [1] is a wider family of cost measures and a link to a famous open problem about directed
-graphs. We say nothing about those parts.
+The main subject of [1] is a wider family of cost measures, the percentiles of the distances, and a link to a famous open problem about directed graphs. One rule in [1] has the factor $4-1/m$ for the median and also for every higher percentile. Part 4 of our theorem improves this factor for the same percentiles. We say nothing about the open problem.
 
 **The same question for the total distance.** Frank and Lederer [4] study the expected *total* distance. They look at rules that
 use only the majority relation, that is, for any two candidates which of them more voters rank higher, or that there is a tie. They show that such a rule has distortion at least
@@ -203,8 +202,7 @@ $$
 $$
 The lottery was found from the tournament alone, before any metric was chosen. It can be computed with one linear program. This proves Part 1. $\square$
 
-**Step 6. Other costs.** Steps 2 and 5 use Step 1 and nothing else about the median. So it is enough to prove Step 1 for the other costs. For the $t$-th smallest distance with $t>n/2$ the proof of
-Step 1 is the same, because $Q$ again contains more than half of the voters. For the total distance $D(c)=\sum_vd(v,c)$ we show, following [4, Proposition 1]: if $a\to b$, then $D(a)\le D(b)+2D(o)$ for
+**Step 6. Other costs.** Steps 2 and 5 use Step 1 and nothing else about the median. So it is enough to prove Step 1 for the other costs. For the $t$-th smallest distance with $t>n/2$ the proof of Step 1 is the same, with the $t$-th smallest distance to $o$ as $r$. Now $Q$ contains at least $t$ voters. This is more than half of all voters, and at the end all of $Q$ is within $(1+2\ell)r$ of $a$. For the total distance $D(c)=\sum_vd(v,c)$ we show, following [4, Proposition 1]: if $a\to b$, then $D(a)\le D(b)+2D(o)$ for
 every candidate $o$. Along a path with $\ell$ arrows this gives $D(a)\le(1+2\ell)D(o)$.
 
 Let $A$ be the set of voters who rank $a$ above $b$. It contains at least half of the voters. Let $w\in A$ have the smallest $d(w,o)$ in $A$, and call this number $\mu$. For $v\in A$ we have $d(v,a)\le d(v,b)$. For $v\notin A$
@@ -248,7 +246,7 @@ lottery with probabilities $\frac29,\frac19,\frac39,\frac39$ costs at most $\fra
 | 2 | 5, 7, 1, 3 | $(10+7+3+9)/9=29/9$ |
 | 3 | 3, 5, 5, 1 | $(6+5+15+3)/9=29/9$ |
 
-Candidate $1$ is covered by candidate $2$, and it is $7$ away in this bound. The lottery uses it nevertheless. The rules in [1] and [2] use uncovered candidates only.
+Candidate $1$ is covered by candidate $2$, and it is $7$ away in this bound. The lottery uses it nevertheless. The rules for the median in general metric spaces in [1] and [2] use uncovered candidates only.
 
 ## 7. What Lean checks
 
@@ -268,8 +266,7 @@ lottery depends only on the tournament, and the consequence after the theorem, w
 
 The question about the median, the definitions, the lower bound for odd $m$ with its construction, and the bound $4-1/m$ are due to Kizilkaya, Kalayci, Kempe and Micha [1].
 
-Frank and Lederer [4] treat the total distance. They bound the cost of $a$ by $1+2\ell$ times the cost of $o$, where $\ell$ is the length of a shortest path in the majority relation, and they reduce the best rule that uses only
-this relation to a game with these costs. So the game behind our payoff $S$ is theirs, except that we do not count paths with more than three arrows. The lower bounds for the total distance and the cases $m=3,5,7,9$ are also theirs.
+Frank and Lederer [4] treat the total distance. They bound the cost of $a$ by $1+2\ell$ times the cost of $o$, where $\ell$ is the length of a shortest path in the majority relation, and they show that the best rule that uses only this relation makes the largest expected cost of this kind as small as possible. This is the game behind our payoff $S$, although they do not call it a game. The only difference is that we do not count paths with more than three arrows. The lower bounds for the total distance and the cases $m=3,5,7,9$ are also theirs.
 
 The use of the uncovered set and of an optimal lottery on the majority tournament goes back to the rule *Uncovered Set Min-Cover* of Anshelevich and Postl [2]. Their proof already uses the costs $1,3,5$. The bounds by $3$ and $5$ along one and two arrows are due to Anshelevich, Bhardwaj, Elkind, Postl and
 Skowron [3]. We know [3] only through [1], [2] and [4].
@@ -281,8 +278,8 @@ We found no earlier proof. Novelty is not established.
 
 ## 9. Limits
 
-- For even $m\ge4$ the exact value for the median is open here. The bounds in Part 3 differ by $3/(m(m-1))$.
-- For percentiles above the median, better bounds than ours may hold. The questions of [1] about them remain as they are.
+- For even $m\ge4$ the exact value for the median is open here. The later study OAMD-2026-0065 treats it. The bounds in Part 3 differ by $3/(m(m-1))$.
+- For high percentiles, better bounds than ours are known. The paper [1] has the factor $6-3\alpha$ for the $\alpha$-percentile and the factor $3-2/m$ for the largest distance. Its open questions about percentiles above the median remain as they are.
 - For the total distance, rules that use the full rankings can have distortion below $3$ (see [1]). By [1], such rules have unbounded median distortion.
 - We do not claim that our lottery is the best one for each single election.
 

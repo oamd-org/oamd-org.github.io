@@ -1,0 +1,37 @@
+{
+  "id": "OAMD-2026-0061",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Polyak's heavy ball in one dimension can fail from every distant start at rest",
+  "field": "Optimization",
+  "one_line": "For every condition number ≥ 9+4√5, one smooth strongly convex function of one variable makes Polyak's heavy ball fail from all distant starts at rest.",
+  "summary": "A sequel to our study OAMD-2026-0021, on two questions of our own. That study showed that Polyak's heavy-ball method with its classical parameters can fail from one special start at rest, for every condition number from 9+4√5 (about 17.94) on. Here one function fails from every start beyond any chosen distance from the minimiser. From 73.0041 on, two joined parabolas make every start fail except the minimiser. Beyond that number the runs are unbounded. Up to 9+4√5 all runs are bounded. In between, unbounded runs remain open.",
+  "topics": [
+    "optimization",
+    "heavy-ball-method",
+    "momentum",
+    "limit-cycles",
+    "counterexample"
+  ],
+  "targets": [
+    "OAMD.HeavyBallFarStarts.far_starts_fail",
+    "OAMD.HeavyBallFarStarts.every_start",
+    "OAMD.HeavyBallFarStarts.runs_bounded"
+  ],
+  "origin": {
+    "text": "OAMD-2026-0021, section on limits: \"we do not know whether a whole interval of starts from rest can fail for every κ ≥ 9+4√5\", and whether runs can grow without bound in one dimension.",
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0021/"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "97c592a3bd31be98"
+}

@@ -28,7 +28,7 @@ F. Frank and P. Lederer, The Metric Distortion of Randomized Social Choice Funct
 | Such rules have distortion at least 4 − 3/m for odd m, and at least 4 − 3/(m−1) for even m, by adding a candidate who loses to everybody | Theorem 1 |
 | The bound 4 − 3/m is attained for odd m ≤ 9, by computer | Remark 2 |
 
-So the game behind our proof was known, and the values for m = 3, 5, 7, 9 were known for the total distance. With the bound for paths, the same computer result gives our upper bound for the median for these m. We found this paper only
+So the problem behind our proof was known, although Frank and Lederer do not describe it as a game, and the values for m = 3, 5, 7, 9 were known for the total distance. With the bound for paths, the same computer result gives our upper bound for the median for these m. We found this paper only
 after we had our proof. An expert who knows both papers may see the median result for m ≤ 9 at once.
 
 ## What else belongs to others

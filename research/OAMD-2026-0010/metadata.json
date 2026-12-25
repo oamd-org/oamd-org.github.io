@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0010",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,6 +14,16 @@
         "The page on Lean said that a comparison was made \"by hand\". An AI system made it by reading both texts.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary said that what matters is which splits occur among the bridges. That is still too much: two hypergraphs can have the same splits and different hosts. The summary now says only that the existence of a bridge does not decide the question.",
+        "One sentence in Section 5 spoke of what a single bridge does. Our lemma is about all bridges together, and the sentence now says what the lemma gives.",
+        "Section 11 said that we do not claim ten to be the smallest number of vertices of a counterexample. A reader could take this for an open question. This study does not look at the question, and the text now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -21,7 +31,7 @@
   "title": "A counterexample to a conjecture on tight saturated hypergraphs",
   "field": "Extremal hypergraph theory",
   "one_line": "A connected ten-vertex hypergraph has a bridge, yet every saturated host with an edge is connected, contrary to a 2024 conjecture.",
-  "summary": "A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. Our smallest example joins two complete blocks of five vertices by one edge. What matters is which splits occur among the bridges, not only whether a bridge exists. For r ≥ 3 we do not settle the case k = r−1.",
+  "summary": "A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. One example joins two complete blocks of five vertices by one edge. The existence of a bridge alone does not decide the question. For r ≥ 3 we do not settle the case k = r−1.",
   "topics": [
     "hypergraphs",
     "saturation",
@@ -53,5 +63,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "bfc8f0e4b819e4a9"
+  "content_digest": "f48b0b12c51ff868"
 }

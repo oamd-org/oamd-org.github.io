@@ -7,7 +7,7 @@ neighbour, that neighbour turns black. The zero forcing number is the smallest n
 vertices that turns the whole graph black. We find it for every power of a cylinder, that is, of a grid
 whose rows are closed up to circles. Nobody asked for this in print, as far as we know. It is a natural
 continuation of our study OAMD-2026-0024 on rectangular grids and of the paper of Abiad, Flagg, Ghasemi Nezhad and
-Zeijlemaker that started the subject. The complete theorem is checked in Lean.
+Zeijlemaker that began the systematic study of zero forcing on powers of graphs. The complete theorem is checked in Lean.
 
 ## 1. The game and the question
 

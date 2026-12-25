@@ -159,9 +159,9 @@ $G$, so $g$ is not in $C(A)$. $\square$
 
 This is the argument by which the source proves its own direction of the equivalence. There
 the conclusion is only that $e$ is a $k$-bridge. We keep the additional information that $e$
-has exactly $r-1$ vertices in $A$. A $k$-bridge whose split is never of this kind does not produce a host that fails to be $k$-tight.
+has exactly $r-1$ vertices in $A$. So if no $k$-bridge of $H$ has such a split, every $H$-saturated host with an edge is $k$-tight.
 
-The condition of Lemma 3 is necessary for such a host, but it is not sufficient. Suppose the two
+The condition of Lemma 3 is necessary for a saturated host that has an edge and is not $k$-tight, but it is not sufficient. Suppose the two
 blocks of Theorem 1 are joined by an edge that is split three against one instead. Then the condition holds for $k=1$,
 but every saturated host with an edge is still connected. This follows from the companion study OAMD-2026-0003, which
 gives the exact condition for $k=1$, $r\ge4$ and connected forbidden hypergraphs without vertices of degree one: a
@@ -319,7 +319,7 @@ We found no earlier disproof of the conjecture. Novelty is not established.
 - We refute only one direction, and only for $r\ge4$ and $1\le k\le r-2$. For $r\ge3$ the case $k=r-1$
   is not settled here.
 - The spectral theorems of [1] are not affected.
-- We do not claim that ten is the smallest possible number of vertices for a counterexample.
+- We did not study how few vertices a counterexample can have.
 - The statement about edge-maximal hosts is meaningful mainly for ordinary saturation. Taken
   literally, the sentence in [1] leaves very few hosts. If $H$ has at least two edges, then every
   single edge is an $H$-free graph, so a host with at least $r$ vertices that contains all

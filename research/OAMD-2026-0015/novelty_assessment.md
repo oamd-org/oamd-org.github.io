@@ -27,8 +27,7 @@ relevant sections of version 1.
 OAMD-2026-0004 answers the second of those questions: (6) survives when universal vertices are added,
 that is, vertices joined to everything. It also shows that every graph without induced four-cycles
 satisfies (6) after enough universal vertices are added. So the counterexamples here stop being
-counterexamples after enough universal vertices are added. The two studies are independent and
-consistent.
+counterexamples after enough universal vertices are added. The proofs of the two studies do not depend on each other, and the results are consistent.
 
 ## What belongs to others
 
@@ -56,8 +55,7 @@ edge, so they violate (6) for q ≥ 8 and rule out every bound τ ≤ Cκε. We 
 
 ## The candidate contribution
 
-1. An explicit family with only 3q⁵ vertices that answers Question 4, with an elementary proof that can be
-   checked by hand and by Lean. The negative answer alone follows from the known results above.
+1. An explicit family with only 3q⁵ vertices that answers Question 4, with an elementary written proof that is also checked in Lean. The negative answer alone follows from the known results above.
 2. No bound of the form constant times κ^α ε with α > 4/5 holds for all graphs without induced four-cycles,
    even with clique number three. We did not find this exponent elsewhere.
 3. The remark that "2-Leray" cannot be replaced by "3-Leray" in Theorem 2 of the source. This also follows

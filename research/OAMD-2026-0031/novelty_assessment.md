@@ -18,7 +18,7 @@ it in a public preprint, version 4 dated 3 December 2026, [doi:10.5281/zenodo.24
 
 ## What this note adds
 
-1. A planar system with two modes whose gain is exactly τ/sinh τ for every dwell time τ > 0, and 1 for τ = 0. Its failure of convexity can be checked by hand.
+1. A planar system with two modes whose gain is exactly τ/sinh τ for every dwell time τ > 0, and 1 for τ = 0. A pocket calculator is enough to check its failure of convexity.
 2. A planar system with three modes whose gain is infinite below any prescribed T > 0 and exactly 1 from T on. The dimension and the exact values are what is added. A change of the time scale moves Cao's jump to any T as well.
 3. The written remark that the failure of convexity survives small changes of all matrices.
 4. Lean proofs of items 1 and 2.

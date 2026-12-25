@@ -1,6 +1,6 @@
 # The zero forcing number of every power of a rectangular grid
 
-**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 2 · 2026-12-25
+**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 3 · 2026-12-25
 
 In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. Others noticed that the printed version fails for the grid with three rows and two columns. We prove the corrected conjecture, and find the answer for all larger powers. Part of the lower bound follows from known results.
 
@@ -16,6 +16,14 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker say that their values for powers of paths and cycles can be read off from earlier work on matrices. We had credited these values to them alone. The text and the page on earlier work now say it as they do.
+- The page on earlier work now says that Theorem 3 was known for grids with one row.
+- A comment in the check program described the search in the wrong order, and the text called an example "the smallest case", which it is not. The program itself and its results were right.
+- The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - Section 1 stated the minimum rank problem without the condition that the other entries must not be zero. As written, the answer would have been 0. The condition is now there. Theorem 3 always had it.
@@ -24,4 +32,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)

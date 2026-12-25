@@ -1,0 +1,9 @@
+Section 4: 189 runs, 21 values of q, all as claimed; at q = 0.617 the slope is too steep, as it should be
+Section 5: 30 runs as claimed; kappa_2 = 73.004076 ; A at kappa=100: 1.147896
+2 q^3 = 1 at kappa = 75.596838
+Section 6: both identities hold at 300 random points
+start 20 : 20, -173/9, 80/27, 4579/243 ; decimals 20.00, -19.22, 2.96, 18.84, -10.11, 0.44, 17.76, -7.54, 0.07
+start 100 : 100, -1453/9, 400/27, 16559/243 ; decimals 100.00, -161.44, 14.81, 68.14, -81.11, 2.19, 47.25, -47.64, 0.33
+start -200 : -200, 161, -985/9, -800/27 ; decimals -200.00, 161.00, -109.44, -29.63, 63.96, -55.78, -4.39, 32.72, -25.34
+starts k/50 in [-240,240] that reach the minimiser: from -80.56 to 15.16
+floating point only: starts 16, 20, 25, 100 come close to the minimiser after [325, 334, 340, 352] steps

@@ -37,7 +37,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That the formal definition matches formula (1) of the source. We compared them by reading both.
-- The closed form √((71+17√17)/32) and all decimals. The program `tests/check.py` checks them numerically.
+- The closed form √((71+17√17)/32) and all decimals. The program `tests/check.py` checks the closed form and most of the decimals numerically.
 - The worked example with d = 3/4.
 - The consequence for L₁ spaces that contain three unit vectors with disjoint supports.
 - The explanation of what the constant measures, and all results credited to others, except the lower

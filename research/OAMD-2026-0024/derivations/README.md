@@ -123,7 +123,7 @@ So we look for equations with small rank. They must respect the graph: a zero co
 distance $k$, and a nonzero one at every distance from $1$ to $k$. These two demands pull in opposite
 directions, and meeting both is the whole difficulty.
 
-The smallest case shows how it works. For $b=\ell=2$ and $k=1$ the graph is a cycle on four
+A small case shows how it works. For $b=\ell=2$ and $k=1$ the graph is a cycle on four
 vertices. Order them as $(0,0),(0,1),(1,0),(1,1)$. The matrix
 $$
 \begin{matrix}1&1&1&0\\1&2&0&1\\1&0&2&-1\\0&1&-1&1\end{matrix}
@@ -319,8 +319,8 @@ A second program, `tests/known_bound.py`, computes the first lower bound discuss
 
 ## 10. Prior work and credit
 
-- The question, the conjecture and the upper bound $bk$ are due to Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1]. They also determine $Z$ for the
-  powers of paths, which is our case $b=1$, and of cycles.
+- The question, the conjecture and the upper bound $bk$ are due to Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1]. They also give $Z$ and the largest kernel dimension for the powers of paths, which is the case $b=1$ of our Theorems 1 and 3, and of cycles.
+  They say that both can be read off from earlier work on the minimum rank of such powers, by de Alba and coauthors (2012) for paths and by Deaett and Meyer (2016) for cycles. We have not read these two papers.
 - The zero forcing number and Lemma 1 come from the paper [2] of a working group of the American Institute of Mathematics. The case $k=1$ of Theorem 1, $Z=\min\{b,\ell\}$, is known. We know both
   through [1].
 - The failure of the printed conjecture for $(b,k,\ell)=(3,1,2)$ was recorded and checked in Lean by the GitHub project trureturing [3] on 13 and 14 October 2026. The Corollary

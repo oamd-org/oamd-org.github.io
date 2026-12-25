@@ -10,7 +10,7 @@ listed on 25 December 2026. An [SSRN record](https://doi.org/10.2139/ssrn.738066
 
 | Item in the source | Content |
 |---|---|
-| Propositions 7 and 8 | Z for powers of paths and cycles. The path case is our case b = 1 |
+| Propositions 7 and 8 | Z and the largest kernel dimension for powers of paths and cycles. The source says that they can be read off from earlier work on the minimum rank. The path case is our case b = 1 |
 | Proposition 11 | Upper bound Z ≤ bk for ℓ ≥ k+1 |
 | Text after Proposition 11 | Computation for b ≤ 3, k ≤ 3, ℓ ≤ 10, and the known value min{b, ℓ} for k = 1 |
 | Conjecture 12 | Z = bk for all b ≥ 1, k ≥ 1, ℓ ≥ k+1 |
@@ -42,7 +42,7 @@ We found no place that states either consequence for grid powers.
 - A complete proof of the corrected Conjecture 12: Z = bk for all b ≤ ℓ and 1 ≤ k < ℓ. The cases that neither known route reaches are those with b ≥ 4 and k ≥ ℓ−b+3
   (as far as computed). The smallest is b = ℓ = 4, k = 3.
 - The value of Z for the larger powers, max(b, ℓ) − 1 ≤ k ≤ b + ℓ − 2. The source does not ask for it. The first route gives part of these cases too.
-- The matching largest kernel dimension and smallest rank of real symmetric matrices (written proof only).
+- The matching largest kernel dimension and smallest rank of real symmetric matrices (written proof only). For b = 1 and k ≤ ℓ − 2 this is Proposition 7 of the source. For k = ℓ − 1 the power is a complete graph and the case is immediate.
 
 A specialist would find the upper bounds, the kernel argument and the two known routes routine. The construction of the matrix in full generality is the part that may be new.
 

@@ -464,10 +464,11 @@ identity, and the claim about $s\ge4$ in exact arithmetic. It also checks for sm
 The bound (1), its proof for 2-Leray clique complexes and the question are due to Fløystad and Holmsen [1].
 The estimate $(\ast)$ in Section 8 is a short consequence of the theorem of Holmsen [2], which improves a
 theorem of Gyárfás, Hubenko and Solymosi [3]. Theorem 1 of [3] says that a $C_4$-free graph with average
-degree $a$ has $\omega\ge a^2/(10n)$. Systolic complexes and buildings are classical, and [4] is our source for the
-facts about systolic complexes quoted in Section 7. The notion of a systolic complex and the theorem used in Section 7 are
-due to Januszkiewicz and Świątkowski [6], and the finite quotients of buildings to Lubotzky, Samuels and
-Vishne [7]. Together with [8] they imply a negative answer to Question 4, as Section 7 explains. Complexes
+degree $a$ has $\omega\ge a^2/(10n)$. Buildings are classical. Systolic complexes were introduced by Januszkiewicz and Świątkowski [6] and
+independently by Haglund, and their graphs were studied earlier by Chepoi and others as bridged graphs. We take this
+history from [4], which is also our source for the facts about systolic complexes quoted in Section 7. The theorem used there
+is quoted from [6]. The explicit finite quotients of buildings are from Lubotzky, Samuels and
+Vishne [7], who build on a lattice of Cartwright and Steger. Together with [8] these results imply a negative answer to Question 4, as Section 7 explains. Complexes
 of cosets of unipotent matrix groups are used in [5] and [9] to construct high-dimensional expanders.
 
 We found no earlier paper that answers Question 4. What we did not find in any form is the family

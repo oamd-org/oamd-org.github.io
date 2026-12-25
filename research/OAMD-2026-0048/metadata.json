@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0048",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The text called the equality cases \"new\" for faces larger than single corners, although this study claims no discovery and the result also follows from published inequalities. It now says only what this study adds.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "When is the Maclaurin inequality on the faces of a simplex an equality?",
@@ -33,5 +44,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "d3f014d943e81e13"
+  "content_digest": "9f1af29fa364d77d"
 }

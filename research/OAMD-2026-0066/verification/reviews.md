@@ -6,11 +6,11 @@ This is the family of models that also prepared this edition, so they may share 
 
 ## Mathematics and Lean statement
 
-This session re-derived all steps, also of the parts that Lean does not check, compared the Lean statements with the text and tested the bound with its own program. It found no error in the mathematics. It corrected a page number and asked for one clearer sentence in the proof that the best pairs are the only ones.
+This session re-derived all steps, also of the parts that Lean does not check, compared the Lean statements with the text and tested the bound with its own program. It found no error in the mathematics. For version 2 it confirmed that the newly credited theorem covers segments of any lengths.
 
 ## Earlier work
 
-This session found a paper of 1988 in which J. Linhart proved the polygon statement behind the result for equal segments and conjectured it for unequal ones. The study now tells this history, credits it, and says that it proves the planar case. No earlier statement of the formula itself was found.
+This session found that J. Linhart proved the polygon statement behind the result for equal segments in 1988. After version 1 was public it found that a 2024 theorem of S. Borodachov and five co-authors also covers unequal segments. Version 2 credits it and became a note. No earlier statement of the formula was found.
 
 ## Independent re-derivation
 

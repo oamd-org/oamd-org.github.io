@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0045",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The credit to Zhonghan Wang for two constraints was too small. The preprint also writes the exact constant with a root of an explicit polynomial. This study proves no such form. The text now says so.",
+        "In Section 5, Step 1, the text spoke of a list of inequalities without saying where it is. It now names the place in the Lean file.",
+        "The sentence on dimension one did not cover the case in which the first step does not move. It now does.",
+        "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond",
@@ -35,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "9b60765ba5c9c14a"
+  "content_digest": "acb62554a4efa4bb"
 }

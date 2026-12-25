@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0061/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0061/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0061/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Polyak&#x27;s heavy ball in one dimension can fail from every distant start at rest"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0061</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">When a search fails from every distant start</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The class F(μ,L): f differentiable, f − (μ/2)x² convex, f′ L-Lipschitz (Section 1)</td>
+<td><a href="lean.html#L641">OAMD.HeavyBallFarStarts.InClass</a> (line 641)</td>
+</tr>
+<tr>
+<td>Polyak’s step size and momentum (Section 1)</td>
+<td><a href="lean.html#L661">OAMD.HeavyBallFarStarts.step</a> (line 661), <a href="lean.html#L663">OAMD.HeavyBallFarStarts.mom</a> (line 663)</td>
+</tr>
+<tr>
+<td>The heavy-ball recursion (Section 1)</td>
+<td><a href="lean.html#L666">OAMD.HeavyBallFarStarts.IsRun</a> (line 666)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, end point included</td>
+<td><a href="lean.html#L836">OAMD.HeavyBallFarStarts.far_starts_fail</a> (line 836)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>, with the unbounded runs</td>
+<td><a href="lean.html#L894">OAMD.HeavyBallFarStarts.every_start</a> (line 894)</td>
+</tr>
+<tr>
+<td><strong>Theorem 3</strong></td>
+<td><a href="lean.html#L961">OAMD.HeavyBallFarStarts.runs_bounded</a> (line 961)</td>
+</tr>
+<tr>
+<td>γL = (1+q)² and γμ = (1−q)² (Section 4, Step 1)</td>
+<td><a href="lean.html#L672">OAMD.HeavyBallFarStarts.params</a> (line 672)</td>
+</tr>
+<tr>
+<td>The threshold in terms of q (Section 4, Step 1, and Section 6)</td>
+<td><a href="lean.html#L690">OAMD.HeavyBallFarStarts.threshold</a> (line 690), <a href="lean.html#L737">OAMD.HeavyBallFarStarts.threshold_le</a> (line 737)</td>
+</tr>
+<tr>
+<td>Every 2q-Lipschitz h belongs to a function of the class (Section 4, Step 1)</td>
+<td><a href="lean.html#L766">OAMD.HeavyBallFarStarts.realize</a> (line 766)</td>
+</tr>
+<tr>
+<td>The function h with three kinks and its slopes (Section 4, Step 2)</td>
+<td><a href="lean.html#L108">OAMD.HeavyBallFarStarts.h4</a> (line 108), <a href="lean.html#L111">OAMD.HeavyBallFarStarts.sl_bound</a> (line 111), <a href="lean.html#L119">OAMD.HeavyBallFarStarts.h4_lip</a> (line 119)</td>
+</tr>
+<tr>
+<td>Trapped pairs are kept, and prevent convergence (Section 4, Step 3)</td>
+<td><a href="lean.html#L155">OAMD.HeavyBallFarStarts.Inv</a> (line 155), <a href="lean.html#L164">OAMD.HeavyBallFarStarts.inv_step</a> (line 164), <a href="lean.html#L193">OAMD.HeavyBallFarStarts.inv_no_limit</a> (line 193)</td>
+</tr>
+<tr>
+<td>Starts on the right and on the left (Section 4, Steps 4 and 5)</td>
+<td><a href="lean.html#L217">OAMD.HeavyBallFarStarts.start_right</a> (line 217), <a href="lean.html#L228">OAMD.HeavyBallFarStarts.start_left</a> (line 228)</td>
+</tr>
+<tr>
+<td>The minimiser of h exists (used in Section 4, Step 6)</td>
+<td><a href="lean.html#L580">OAMD.HeavyBallFarStarts.fixed_point</a> (line 580)</td>
+</tr>
+<tr>
+<td>The function of two slopes and its four steps (Section 5, Step 2)</td>
+<td><a href="lean.html#L294">OAMD.HeavyBallFarStarts.two</a> (line 294), <a href="lean.html#L322">OAMD.HeavyBallFarStarts.two_step</a> (line 322), <a href="lean.html#L345">OAMD.HeavyBallFarStarts.two_run</a> (line 345)</td>
+</tr>
+<tr>
+<td>The starts in Theorem 2 (Section 5, Step 3)</td>
+<td><a href="lean.html#L366">OAMD.HeavyBallFarStarts.two_start</a> (line 366), <a href="lean.html#L385">OAMD.HeavyBallFarStarts.two_fails</a> (line 385)</td>
+</tr>
+<tr>
+<td>Inequality (2) (Section 6, Step 1)</td>
+<td><a href="lean.html#L441">OAMD.HeavyBallFarStarts.interp</a> (line 441)</td>
+</tr>
+<tr>
+<td>The quadratic S and its lower bounds (Section 6, Steps 2 and 3)</td>
+<td><a href="lean.html#L452">OAMD.HeavyBallFarStarts.Sq</a> (line 452), <a href="lean.html#L458">OAMD.HeavyBallFarStarts.Sq_ge</a> (line 458), <a href="lean.html#L489">OAMD.HeavyBallFarStarts.Sq_coer</a> (line 489)</td>
+</tr>
+<tr>
+<td>Boundedness for the recursion with a function of bounded slope (Section 6)</td>
+<td><a href="lean.html#L514">OAMD.HeavyBallFarStarts.bdd0</a> (line 514), <a href="lean.html#L602">OAMD.HeavyBallFarStarts.bdd_core</a> (line 602)</td>
+</tr>
+<tr>
+<td>Runs from rest exist for every function and every start</td>
+<td><a href="lean.html#L829">OAMD.HeavyBallFarStarts.exists_run</a> (line 829)</td>
+</tr>
+<tr>
+<td>The class is not empty for 0 &lt; μ ≤ L (check of the definition)</td>
+<td><a href="lean.html#L647">OAMD.HeavyBallFarStarts.quad_inClass</a> (line 647)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A run is a sequence <code>x 0, x 1, x 2, …</code> in which <code>x 0</code> plays the role of <span class="katex nb"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">x_{-1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6389em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span></span></span></span> and <code>x 1</code> the role of <span class="katex nb"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mtext>.</mtext></mrow><annotation encoding="application/x-tex">x_0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="after">.</span></span></span></span> Starting at rest is the
+condition <code>x 1 = x 0</code>. So every index is one higher than in the paper.</li>
+<li><code>far_<wbr>starts_<wbr>fail</code> assumes only 0 &lt; μ, 9 + 4√5 ≤ L/μ and 0 &lt; δ. The function is chosen before the start, and it may depend on δ.</li>
+<li><code>every_<wbr>start</code> takes the number u as a variable with 1 &lt; u and u⁴ = (1+√17)/2. Its conclusion “unbounded” says that some term is larger than any given number.</li>
+<li><code>runs_<wbr>bounded</code> assumes 0 &lt; μ &lt; L and L/μ ≤ 9 + 4√5. The two starting values are arbitrary.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates Theorem 1 (<code>audit_<wbr>far_<wbr>starts</code>, line 8), Theorem 2 (<code>audit_<wbr>every_<wbr>start</code>, line 22) and
+Theorem 3 (<code>audit_<wbr>bounded</code>, line 59) in terms of Mathlib only, without the definitions of this study, and derives them from the
+declarations above. It also proves that u exists and that 73.00 &lt; κ₂ &lt; 73.01 (<code>audit_<wbr>kappa</code>, line 37), and that runs from rest exist (<code>audit_<wbr>run</code>, line 69).</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That a point where f′ vanishes is the minimiser of f. This is standard for convex functions.</li>
+<li>That the formal class is the class F(μ,L) as described by slopes in Section 1. We compared the two descriptions while writing the text.</li>
+<li>That the function in Theorem 2 consists of two parabolas, and the formula for it. The Lean theorem says that some function has the stated property.</li>
+<li>The numbers of the worked example and of the example at the end of Section 5. The program <code>tests/check.<wbr>py</code> recomputes them.</li>
+<li>The paragraph on what the failing runs do in Section 4, and the remark that Theorem 1 is the same as failure outside a bounded interval.</li>
+<li>That the theorems answer the questions of OAMD-2026-0021 as they were meant.</li>
+<li>Everything said about earlier work, credit and novelty.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

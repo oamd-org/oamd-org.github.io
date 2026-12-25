@@ -1,0 +1,17 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'audit_far_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_every_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

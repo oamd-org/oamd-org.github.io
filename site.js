@@ -86,7 +86,7 @@ async function openSearch() {
     ];
     const input = make("input", { type: "search", placeholder: "Search studies and Lean theorems", autocomplete: "off", spellcheck: false });
     input.setAttribute("aria-label", "Search studies and Lean theorems");
-    const list = make("ul");
+    const list = make("ul", { tabIndex: -1 });
     const status = make("p", { className: "hint" });
     status.setAttribute("role", "status");
     box = make("dialog", { className: "search" }, input, list, status);
@@ -113,6 +113,9 @@ async function openSearch() {
       if (event.key === "ArrowDown" || event.key === "ArrowUp") {
         event.preventDefault();
         stops[(at + (event.key === "ArrowDown" ? 1 : -1) + stops.length) % stops.length].focus();
+      } else if (event.key === "Escape") {
+        event.preventDefault();
+        box.close();
       } else if (event.key === "Enter" && at === 0 && stops[1]) {
         event.preventDefault();
         stops[1].click();
