@@ -9,7 +9,7 @@ This session re-derived the whole proof, confirmed that it works for every odd p
 
 ## Earlier work
 
-This session found no earlier paper that answers the question, but the negative answer already follows from known theorems on finite quotients of buildings. For version 3 it found that the exponent 4/5 also follows from quotients of a published group. The study is therefore a note now, and no discovery is claimed.
+This session found no earlier paper that states the answer, but the negative answer already follows from known theorems, most directly from one of Januszkiewicz and Świątkowski (2006), which another session pointed out. The exponent 4/5 also follows from quotients of a published group. The study is a note, and no discovery is claimed.
 
 ## Independent re-derivation
 

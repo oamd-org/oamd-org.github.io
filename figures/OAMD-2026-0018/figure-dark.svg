@@ -67,5 +67,5 @@
 <circle cx="610" cy="412" r="8.5" fill="#338ced" stroke="#101317" stroke-width="2"/>
 <circle cx="78" cy="42" r="12" fill="#e76624"/><circle cx="78" cy="42" r="4.4" fill="#101317"/>
 <text font-family="Inter, system-ui, sans-serif" x="100" y="50" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">Four guards reach every vertex, in one way only</text>
-<text font-family="Inter, system-ui, sans-serif" x="69" y="514" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">42 edges: the maximum for 16 vertices</text>
+<text font-family="Inter, system-ui, sans-serif" x="69" y="514" text-anchor="start" font-size="24" font-weight="600" fill="#eceef0">42 edges: the maximum for 16 vertices and four guards</text>
 </svg>

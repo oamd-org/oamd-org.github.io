@@ -24,7 +24,9 @@ paper (Mathematical Inequalities & Applications 27 (2024)) omits the second ques
 - **For CAT(0) spaces the answer to the first question already follows** from C. Schötz,
   [arXiv:2609.02284v1](https://arxiv.org/abs/2609.02284v1) (2 September 2026), Corollary 5.1, formula (44). Theorem 3.1
   there covers every quadruple, in any metric space, that satisfies (Q) and also a form of Ptolemy's inequality. For all of these the
-  answer follows as well, and the constants of the whole class are 2 and 1. New here is only the case where that inequality fails.
+  answer follows as well, and the constants of the whole class are 2 and 1. New here is only the case where that inequality fails. The CAT(0) case also follows from classical theorems of Gromov and Schoenberg (Section 7 of the paper).
+- **For a ≤ a₀ = ln 2 / (2 ln(3/2)) ≈ 0.8548 the answer is a short consequence of the same Theorem 3.1 in every metric space**, also where that inequality fails. The same holds for K = 2 and J = 1 for powers with exponent from 1 to 2a₀ ≈ 1.7095. For larger exponents that argument fails.
+  That paper does not say so. Section 7 of our paper gives the argument.
 - For subsets of a Hilbert space the answer is classical and follows from Schoenberg's embedding theorem.
 - The bound J ≤ 1 for powers is an inequality of the type that Enflo called roundness. Roundness does not pass to smaller exponents
   in every metric space (I. Doust, A. Weston, [arXiv:2612.22029v1](https://arxiv.org/abs/2612.22029v1), Example 4.5).
@@ -34,7 +36,7 @@ paper (Mathematical Inequalities & Applications 27 (2024)) omits the second ques
 
 ## The candidate contribution
 
-- (Q) passes from d to dᵃ for every metric space, with no curvature assumption and no use of Ptolemy's inequality.
+- (Q) passes from d to dᵃ for every metric space, with no curvature assumption and no use of Ptolemy's inequality. The new part is a₀ < a < 1.
 - The exact values: 2 and 1 for all powers with exponent from 1 to 2, and 4 and 2 for the whole class
   without the zero function. As in the source, (Q) is required in one given order of the points. If it is required in every order, the
   last value may be smaller than 2. The other three do not change.

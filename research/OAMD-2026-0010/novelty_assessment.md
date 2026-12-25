@@ -48,7 +48,7 @@ different numbering:
   plateau with smallest part one.
 
 The proofs are short. The result shows that the existence of a k-bridge alone does not decide the
-question when r ≥ 4 and k ≤ r−2. A correct characterisation has to look at which splits occur among the bridges.
+question when r ≥ 4 and k ≤ r−2.
 
 ## The search and its limits
 

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case"
 abstract: "A sequel to our study OAMD-2026-0045 on a cheap method of Zhang and Xia for minimising a quadratic function: one trust-region step around the analytic centre, then one line search. That study treats m convex quadratic inequalities. Here we ask what happens on a polytope with m linear ones, where a larger ellipsoid fits. The worst-case guarantee is at least the earlier bound for m−1 quadratic inequalities. Explicit examples show that this is right to leading order. The exact value stays open."
-version: "OAMD-2026-0097-v1"
+version: "OAMD-2026-0097-v2"
 date-released: "2026-12-25"
 keywords:
   - "quadratic-optimisation"

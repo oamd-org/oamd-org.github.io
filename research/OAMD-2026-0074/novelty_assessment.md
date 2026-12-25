@@ -22,7 +22,7 @@ R. B. Boppana and J. B. Lewis, "The tree search game for two players", Australas
 
 Blake Stone, repository blakestone-x/math, folder
 [Boppana-Lewis-Fixed-Target-Fairness-Path-Upper-0315](https://github.com/blakestone-x/math/tree/12ed47c2bddd016ed6da70aef5f63a61cd0706ac/Combinatorial-Games/Boppana-Lewis-Fixed-Target-Fairness-Path-Upper-0315).
-The note says: "The odd-order star lower bound and unimodality of the stopping-time distribution remain open here." It names an inequality, its (6), that would be enough for the odd case, and does not prove it. It also says that
+The note says: "The odd-order star lower bound and unimodality of the stopping-time distribution remain open here." It names an inequality, its (6), that would be enough for the odd case, and does not prove it. By the note's identity (5), inequality (6) is equivalent to Theorem 1, so Theorem 1 also proves (6). It also says that
 an induction with 1/|M| for middles M of odd order and 0 for middles of even order is not enough.
 
 We take another route. The bounds (Q) and (R) strengthen the statement for even order, and all three bounds are proved together. So this study depends on the note in two ways: it uses the same recursion (2), and the full conjecture needs the upper half from

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "When can the entropy of a sum exceed the entropy of a difference?"
 abstract: "Roll the same die twice. Is the sum less predictable than the difference? Measured by entropy, it sometimes is. Abbe, Li and Madiman asked for the smallest modulus with such an example. We show that it is 4, and we determine all abelian groups that have an example. For whole numbers we lower the known number of values from 8 to 5. A written proof, not checked by Lean, shows that three values are not enough. Whether four are enough stays open."
-version: "OAMD-2026-0083-v2"
+version: "OAMD-2026-0083-v3"
 date-released: "2026-12-25"
 keywords:
   - "entropy"

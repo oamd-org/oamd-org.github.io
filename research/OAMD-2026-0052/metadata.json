@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0052",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,15 @@
       "date": "2026-12-25",
       "changes": [
         "The summary said that Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker started the subject. Zero forcing is older. Their paper began the systematic study for powers of graphs, as Section 8 always said.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The study credited the value for powers of cycles to a paper of 2026. G. J. Chang and J. C.-H. Lin had proved it earlier, in a paper dated 2014, together with the largest kernel dimension of real symmetric matrices. The text, the page on earlier work and the references now say so.",
+        "The counting bound in Section 8 is a known bound, by way of the pathwidth of a graph. The text now names the sources.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -44,5 +53,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "47f35cdea6389dc3"
+  "content_digest": "c7240759211c1b80"
 }

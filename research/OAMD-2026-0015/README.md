@@ -1,8 +1,8 @@
 # Many triangles, small cliques, no induced four-cycle
 
-**Verified note** · Extremal graph theory · OAMD-2026-0015 · version 3 · 2026-12-25
+**Verified note** · Extremal graph theory · OAMD-2026-0015 · version 4 · 2026-12-25
 
-Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. Known theorems on finite quotients of buildings already imply this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.
+Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. A 2006 theorem of Januszkiewicz and Świątkowski already implies this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0015/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -15,6 +15,11 @@ Motivated by: [G. Fløystad and A. F. Holmsen, Clique number and triangle densit
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The negative answer already follows from a single theorem of 2006, Theorem H of Januszkiewicz and Świątkowski, in a paper that this study cites. Earlier versions missed this theorem and credited only a longer way through buildings. The text now puts it first and gives the short argument.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25**
 
@@ -31,4 +36,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so. The page on earlier work said that the proof can be checked by hand and by Lean. It now speaks of a written proof that is also checked in Lean.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v3/research/OAMD-2026-0015), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015)

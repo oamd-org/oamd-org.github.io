@@ -16,7 +16,7 @@ This is a project, not a question with one answer, and the source does not say w
 |---|---|
 | q = 2 | Our earlier study [OAMD-2026-0034](https://oamd-org.github.io/research/OAMD-2026-0034/), which answered problem (1) of the source |
 | p = 2 (Hilbert space) | Elementary |
-| q ≤ p ≤ 2, the value k(q) | Known. Theorem 2 of M. Pavlović, [Uniform c-convexity of Lᵖ, 0 < p ≤ 1](http://elib.mi.sanu.ac.rs/files/journals/publ/63/n057p117.pdf) (1988), with the inequality in the proof of Theorem 5 there (p. 123), and the case of one coordinate |
+| q ≤ p ≤ 2, the value k(q) | Known. Theorem 2 of M. Pavlović, [Uniform c-convexity of Lᵖ, 0 < p ≤ 1](http://elib.mi.sanu.ac.rs/files/journals/publ/63/n057p117.pdf) (1988), with the remark after it (p. 118) that extends it to exponents up to 2, the inequality in the proof of Theorem 5 there (p. 123), and the case of one coordinate |
 | q ≥ p ≥ 2, the value k(q) | Standard. Two applications of Minkowski's inequality and the case of one coordinate. For q = p also from Theorem 1 of J. Jenkins and T. Tkocz, [arXiv:2207.09122v2](https://arxiv.org/abs/2207.09122v2) |
 | q < p with p > 2, and q > p with p < 2, the value H(p, q), each with q ≠ 2 | No earlier statement found |
 

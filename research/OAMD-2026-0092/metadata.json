@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0092",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "For t between 0 and 1/n, the matrix in Theorem 1(a) lies on the segment from the starting matrix to the matrix of He, and the same argument works for it. The text had listed this case next to the even orders without saying so. The credit is now given.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Irreducible counterexamples to a conjecture on doubly stochastic matrices",
@@ -34,5 +45,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "2513ebe25a0731ea"
+  "content_digest": "91d291745eda9ac2"
 }

@@ -282,7 +282,7 @@ The program `tests/check.py` computes $P(T)$ exactly for all trees with at most 
 - The game, the values of the star and the path, and Conjecture 5.3 are due to Boppana and Lewis [1].
 - Stone [2] proved the upper half of Conjecture 5.3 for all $n$ and the lower half for even $n$. The same note proves that the first player also wins with probability at least $\frac12$ for every fixed target (a question in Section 6.4 of [1]), and determines the trees with the longest and the shortest expected game (Section 6.3 of [1]).
 - Recursion (2) is equation (2) of [2]. There it is written for pairs of vertices, and it is proved with random priorities. Our proof is different.
-- Stone also names an inequality, (6) in [2], that would give the odd case. The note points out that it is not enough to use only $S(M)\ge\frac1{|M|}$ for middles of odd order and $S(M)\ge0$ for middles of even order. Our proof does not use inequality (6). It uses (2) with the stronger bounds (Q) and (R) for even order.
+- Stone also names an inequality, (6) in [2], that would give the odd case. By identity (5) of [2] it is equivalent to $S(T)\ge\frac1n$, so Theorem 1 also proves it. The note points out that it is not enough to use only $S(M)\ge\frac1{|M|}$ for middles of odd order and $S(M)\ge0$ for middles of even order. Our proof does not use inequality (6). It uses (2) with the stronger bounds (Q) and (R) for even order.
 - The collection [3] states Conjecture 5.3 in Lean as an open problem and checks it for $n\le5$.
 
 We found no earlier proof of Theorem 1, but novelty is not established. Our search is described in `novelty_assessment.md`.

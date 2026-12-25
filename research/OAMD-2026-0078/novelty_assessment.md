@@ -5,8 +5,8 @@
 ## What belongs to others
 
 - **The question.** V. Balestro, H. Martini, R. Teixeira, [arXiv:1602.01879v1](https://arxiv.org/abs/1602.01879v1) (Ann. Funct. Anal. 7 (2016), 656–671), Open Problem 1.
-  They define $c_B$, prove $\frac13\le c_B\le1$ and compute $c_B=\frac12$ for parallelograms (Example 4.1).
-- **The bound ½.** R. C. James proved in 1945 that $\|z+kx\|>\frac12\|z\|$ for isosceles orthogonal vectors. This gives $c_B\ge\frac12$ at once. James also proved the bound with $2(\sqrt2-1)$ for $\|x\|\le\|z\|$.
+  They define $c_B$, prove $\frac13\le c_B\le1$ and compute $c_B=\frac12$ for parallelograms (Example 4.1). The vectors that give equality in Theorem 1 for $r\le2-\sqrt2$ are in the proof of that example.
+- **The bound ½.** R. C. James proved in 1945 that $\|z+kx\|>\frac12\|z\|$ for isosceles orthogonal vectors. This gives $c_B\ge\frac12$ at once. By Mizuguchi's Example 3.3, James also had the example in the plane with the maximum norm that shows that $\frac12$ is sharp. James also proved the bound with $2(\sqrt2-1)$ for $\|x\|\le\|z\|$.
 - **The equality case.** H. Mizuguchi (Filomat 30 (2016), 2761–2770) proved that the related constant $IB(X)$ equals $\frac12$ exactly for the spaces that are not uniformly non-square. In a plane these are the
   spaces whose unit circle is a parallelogram. Since $IB(X)\le c_B$, this settles the equality case.
 - **Length one.** The bound $2(\sqrt2-1)$ for unit vectors is the lower bound for the constant $D(X)$ of D. Ji and S. Wu (2006).

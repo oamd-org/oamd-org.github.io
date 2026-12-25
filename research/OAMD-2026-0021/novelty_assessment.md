@@ -1,7 +1,7 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery, for the failure half only. We found no earlier proof of failure from rest in one dimension
-for all condition numbers from 9+4√5 on. Novelty is not established. Convergence below 9+4√5, and three-point cycles entered
+**Status.** Verified note. No discovery is claimed. That the method can fail from rest in one dimension for all condition numbers from 9+4√5 on
+follows by a short argument from three-point cycles that were known (Section 8 of the paper), although we found no place that says so. What this study adds is one explicit formula for all these cases and a proof checked in Lean. Novelty is not established. Convergence below 9+4√5, and three-point cycles entered
 with a suitable initial momentum, were known and are not claimed as ours.
 
 ## The source
@@ -30,14 +30,16 @@ credits convergence below 9+4√5 to Pasechnyuk-Vilensky and Takáč.
 
 The literature reviewer checked the section and theorem numbers in this table against the sources.
 
-## The candidate contribution
+## What this note adds
 
 - Failure from rest in one dimension for every κ ≥ 9+4√5, including κ = 9+4√5, by one explicit formula. This answers the
   question with yes.
 - Combined with the known convergence from rest below 9+4√5, it gives the sharp threshold for functions of one variable started at rest.
 - A Lean proof of both halves for functions of one variable. The convergence half is not new as mathematics.
 
-The existence of three-point cycles was known. What we add is a run from rest that approaches one, for each κ in the range.
+The existence of three-point cycles was known. What we add is an explicit run from rest that approaches one, for each κ in the range.
+That some run from rest fails follows from the known cycles (Hernanz, Lemma 6 and the paragraph after its proof) by a short argument with the area and the rotation of the plane map behind the method. Section 8 of the paper gives it. We found
+this argument nowhere in print, but a specialist in plane maps could have found it quickly.
 Our failing start is delicate: in numerical tests, starts very close to it converge. The earlier examples at κ = 25 and κ = 100 fail for whole
 intervals of starts from rest, so they are stronger there.
 A specialist would find the individual steps routine.

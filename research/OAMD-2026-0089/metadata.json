@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0089",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "For 9n and 18n with two repeated digit sums, the study gave a first difference at n = 1111111074074 and called the least such n unknown. The least n is 16111111111. The text now says so and gives the short argument, and the test program checks both values there.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Numbers whose multiples have the same digit sums",
@@ -35,5 +46,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "1b4bc9b5ba6223a0"
+  "content_digest": "fde9b9119f5d6056"
 }

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0018",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -17,6 +17,14 @@
       "date": "2026-12-25",
       "changes": [
         "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on earlier work said that the bound is attained exactly when n is at least 5γ−4. This rests on a formula by others whose proof we did not check. The paper said so, and this page now says it too.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -56,5 +64,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "d7c77c47184d37ac"
+  "content_digest": "7724635a06ee1601"
 }

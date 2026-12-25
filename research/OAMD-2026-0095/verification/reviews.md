@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session read every step of the proofs and compared the text with the Lean statements. It found no error. It is the independent check of the proof of the lower bound on the number of edges, which came from the blind session. It contributed Theorem 3 (a) itself, and corrected six sentences, among them the one-line summary.
+
+## Earlier work
+
+This session found no answer to the question of the source and no earlier source for Theorems 1 and 2. It found that Theorem 3 is known in substance from the older theory of coverings, and gave a sharper known bound for the case that everybody is acquainted. Both are now in the text. One key paper of 1990 could not be opened.
+
+## Independent re-derivation
+
+This session was given only the claims, and confirmed all of them. While doing so it found a sharper form of Theorem 1, which the study now uses with credit. For that part it is not an independent check, so the maths session and Lean checked the proof. Some remarks in Section 7 had no blind check, and the disclosure names them.

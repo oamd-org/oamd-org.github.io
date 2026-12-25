@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "When more than n sets of odd size k force five odd intersections"
 abstract: "A town with n people has more than n different clubs, all with k members, where k is odd. J. O'Neill proved that at least three pairs of clubs share an odd number of members. The same paper asks whether there are at least four such pairs for k = 3 and at least five for larger k. If k ≡ 1 (mod 4), five are forced for every n. If k ≡ 3 (mod 4), three can be enough. For k = 3 O'Neill's paper contains an example."
-version: "OAMD-2026-0085-v1"
+version: "OAMD-2026-0085-v2"
 date-released: "2026-12-25"
 keywords:
   - "oddtown"

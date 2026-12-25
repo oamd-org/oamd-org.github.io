@@ -1,7 +1,6 @@
 # What is known and what may be new
 
-**Status.** Verified note. No discovery is claimed. The bare negative answer to the question is already implied by known
-theorems on finite quotients of buildings, although we found no place where this is said. The exponent 4/5 of Corollary 3 also follows from quotients of a published group (Section 7). What this study adds is one explicit family with only 3q⁵ vertices for every odd prime power q, and an elementary proof checked in Lean. Novelty is not established. This page records what AI systems compared.
+**Status.** Verified note. No discovery is claimed. The bare negative answer to the question already follows from a theorem of Januszkiewicz and Świątkowski (2006), although we found no place where this is said. The exponent 4/5 of Corollary 3 also follows from quotients of a published group (Section 7). What this study adds is one explicit family with only 3q⁵ vertices for every odd prime power q, and an elementary proof checked in Lean. Novelty is not established. This page records what AI systems compared.
 
 ## The source
 
@@ -44,7 +43,7 @@ counterexamples after enough universal vertices are added. The proofs of the two
   1.1](https://arxiv.org/abs/1903.00245), which improves a theorem of [Gyárfás, Hubenko and
   Solymosi](https://doi.org/10.1007/s004930200012).
 
-**The negative answer is implied by known results.** [Lubotzky, Samuels and
+**The negative answer is implied by known results.** [Januszkiewicz and Świątkowski, Theorem H](https://www.numdam.org/item/10.1007/s10240-006-0038-5.pdf) (p. 5; Proposition 19.1, p. 77) construct finite 6-large complexes in which the number of triangles on each edge can be prescribed. In dimension two their graphs have clique number three, no induced four-cycle and, if we choose so, m triangles on each edge. They violate (6) for m ≥ 9 and rule out every bound τ ≤ Cκε. Versions 1 to 3 of this study missed this theorem, although they cited the paper. There is also a second way. [Lubotzky, Samuels and
 Vishne](https://arxiv.org/abs/math/0406217) give explicit finite quotients of triangle buildings of every
 prime power order q. By [Lubotzky and Meshulam, Proposition 3.3](https://doi.org/10.1112/blms/bdm003) and
 [Januszkiewicz and Świątkowski, Corollary 1.5](https://www.numdam.org/item/10.1007/s10240-006-0038-5.pdf),

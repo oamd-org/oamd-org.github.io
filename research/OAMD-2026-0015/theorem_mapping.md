@@ -49,7 +49,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The second half of fact (4), Step 2 as a statement about all three pairs of arrows, the inequality τ > κ^(4/5) ε / 3 for every G_q (Lean has it for arbitrarily large primes q), and the last sentence of Corollary 3 about the exponents α. They are proved in the text.
 - The worked example in Section 4 and the decimal numbers in Section 6. The program `tests/check.py`
   checks them.
-- Section 7, including the argument from known theorems on buildings, and everything in Section 8. This
+- Section 7, including the argument from known theorems on simplicial complexes and buildings, and everything in Section 8. This
   includes the statement about 3-Leray complexes, the upper estimates, the remark on maximal cliques, the
   graphs with s copies of each vertex and the remarks on gluing and on the bound for cliques. The program checks the claim for s ≥ 4 in exact arithmetic.
 - Novelty, credit and the text itself.

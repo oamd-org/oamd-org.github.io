@@ -1,0 +1,15 @@
+q = 2: Theorem 3 (a), (b) and Theorem 2 for r = 5, d = 0..3, n = 15..18, at most 14 edges: ok
+       Section 7 for even q, d = 0..5: ok
+q = 3: Theorem 3 (a), (b) and Theorem 2 for r = 6, d = 0..5, n = 27..32, at most 26 edges: ok
+q = 4: Theorem 3 (a), (b) and Theorem 2 for r = 7, d = 0..7, n = 43..50, at most 42 edges: ok
+       Section 7 for even q, d = 0..9: ok
+q = 5: Theorem 3 (a), (b) and Theorem 2 for r = 8, d = 0..9, n = 63..72, at most 62 edges: ok
+q = 7: Theorem 3 (a), (b) and Theorem 2 for r = 10, d = 0..13, n = 115..128, at most 114 edges: ok
+q = 8: Theorem 3 (a), (b) and Theorem 2 for r = 11, d = 0..15, n = 147..162, at most 146 edges: ok
+       Section 7 for even q, d = 0..17: ok
+q = 9: Theorem 3 (a), (b) and Theorem 2 for r = 12, d = 0..17, n = 183..200, at most 182 edges: ok
+worked example: 17 vertices, 14 edges, least degree 9, least sum of a non-adjacent pair 18
+r = 3, d = 0: 10 vertices, 9 edges, least sum 10
+r = 3, d = 1: 9 vertices, 8 edges, least sum 10
+Construction 31 with k = r = 4, 6, ..., 20: r^2/2 vertices, r(r-1)/2 edges, all pairs adjacent
+inequality of Section 4 for r = 2..15, d = 0..2r-3, n up to 2r^2 + 4 and all x: ok

@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0052, version 2\hfill GRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0052, version 3\hfill GRAPH THEORY\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\medskip\pagebreak[2]{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
@@ -58,8 +58,8 @@ the number of steps from $t$ to $t'$ around the circle, the shorter way. The lar
 The \textbf{$k$-th power} $G^k$ has the same vertices as $G$, and two different vertices are neighbours in $G^k$ if their distance
 in $G$ is at most $k$.
 
-\textbf{Where the question comes from.} Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] began the study of $Z(G^k)$. They found the value for
-powers of paths and cycles, and conjectured it for rectangular grids. Study OAMD-2026-0024 [3] treats those grids. The paper [1] does not mention
+\textbf{Where the question comes from.} Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] began the study of $Z(G^k)$. They give the value for
+powers of paths and cycles, which can be read off from earlier work (Section 8), and conjectured it for rectangular grids. Study OAMD-2026-0024 [3] treats those grids. The paper [1] does not mention
 cylinders. They are the next case to try, because both the path and the cycle are understood.
 
 
@@ -245,7 +245,7 @@ There are finitely many pairs of vertices, and for each pair at distance at most
 \topic{8. Prior work and credit}
 
 \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{2pt}
-\item Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] introduced the systematic study of $Z(G^k)$. They give the value for powers of paths and cycles, which, as they say, can be read off from earlier work on ranks. The cycle case is our case $b=1$.
+\item Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] introduced the systematic study of $Z(G^k)$. They give the value for powers of paths and cycles, which, as they say, can be read off from earlier work on ranks. The cycle case is our case $b=1$. It was proved earlier by Chang and Lin [6, Theorem 3.2]: the $k$-th power of $C_\ell$ has zero forcing number $\min(2k,\ell-1)$, and real symmetric matrices reach the same kernel dimension.
 \item The zero forcing number and Lemma 1 come from the working group [2]. The value $\min(2b,\ell)$ for the cylinder itself, $k=1$, is Theorem 3.8 there, as quoted in [5]. We know [2] through [1] and [5].
 \item For $k=1$ the value for tori $C_b\gridprod C_\ell$ is Theorem 2.6 of Benson and others [4]. Its proof uses matrices on the cycle in which all eigenvalues, or all but one, are double. The operator $J$, which kills two basis vectors in most cases, plays a similar part here.
 \item Kim, Kim and Lee [5] show that the zero forcing number of the quotients of a periodic graph becomes constant once the period is large, under a condition on the infinite graph. They treat products of any connected graph with a long cycle. We found no mention of powers there, but their Theorem 4.8 covers our value $2kb$ for long circles, namely for $\ell\ge2bk^2-k+1$.
@@ -253,7 +253,7 @@ It is applied to the $k$-th power of the infinite strip with $b$ rows. There $2k
 \item The general plan of the lower bound, Lemma 2 and the product $\Phi$ are taken from our study [3].
 \end{itemize}
 \textbf{What this note adds} is the complete table of values. We found no place that states it. Much of the lower bound can be had more simply. After $m$ moves, the $m$ vertices that have moved and all their neighbours are black. So the zero forcing number of any graph is at least the
-smallest number of outside neighbours of a set of $m$ vertices, for each $m$. A separate AI session, which reviewed the literature, computed this bound for all $k$ below the largest distance, for $b\le6$ with $\ell\le24$, $b=7$ with $\ell\le22$, and $8\le b\le10$ with $\ell\le16$.
+smallest number of outside neighbours of a set of $m$ vertices, for each $m$. This bound is known: the zero forcing number is at least the pathwidth [8, Lemma 4.20 and the text before it, credited there to Aazami and to Barioli et al.], and the pathwidth is at least this number [7, Theorem 2.2]. A separate AI session, which reviewed the literature, computed this bound for all $k$ below the largest distance, for $b\le6$ with $\ell\le24$, $b=7$ with $\ell\le22$, and $8\le b\le10$ with $\ell\le16$.
 It gives the exact value in 1233 of these 1759 cases, namely when $b\le2$, or $\ell\le5$, or $\ell\ge2k+2b-3$, or $b\ge\lfloor\ell/2\rfloor+k-1$, or $k\ge b-3+\lfloor\ell/2\rfloor$, and in no other. It misses many cylinders with $\ell$ close to $2b$. The first is $b=3$, $\ell=6$, $k=2$,
 where it gives $11$ and the truth is $12$. That program is not part of the files of this study.
 
@@ -297,7 +297,7 @@ for $160$ triples with $b\le5$ and $\ell\le10$. All agree with the Theorem.
 \topic{11. Limits}
 
 \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{2pt}
-\item The matrices in the Corollary are complex and in general not symmetric. The question in [2] is about real symmetric matrices. We do not know whether those reach the same kernel dimension for every power of a cylinder.
+\item The matrices in the Corollary are complex and in general not symmetric. The question in [2] is about real symmetric matrices. For $b=1$ those reach the same kernel dimension [6]. We do not know whether they do for every power of a cylinder.
 \item \textbf{Tori are mostly open here.} For $C_b\gridprod C_\ell$ with $b\le\ell$ and $\ell\ge2k+2$, the program found the value $2kb$ in all computed cases with $k\le2$ and $b\ell\le25$, except $b=\ell=5$, $k=1$, where $Z=9$. That exception is part of the known case $k=1$. For $b\ge3$ and $\ell\ge2bk^2-k+1$ the value $2kb$ follows from Theorem 4.8 of [5], as for cylinders. We prove nothing else about powers of tori.
 \item We do not describe all smallest zero forcing sets.
 \item On 25 December 2026 we looked for zero forcing on powers of cylinders and tori with a few web searches and on GitHub, Zenodo, alphaXiv and isitsolved.com, and found nothing. The search was short. Work in other terminology may have been missed.
@@ -315,6 +315,12 @@ for $160$ triples with $b\le5$ and $\ell\le10$. All agree with the Theorem.
 [4] K. F. Benson, D. Ferrero, M. Flagg, V. Furst, L. Hogben, V. Vasilevska and B. Wissman. \emph{Zero forcing and power domination for graph products.} Australasian Journal of Combinatorics 70 (2018), 221--235. We read the arXiv version, arXiv:1510.02421. \url{https://arxiv.org/abs/1510.02421}
 
 [5] Y. H. Kim, Y. Kim and B. Lee. \emph{Stabilization of zero forcing numbers of finite quotients of periodic graphs.} arXiv:2611.13244, November 2026. \url{https://arxiv.org/abs/2611.13244}
+
+[6] G. J. Chang and J. C.-H. Lin. \emph{Minimum rank of powers of cycles and trees.} Copy on the web page of Lin, file dated April 2014. \url{https://www-math.nsysu.edu.tw/~chlin/Publications/Articles/GJpower.pdf}
+
+[7] Y. Otachi and R. Suda. \emph{Bandwidth and pathwidth of three-dimensional grids.} arXiv:1101.0964, 2011. \url{https://arxiv.org/abs/1101.0964}
+
+[8] R. Scheffler. \emph{On the parameterized complexity of Grundy domination and zero forcing problems.} arXiv:2508.18104, 2025. \url{https://arxiv.org/abs/2508.18104}
 
 
 \medskip

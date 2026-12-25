@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0066, version 2\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0066, version 3\hfill FUNCTIONAL ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\pagebreak[2]\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -95,7 +95,7 @@ value $U(\ell_\infty^n)=1+\frac n\pi\sin\frac\pi n$ from Theorem 7.3 of [1], whe
 \[
 L(\ell_1^n)=\frac{2\,U(\ell_\infty^n)}{n^2\left(1-\cos\frac\pi n\right)} .
 \]
-This is only a comparison of the two formulas. We do not know a direct reason for it.
+This is only a comparison of the two formulas.
 
 \topic{3. A worked example: $n=3$}
 
@@ -126,7 +126,7 @@ to a constant, as it is for a disk. With more sides it comes closer to a disk. T
 
 \textbf{A conjecture of Linhart.} In 1988 Linhart [4] studied the variance of the width of zonotopes. A zonotope is a sum of $n$ segments in $d$-dimensional space. He called it \emph{regular} if the segments have equal lengths,
 any two of them span lines at the same angle, and the directions are balanced (they form a so-called eutactic star). He proved that regular zonotopes have the smallest variance among all zonotopes spanned by $n$ segments of the same length. He conjectured
-that this remains true if the lengths may differ and only their sum is fixed. In the plane the only regular zonotopes in his sense are the square ($n=2$) and the regular hexagon ($n=3$). The statement above contains the planar case of his conjecture. For all $n$ and all lengths it also follows from a theorem of Borodachov and others [6], see Section 8.
+that this remains true if the lengths may differ and only their sum is fixed. In the plane the only regular zonotopes in his sense are the square ($n=2$) and the regular hexagon ($n=3$). The statement above contains the planar case of his conjecture. For all $n$ and all lengths it also follows from a theorem of Borodachov and others [6], see Section 8. The same theorem gives his conjecture in every dimension. This is the subject of our later study OAMD-2026-0084.
 
 \topic{5. Proof of (a)}
 
@@ -246,7 +246,7 @@ A small program compares the formula with random searches and prints the table. 
 
 \topic{8. Prior work and credit}
 
-The constants, their basic properties and the two bounds of Corollary 7.5 are due to Li, Zhao and Li [1]. For $n=2$ the pair in the theorem is the one that gives their upper bound. The
+The constants, their basic properties and the two bounds of Corollary 7.5 are due to Li, Zhao and Li [1]. For $n=2$ the pair in the theorem is the one that gives their upper bound. For every $n\ge2$ the same pair, up to the order of the coordinates, is in their proof of Theorem 7.3, where it attains the upper constant of $\ell_\infty^n$. The
 exact value for $n=2$ is in our study [2]. Section 5 of [2] also lists the quotients of the pairs in (a) for several $n$, without saying that they are smallest.
 
 The limit $8/\pi^2$ is known as a lower bound for all $n$. By Theorem 5 of Pavlovi\'c [3], used as in Section 6 of [2], it is the lower constant of every
@@ -254,7 +254,7 @@ infinite-dimensional space $L_1(\mu)$, and [2] shows by a direct argument that i
 
 A specialist would find the single steps familiar. Step 1 replaces each coordinate by an extreme one. Steps 2 and 3 are the Cauchy--Schwarz inequality on arcs and the concavity of one function of one variable.
 The polygon statement in Section 4 is known when all segments have the same length: for $n=2,3$ by Linhart [4], and for every $n$ as a short consequence of a theorem of Cohn and Kumar [5, Theorem 1.2] on regular polygons as configurations of least energy. For segments of different lengths
-it follows from a theorem of Borodachov, Boyvalenkov, Dragnev, Hardin, Saff and Stoyanova [6, Theorem 7.1 and Corollary 7.5] on energies of weighted point sets on spheres. They do not mention zonotopes or Linhart. We learned of [6] after our proof was written. With Step 1 it also gives part (a), by a different proof. What this study adds is the reduction in Step 1 for every $n$ (for $n=2$ the idea is in [2]), the exact constant for all $n$, with the pairs that attain it, a direct proof, and a Lean proof of the value.
+it follows from a theorem of Borodachov, Boyvalenkov, Dragnev, Hardin, Saff and Stoyanova [6, Theorem 7.1 and Corollary 7.5] on energies of weighted point sets on spheres. They do not mention zonotopes or Linhart. We learned of [6] after our proof was written. With Step 1 it also gives part (a), by a different proof. Its conditions for equality also give the steps on the angles and the weights in the proof of (b). What this study adds is the reduction in Step 1 for every $n$ (for $n=2$ the idea is in [2]), the exact constant for all $n$, with the pairs that attain it, a direct proof, and a Lean proof of the value.
 
 This is a verified note, and we claim no discovery. We found no earlier statement of the formula. Novelty is not established. There may be parallel work that we cannot see.
 

@@ -295,7 +295,7 @@ of this study.
 
 The following is written only: the comparison with the wording of the source, the equivalence
 of $1$-tight and connected for hosts, the counts in the worked
-example, the remark after Lemma 3 that its condition is not sufficient, the case $r=3$, $k=1$, and the
+example, the remark after Lemma 3 that its condition is not sufficient, the smaller counterexamples in Section 11, the case $r=3$, $k=1$, and the
 consequence of the literal reading noted in Section 11.
 
 ## 10. Prior work and credit
@@ -319,7 +319,7 @@ We found no earlier disproof of the conjecture. Novelty is not established.
 - We refute only one direction, and only for $r\ge4$ and $1\le k\le r-2$. For $r\ge3$ the case $k=r-1$
   is not settled here.
 - The spectral theorems of [1] are not affected.
-- We did not study how few vertices a counterexample can have.
+- Counterexamples with fewer edges exist, and for $k\ge2$ also with fewer vertices. An AI session that reviewed this study found them, for all $r\ge4$. For $2\le k\le r-2$, fix three of $r+1$ vertices and take the three edges that each leave out one of them. For $k=1$, take disjoint sets $P$ and $Q$ of $r+1$ vertices, the edges $P\setminus\{p_1\}$, $P\setminus\{p_2\}$, $Q\setminus\{q_1\}$ and $Q\setminus\{q_2\}$, and one more edge $\{p_1,p_2,q_1,\dots,q_{r-2}\}$. These hypergraphs have $k$-bridges, but none is split as in Lemma 3, so every saturated host with an edge is $k$-tight. This rests on a written argument in that review. It is not part of the theorems of this study, and Lean has not checked it.
 - The statement about edge-maximal hosts is meaningful mainly for ordinary saturation. Taken
   literally, the sentence in [1] leaves very few hosts. If $H$ has at least two edges, then every
   single edge is an $H$-free graph, so a host with at least $r$ vertices that contains all

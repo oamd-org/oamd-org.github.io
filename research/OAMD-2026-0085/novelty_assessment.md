@@ -21,6 +21,8 @@ Here C([n], k) stands for the family of all k-element subsets of [n], and op(F) 
   the question about equal sizes.
 - **The oddtown theorem** is due to Berlekamp and to Graver.
 - **Sums of powers of i over a space of binary vectors** are a standard tool in coding theory and for quadratic forms with values modulo 4.
+- **The classification of these forms** is due to E. H. Brown (Annals of Mathematics 95 (1972) 368–383, not read; we know it through R. Kirby and P. Melvin, [arXiv:math/0410358](https://arxiv.org/abs/math/0410358), Section 3). Steps 1 to 3 of
+  the proof of Theorem A are a special case.
 
 ## What this study adds
 
@@ -28,7 +30,7 @@ Here C([n], k) stands for the family of all k-element subsets of [n], and op(F) 
 - Theorem B for k = 7, 11, 15, ...: n + 1 sets of size k with only three odd pairs, for infinitely many n. For k = 3 only the step to infinitely many n is added, and it is easy.
 - Theorem C: for k ≡ 3 (mod 4) three odd pairs are possible only if there are n + 1 sets and n ≡ 1 (mod 4).
 
-The question is a remark at the end of a short note. An expert in binary codes or quadratic forms might find the proofs routine.
+The question is a remark at the end of a short note. For an expert in quadratic forms with values modulo 4, Theorem A and the condition n ≡ 1 (mod 4) in Theorem C are short consequences of Brown's classification, about ten lines each. We found no place that states them. The families of Theorem B do not follow from it.
 
 ## The search and its limits
 

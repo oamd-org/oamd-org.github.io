@@ -18,8 +18,8 @@ degree. A result on a question that nobody else has asked can be new without bei
 - N. C. Behague, [PhD thesis](https://nb453.user.srcf.net/wp-content/uploads/2021/09/thesis.pdf) (2020), Proposition 1.9, gives disconnected saturated hosts for a single pattern made of r ≥ 3
   blocks and one edge that meets each block once. With blocks of order at least s this gives finite m(H) at every order h ≥ rs, for every D ≥ 2. This is our deduction. We found
   no statement there about the minimum degree of the pattern or the least order of a host.
-- J. Guo, J. Wang, Z. Cai and H. Li, [arXiv:2212.09014v1](https://arxiv.org/abs/2212.09014v1), Corollary 2.5, following Liu, Meng and Tian, give degree conditions under which no single edge
-  separates an r-graph. They imply our bound h ≥ 2s, by the same degree count.
+- J. Guo, J. Wang, Z. Cai and H. Li, [arXiv:2212.09014v1](https://arxiv.org/abs/2212.09014v1), quote as Theorem 2.2 a theorem of X. Liu, J. Meng and Y. Tian ([Journal of Supercomputing 79 (2023)](https://doi.org/10.1007/s11227-023-05287-z), which we did not open). It gives
+  degree conditions under which no single edge separates an r-graph, and Corollary 2.5 there is equivalent. They imply our bound h ≥ 2s, by the same degree count.
 - Z. Tuza, [C4-saturated graphs of minimum size](http://dml.cz/dmlcz/701810) (1989), Proposition 2(b), implies that a connected graph without a bridge has only connected saturated hosts. The converse is
   Corollary 1.12 of the preprint of Cooper, Desai and Sahay. So the case r = 2 is a short consequence of known results.
 - J. Bruno and E. O'Shea, [arXiv:1010.5485v2](https://arxiv.org/abs/1010.5485v2), Theorem 2.1, characterise partitions whose partial sums have only short gaps. The lists in our Lemma 5 give partitions of

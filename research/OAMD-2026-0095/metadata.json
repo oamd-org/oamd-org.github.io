@@ -1,0 +1,43 @@
+{
+  "id": "OAMD-2026-0095",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "An Ore-type condition allows too few edges for a Hamiltonian Berge cycle up to about 2r² vertices",
+  "field": "Extremal hypergraph theory",
+  "one_line": "For edges of at most r vertices, the largest hypergraphs with an Ore-type condition and fewer edges than vertices have about 2r² vertices (r large).",
+  "summary": "A Hamiltonian Berge cycle on n vertices needs n edges. Li, Lu and Luo asked whether an Ore-type degree condition gives one in all large hypergraphs with edges of at most r vertices. Extending our study OAMD-2026-0035 (r = 3), we ask when the condition, with additive constant d ≥ 0, allows fewer than n edges. It never does for d ≤ 2r−3 and n > (r−1)(2r−1)−d. It does for n = 2(r−2)²−d if r−3 is a prime power and d ≤ 2r−7. The question stays open.",
+  "topics": [
+    "hypergraphs",
+    "berge-cycles",
+    "hamiltonian-cycles",
+    "projective-planes",
+    "extremal-combinatorics"
+  ],
+  "targets": [
+    "OAMD.BergeCount.card_ge",
+    "OAMD.BergeCount.card_ge_all",
+    "OAMD.BergeCount.few_edges",
+    "OAMD.BergeCount.complete_shadow_b",
+    "OAMD.BergeCount.complete_shadow_a",
+    "OAMD.BergeCount.exact_three",
+    "OAMD.BergeCount.question30_b",
+    "OAMD.BergeCount.question30_a",
+    "OAMD.BergeCount.prime_range"
+  ],
+  "origin": {
+    "text": "Li, Lu and Luo, An Ore-type theorem for [3]-graphs, arXiv:2505.12035v1, Question 30",
+    "url": "https://arxiv.org/abs/2505.12035v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "1a0f8231122ae089"
+}

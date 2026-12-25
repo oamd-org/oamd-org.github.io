@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Many triangles, small cliques, no induced four-cycle"
-abstract: "Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. Known theorems on finite quotients of buildings already imply this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails."
-version: "OAMD-2026-0015-v3"
+abstract: "Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. A 2006 theorem of Januszkiewicz and Świątkowski already implies this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails."
+version: "OAMD-2026-0015-v4"
 date-released: "2026-12-25"
 keywords:
   - "extremal-graph-theory"

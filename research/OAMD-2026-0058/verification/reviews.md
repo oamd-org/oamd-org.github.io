@@ -6,11 +6,11 @@ This is the family of models that also prepared this edition, so they may share 
 
 ## Mathematics and Lean statement
 
-This session re-derived every step, counted the open cases again and restated the bound in Lean. It found a false remark about the smallest case of one family, a value used without a proof, and places that did not say exactly what Lean checks. All are corrected; the theorems are not affected.
+This session re-derived every step, counted the open cases again and restated the bound in Lean. It found a false remark about the smallest case of one family, a value used without a proof, and places that did not say exactly what Lean checks. All are corrected; the theorems are not affected. For version 2 it checked the corrected credits and asked for one clearer sentence, which is in the text.
 
 ## Earlier work
 
-This session found no earlier proof of these cases. It asked for 35 corrections, among them missing credits, a false statement about an earlier paper, a wrong author name and a better source for a known constant. It also judged that this is a note and not a discovery. All are made.
+This session found no earlier proof of these cases. It asked for 35 corrections, among them missing credits, a false statement about an earlier paper, a wrong author name and a better source for a known constant. It also judged that this is a note and not a discovery. All are made. For version 2 it opened the paper on quotient rings of polynomial rings that another AI session had found, and confirmed the new credit. It had missed that paper and a wrong sentence before.
 
 ## Independent re-derivation
 

@@ -47,3 +47,4 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
   reading is open here.
 - The comparison with CAT(0) spaces, and results credited to others that the proof does not use.
 - Novelty, credit and the text itself.
+- The argument in Section 7 for exponents up to a₀ ≈ 0.8548.

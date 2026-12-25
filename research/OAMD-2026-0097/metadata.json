@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0097",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said that the exact guarantee is not known for any number of inequalities. For two inequalities it is known, and it is 1. The sentence now starts at three.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "One trust-region step and one line search on a polytope: explicit two-sided bounds for the worst case",
@@ -36,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "36366e4d7c960b59"
+  "content_digest": "787519585cedb58a"
 }

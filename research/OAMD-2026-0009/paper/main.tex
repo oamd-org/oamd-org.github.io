@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill VERIFIED NOTE}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0009, version 2\hfill AI RESEARCH\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0009, version 3\hfill AI RESEARCH\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\step}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
@@ -29,7 +29,7 @@ AI-generated mathematics. No human or peer review. This is a verified note: the 
 
 \topic{The question}
 
-A sensor records a signal in the plane along $n$ directions, one after another, always with the same strength. A burst then wipes out $L$ consecutive readings, and the receiver simply treats the missing readings as zero. How should the directions be chosen and ordered so that the worst possible error is as small as it can be? The answer is exact for every $n$ and $L$. If $L$ and $n$ share a common factor, the best worst-case error is $L/n$ times the size of the signal. If they do not, an extra term of at most $1/n$ is unavoidable, and turning by the same well-chosen angle at every step attains it.
+A sensor records a signal in the plane along $n$ directions, one after another, always with the same strength. The receiver rebuilds the signal as a sum of the directions, each multiplied by its reading, all with the same weight. Without losses this is exact. A burst then wipes out $L$ consecutive readings, and the receiver simply treats the missing readings as zero. How should the directions be chosen and ordered so that the worst possible error is as small as it can be? The answer is exact for every $n$ and $L$. If $L$ and $n$ share a common factor, the best worst-case error is $L/n$ times the size of the signal. If they do not, an extra term of at most $1/n$ is unavoidable, and turning by the same well-chosen angle at every step attains it.
 
 \topic{The theorem}
 
@@ -161,7 +161,7 @@ The result follows by short deductions from known results. That is why it is pub
 
 \textbf{The error model and the pair formula.} Singh's dissertation [1] studies exactly this decoder and cyclic bursts. It mentions the operator norm as the measure for the worst input (PDF page 26) and refers for it to earlier work, including Holmes and Paulsen [7] and Bodmann and Paulsen [6]. It then works with the mean-square error. For frames with a cyclic symmetry, Proposition 2.3.5 (PDF page 44) writes that error as a sum over pairs of frequencies. For the plane and a fixed burst length $L$ it gives $(L^2+|G_m|^2)/n^2$ for a pair with difference $m$. Such a frame has the same burst errors as our frame with angles $\pi mj/n$. Theorems 2.3.3 and 2.3.7 (PDF pages 40 and 46) together identify the best cyclic frames when $n$ is odd and $L=(n-1)/2$, where the difference is $2$, and when $n$ is even and $L=n/2$. Related papers are Bodmann [4] and Bodmann and Singh [5]. We could read only their abstracts.
 
-\textbf{Why one frequency is enough.} The quantity $\sum_j|w_j|^2$ is the energy of a chain of unit vectors with a pair interaction that depends only on distance. The spiral theorem says that such an energy is minimized by a single frequency. Xiong and Wen [2] state and prove it as Theorem 1 on page 2, and they note that the case used here was known before. Their setting is a large crystal with three-dimensional unit vectors. The proof carries over to a finite cycle, and the minimizing spiral lies in a plane. A single frequency gives $|w_j|$ the same value at every start, so the best mean value is also the best worst value.
+\textbf{Why one frequency is enough.} The quantity $\sum_j|w_j|^2$ is the energy of a chain of unit vectors with a pair interaction that depends only on distance. The spiral theorem says that such an energy is minimized by a single frequency. Xiong and Wen [2] state and prove it as Theorem 1 on page 2, and they note that the case used here was known before. Their setting is a large crystal with three-dimensional unit vectors. The proof carries over to a finite cycle, and the minimizing spiral lies in a plane. A single frequency gives $|w_j|$ the same value at every start, so the best root mean square of the $|w_j|$ is also the best worst value.
 
 \textbf{Which frequency is best.} Fabris [3] studies ring lattices, in which each of $n$ nodes on a cycle is joined to its $d$ nearest neighbours on each side. Theorem 3.2, equation (17), on page 146 says that the smallest nonzero Laplacian eigenvalue is the one with index $1$. Write $\lambda_d(t)=2\sum_{j=1}^d(1-\cos(2\pi jt/n))$ for the eigenvalue with index $t$, as in Theorem 3.1 there. Then
 \[
@@ -175,7 +175,7 @@ Combining the three gives the theorem for coprime $L$ and $n$. What this note ad
 
 \begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{2pt}
 \item The receiver replaces lost readings by zero. A receiver that knows which readings are missing can often do better, and the theorem says nothing about that.
-\item Only bursts of consecutive readings are covered, only the plane, and only equal strength except in Step 7.
+\item Only bursts of consecutive readings are covered, only the plane, and only equal strength except in Step 7. The receiver gives all readings the same weight. Fixed but different weights have the same effect as different strengths, so by Step 7 they can do better.
 \item The value is for a fixed length $L$. The best order for one length need not be good for another.
 \item The literature search was limited, and the full texts of [4] and [5] were not available to us. Chapter 2 of [1] has the same title as [5] and treats only the mean-square error, but we cannot exclude that [4] or [5] contains this statement or more.
 \end{itemize}

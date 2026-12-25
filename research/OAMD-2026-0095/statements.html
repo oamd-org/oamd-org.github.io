@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: An Ore-type condition allows too few edges for a Hamiltonian Berge cycle up to about 2r² vertices · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “An Ore-type condition allows too few edges for a Hamiltonian Berge cycle up to about 2r² vertices”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0095/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: An Ore-type condition allows too few edges for a Hamiltonian Berge cycle up to about 2r² vertices"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “An Ore-type condition allows too few edges for a Hamiltonian Berge cycle up to about 2r² vertices”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0095/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0095/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: An Ore-type condition allows too few edges for a Hamiltonian Berge cycle up to about 2r² vertices"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in more than half of the studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0095</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">When are there too few groups to seat everyone?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adjacent vertices, shadow degree, the degree condition with a general bound, Hamiltonian Berge cycle (Section 1)</td>
+<td><a href="lean.html#L28">OAMD.BergeCount.Adj</a> (line 28), <a href="lean.html#L34">OAMD.BergeCount.deg</a> (line 34), <a href="lean.html#L37">OAMD.BergeCount.Ore</a> (line 37), <a href="lean.html#L45">OAMD.BergeCount.HamBerge</a> (line 45)</td>
+</tr>
+<tr>
+<td>A Hamiltonian Berge cycle needs at least n edges</td>
+<td><a href="lean.html#L50">OAMD.BergeCount.HamBerge.card_le</a> (line 50)</td>
+</tr>
+<tr>
+<td>Some [r]-graph on n vertices has the condition with n + d and fewer than n edges. N_d(r) is the largest such n</td>
+<td><a href="lean.html#L182">OAMD.BergeCount.Few</a> (line 182)</td>
+</tr>
+<tr>
+<td>Theorem 1, Step 1: the number k(v), d(v) ≤ (r−1)k(v), the sum of the k(v) is at most r times the number of edges</td>
+<td><a href="lean.html#L61">OAMD.BergeCount.num</a> (line 61), <a href="lean.html#L64">OAMD.BergeCount.deg_le</a> (line 64), <a href="lean.html#L77">OAMD.BergeCount.sum_num_le</a> (line 77)</td>
+</tr>
+<tr>
+<td>Theorem 1, the inequality of Steps 2 and 4</td>
+<td><a href="lean.html#L88">OAMD.BergeCount.arith</a> (line 88)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1, first sentence</strong></td>
+<td><a href="lean.html#L108">OAMD.BergeCount.card_ge</a> (line 108)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1, second sentence</strong> (n ≥ 2r(r−1), every d)</td>
+<td><a href="lean.html#L172">OAMD.BergeCount.card_ge_all</a> (line 172)</td>
+</tr>
+<tr>
+<td>Points and twins, lines, incidence, any two points lie on a common line (Section 5, Steps 1 to 3)</td>
+<td><a href="lean.html#L326">OAMD.BergeCount.Pt</a> (line 326), <a href="lean.html#L329">OAMD.BergeCount.Ln</a> (line 329), <a href="lean.html#L334">OAMD.BergeCount.On</a> (line 334), <a href="lean.html#L349">OAMD.BergeCount.aff</a> (line 349), <a href="lean.html#L357">OAMD.BergeCount.cover</a> (line 357)</td>
+</tr>
+<tr>
+<td>At most two points of S on a line, and at most q + 3 points in a block</td>
+<td><a href="lean.html#L387">OAMD.BergeCount.parabola</a> (line 387), <a href="lean.html#L400">OAMD.BergeCount.size</a> (line 400)</td>
+</tr>
+<tr>
+<td>The version with one twin only, and at most q + 2 points in a block</td>
+<td><a href="lean.html#L479">OAMD.BergeCount.small</a> (line 479), <a href="lean.html#L486">OAMD.BergeCount.small_size</a> (line 486)</td>
+</tr>
+<tr>
+<td>Two copies that share points: number of vertices, edges and least degree (Section 5, Steps 4 and 5)</td>
+<td><a href="lean.html#L216">OAMD.BergeCount.glue</a> (line 216)</td>
+</tr>
+<tr>
+<td>One copy: all pairs adjacent</td>
+<td><a href="lean.html#L296">OAMD.BergeCount.single</a> (line 296)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong> for a finite field with q elements, with the number of edges &lt; n</td>
+<td><a href="lean.html#L438">OAMD.BergeCount.few_edges</a> (line 438)</td>
+</tr>
+<tr>
+<td><strong>Theorem 3 (a)</strong> for a finite field with q elements, with the number of edges &lt; n</td>
+<td><a href="lean.html#L520">OAMD.BergeCount.complete_shadow_a</a> (line 520)</td>
+</tr>
+<tr>
+<td><strong>Theorem 3 (b)</strong> for a finite field with q elements, with the number of edges &lt; n</td>
+<td><a href="lean.html#L462">OAMD.BergeCount.complete_shadow_b</a> (line 462)</td>
+</tr>
+<tr>
+<td>Corollary 4 (a), upper bound</td>
+<td><a href="lean.html#L186">OAMD.BergeCount.Few.le</a> (line 186)</td>
+</tr>
+<tr>
+<td>Corollary 4 (a), both bounds for prime r − 3</td>
+<td><a href="lean.html#L564">OAMD.BergeCount.prime_range</a> (line 564)</td>
+</tr>
+<tr>
+<td>Corollary 4 (d) and its two examples</td>
+<td><a href="lean.html#L201">OAMD.BergeCount.exact_three</a> (line 201), <a href="lean.html#L193">OAMD.BergeCount.H10</a> (line 193), <a href="lean.html#L197">OAMD.BergeCount.H9</a> (line 197)</td>
+</tr>
+<tr>
+<td>What the examples say about n₀(r) in Question 30, for r = q + 3 and for r = q + 2</td>
+<td><a href="lean.html#L536">OAMD.BergeCount.question30_b</a> (line 536), <a href="lean.html#L553">OAMD.BergeCount.question30_a</a> (line 553)</td>
+</tr>
+<tr>
+<td>Check of the definitions: all triples on six vertices satisfy the condition with n + 1 and have a Hamiltonian Berge cycle</td>
+<td><a href="lean.html#L576">OAMD.BergeCount.T6</a> (line 576), <a href="lean.html#L580">OAMD.BergeCount.sane</a> (line 580)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The vertices are the numbers 0 to n−1. A hypergraph is a finite set of finite vertex sets, so its edges are different from each other. The condition
+“size at most r” also admits the empty set as an edge, which changes nothing in the theorems.</li>
+<li><code>Ore H m</code> says that any two different non-adjacent vertices have shadow degrees with sum at least m. Condition (O_d) is the case m = n + d.</li>
+<li>Differences are avoided in Lean, because natural numbers cannot be negative. In <code>card_<wbr>ge</code> the hypotheses d ≤ 2r − 3 and n &gt; (r−1)(2r−1) − d appear as d + 3 ≤ 2r and
+(r−1)(2r−1) &lt; n + d. In <code>few_<wbr>edges</code> d ≤ 2r − 7 and n = 2(r−2)² − d appear as d + 7 ≤ 2r and n + d = 2(r−2)². In <code>complete_<wbr>shadow_<wbr>a</code> n = r² − 3r + 4 appears as n + 3r = r² + 4.</li>
+<li>In <code>few_<wbr>edges</code>, <code>complete_<wbr>shadow_<wbr>b</code> and <code>complete_<wbr>shadow_<wbr>a</code> the number q is the number of elements of a finite field F. In <code>prime_<wbr>range</code> F is the field of the numbers modulo a prime.</li>
+<li><code>HamBerge H</code> gives the vertices and edges of the cycle as two injective functions on 0, ..., n−1. The condition <code>(j : ℕ) = (i + 1) % n</code> says that j follows i in the cyclic order.</li>
+<li><code>lean/Audit.<wbr>lean</code> writes out Theorems 1, 2 and 3, Corollary 4 (d) and the two statements on Question 30 in basic terms, without the definitions of this study, and derives them
+from the declarations above.</li>
+<li>Lean covers the sharper bound in the first sentence of Theorem 1: <code>card_<wbr>ge</code> states and proves it for all r ≥ 2 and 0 ≤ d ≤ 2r − 3. This matters because the session that made the blind check also
+found this bound and its proof.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That a field with q elements exists for every prime power q. This is a textbook fact.</li>
+<li>The numbers of edges 2(q² + q + 1), q² + q + 1 and n − 1 in Theorems 2 and 3. Lean states only that there are fewer than n edges.</li>
+<li>Corollary 4 (b) and (c), the step from r′ to a larger r, and the prime number theorem.</li>
+<li>That N_d(r) exists as a largest number, except for r = 3 and d = 0, 1. For other r Lean has the bounds and not a definition of N_d(r).</li>
+<li>The worked example and the remarks in Section 7. <code>tests/check.<wbr>py</code> computes the worked example, the examples for even q and Construction 31 for small k = r.</li>
+<li>That the formal definitions match the wording of [1]. AI systems compared them with the source. No human has.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

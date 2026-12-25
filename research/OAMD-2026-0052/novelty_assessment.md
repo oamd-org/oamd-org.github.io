@@ -15,12 +15,14 @@ OAMD-2026-0024 proves the corrected conjecture for grids and finds the number fo
 - Zero forcing and the bound through the kernel of a matrix come from the AIM Minimum Rank – Special Graphs Work Group,
   [Linear Algebra and its Applications 428 (2008), 1628–1648](https://doi.org/10.1016/j.laa.2007.10.009). We did not open this paper. We know it through the works below.
 - **The cylinder itself, k = 1.** The value min(2b, ℓ) is quoted as Theorem 3.8 of that paper in [arXiv:2611.13244](https://arxiv.org/abs/2611.13244).
-- **Powers of cycles, b = 1.** The value 2k for ℓ ≥ 2k+1 is Proposition 8 of arXiv:2610.03892v1.
+- **Powers of cycles, b = 1.** The value 2k for ℓ ≥ 2k+1 is Proposition 8 of arXiv:2610.03892v1. It was proved earlier by G. J. Chang and J. C.-H. Lin,
+  [Minimum rank of powers of cycles and trees](https://www-math.nsysu.edu.tw/~chlin/Publications/Articles/GJpower.pdf), Theorem 3.2, together with the largest kernel dimension of real symmetric matrices.
 - **Tori, k = 1.** K. F. Benson and others, [arXiv:1510.02421](https://arxiv.org/abs/1510.02421), Theorem 2.6. We prove nothing about tori ourselves.
 - **Long circles.** Y. H. Kim, Y. Kim and B. Lee, [arXiv:2611.13244](https://arxiv.org/abs/2611.13244), prove that the zero forcing number of quotients of a periodic graph becomes constant
   once the period is large, under a condition on the infinite graph. They find the value 2m for the product of any connected graph on m vertices with a cycle of length at least max(2m, 3).
   They do not mention graph powers, but their Theorem 4.8 gives our value 2kb for ℓ ≥ 2bk²−k+1, and the same value for powers of tori in that range. Section 8 of the paper names the steps.
-- **A counting bound.** The zero forcing number is at least the smallest number of outside neighbours of a set of m vertices, for each m. In 1233 of 1759 computed cases this already gives our value.
+- **A counting bound.** The zero forcing number is at least the smallest number of outside neighbours of a set of m vertices, for each m. This is known, by way of the pathwidth
+  ([arXiv:2508.18104](https://arxiv.org/abs/2508.18104), Lemma 4.20, and [arXiv:1101.0964](https://arxiv.org/abs/1101.0964), Theorem 2.2). In 1233 of 1759 computed cases this already gives our value.
   Section 8 of the paper lists the ranges. It misses many cylinders with ℓ close to 2b.
 - **From our own study OAMD-2026-0024.** The plan of the lower bound, the orthogonal polynomials on the path side (Lemma 2), the product Φ, and about 600 lines of the Lean file.
 

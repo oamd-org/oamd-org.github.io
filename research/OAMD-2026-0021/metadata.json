@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0021",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,10 +19,19 @@
         "Section 9 named two questions that this study leaves open: whether a whole interval of starts can fail for every condition number from 9 + 4√5 on, and whether runs can be unbounded in one dimension. The later study OAMD-2026-0061 treats both. The text now says what it shows.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The study said that only the approach from rest is new. A later check showed that failure from rest follows from the three-point cycles that were already known, by a short argument that we found nowhere in print. The text now gives this argument and claims as new only the explicit formula, with the approach to a three-point cycle at the end point too. Section 9 said that we do not know whether runs from rest reach attracting three-point cycles. The new argument shows that they can, and Section 9 now says so. The study is therefore a note now, not a candidate discovery.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "Polyak's heavy ball fails from rest in one dimension from 9 + 4√5 on",
   "field": "Optimization",
   "one_line": "On smooth strongly convex functions of one variable, Polyak's heavy ball can fail from rest at every condition number ≥ 9+4√5; below, convergence was known.",
@@ -51,6 +60,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "3cc3eef2364b10a6"
+  "novelty": "no discovery claimed",
+  "content_digest": "215d7de0d5e64f3f"
 }

@@ -1,5 +1,9 @@
 # What is known, and what might be new
 
+**Status.** Verified note. No discovery is claimed. The conjectured value is correct for $\alpha<-2$, but the proof combines known results: a theorem of Marx and
+Strohhäcker shows that every input occurs, and a theorem of Choi, Kim and Sugawa gives the maximum for a fixed first coefficient. What remains is a
+maximum over one real variable. We found nobody who had put these together. Novelty is not established.
+
 **The question.** [Bravo, Carrasco, Hernández and Venegas](https://arxiv.org/pdf/2606.21574v2#page=12)
 (arXiv:2606.21574, version 2, 22 October 2026, p. 12) conjecture a formula for the
 maximum of $|a_2a_4-a_3^2|$ over $\alpha$-convex functions, for every real $\alpha$ except $-1$, $-1/2$ and $-1/3$. We study only $\alpha\le0$.
@@ -35,9 +39,10 @@ Version 2 was the latest version when we checked on 25 December 2026. We compare
   [Elin, Jacobzon and Tuneski](https://arxiv.org/abs/2111.04176v1), p. 14. A few lines, given in the paper, lead from it to item 2 below,
   and so to a function that attains the maximum. The main step of our direct proof is a case of another known theorem, Theorem 2.3b in the book
   *Differential Subordinations* (2000) of Miller and Mocanu. We read it as restated in [arXiv:1904.00194](https://arxiv.org/abs/1904.00194), Theorem 2.1.
-  We found no earlier statement of item 2 itself.
+  We found no earlier statement of item 2 itself. Two special inputs, $(1+z)/(1-z)$ and $(1+z^2)/(1-z^2)$, were used before: [Dziok (2013)](https://doi.org/10.1186/1687-2770-2013-98), pp. 4–5,
+  takes for granted that they occur for all complex $\alpha\ne-\frac12,-1$. That is right for real $\alpha<-2$, but no proof is given there.
 
-## Candidate contribution
+## What this note adds
 
 1. **Main result.** The conjectured value is correct for every $\alpha<-2$, with a function that attains it.
    That such a function exists follows from item 2.
@@ -47,7 +52,7 @@ Version 2 was the latest version when we checked on 25 December 2026. We compare
 3. The conjectured equality is false at every point of $(-2,0)$ where the formula is defined.
 
 We found none of these three statements in earlier work. But item 2 is a short consequence of classical theorems, and item 3 is a short observation. Novelty is not established. The search was
-automated and limited. It can miss work under other names, unindexed papers and later corrections. In particular we could not open
-the 1973 paper of Miller, Mocanu and Reade, or the textbook chapters on these functions. We also could not open two papers on
+automated and limited. It can miss work under other names, unindexed papers and later corrections. We read the 1973 paper of Miller, Mocanu and Reade. It proves that these functions are starlike
+for every real $\alpha$, and says nothing on their coefficients or on which inputs occur. We could not open the textbook chapters on these functions. We also could not open two papers on
 negative $\alpha$: V. A. Zmorovich and I. K. Korobkova (1978), on the order of starlikeness for $\alpha\le-2$, and V. A. Zmorovich and V. A. Pokhilevich,
 [α-Convex functions for α < 0](https://doi.org/10.1007/BF01085676) (1979). Either could contain the image statement.

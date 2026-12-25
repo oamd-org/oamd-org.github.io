@@ -11,6 +11,7 @@
 | 4 − 3/m can be guaranteed for every m ≥ 3, for the median and the total distance; 29/9 for four candidates | OAMD-2026-0039 |
 | Median, odd m: no randomized rule can guarantee less than 4 − 3/m | F. E. Kizilkaya, Y. H. Kalayci, D. Kempe and E. Micha, [arXiv:2612.20914v1](https://arxiv.org/abs/2612.20914v1), Corollary 4 |
 | Median, rules that see only the majority relation, m a power of 3: at least 4 − 3/m | the same paper, Corollary 5 |
+| Median and total distance: a rule that sees only the majority relation and guarantees 4 − 1/m | the same paper, Corollaries 3 and 6 |
 | Median, m = 6, 10, 14, …: no rule that sees only the majority relation can guarantee less than 4 − 3/m (written proof) | OAMD-2026-0065, Section 9 |
 | The same for the total distance, noted in one sentence | OAMD-2026-0065, Section 11 |
 | Median, four candidates: no randomized rule can guarantee less than 29/9 | OAMD-2026-0065 |

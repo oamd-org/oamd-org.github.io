@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0015",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -24,6 +24,14 @@
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, no Lean file and no other proof changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The negative answer already follows from a single theorem of 2006, Theorem H of Januszkiewicz and Świątkowski, in a paper that this study cites. Earlier versions missed this theorem and credited only a longer way through buildings. The text now puts it first and gives the short argument.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -31,7 +39,7 @@
   "title": "Many triangles, small cliques, no induced four-cycle",
   "field": "Extremal graph theory",
   "one_line": "Explicit graphs without induced four-cycles have more triangles than a bound known for a special class allows. Known theorems already imply that such graphs exist.",
-  "summary": "Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. Known theorems on finite quotients of buildings already imply this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.",
+  "summary": "Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. A 2006 theorem of Januszkiewicz and Świątkowski already implies this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.",
   "topics": [
     "extremal-graph-theory",
     "triangle-density",
@@ -60,5 +68,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "edeca8ff7a47346f"
+  "content_digest": "48dbb817e613273a"
 }

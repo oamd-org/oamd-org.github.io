@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Power metrics keep the Cauchy–Schwarz quadruple inequality"
-abstract: "The quadruple inequality is the Cauchy–Schwarz inequality written with the six distances of four points. Statisticians use such inequalities to bound how fast averages converge in spaces without addition. Christof Schötz asked whether the inequality survives when the distance d is replaced by a power dᵃ with ½ < a < 1. It does, in every metric space. We also find four best constants from a later paper: 2 and 1 for powers, 4 and 2 for a wider class. For CAT(0) spaces the first answer was already known."
-version: "OAMD-2026-0054-v2"
+abstract: "The quadruple inequality is the Cauchy–Schwarz inequality written with the six distances of four points. Statisticians use such inequalities to bound how fast averages converge in spaces without addition. Christof Schötz asked whether the inequality survives when the distance d is replaced by a power dᵃ with ½ < a < 1. It does, in every metric space. We also find the best constants for powers and a wider class. For CAT(0) spaces the first answer was known, and for a ≤ 0.85 it follows quickly from known results."
+version: "OAMD-2026-0054-v3"
 date-released: "2026-12-25"
 keywords:
   - "metric-geometry"

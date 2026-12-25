@@ -110,7 +110,7 @@ Not checked in Lean:
 
 ## 7. Prior work and credit
 
-- The question, the notion of a regular zonotope, the case of equal lengths, Step 1 and the convexity in Step 2 are due to Linhart [1]. For equal lengths Step 3 is the lemma on p. 57 there. Linhart writes that it is a special case of an inequality that is probably due to Sidelnikov. With weights, Step 3 is the first case of the weighted Sidelnikov–Welch bound, see for example [6, Corollary 2.1].
+- The question, the notion of a regular zonotope, the case of equal lengths, Step 1 and the convexity in Step 2 are due to Linhart [1]. For equal lengths his proof (pp. 59–60) also gives the bound (a) for all $n\ge d$, except that he does not compute two constants in it that depend only on $d$. It also shows that only regular zonotopes reach the bound. For equal lengths Step 3 is the lemma on p. 57 there. Linhart writes that it is a special case of an inequality that is probably due to Sidelnikov. With weights, Step 3 is the first case of the weighted Sidelnikov–Welch bound, see for example [6, Corollary 2.1].
 - For equal lengths and $n$ different lines the statement is also a case of a theorem of Cohn and Kumar on sharp configurations in projective spaces [3, Theorem 8.2].
 - For different lengths the conjecture follows from [2], as Section 5 shows. A review of this note by a separate AI session found that paper after our proof was written.
 - Our study [4] contains the planar case, for $n=2$ and $n=3$. For all $n$ in the plane it shows that the regular polygon with $2n$ sides has the smallest variance. That statement, too, follows from [2].

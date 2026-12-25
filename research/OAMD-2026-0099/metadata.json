@@ -1,13 +1,24 @@
 {
   "id": "OAMD-2026-0099",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The earlier lower bound 24/23 was dated 2025. It already stands in the abstract of a conference paper by Fang and Liu of 2024, which the study did not name. The year is corrected and the paper is credited.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "One of two facilities: every strategyproof random rule sometimes loses at least a tenth",
   "field": "Algorithmic mechanism design",
   "one_line": "Every strategyproof randomized rule building one of two facilities on an interval has welfare approximation ratio at least 10/9, even if only positions are private.",
-  "summary": "A street can get a library or a sports hall, not both. Residents may lie about where they live. We show that every randomized strategyproof rule has a case with six residents where the expected total benefit is at most nine tenths of the best possible. So its approximation ratio is at least 10/9. The best earlier published lower bound that we found is 24/23, from 2025. A computation shows that 10/9 is not optimal. Our study OAMD-2026-0055 has a rule with ratio 3/2. The proof is checked in Lean.",
+  "summary": "A street can get a library or a sports hall, not both. Residents may lie about where they live. We show that every randomized strategyproof rule has a case with six residents where the expected total benefit is at most nine tenths of the best possible. So its approximation ratio is at least 10/9. The best earlier published lower bound that we found is 24/23, from 2024. A computation shows that 10/9 is not optimal. Our study OAMD-2026-0055 has a rule with ratio 3/2. The proof is checked in Lean.",
   "topics": [
     "mechanism-design",
     "facility-location",
@@ -32,5 +43,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "0b58963be7d8fc6e"
+  "content_digest": "dd915b3b23b67e0f"
 }

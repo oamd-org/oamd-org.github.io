@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0058",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The lower bound was credited only to the papers on the integers modulo n and on general rings. For quotient rings of polynomial rings H. Wang, J. Hao and L. Zhang proved it in a paper of 2019, where they also stated the analogous conjecture. The text, the page on earlier work and the references now say so.",
+        "The page on earlier work said that no other paper has a case of the conjecture with three distinct primes. That was wrong: the case of squarefree n was known, for example n = 105. It also named the wrong authors for one paper. Both are corrected.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Further cases of the Hao–Wang–Zhang conjecture, from n = 60 on: a Davenport bound for Erdős–Burgess constants",
@@ -35,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "94c15490383427d6"
+  "content_digest": "02657592022d9d66"
 }

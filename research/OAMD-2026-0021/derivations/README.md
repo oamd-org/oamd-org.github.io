@@ -69,7 +69,7 @@ the minimiser of $f$.
 
 So the method, started at rest, converges for every function in $F(\mu,L)$ if and only if $\kappa<9+4\sqrt5$.
 
-Part (a) answers the question and is the only part we present as possibly new. What was known before, as far as we found:
+Part (a) answers the question. The only thing we present as possibly new is its explicit formula. What was known before, as far as we found:
 
 - *Failure from rest in one dimension:* for $\kappa=25$ [2] and for every $\kappa\ge100$ [4]. At $\kappa=49$ and $\kappa=64$ the
   preprint [4] reports verified exact examples, and numerically its construction seems to work above about $45.76$.
@@ -77,7 +77,7 @@ Part (a) answers the question and is the only part we present as possibly new. W
 - *Part (b):* convergence below $9+4\sqrt5$ for starts at rest, in every dimension [5, Theorem 2.2], recovering the threshold of [3]. The
   source of the question [4] credits it to [5] as well. For all starting values it is stated in [3], partly from numerical solutions.
 
-New here is failure from rest for every $\kappa\ge9+4\sqrt5$ with a function of one variable, including
+We found no earlier statement of failure from rest for every $\kappa\ge9+4\sqrt5$ with a function of one variable. Section 8 explains that it follows from the known cycles by a short argument. New here is the explicit formula, including
 $\kappa=9+4\sqrt5$ itself.
 
 ## 3. A worked example
@@ -273,7 +273,7 @@ the worked example and, at random rational points, the identity behind (5). A se
 The threshold $9+4\sqrt5$ and the three-point cycle at the threshold are due to Badithela and Seiler [3]. For every $\kappa\ge9+4\sqrt5$, a
 three-point cycle of a function of one variable, entered with a suitable initial momentum, follows by a short calculation from earlier results:
 [8, Theorem 4.1], or [4, Lemma 6] with period three. At Polyak's parameters their condition becomes $(q^2+q-1)(1+3q-q^2)\ge0$, the inequality we use for
-$s_2$ in Section 5. So neither the cycle nor this inequality is new, only the approach from rest. A run
+$s_2$ in Section 5. So neither the cycle nor this inequality is new. Even the bare answer to the question follows from the known cycles by a short argument, which we found nowhere in print. The method is a homeomorphism $T$ of the plane of pairs $(x_t,x_{t-1})$ that multiplies areas by $q^2$, and starts at rest are the points of the diagonal. For $\kappa>9+4\sqrt5$ the cycle can be made attracting [4, Section D.1]. Take the connected piece of its basin around a point of the cycle. It is mapped onto itself by $T^3$, so its area is infinite and it is unbounded. If $f'$ is first changed far away, with slopes still between $\mu$ and $L$, so that $T$ is there, up to a bounded error, a linear map with eigenvalues $qe^{\pm\mathrm i\omega}$ and $\omega/\pi$ irrational, then $T^{-1}$ turns distant points around the origin. So the piece has points on both sides of the diagonal and meets it. At $\kappa=9+4\sqrt5$ a similar argument with the complement of the basin of the minimiser shows that some run from rest does not converge. What the formula of Section 5 adds is an explicit run for every $\kappa$ in the range, and the approach to a three-point cycle at the end point too. A run
 from rest that fails in this way was given for $\kappa=25$ by Lessard, Recht and Packard [2]. Convergence below the threshold in every dimension, and failure
 from rest in three dimensions from the threshold on, are in [5, Theorem 2.2]. The question and the case $\kappa\ge100$ are due to Hernanz [4], whose
 run lands exactly on a cycle of period five that contains a repeated point. Liu and coauthors [6] show at $\kappa=100$ that every start from rest in a certain
@@ -297,7 +297,7 @@ We found no earlier proof of part (a) for all $\kappa\ge9+4\sqrt5$. Novelty is n
   cycle in [2] is attracting, and failure is reported there for all starts from rest between $3.07$ and $3.46$. At $\kappa=100$ a whole interval of
   starts from rest fails [6]. For every $\kappa\ge100$ the same follows from the cycle in [4, Theorem D] by a short argument: make the slope of $f'$ equal to $\mu$ near the
   points of the cycle, a step that [4, Section D.1] describes for other cycles. That step also gives attracting three-point cycles for every
-  $\kappa>9+4\sqrt5$, but we do not know whether runs from rest reach them. So we do not know whether a whole interval of starts from rest can fail for every $\kappa\ge9+4\sqrt5$. The later study OAMD-2026-0061 answers this: it can.
+  $\kappa>9+4\sqrt5$, and if $f'$ is also changed far away as in Section 8, a whole interval of starts from rest reaches such a cycle, because its basin is open. The first version of this study left open whether a whole interval of starts from rest can fail for every $\kappa\ge9+4\sqrt5$. The later study OAMD-2026-0061 answers this, end point included: it can.
 - The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. We do not know whether this can happen in one dimension. The later study OAMD-2026-0061 finds unbounded runs in one dimension for every $\kappa>73.01$.
 - Only Polyak's parameters are treated. The other open questions in [4], such as the best rate of the method in one dimension over
   all constant parameters, are not touched.

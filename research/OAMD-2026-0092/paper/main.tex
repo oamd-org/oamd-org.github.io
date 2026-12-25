@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0092\hfill MATRIX ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0092, version 2\hfill MATRIX ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\pagebreak[2]\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -248,7 +248,7 @@ The following have a \textbf{written proof only}: the last sentence of Theorem 2
 
 \hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Conjecture 5.1.} The earliest refutation we know is the one of M. J. Colbrook [2], dated 11 September 2026, with a matrix of order four. A Lean proof for a family of examples is recorded in [3], October and November 2026. Ma and Zhang [4], November 2026, treat equal blocks in detail. All these matrices are direct sums.
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Irreducible matrices.} He [5] announced on 30 November 2026, for every odd $n\ge5$, that the matrix $\frac1n(J_n-ww^T)$ is irreducible and DS. This is Theorem 1(a) for $t=\frac1n$, and the idea of Step 3 is stated in that abstract. The record has since been removed from Zenodo. The abstract is kept by DataCite, and we know the paper only through it. Graham [7] also credits He with the uniqueness, and says that the matrix itself occurs in earlier work of Raeisi Sarkhoni, Momenaee Kermani and Rivaz. So the odd orders are not ours. We found no earlier source for the even orders, for the order four, or for $0<t<\frac1n$.
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Irreducible matrices.} He [5] announced on 30 November 2026, for every odd $n\ge5$, that the matrix $\frac1n(J_n-ww^T)$ is irreducible and DS. This is Theorem 1(a) for $t=\frac1n$, and the idea of Step 3 is stated in that abstract. The record has since been removed from Zenodo. The abstract is kept by DataCite, and we know the paper only through it. Graham [7] also credits He with the uniqueness, and says that the matrix itself occurs in earlier work of Raeisi Sarkhoni, Momenaee Kermani and Rivaz. So the odd orders are not ours. For $0<t<\frac1n$ the matrix in Theorem 1(a) is the point $(1-nt)\,C_n+nt\cdot\frac1n(J_n-ww^T)$ on the segment from $C_n$ to that matrix, and the same argument shows that it is DS. We found no earlier source that states this case, and none for the even orders or for the order four.
 
 \hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Question (1).} The first negative answer we know is the pull request [6], opened on 16 December 2026 and merged the next day, with a proof in Lean: the six-cycle is DS, but half its adjacency matrix is not DS in $\Delta_6^s$. Theorem 2 gives further examples and is not the first answer. We found no earlier source for the family $K_{m\times r}$, for the least number of vertices or for Theorem 4 as a whole. Special cases of the construction in Theorem 4 are in Reams [8]: the regular $n$-gon for $d=2$, and for even $n$ the points $1$ and $-1$, equally often, for $d=1$.
 

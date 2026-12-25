@@ -103,7 +103,7 @@ Direct computation gives $0\le x_i\le S$, $q\le S$ and
 $$
 x_1+x_2+x_3=S+2q,\qquad x_1^2+x_2^2+x_3^2=S^2+2q^2 .
 $$
-So the two distributions have the same sum and the same sum of squares. The proof in the source also starts from this equality. We claim
+So the two distributions have the same sum and the same sum of squares. The proof in the source also starts from this equality. The rest is a special case of a known theorem of Harremoës and Topsøe [4]: among all distributions on $n$ values with a given sum of squares, the entropy is largest for one with probabilities $S,q,\dots,q$ and $S\ge q$. We read it in the form of Sakai and Iwata ([5], Theorem 2). We include a direct proof for $n=3$. We claim
 $$
 f(x_1)+f(x_2)+f(x_3)\ \ge\ f(S)+2f(q),\qquad(1)
 $$
@@ -238,3 +238,5 @@ We found no earlier answer to Remark 3 and no example with fewer than eight inte
 - [1] E. Abbe, J. Li and M. Madiman, Entropies of weighted sums in cyclic groups and an application to polar codes, Entropy 19 (2017), no. 9, article 235, [doi:10.3390/e19090235](https://doi.org/10.3390/e19090235). Preprint [arXiv:1512.00135v4](https://arxiv.org/abs/1512.00135v4).
 - [2] P. V. Hegarty, Some explicit constructions of sets with more sums than differences, Acta Arithmetica 130 (2007), 61-77. Cited through [1].
 - [3] A. Lapidoth and G. Pete, On the entropy of the sum and of the difference of independent random variables, 2008 IEEE 25th Convention of Electrical and Electronics Engineers in Israel, 623-625, [doi:10.1109/EEEI.2008.4736607](https://doi.org/10.1109/EEEI.2008.4736607). Cited through [1].
+- [4] P. Harremoës and F. Topsøe, Inequalities between entropy and index of coincidence derived from information diagrams, IEEE Transactions on Information Theory 47 (2001), 2944-2960, [doi:10.1109/18.959272](https://doi.org/10.1109/18.959272). Cited through [5].
+- [5] Y. Sakai and K. Iwata, Extremal relations between Shannon entropy and $\ell_\alpha$-norm, preprint [arXiv:1601.07678](https://arxiv.org/abs/1601.07678) (2016).

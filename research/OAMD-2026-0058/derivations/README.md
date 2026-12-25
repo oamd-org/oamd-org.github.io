@@ -110,7 +110,7 @@ The Lean statements do not define $I$ and $D$ as numbers. They use "every sequen
 
 ## 6. Prior work and credit
 
-* The lower bound in Step 3 is Wang's Theorem 1.1 [W]. For $\mathbb Z/n$ it is due to Hao, Wang and Zhang [HWZ]; see also [KS, Thm 1.3]. We include a proof only for completeness.
+* The lower bound in Step 3 is Wang's Theorem 1.1 [W]. For $\mathbb Z/n$ it is due to Hao, Wang and Zhang [HWZ]; see also [KS, Thm 1.3]. For the quotient rings $\mathbb F_q[x]/K$ it is due to the same three authors [WHZ, Theorem 1.1], with equality when $K$ is a power of a prime ideal or a product of distinct prime ideals. For $q>2$ they conjectured equality for every nonzero proper ideal $K$ [WHZ, Conjecture 3.2]. We include a proof of the lower bound only for completeness.
 * Equality was known for prime powers and squarefree $n$ [HWZ], and for $n$ with at most two distinct prime factors and their doubles [KS]. Section 5 of [KS] extends the lower bound, and equality for prime powers and for products of distinct primes, to finite quotients of Dedekind domains. Theorem 1.1 of [W] contains that result.
 * The unit part is not new. Replacing a non-unit coordinate by $1$ is how [HWZ, proof of Theorem 1.1, Case 2] treats squarefree $n$, and [KS, Lemma 2.3] uses it for the primes that divide $n$ once.
 * Wang [W2, Theorem 3.6 and Corollary 3.9] studied direct products of cyclic semigroups. There too an upper bound contains the Davenport constant of a group, and equality follows when the product of the periods is a prime power, by Olson's theorem. The semigroups are different, but Corollary C has the same reason behind it.
@@ -135,4 +135,5 @@ The Lean statements do not define $I$ and $D$ as numbers. They use "every sequen
 * [W] G. Wang, Lower bound for the Erdős–Burgess constant of finite commutative rings, AIMS Math. 5 (2020) 4424–4431. We read arXiv:2002.11489v2. https://arxiv.org/abs/2002.11489
 * [W2] G. Wang, Erdős–Burgess constant of commutative semigroups, Comm. Algebra 50 (2022) 3794–3802. We read arXiv:1802.08791v8. https://arxiv.org/abs/1802.08791
 * [W3] G. Wang, Weighted Erdős–Burgess and Davenport constant in commutative rings, arXiv:2202.11887 (2022). https://arxiv.org/abs/2202.11887
+* [WHZ] H. Wang, J. Hao, L. Zhang, The Erdős–Burgess constant of the multiplicative semigroup of a factor ring of $\mathbb F_q[x]$, Int. J. Number Theory 15 (2019) 131–136. We read arXiv:1805.02166v2. https://arxiv.org/abs/1805.02166
 * [Z] M. Zakarczemny, On the zero-sum constant, the Davenport constant and their analogues, arXiv:1905.07648 (2019). https://arxiv.org/abs/1905.07648

@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0072",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The PDF of version 1 called itself version 2 in the footer. The number is now right.",
+        "The remark on more coordinates called all other cases open. For even p with q at most p and enough coordinates, the proof in this note already gives the value. The text now says so.",
+        "The credit to Pavlović (1988) now names the remark that extends the theorem to exponents up to 2.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Circular means of any exponent in the complex ℓₚ plane",
@@ -34,5 +47,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "c8c8022741538cd6"
+  "content_digest": "26d4b73fb5adc1a4"
 }

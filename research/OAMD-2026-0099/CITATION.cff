@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "One of two facilities: every strategyproof random rule sometimes loses at least a tenth"
-abstract: "A street can get a library or a sports hall, not both. Residents may lie about where they live. We show that every randomized strategyproof rule has a case with six residents where the expected total benefit is at most nine tenths of the best possible. So its approximation ratio is at least 10/9. The best earlier published lower bound that we found is 24/23, from 2025. A computation shows that 10/9 is not optimal. Our study OAMD-2026-0055 has a rule with ratio 3/2. The proof is checked in Lean."
-version: "OAMD-2026-0099-v1"
+abstract: "A street can get a library or a sports hall, not both. Residents may lie about where they live. We show that every randomized strategyproof rule has a case with six residents where the expected total benefit is at most nine tenths of the best possible. So its approximation ratio is at least 10/9. The best earlier published lower bound that we found is 24/23, from 2024. A computation shows that 10/9 is not optimal. Our study OAMD-2026-0055 has a rule with ratio 3/2. The proof is checked in Lean."
+version: "OAMD-2026-0099-v2"
 date-released: "2026-12-25"
 keywords:
   - "mechanism-design"

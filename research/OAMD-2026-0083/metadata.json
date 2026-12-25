@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0083",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -10,6 +10,14 @@
       "changes": [
         "The text did not say that the third example of the source has only six values. It does now. The number eight holds for whole numbers.",
         "One remark could be read as if the case of more than three values were settled. It concerns only some sets of four integers, and the text now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Our direct proof for groups with three elements was called different and shorter. It is a special case of a theorem of Harremoës and Topsøe (2001) on the largest entropy for a given sum of squares. The text now credits them.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -48,5 +56,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "920f1a872fa67dfd"
+  "content_digest": "f7da312fa237e9f1"
 }

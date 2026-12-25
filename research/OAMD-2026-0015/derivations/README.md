@@ -69,8 +69,7 @@ The smallest case in Corollary 2 is $q=9$ with $177147$ vertices, where the boun
 main example is $q=11$ with $483153$ vertices, where $\tau$ is more than $1.22$ times the right side
 of (1).
 
-**What is new here and what is not.** The bare negative answer is already implied by known theorems on
-finite quotients of buildings, as Section 7 explains, although we found no place where this is said. What
+**What is new here and what is not.** The bare negative answer already follows from a theorem of Januszkiewicz and Świątkowski [6, Theorem H] of 2006, and also from known theorems on finite quotients of buildings, as Section 7 explains. We found no place where this is said. What
 this study offers is one explicit family with only $3q^5$ vertices for every odd prime power $q$, and an elementary proof that is checked in Lean. The exponent $\frac45$ in Corollary 3 also follows from quotients of a published group (Section 7).
 
 The theorem of Fløystad and Holmsen is not affected. It concerns graphs whose clique complex is
@@ -324,8 +323,9 @@ $q=13$ about $1.444$.
 
 ## 7. Where the construction comes from
 
-The graphs look as if they fell from the sky, but the idea behind them is familiar in another part of
-mathematics. Experts on buildings may well see the negative answer quickly.
+The negative answer was within reach before the question was asked. Januszkiewicz and Świątkowski [6, Theorem H, p. 5, and Proposition 19.1, p. 77] prove the following. Prescribe a finite group for each side of a triangle, and an integer $k\ge6$. Then there is a finite complex made of copies of the triangle that is $k$-large, in which the triangles on an edge correspond to the elements of the group prescribed for that side (by the definition of the complex on p. 69). For $k\ge6$, being $k$-large means that all cliques of the graph are faces and that no induced cycle has length from four to $k-1$ [6, Fact 1.2]. Take three groups of order $m$. The graph of the complex has clique number three, no induced four-cycle and exactly $m$ triangles on each edge. By (2) it violates (1) for every $m\ge9$, and as $m$ grows it rules out every bound $\tau\le C\kappa\varepsilon$. The theorem gives no explicit graph and no bound for the number of vertices.
+
+A second way leads through buildings, and our construction started from there.
 
 A *triangle building* of order $q$ is an infinite complex made of triangles. Every edge lies in $q+1$
 triangles, no four vertices are pairwise adjacent, and around each vertex one sees the incidence graph
@@ -343,9 +343,7 @@ five either, and that its triangles are exactly the triangles of its graph. This
 number three and $q+1$ triangles on each edge. By (2) it violates (1) for every $q\ge8$, and as $q$
 grows it rules out every bound $\tau\le C\kappa\varepsilon$.
 
-So the negative answer to Question 4 follows in a few lines from results published by 2007. We did
-not find this consequence stated anywhere. Fløystad and Holmsen mention the work of Januszkiewicz
-and Świątkowski on complexes without induced four-cycles, but not buildings. The proof in Section 5
+So the negative answer to Question 4 follows in a few lines from results published by 2007, in two ways. We did not find this consequence stated anywhere. Fløystad and Holmsen cite an earlier paper of Januszkiewicz and Świątkowski (2003) and remark that its constructions give no explicit graph on which (1) could be tested. They mention neither the theorem of 2006 nor buildings. The proof in Section 5
 does not use any of this. It is elementary and gives much smaller graphs than these general results
 promise.
 
@@ -507,9 +505,8 @@ The estimate $(\ast)$ in Section 8 is a short consequence of the theorem of Holm
 theorem of Gyárfás, Hubenko and Solymosi [3]. Theorem 1 of [3] says that a $C_4$-free graph with average
 degree $a$ has $\omega\ge a^2/(10n)$. Buildings are classical. Systolic complexes were introduced by Januszkiewicz and Świątkowski [6] and
 independently by Haglund, and their graphs were studied earlier by Chepoi and others as bridged graphs. We take this
-history from [4], which is also our source for the facts about systolic complexes quoted in Section 7. The theorem used there
-is quoted from [6]. The explicit finite quotients of buildings are from Lubotzky, Samuels and
-Vishne [7], who build on a lattice of Cartwright and Steger. Together with [8] these results imply a negative answer to Question 4, as Section 7 explains. Complexes
+history from [4], which is also our source for the facts about systolic complexes quoted in Section 7. The negative answer to Question 4 follows from Theorem H of [6] alone, as Section 7 explains. Theorem H is proved in Section 19 of [6], and the authors say there on page 7 that Haglund independently obtained roughly the results of Sections 1 to 8 and 17 to 19. Part of his work is in a preprint of 2003, which we did not read. Corollary 1.5, also used there, is from the same paper. The explicit finite quotients of buildings are from Lubotzky, Samuels and
+Vishne [7], who build on a lattice of Cartwright and Steger. Together with [8] these results imply the same answer once more. Complexes
 of cosets of unipotent matrix groups are used in [5] and [9] to construct high-dimensional expanders.
 
 We found no earlier paper that answers Question 4. What we did not find in any form is the family $G_q$ with its elementary proof. The exponent $\frac45$ also follows from quotients of the group in [9], as Section 7 shows. We found neither these quotients nor the exponent stated elsewhere. Novelty is not established.

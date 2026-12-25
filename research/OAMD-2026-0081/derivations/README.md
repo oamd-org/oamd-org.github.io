@@ -24,7 +24,7 @@ An event graph is any finite simple graph. The thesis asks for proofs of its con
 
 **Why it matters.** One way to test whether a state is pure is to compare it with a copy of itself, because $\operatorname{Tr}(\rho^2)=1$ holds exactly for pure states. Suppose that a list is in $Q(G)$ but not in $Q(G)|_{\rm pure}$. Then the overlaps between different states already show that at least one of them is mixed. If the belief of the thesis were true, this could never happen.
 
-**What was known.** Our earlier study [2] shows that $Q(G)=Q(G)|_{\rm pure}$ if $G$ has no $K_4$ minor, for example if $G$ is a tree or a cycle. (A minor of $G$ is a graph obtained by deleting vertices and edges and contracting edges.) The study leaves Conjecture 7.21 open for all other graphs. It also shows that two neighbouring conjectures of the thesis (7.22 and 7.23, on convexity) fail for some graphs.
+**What was known.** Our earlier study [2] shows that $Q(G)=Q(G)|_{\rm pure}$ if $G$ has no $K_4$ minor, for example if $G$ is a tree or a cycle. (A minor of $G$ is a graph obtained by deleting vertices and edges and contracting edges.) The study leaves Conjecture 7.21 open for all other graphs. It also shows that two neighbouring conjectures of the thesis (7.22 and 7.23, on convexity) fail for some graphs. As [2] explains in its Section 10, the equality without a $K_4$ minor and the failure of these two conjectures follow in a few lines from earlier work: Galvão and Brod (arXiv:1902.11039), E.-Nagy, Laurent and Varvitsiotis (arXiv:1203.6602), [6], and an example in the public repository the-omega-institute/trureturing.
 
 ## 2. The results
 

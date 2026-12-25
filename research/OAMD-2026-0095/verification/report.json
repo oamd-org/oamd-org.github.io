@@ -1,0 +1,216 @@
+{
+ "id": "OAMD-2026-0095",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "23f37af15fa9f6e7a2b91a7f1412fcaf57764fee26eacd88d445a47c7564614c",
+  "Audit.lean": "269eb0e9bd5511dc54edf6b15acd20fe3dcc43f38095abf8a4e755a4bdc0c576"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 24,
+ "checked": 49,
+ "axioms": {
+  "OAMD.BergeCount.On.eq_4": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_10": [],
+  "OAMD.BergeCount.Ore.mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_8": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.complete_shadow_b": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_9": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_6": [],
+  "OAMD.BergeCount.question30_a": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_12": [],
+  "OAMD.BergeCount.cover": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_7": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_3": [],
+  "OAMD.BergeCount.On.eq_5": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.parabola": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.aff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_11": [],
+  "OAMD.BergeCount.On.eq_12": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.Few.le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.question30_b": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.prime_range": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.num.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.few_edges": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.sum_num_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.complete_shadow_a": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.glue": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.sane": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_10": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.card_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_5": [],
+  "OAMD.BergeCount.single": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_7": [],
+  "OAMD.BergeCount.exact_three": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_1": [],
+  "OAMD.BergeCount.small_size": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.deg_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_8": [],
+  "OAMD.BergeCount.On.eq_11": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.size": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_6": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.HamBerge.card_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.card_ge_all": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_9": [],
+  "OAMD.BergeCount.small_injective": [],
+  "OAMD.BergeCount.arith": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.BergeCount.On.match_1.congr_eq_4": [],
+  "OAMD.BergeCount.On.match_1.congr_eq_2": [],
+  "OAMD.BergeCount.On.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 14.6,
+  "audit": 1.7,
+  "axioms": 2.8,
+  "replay": 183.9
+ }
+}

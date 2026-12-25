@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0095-thumb-light" role="img" aria-label="On the left a triangle with its midpoints, centre lines and inner circle, and two dots at each corner; on the right a chart where orange dots lie close below a rising blue curve and grey squares lie far below." font-family="Inter, system-ui, sans-serif">
+<line x1="192" y1="342" x2="320" y2="120.3" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="320" y1="120.3" x2="448" y2="342" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="192" y1="342" x2="448" y2="342" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="448" y1="342" x2="256" y2="231.15" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="192" y1="342" x2="384" y2="231.15" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="320" y1="120.3" x2="320" y2="342" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="268.1" r="73.9" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180.45" cy="342" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="203.55" cy="342" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="308.45" cy="120.3" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="331.55" cy="120.3" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="436.45" cy="342" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="459.55" cy="342" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="268.1" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="256" cy="231.15" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="384" cy="231.15" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="342" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

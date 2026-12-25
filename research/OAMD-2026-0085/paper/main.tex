@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0085\hfill EXTREMAL COMBINATORICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0085, version 2\hfill EXTREMAL COMBINATORICS\qquad \thepage}
 \def\@listi{\leftmargin1.4em\topsep2pt\itemsep2pt\parsep0pt}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
@@ -184,7 +184,7 @@ The file \texttt{lean/Audit.lean} states these results again with $\mathrm{op}(\
 \item \textbf{The six triples with three odd pairs, and so the answer for $k=3$,} are due to O'Neill as well. They are the family $\mathcal X$ on p. 2 of [1], an example for the bound 3. The paper does not connect them with the question.
 \item \textbf{Families with more sets.} Wei, Zhao, Zhang and Ge [2] show that a family of $n+s$ subsets of $[n]$ of odd size, $1\le s\le n-4$, has at least $s+2$ odd pairs, and that this is best possible. This disproves another conjecture from [1]. The six triples are the case $s=1$, $n=5$ of their Construction III.1. The paper does not mention the question about equal sizes.
 \item \textbf{The oddtown theorem} is due to Berlekamp and to Graver. We know their papers through [1].
-\item \textbf{The tools are standard.} Sums like (2) and (3) are common in coding theory and in the theory of quadratic forms with values modulo 4. An expert in these areas would probably find Steps 1 to 3 routine.
+\item \textbf{Steps 1 to 3 are a special case of a known theorem.} The size of a set modulo 4 is a quadratic form on $\mathbf F_2^n$ with values modulo 4. Brown [3] gave such forms an invariant modulo 8. For a given space with its product this invariant determines the form up to isomorphism, and it adds up over orthogonal sums. We know this through Kirby and Melvin ([4], Section 3). If $W$ is orthogonal with $n-j$ members, then the sets that meet all members of $W$ evenly form a space of dimension $j$ with invariant $j$. For $j\le3$ there is only one such form, and it has a basis of $j$ sets of size 1 modulo 4 that meet pairwise evenly. This is Step 3. An expert in this theory gets Theorem A from it in about ten lines, with a count like that in Steps 4 and 5. The last part of the proof of Theorem C also follows. The sets that meet all members of $\mathcal E$ evenly form a space of dimension 2 with invariant $2n-2$, and only the empty set in this space meets all its members evenly. Such a space has invariant 0 if it contains a nonempty set $d$ with $|d|\equiv0\pmod4$. So $2n-2\equiv0\pmod8$. Our proofs do not quote this theorem and compute with sums of powers of $i$. These sums are not new either: Kirby and Melvin use the same kind of sum to show that the invariant adds up. The families of Theorem B do not follow from this theory.
 \end{itemize}
 
 We found no earlier proof of Theorem A, of Theorem B for $k\ge7$, or of Theorem C. Novelty is not established. The file \texttt{novelty\_\allowbreak assessment.md} describes the search and its gaps.
@@ -204,6 +204,10 @@ We found no earlier proof of Theorem A, of Theorem B for $k\ge7$, or of Theorem 
 [1] J. O'Neill, \emph{A short note on supersaturation for oddtown and eventown}, Discrete Applied Mathematics 334 (2023) 63--67. We used arXiv:2109.09925v2 and did not see the journal version. doi:10.1016/j.dam.2023.03.003.
 
 [2] X. Wei, Y. Zhao, X. Zhang, G. Ge, \emph{On supersaturation for oddtown and eventown}, SIAM Journal on Discrete Mathematics 39(4) (2025) 2311--2327. We used arXiv:2302.05586v2. doi:10.1137/23M1586781.
+
+[3] E. H. Brown, \emph{Generalizations of the Kervaire invariant}, Annals of Mathematics 95 (1972) 368--383. doi:10.2307/1970804. Not read, cited through [4].
+
+[4] R. Kirby, P. Melvin, \emph{Local surgery formulas for quantum invariants and the Arf invariant}, Geometry \& Topology Monographs 7 (2004) 213--233. We used arXiv:math/0410358. doi:10.2140/gtm.2004.7.213.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 7 and nothing else.

@@ -206,6 +206,7 @@ Choosing $m$ large makes $p/m\le\varepsilon$ and $n\ge N$. $\square$
 the distance is $v-u$, the eccentricity of $u$ is at least $n-1-u$, and that of $v$ is at least $v$.
 So $E_{uv}\ne0$ is only possible if $v=n-1$ or $u=0$. All nonzero entries of $E$ lie in the first
 and last row and the first and last column. Hence $E$ has rank at most $4$ and $m(0)\ge n-4$.
+This is known: [11], page 18, gives the multiplicity $n-4$ for every path with $n\ge6$ vertices.
 
 For $a=1$ we do not know whether the multiplicity can exceed $n/2$ in arbitrarily large connected
 graphs.
@@ -333,8 +334,9 @@ arithmetic. It also tests Theorems 3 and 5 on small graphs.
 
 **The question.** The eccentricity matrix was introduced by Randić (MATCH Commun. Math. Comput. Chem. 70 (2013),
 221–238) under the name $D_{\mathrm{MAX}}$ matrix. Wang, Lu, Belardo and Randić gave it its present name (Discrete Applied
-Mathematics 251 (2018), 299–309). We know this through [7] and did not open these two papers. The conjecture is due to Zhao and You [1]. The study of large multiplicities for the
-eccentricity matrix begins, as far as we know, with Gao, Stanić and Wang [2].
+Mathematics 251 (2018), 299–309). We know this through [7] and did not open these two papers. The conjecture is due to Zhao and You [1]. An early result on large multiplicities
+for this matrix is due to Wang, Lei, Lu, Sorgun and Küçük ([11], Theorem 1.2, 2021). They determined the connected graphs in which all
+but at most two eigenvalues are equal to $-2$ or $0$. Gao, Stanić and Wang [2] then studied the multiplicity of $-2$.
 
 **The counterexamples.** The eccentricity matrix of $K_n\,\square\,K_m$ and the eigenvalues of
 $K_n\,\square\,K_n$, which is the rook's graph, were published by Surya and Ramachandran ([6], Theorem 3.3
@@ -422,3 +424,7 @@ index of graphs.* [arXiv:2411.12599v1](https://arxiv.org/abs/2411.12599v1), 2024
 
 [10] F. Tura. *On the eccentricity energy of complete multipartite graph.*
 [arXiv:2002.07140v1](https://arxiv.org/abs/2002.07140v1), 2020.
+
+[11] J. Wang, X. Lei, M. Lu, S. Sorgun and H. Küçük. *On graphs with exactly one anti-adjacency eigenvalue and
+beyond.* Discrete Mathematics 346(6) (2023), 113373. We used
+[arXiv:2102.09292v2](https://arxiv.org/abs/2102.09292v2), 2021.

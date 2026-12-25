@@ -29,8 +29,10 @@ which one the authors had in mind.
 | The eigenvalue −d of antipodal graphs of diameter d | F. Tura, [arXiv:2002.07140v1](https://arxiv.org/abs/2002.07140v1), Theorem 4 | the statement |
 | The rank argument in Theorem 3 | B. Bukh, [arXiv:1508.00145v5](https://arxiv.org/abs/1508.00145v5), Lemma 10 and Proposition 1, who writes that they have been rediscovered several times | the statements |
 
-None of these papers mentions the conjecture in the parts we read or searched. The eigenvalue −2 is
-treated by X. Gao, Z. Stanić and J. Wang, [doi:10.1016/j.disc.2024.114038](https://doi.org/10.1016/j.disc.2024.114038)
+None of these papers mentions the conjecture in the parts we read or searched. J. Wang, X. Lei, M. Lu, S. Sorgun and
+H. Küçük ([arXiv:2102.09292v2](https://arxiv.org/abs/2102.09292v2), 2021) determined the connected graphs with all but at most two
+eigenvalues equal to −2 or 0 (Theorem 1.2). They also give the multiplicity n − 4 of the eigenvalue 0 for paths (page 18), which
+Section 5 uses as an example. A later review by a separate AI session found this paper. The eigenvalue −2 is treated by X. Gao, Z. Stanić and J. Wang, [doi:10.1016/j.disc.2024.114038](https://doi.org/10.1016/j.disc.2024.114038)
 (2024). In an [open copy](https://research.matf.bg.ac.rs/bitstream/123456789/1276/3/eccmat-2REV.pdf) we read
 the abstract and the introduction and searched the rest for a bound like Theorem 3. We found none.
 They quote the bound for the adjacency matrix from a book of D. Cvetković, P. Rowlinson and S. Simić,

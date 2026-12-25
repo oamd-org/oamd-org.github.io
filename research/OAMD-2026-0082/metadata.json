@@ -1,13 +1,24 @@
 {
   "id": "OAMD-2026-0082",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary said that earlier papers had settled the orders up to 4 one at a time. One paper treats two orders together. The words are gone.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Hermitian Toeplitz determinants of convex functions, for matrices of every size",
   "field": "Complex analysis",
   "one_line": "A 2020 conjecture that certain determinants for convex functions lie between 0 and 1 holds for every size, as a quick consequence of known theorems.",
-  "summary": "A conjecture of 2020 says that a determinant built from the first q coefficients of a convex function on the unit disk always lies between 0 and 1. Papers settled it for q up to 4, one order at a time. This note proves it for every q. The proof follows quickly from known theorems, and no discovery is claimed. We found no earlier proof for all q. The note also gives sharp lower bounds for functions of order α, with a written proof that Lean does not check.",
+  "summary": "A conjecture of 2020 says that a determinant built from the first q coefficients of a convex function on the unit disk always lies between 0 and 1. Papers settled it for q up to 4. This note proves it for every q. The proof follows quickly from known theorems, and no discovery is claimed. We found no earlier proof for all q. The note also gives sharp lower bounds for functions of order α, with a written proof that Lean does not check.",
   "topics": [
     "geometric-function-theory",
     "convex-functions",
@@ -34,5 +45,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "4ae0f1744565cfd6"
+  "content_digest": "bb235ab68822c0d7"
 }

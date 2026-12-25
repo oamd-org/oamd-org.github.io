@@ -21,7 +21,7 @@ is the spiral theorem. A translation-invariant quadratic energy of unit
 vectors is minimized by a single frequency. The authors note that this case
 was known earlier. Applied to $\sum_j|w_j|^2$ it reduces every equal-power
 planar frame to a single frequency. For a single frequency all bursts are
-equally bad, so the best mean value and the best worst value coincide.
+equally bad, so the best root mean square and the best worst value coincide.
 
 **Fabris, 2024.** [Theorems 3.1 and 3.2, pages 145 and 146](https://ijpam.uniud.it/online_issue/202451/11%20Fabris.pdf), give the
 Laplacian eigenvalues of ring lattices and state that the smallest nonzero one has index $1$. In the

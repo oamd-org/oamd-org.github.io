@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0075",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "For two copies of the complex numbers, one inequality in the proof also follows from a theorem of Davie, Haagerup and Tonge on 2×2 matrices, as version 5 of the companion study OAMD-2026-0017 says. The text now says so.",
+        "The footer of the PDF of version 1 named another study by mistake. It now has the right number.",
+        "The page on Lean said that \"we\" compared the formal definitions with the source. AI systems did this, and no human. The page now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces",
@@ -36,5 +49,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "630b4f8bd56e6f0f"
+  "content_digest": "c9d559a953205da5"
 }

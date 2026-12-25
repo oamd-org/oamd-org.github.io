@@ -30,8 +30,8 @@ was the latest. We read the TeX source of version 2 and compared the conjecture 
 - The upper bound 6 − 4α in Section 7 of the text follows from a sharp bound of W. Koepf (1987,
   [doi:10.1007/BF01194100](https://doi.org/10.1007/BF01194100)) for close-to-convex functions. We know that theorem only through its
   review, Zbl 0635.30020. The text contains its own proof, which Lean does not check. We did not find the bound stated for M_α.
-- For α = 1 our functions with two boundary points are the maps onto parallel strips. By Theorem 3 of Chuaqui, Duren
-  and Osgood they are the only convex functions that reach the value 2 at a point of the disc. Using two
+- For α = 1 our functions with two boundary points are, up to rotation, the maps onto parallel strips. By Theorem 3 of Chuaqui, Duren
+  and Osgood only such maps, among convex functions, reach the value 2 at a point of the disc. Using two
   boundary points for α < 1 is a natural step from there.
 
 The remark after Theorem 2 of the source prints an extremal function that does not give equality when

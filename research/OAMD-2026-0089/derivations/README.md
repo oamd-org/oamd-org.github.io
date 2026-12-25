@@ -74,10 +74,13 @@ exactly this situation.
 
 **Why iterated digit sums are harder to test.** For $m\ge2$, short computer searches find pairs that
 look like exceptions. With $b=10$, $m=2$, $a=9$ and $c=18$ we have $S(S(9n))=S(S(18n))$ for all
-$n\le 20000$. The first difference we know of is far away. For $n=1111111074074$ we get
-$9n=9999999666666$, whose digit sum is $99$ and then $18$, and $18n=19999999333332$, whose digit sum is
-$81$ and then $9$. (Both values are checked by `tests/check.py`; we did not search for the smallest
-such $n$.)
+$n\le 20000$. The first difference comes at $n=16111111111$. There
+$9n=144999999999$ has digit sum $90$ and then $9$, and $18n=289999999998$ has digit sum $99$ and then
+$18$. (Both values are checked by `tests/check.py`.) No smaller $n$ works. Both digit sums are multiples
+of $9$, and a multiple of $9$ below $99$ has digit sum $9$, so one of them must be at least $99$. Up to
+$144999999999$ only $99999999999$ has such a digit sum. Up to $289999999998$ the only even numbers with
+such a digit sum are $199999999998$ and $289999999998$. The numbers $99999999999$ and $199999999998$
+belong to the same $n=11111111111$, where both digit sums are $99$.
 
 ## 4. Proof
 
@@ -237,8 +240,8 @@ blocks, and an expert would probably find the theorem routine.
 ## 7. What is open
 
 The theorem settles Question 20 completely in its corrected form. A smaller point is open for $m\ge2$. We
-do not know the least $n$ separating the iterated digit sums of a given pair, such as $9n$ and $18n$ for
-$m=2$, and our construction gives no good bound on it. For $m=1$ see the bound from [4] in Section 6.
+have no good bound for the least $n$ separating the iterated digit sums of a general pair. For $9n$ and
+$18n$ with $m=2$ it is $16111111111$ (Section 3). For $m=1$ see the bound from [4] in Section 6.
 
 ## References
 

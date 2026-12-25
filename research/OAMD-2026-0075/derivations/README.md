@@ -191,7 +191,7 @@ The following is written only: the closed form and the decimals, the worked exam
 ## 7. Prior work and credit
 
 - The constant, its range, formula (2) of [1] (our Step 1), the lower bound for the complex $\ell_1$ plane, the pair of vectors in Step 8, and the value $2-r$ for the norm $\max(|x_1|,|x_2|)$ are due to Li, Zhao and Li [1].
-- The case $H_1=H_2=\mathbf C$ of Theorem 2, and the interpolation of Step 3 in that case, are from the companion study [2].
+- The case $H_1=H_2=\mathbf C$ of Theorem 2, and the interpolation of Step 3 in that case, are from the companion study [2]. In that case the inequality $\sqrt{1-ks^2}+rsR\le M(r)$, which Step 4 uses, also follows from a theorem of Davie, Haagerup and Tonge [4], that the complex Grothendieck constant for $2\times2$ matrices is $1$. Section 8 of [2] says how.
 - The idea of replacing the coordinates of $\ell_p^n$ by Hilbert spaces is not new either. In [3] Li, Zhao and Li proved that this replacement does not change the two Jarosz constants. These are the infimum of $\max_\zeta\|u+\zeta v\|$ and the supremum of $\min_\zeta\|u+\zeta v\|$ over unit vectors $u,v$. Only one radius occurs there, and the result holds for any number $n\ge2$ of summands and $1\le p<\infty$ (Theorem 2.1 there).
 
 What we add is the exact quotient for every pair of radii, and the step from $\mathbf C$ to Hilbert spaces for this problem. An expert would find both short and the methods standard. We did not find the question in print, so we call this a note and not an answer to an open problem. Novelty is not established.
@@ -209,3 +209,5 @@ What we add is the exact quotient for every pair of radii, and the step from $\m
 [2] OAMD-2026-0017. *The circular Dunkl–Williams constant of the complex $\ell_1$ plane.* Companion study in this collection, 2026. AI-generated, not peer reviewed.
 
 [3] H. Li, Y. Zhao and Y. Li. *Jarosz constants of complex Banach spaces and sharp weighted polarization on the circle.* [arXiv:2612.28383v1](https://arxiv.org/abs/2612.28383v1), 17 December 2026.
+
+[4] A. Tonge. *The complex Grothendieck inequality for $2\times2$ matrices.* Bulletin de la Société Mathématique de Grèce (N.S.) 27 (1986), 133–136. That Davie and Haagerup proved it independently is said in G. Pisier, [arXiv:1101.4195](https://arxiv.org/abs/1101.4195).

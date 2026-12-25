@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0081",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The text gave the case of graphs without a K4 minor, and the failure of Conjectures 7.22 and 7.23, to our study OAMD-2026-0038 alone. That study says that both follow in a few lines from earlier work of others. The text now names this work.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Five quantum states whose overlaps no pure states have",
@@ -34,5 +45,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "13bd4380b902b3ff"
+  "content_digest": "9ed2e8508bd2369f"
 }

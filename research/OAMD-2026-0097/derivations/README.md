@@ -82,7 +82,7 @@ Theorem 1, rounded down, and the bound of Theorem 2 with the best $z$, rounded u
 
 For $m=3$ we have $0.300996\le\alpha(3)\le\frac13$ (Section 6). So the line search helps by a constant factor, close to $1.73$ for large $m$. It does not change the order $1/m^2$.
 
-**What stays open.** We do not know the exact value of $\alpha(m)$ for any $m$, not even for the triangle.
+**What stays open.** We do not know the exact value of $\alpha(m)$ for any $m\ge3$, not even for the triangle.
 
 ## 3. A worked example with four inequalities
 

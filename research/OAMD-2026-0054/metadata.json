@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0054",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,16 @@
         "Two sentences called this study a \"note\". On this site a note claims no discovery, but this study is a candidate discovery. They now say \"study\".",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The study said that for four points without Ptolemy's inequality Theorem 1 does not follow from the paper of Schötz of September 2026. For exponents a up to about 0.8548 it does, by a short argument that is now given. The new part for powers is the range from there to 1.",
+        "The case of CAT(0) spaces is now also credited to classical theorems of Gromov and Schoenberg.",
+        "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only, and it says which sessions found the new argument.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -18,7 +28,7 @@
   "title": "Power metrics keep the Cauchy–Schwarz quadruple inequality",
   "field": "Metric geometry",
   "one_line": "If four points satisfy the quadruple inequality for a metric d, they satisfy it for dᵃ, for every exponent a between 0 and 1.",
-  "summary": "The quadruple inequality is the Cauchy–Schwarz inequality written with the six distances of four points. Statisticians use such inequalities to bound how fast averages converge in spaces without addition. Christof Schötz asked whether the inequality survives when the distance d is replaced by a power dᵃ with ½ < a < 1. It does, in every metric space. We also find four best constants from a later paper: 2 and 1 for powers, 4 and 2 for a wider class. For CAT(0) spaces the first answer was already known.",
+  "summary": "The quadruple inequality is the Cauchy–Schwarz inequality written with the six distances of four points. Statisticians use such inequalities to bound how fast averages converge in spaces without addition. Christof Schötz asked whether the inequality survives when the distance d is replaced by a power dᵃ with ½ < a < 1. It does, in every metric space. We also find the best constants for powers and a wider class. For CAT(0) spaces the first answer was known, and for a ≤ 0.85 it follows quickly from known results.",
   "topics": [
     "metric-geometry",
     "quadruple-inequality",
@@ -43,5 +53,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "fdf3669e0ee683b4"
+  "content_digest": "241a292e2e45c2f3"
 }

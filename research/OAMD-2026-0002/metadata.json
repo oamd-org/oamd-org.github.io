@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0002",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -21,10 +21,20 @@
         "The page on earlier work now names two papers on negative alpha that we could not open.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The study is now a note, not a candidate discovery. For alpha < -2 the proof combines known results: a theorem of Marx and Strohhäcker shows that every input occurs, and a theorem of Choi, Kim and Sugawa gives the maximum for a fixed first coefficient. What remains is a maximum over one real variable. We found nobody who had put these together.",
+        "The page on earlier work said that we could not open the 1973 paper of Miller, Mocanu and Reade. We have now read it, and it does not contain these results.",
+        "The page on earlier work now credits Dziok (2013), who took for granted that two special inputs occur.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "The sharp second Hankel bound for nonpositive alpha",
   "field": "Complex analysis",
   "one_line": "We prove a conjectured formula for the largest |a₂a₄ − a₃²| of alpha-convex functions when alpha < −2, and disprove it wherever it is defined between −2 and 0.",
@@ -64,6 +74,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "e6b645ba2cb85a58"
+  "novelty": "no discovery claimed",
+  "content_digest": "ad0ad0659ab9860e"
 }

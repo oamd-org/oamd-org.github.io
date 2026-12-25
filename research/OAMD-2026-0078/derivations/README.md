@@ -78,7 +78,7 @@ Two vectors with $\|z-x\|=\|z+x\|$ are called **isosceles orthogonal**. James pr
 - (J1) If $z\ne0$ and $x$ are isosceles orthogonal, then $\|z+kx\|>\frac12\|z\|$ for all $k$.
 - (J2) If moreover $\|x\|\le\|z\|$, then $\|z+kx\|\ge2(\sqrt2-1)\|z\|$ for all $k$.
 
-We have not seen [2] itself. We quote these statements from [3, Proposition 3.1], where they are cited from James.
+We have not seen [2] itself. We quote these statements from [3, Proposition 3.1], where they are cited from James. By [3, Example 3.3], an example in the same paper of James (Example 4.1 there), in the plane with the maximum norm, shows that $\frac12$ in (J1) cannot be replaced by a larger number. The vectors given in [3] satisfy $\|z\|\le\|x\|$, so they also show $c_B\le\frac12$ for this plane.
 
 **The bound.** Let $w=z/\|z\|$ be a point of $P_I(x)$. Then (J1), divided by $\|z\|$, says $\|w+tx\|>\frac12$ for all $t$. So $s(w,x)\ge\frac12$, and $c_B\ge\frac12$. Together with Example 4.1 of [1] this answers the open problem: the sharp bound is
 $\frac12$ and it is attained. The arXiv version of [1] does not cite [2].
@@ -106,7 +106,7 @@ at $t=\frac59$. So
 $$
 s(w,x)=\tfrac59=\frac{\varphi(1/5)}{1/5}.
 $$
-In ordinary geometry the value would be $1$. If $\frac15$ is replaced by a smaller $r$ and $x$ by $(1,-(1-r))$, the value is $\frac1{2-r}$, which tends to $\frac12$.
+In ordinary geometry the value would be $1$. If $\frac15$ is replaced by a smaller $r$ and $x$ by $(1,-(1-r))$, the value is $\frac1{2-r}$, which tends to $\frac12$. These vectors and this value are in the proof of Example 4.1 of [1]. They give equality in Theorem 1 for $r\le2-\sqrt2$.
 
 ## 5. Proof of Theorem 1
 

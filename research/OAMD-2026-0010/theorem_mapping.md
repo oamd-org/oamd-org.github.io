@@ -49,6 +49,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That 1-tight and connected mean the same for hosts with an edge (Section 1).
 - The counts 210, 200, 100 and 100 in the worked example, and the statement which added edges
   create a copy. The program `tests/check.py` checks them.
+- The smaller counterexamples in Section 11. They come from a review and are not part of the theorems of this study.
 - The remark after Lemma 3 in Section 5, that its condition is not sufficient. The criterion it uses is checked
   by Lean in the study OAMD-2026-0003 (`OAMD.Profile.existence`). Its application to this example is written.
 - The case r = 3, k = 1 in Section 8. It is a written proof.

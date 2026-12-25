@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0076",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The value for k = 1 was credited to a paper of 2017. That paper credits it to the AIM group (2008), and the text now says so.",
+        "The existence of real symmetric matrices with prescribed eigenvalues and a given graph is now also credited to Monfared and Shader. The text said that the preprint of Abiad and others began the study of these numbers. It now says the systematic study.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "The zero forcing number of powers of a graph times a long path",
@@ -32,5 +44,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e3b27fbe5b4fb62a"
+  "content_digest": "43601cd08ad1d33c"
 }

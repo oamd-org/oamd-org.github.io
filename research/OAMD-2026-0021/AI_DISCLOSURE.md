@@ -16,8 +16,9 @@ the equivalence again, end point included, with a different explicit run and a d
 pointed out that the source credits the convergence half to earlier work, and the text was made clearer on this point. That session
 runs the same model that did the research, and reviews by AI systems do not replace expert review.
 
-Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research.
+Before publication, OAMD has every edition checked by separate AI sessions that had no part in the research. For this edition they ran as Claude Opus 5.6.
 One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the
-citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in
+citations. One checks the proofs in this text line by line and compares the text with the Lean statements. For this study, a later session of the same model also
+looked for known theorems behind the finished text. It found the argument in Section 8 that starts from the known cycles. The results of the checks are in
 `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that
 prepared this edition, and reviews by AI systems do not replace expert review.

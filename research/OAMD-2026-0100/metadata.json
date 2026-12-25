@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0100",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The section on earlier work said that study OAMD-2026-0004 had settled the equality case only for one kind of graph. Part 1 of its Theorem 2 also settles the graphs that satisfy the bound themselves. The text now says so.",
+        "The footer of the PDF now has the number of the study.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "When does adding universal vertices repair a triangle-density bound?",
@@ -39,5 +51,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "1edf70cd2d11a5f8"
+  "content_digest": "be3e06d404c68091"
 }

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The slowest fair coupon collector: a Lean check of a known theorem"
 abstract: "Every box holds the same number of coupons, and each coupon is in equally many allowed boxes. Which boxes make a collector wait longest? Barak-Pelleg and Berend asked this in 2026. An anonymous paper of 25 November 2026 answered it whenever sets of at least two missing coupons can form a Steiner system of pairs: exactly these families are slowest. We found the same theorem and proof a month later and claim no discovery. We add a Lean check of the theorem for fair families."
-version: "OAMD-2026-0022-v2"
+version: "OAMD-2026-0022-v3"
 date-released: "2026-12-25"
 keywords:
   - "coupon-collector"

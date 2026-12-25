@@ -9,7 +9,7 @@ This session re-derived every step of the written proof and compared it with the
 
 ## Earlier work
 
-This session searched for earlier proofs. It found that the value 1 between −2 and 0 follows quickly from known theorems. For version 3 it checked in the sources that one more step, the existence of a function reaching the value below −2, is a short consequence of classical theorems. It found no earlier proof of that value.
+This session searched for earlier proofs. The value 1 between −2 and 0 follows quickly from known theorems. For the later versions it checked in the sources that the main steps below −2 are known theorems or short consequences of them. It found nobody who had put them together. The study is a note, and no discovery is claimed.
 
 ## Independent re-derivation
 

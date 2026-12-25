@@ -23,7 +23,7 @@
 <a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
 <details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
 </div></header>
-<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
+<p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in more than half of the studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
 <main id="main" class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0015</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">More triangles than a proposed limit allows</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
 <div class="table"><table>
@@ -140,7 +140,7 @@ the definitions of this study, and derives its three statements from the theorem
 <li>The second half of fact (4), Step 2 as a statement about all three pairs of arrows, the inequality τ &gt; κ^(4/5) ε / 3 for every G_q (Lean has it for arbitrarily large primes q), and the last sentence of Corollary 3 about the exponents α. They are proved in the text.</li>
 <li>The worked example in Section 4 and the decimal numbers in Section 6. The program <code>tests/check.<wbr>py</code>
 checks them.</li>
-<li>Section 7, including the argument from known theorems on buildings, and everything in Section 8. This
+<li>Section 7, including the argument from known theorems on simplicial complexes and buildings, and everything in Section 8. This
 includes the statement about 3-Leray complexes, the upper estimates, the remark on maximal cliques, the
 graphs with s copies of each vertex and the remarks on gluing and on the bound for cliques. The program checks the claim for s ≥ 4 in exact arithmetic.</li>
 <li>Novelty, credit and the text itself.</li>

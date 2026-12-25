@@ -5,11 +5,11 @@ that prepared this edition, so they may share blind spots with it. No human has 
 
 ## Mathematics and Lean statement
 
-This session re-derived the theorems and checked the Lean statements, and recomputed the examples exactly. It asked for four changes of wording. Two sentences were wrong as written: a rectangular board gives a smaller example than the square one the text called smallest, and a rule for the complement graph lacked its condition. All four changes are in the text.
+This session re-derived the theorems and checked the Lean statements, and recomputed the examples exactly. It asked for four changes of wording. Two sentences were wrong as written: a rectangular board gives a smaller example than the square one the text called smallest, and a rule for the complement graph lacked its condition. All four changes are in the text. For version 3 it checked the corrected sentence on earlier work and the new credit for paths.
 
 ## Earlier work
 
-This session found that part of what we first wrote was already known and supplied the credits, among them the origin of the eccentricity matrix and a known rule for the complement graph. The study is therefore a note, not a discovery. It found no public answer to the conjecture.
+This session found that part of what we first wrote was already known and supplied the credits, among them the origin of the eccentricity matrix and a known rule for the complement graph. The study is therefore a note, not a discovery. It found no public answer to the conjecture. For version 3 it checked the earlier paper of 2021 that another AI session had found, and the two credits to it.
 
 ## Independent re-derivation
 

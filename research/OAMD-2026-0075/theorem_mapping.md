@@ -32,7 +32,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- That the formal definition of the constant matches formula (1) of arXiv:2612.38658v1. We compared them by reading both. The source defines the constant for Banach spaces.
+- That the formal definition of the constant matches formula (1) of arXiv:2612.38658v1. AI systems compared them by reading both. No human has. The source defines the constant for Banach spaces.
 - The closed form √((71+17√17)/32) and all decimals. The program `tests/check.py` compares the closed form with the formula numerically.
 - The worked example. The program tests its numbers.
 - The remark on three summands.

@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0058, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\Z}{\mathbf Z}
@@ -134,7 +134,7 @@ $M^{\Ind M}$ is $0$. Lean does not check Olson's theorem, the values from [5] an
 $U(\Z/n)$, the identity $\sum_M(\Ind M-1)=\Omega(n)-\omega(n)$, the example for $n=60$, the counts of new $n$, or the computer values. So Corollaries C and D are proved on paper only: they apply the Lean-checked results to these unchecked inputs.\par}
 
 \topic{6. Credit and limits}
-The lower bound is due to [1] for $\Z/n$ and to [3] in general. The values of $D$ are from [6], [8] and the
+The lower bound is due to [1] for $\Z/n$, to [11, Theorem 1.1] for the quotient rings of $\mathbf F_q[x]$, and to [3] in general. For $q>2$ the authors of [1] also conjectured equality for the quotient rings of $\mathbf F_q[x]$ [11, Conjecture 3.2]. The values of $D$ are from [6], [8] and the
 sources quoted in [5]; we did not open [4] and [6]. The unit part is already in [1, proof of Theorem 1.1, Case 2] and
 [2, Lemma 2.3]. Wang [9, Theorem 3.6, Corollary 3.9] has a similar bound, with equality for a similar reason, for
 products of cyclic semigroups, and [10, Conjecture 3.8] is a weighted conjecture that contains the one of [1].
@@ -170,6 +170,8 @@ arXiv:1602.03445.
 [9] G. Wang. \emph{Erd\H{o}s--Burgess constant of commutative semigroups}. Comm.\ Algebra 50 (2022), 3794--3802. Read as arXiv:1802.08791v8.
 
 [10] G. Wang. \emph{Weighted Erd\H{o}s--Burgess and Davenport constant in commutative rings}. arXiv:2202.11887 (2022).
+
+[11] H. Wang, J. Hao and L. Zhang. \emph{The Erd\H{o}s--Burgess constant of the multiplicative semigroup of a factor ring of $\mathbf F_q[x]$}. Int.\ J. Number Theory 15 (2019), 131--136. Read as arXiv:1805.02166v2.
 
 AI-generated research. No human or peer review. Lean checks the formal statements named in Section 5.
 \end{document}

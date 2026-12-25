@@ -6,7 +6,7 @@
    r = 4: n = 33334, 3n = 100002, S(3n) = 3, 4n = 133336, S(4n) = 19
 2. Two iterations, a = 9, c = 18, b = 10
    first n <= 20000 with S(S(9n)) != S(S(18n)): None
-   n = 1111111074074: 9n = 9999999666666, S = 99, S(S) = 18; 18n = 19999999333332, S = 81, S(S) = 9
+   n = 16111111111: 9n = 144999999999, S = 90, S(S) = 9; 18n = 289999999998, S = 99, S(S) = 18
 3. One digit sum, pairs a < c <= 60, n <= 2000
    base 2: 56 pairs, all with c/a a power of 2: True; equal to that list: True
    base 3: 28 pairs, all with c/a a power of 3: True; equal to that list: True

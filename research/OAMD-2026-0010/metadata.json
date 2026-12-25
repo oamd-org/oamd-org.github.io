@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0010",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -30,6 +30,15 @@
       "date": "2026-12-25",
       "changes": [
         "The page on Lean said that \"we\" compared the formal definition with the source. AI systems did this, and no human. The page now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 11 said that we did not study how few vertices a counterexample can have. An AI session that reviewed the study had found counterexamples with fewer edges, and for k at least 2 also with fewer vertices. The text did not say so. It now describes them.",
+        "The page on earlier work said that a correct characterisation has to look at which splits occur among the bridges. Version 3 had removed nearly the same sentence from the summary, because it says too much. It is now removed there too.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -71,5 +80,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "8fc3be4529de2b9a"
+  "content_digest": "df818096af0b8767"
 }

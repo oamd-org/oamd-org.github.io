@@ -13,7 +13,7 @@ rectangular grids (Conjecture 12). OAMD-2026-0024 proves the corrected conjectur
 
 - Zero forcing and the bound through the kernel of a matrix come from the AIM Minimum Rank – Special Graphs Work Group,
   [Linear Algebra and its Applications 428 (2008), 1628–1648](https://doi.org/10.1016/j.laa.2007.10.009). We did not open this paper. We know it through the works below.
-- **k = 1.** For 2 ≤ n ≤ ℓ the value n is known for every graph H: B. Brešar and others, [arXiv:1702.00828v1](https://arxiv.org/abs/1702.00828v1), Corollary 2.4(iii) with Theorem 2.2, in the language of Grundy domination.
+- **k = 1.** For 2 ≤ n ≤ ℓ the value n is known for every graph H: B. Brešar and others, [arXiv:1702.00828v1](https://arxiv.org/abs/1702.00828v1), Corollary 2.4(iii) with Theorem 2.2, in the language of Grundy domination. They credit the value to the AIM paper named above.
 - **Smaller k.** For connected H and k ≤ ℓ−n+1 the lower bound follows in a few lines from the vertex-isoperimetric theorem for grids of Moghadam and of Bollobás and Leader, as stated by Y. Otachi and R. Suda,
   [arXiv:1101.0964](https://arxiv.org/abs/1101.0964), Theorem 2.5, and from a comparison of H with a path (Lemma 2.10 there is a related statement for one step, credited to Bollobás and Leader). Section 10 of the paper gives the argument. The same works for boxes with k ≤ ℓ−Σ(n_i−1).
   By computation (n ≤ 14, ℓ ≤ 33) the argument also covers k = ℓ−n+2, and all k if n ≤ 3.

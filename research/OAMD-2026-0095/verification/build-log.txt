@@ -1,0 +1,22 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.BergeCount.card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.card_ge_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.exact_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.few_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.complete_shadow_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.complete_shadow_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.question30_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.question30_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.prime_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.BergeCount.sane' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

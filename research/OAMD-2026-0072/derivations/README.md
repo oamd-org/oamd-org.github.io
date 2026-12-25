@@ -232,7 +232,7 @@ numerical values, tests both lemmas on random numbers, and searches for pairs of
 
 - The constants for $q=2$ and the suggestion to vary the exponent are due to Li, Zhao and Li [1]. So is the use of the pair $(1,1)$, $(1,-1)$ for $q=2$. The number $H(p,2)$ is their $B_p$.
 - The case $q=2$ of Theorem 1 is the theorem of our earlier study [2].
-- **The case $q\le p\le2$ with the value $k(q)$ is known.** Pavlović [3] shows in the proof of Theorem 5 (p. 123) that $E\|x+e^{it}y\|^q\ge E\bigl|\|x\|+e^{it}\|y\|\bigr|^q$ for all $x,y$ in every $L_p$ space. This rests on Theorem 2 there.
+- **The case $q\le p\le2$ with the value $k(q)$ is known.** Pavlović [3] shows in the proof of Theorem 5 (p. 123) that $E\|x+e^{it}y\|^q\ge E\bigl|\|x\|+e^{it}\|y\|\bigr|^q$ for all $x,y$ in every $L_p$ space. This rests on Theorem 2 there, which is stated for exponents up to $1$, and on the remark after it (p. 118) that its proof works for all exponents up to $2$.
   For numbers $\alpha,\beta\ge0$, not both zero, $E|\alpha+e^{it}\beta|^q\ge k(q)(\alpha^2+\beta^2)^{q/2}$ if $q\le2$. This is the case of one coordinate.
 - **The case $q\ge p\ge2$ with the value $k(q)$ is standard.** It takes two applications of Minkowski's inequality and the case of one coordinate. For $q=p$ it also follows from the complex Hanner inequality of Jenkins and Tkocz [4], Theorem 1.
 - **Proposition 2(ii) for $p\le2$** follows from Theorem 5 of [3]. For $p\ge2$ the bound in it follows from [4], Theorem 1, the case of one coordinate and Jensen's inequality.
@@ -248,7 +248,7 @@ We claim no discovery. What we did not find in earlier work are the two cases wi
 - For $p>2$ the smallest value of $V_q$, and for $p<2$ the largest, are not part of Theorem 1. For some exponents they follow quickly from known results. The pair $(1,0)$, $(0,1)$ has $V_q=2^{q/p-q/2}$. This is the smallest value for $p\ge2$ and $q\ge2$, and the
   largest for $p\le2$ and $q\le2$: for $q=2$ these are Theorems 7.7 and 7.6 of [1], and Jensen's inequality for the power $q/2$ gives the other $q$. For $q\ge p\ge2$ it also follows from Proposition 6.6 of [5] (p. 52). We do not treat the smallest value for $p>2$, $q<2$ and the largest for
   $p<2$, $q>2$. This remark is not checked in Lean.
-- Theorem 1 is about two coordinates. For $n\ge3$ coordinates the cases with $k(q)$ are covered by Proposition 2(i). The others are open here. For $q=2$ see Section 9 of [2].
+- Theorem 1 is about two coordinates. For $n\ge3$ coordinates the cases with $k(q)$ are covered by Proposition 2(i). If $p=2k$ is an even integer, $q\le p$ and $n\ge k+1$, the largest value is $k(p)^{q/p}$: the bound in the proof of Proposition 2(ii) holds in every dimension, and the vectors there reach it, because the average of the polynomial $(1+\cos t)^k$ over $n$ equally spaced points is exactly $k(p)$. The other cases are open here. For $q=2$ see Section 9 of [2].
 - The second part of problem (3) of [1], the comparison with complex convexity and smoothness of power type, is not addressed beyond Corollary 3.
 - We used version 1 of [1].
 

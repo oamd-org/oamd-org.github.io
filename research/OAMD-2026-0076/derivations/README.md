@@ -30,7 +30,7 @@ $(u,t)$ and $(w,t')$ is $d(u,w)+|t-t'|$. We do not assume that $H$ is connected.
 The **$k$-th power** $G^k$ of a graph $G$ has the same vertices as $G$, and two different vertices are neighbours in $G^k$ if their distance
 in $G$ is at most $k$.
 
-**Where the question comes from.** Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] began the study of $Z(G^k)$. They conjectured a formula for
+**Where the question comes from.** Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] began the systematic study of $Z(G^k)$. They conjectured a formula for
 rectangular grids, that is, for the case where $H$ is a path. Budnitz [12] proved it for grids with two rows and, for $k\ge2$, with three rows. Study OAMD-2026-0024 [3] proves the corrected conjecture. The question treated here, what happens when $H$ is any graph, is our own.
 
 ## 2. The theorems
@@ -236,11 +236,11 @@ $\varepsilon a_0[y^{N-j}]q_t$, which is nonzero for $N-j\le t$ by (i).
 **Known cases and ingredients.**
 
 - Zero forcing and Lemma 1 come from [2]. We did not open that paper. We know it through [1] and [5].
-- **The case $k=1$** of Theorem 1 is known for $n\ge2$. Brešar and others ([6], Corollary 2.4(iii) and Theorem 2.2) state it in another language: they study a domination number that adds up with $Z$ to the number of vertices, and find $n(\ell-1)$ for $H\,\square\,P_\ell$ with $2\le n\le\ell$.
+- **The case $k=1$** of Theorem 1 is known for $n\ge2$. Brešar and others ([6], Corollary 2.4(iii) and Theorem 2.2) state it in another language: they study a domination number that adds up with $Z$ to the number of vertices, and find $n(\ell-1)$ for $H\,\square\,P_\ell$ with $2\le n\le\ell$. They derive this from the value $Z=n$, which they credit to [2].
 - **Paths and cycles.** For $H=P_n$ with $\ell\ge n$ Theorem 1 is contained in the main theorem of our study [3], which answers a corrected form of Conjecture 12 of [1]. The plan of the proof, Lemma 4 for $z=0$, the product $\Phi$ and about 580 lines of the Lean file come from there. If $H$ is a cycle, the graph is a cylinder. That case is contained in our study [4].
 - **The paths $P_2$ and $P_3$.** For $H=P_2$, and for $H=P_3$ with $k\ge2$, Theorem 1 and the statement on matrices were proved before us by Budnitz ([12], Theorems 2 and 3, 14 December 2026), for all $\ell>k$. The matrices there are real symmetric, which is more than our Addition says, and their construction is different: two or three blocks, each a sum of $\ell-k$ explicit matrices of rank one. So these cases of our Theorem 2 are there too. A remark there covers a single row. Its Theorem 1 shows that the formula fails whenever $H$ is a path with more than $\ell$ vertices and $\ell>k$. It treats no other $H$.
 - **Lemma 2.** Friedland [7] proved that for every complex $n\times n$ matrix $A$ and any $n$ numbers there is a diagonal matrix $D$ such that $A+D$ has these numbers as eigenvalues. We did not open [7]. We know the theorem through Cobb, Faust and Kretschmer ([8], page 1). With $n$ different $\ell$-th roots of unity it gives Lemma 2 at once, even with $\varepsilon=1$.
-  For real symmetric matrices with the pattern of a given graph and prescribed different real eigenvalues, see Barrett and others ([9], Remark 2.15).
+  For real symmetric matrices with the pattern of a given graph and prescribed different real eigenvalues, see Barrett and others ([9], Remark 2.15), who credit the existence of such matrices to Monfared and Shader.
 - Kim, Kim and Lee ([5], Theorem 6.4) prove $Z(H\,\square\,C_\ell)=2n$ for the cycle $C_\ell$, connected $H$ and $\ell\ge\max(2n,3)$. This is a close relative of the case $k=1$ here.
 
 **Counting outside neighbours.** For each $m$, the zero forcing number of a graph is at least the smallest number of outside neighbours of a set of $m$ vertices. To see this, let $S$ be the set of the first $m$ vertices that force. When they have done so, $Z+m$ vertices are black, among them $S$ and all neighbours of $S$. So $S$ has at most $Z$ outside neighbours. If there are fewer than $m$ forces in all, then fewer than $Z$ vertices lie outside any set of $m$ vertices.

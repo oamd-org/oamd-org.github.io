@@ -275,7 +275,7 @@ $$
 SF(0)=6(B_3-B_2^2)-2\beta\kappa B_2c_1+2\beta\kappa\Bigl(c_2-\frac{c_1^2}2\Bigr)+\beta\kappa c_1^2\Bigl(1-\kappa\bigl(1+\tfrac\beta2\bigr)\Bigr).
 $$
 
-*The estimate.* Put $b=|B_2|$ and $t=|c_1|\le2$. Two classical inequalities are $|B_3-B_2^2|\le\frac13(1-b^2)$ for convex functions, proved in [2],
+*The estimate.* Put $b=|B_2|$ and $t=|c_1|\le2$. Two classical inequalities are $|B_3-B_2^2|\le\frac13(1-b^2)$ for convex functions, proved in [2], which credits it to Hummel and a shorter proof to Trimble,
 and $|c_2-c_1^2/2|\le2-t^2/2$. From $\operatorname{Re}\kappa=|\kappa|^2=K^2$ we get $|1-\kappa(1+\frac\beta2)|=R$ with
 $R^2=1-K^2(1-\frac{\beta^2}4)$. With $2\beta Kbt\le2b^2+\frac12\beta^2K^2t^2$ this gives
 $$
@@ -308,8 +308,8 @@ The program `tests/check.py` recomputes the numbers and compares the formula for
 
 The class $M_\alpha$ is due to Mocanu. The integral representation used in Sections 3 and 4 and the fact that all functions in $M_\alpha$ are univalent and
 starlike are due to Miller, Mocanu and Reade. We know these works through [1]. Step 3 is a short direct proof of the part of
-the second fact that we need. An expert would find Steps 1 to 5 routine. For $\alpha=1$ and $-1<\gamma<1$ the functions of Section 4 are
-the maps onto parallel strips. They are the only convex functions that reach the largest value $2$ at a point of the disc
+the second fact that we need. An expert would find Steps 1 to 5 routine. For $\alpha=1$ and $-1<\gamma<1$ the functions of Section 4 are,
+up to rotation, the maps onto parallel strips. Among convex functions only such maps reach the largest value $2$ at a point of the disc
 ([2], Theorem 3), so using two separate boundary points for $\alpha<1$ is a natural step. What we did not find elsewhere is the
 proof that this beats the conjectured value for every $n\ge4$, and the lower bounds in Section 7.
 

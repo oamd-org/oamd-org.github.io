@@ -9,7 +9,7 @@ This session re-derived both proofs and checked the Lean statements. It found th
 
 ## Earlier work
 
-This session found that convergence below the threshold and three-point cycles that need an initial momentum were already known, and that earlier examples at two condition numbers fail for whole intervals of starts. The text now credits all of this and limits the claim to failure from rest. It found no earlier proof for all condition numbers from the threshold on and kept the label "candidate discovery".
+This session found that convergence below the threshold and three-point cycles entered with a push were already known. For version 4 it confirmed that failure from rest follows from those cycles by a short argument, which it found nowhere in print. On its advice the study is a note now. It adds an explicit formula.
 
 ## Independent re-derivation
 

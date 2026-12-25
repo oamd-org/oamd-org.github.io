@@ -36,7 +36,7 @@ for r in range(5):
 print("2. Two iterations, a = 9, c = 18, b = 10")
 first = next((n for n in range(1, 20001) if S(S(9 * n)) != S(S(18 * n))), None)
 print(f"   first n <= 20000 with S(S(9n)) != S(S(18n)): {first}")
-n = 1111111074074
+n = 16111111111
 print(f"   n = {n}: 9n = {9 * n}, S = {S(9 * n)}, S(S) = {S(S(9 * n))}; "
       f"18n = {18 * n}, S = {S(18 * n)}, S(S) = {S(S(18 * n))}")
 assert first is None

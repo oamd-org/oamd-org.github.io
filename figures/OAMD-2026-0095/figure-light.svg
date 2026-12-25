@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0095-figure-light" role="img" aria-label="On the left a triangle with its midpoints, centre lines and inner circle, and two dots at each corner; on the right a chart where orange dots lie close below a rising blue curve and grey squares lie far below." font-family="Inter, system-ui, sans-serif">
+<line x1="70" y1="378" x2="212" y2="132.05" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="212" y1="132.05" x2="354" y2="378" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="378" x2="354" y2="378" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="354" y1="378" x2="141" y2="255.02" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="378" x2="283" y2="255.02" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="212" y1="132.05" x2="212" y2="378" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="212" cy="296.02" r="81.98" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58.45" cy="378" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="81.55" cy="378" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200.45" cy="132.05" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="223.55" cy="132.05" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342.45" cy="378" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="365.55" cy="378" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="212" cy="296.02" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="141" cy="255.02" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="283" cy="255.02" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="212" cy="378" r="12.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212" y="426" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">10 people, 7 groups</text>
+<text x="212" y="462" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">Two copies that share 3 people:</text>
+<text x="212" y="494" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">17 people, 14 groups</text>
+<path d="M520 434L523.1 432.94L526.2 431.86L529.3 430.74L532.4 429.58L535.5 428.4L538.6 427.18L541.7 425.94L544.8 424.66L547.9 423.34L551 422L554.1 420.62L557.2 419.22L560.3 417.78L563.4 416.3L566.5 414.8L569.6 413.26L572.7 411.7L575.8 410.1L578.9 408.46L582 406.8L585.1 405.1L588.2 403.38L591.3 401.62L594.4 399.82L597.5 398L600.6 396.14L603.7 394.26L606.8 392.34L609.9 390.38L613 388.4L616.1 386.38L619.2 384.34L622.3 382.26L625.4 380.14L628.5 378L631.6 375.82L634.7 373.62L637.8 371.38L640.9 369.1L644 366.8L647.1 364.46L650.2 362.1L653.3 359.7L656.4 357.26L659.5 354.8L662.6 352.3L665.7 349.78L668.8 347.22L671.9 344.62L675 342L678.1 339.34L681.2 336.66L684.3 333.94L687.4 331.18L690.5 328.4L693.6 325.58L696.7 322.74L699.8 319.86L702.9 316.94L706 314L709.1 311.02L712.2 308.02L715.3 304.98L718.4 301.9L721.5 298.8L724.6 295.66L727.7 292.5L730.8 289.3L733.9 286.06L737 282.8L740.1 279.5L743.2 276.18L746.3 272.82L749.4 269.42L752.5 266L755.6 262.54L758.7 259.06L761.8 255.54L764.9 251.98L768 248.4L771.1 244.78L774.2 241.14L777.3 237.46L780.4 233.74L783.5 230L786.6 226.22L789.7 222.42L792.8 218.58L795.9 214.7L799 210.8L802.1 206.86L805.2 202.9L808.3 198.9L811.4 194.86L814.5 190.8L817.6 186.7L820.7 182.58L823.8 178.42L826.9 174.22L830 170L833.1 165.74L836.2 161.46L839.3 157.14L842.4 152.78L845.5 148.4L848.6 143.98L851.7 139.54L854.8 135.06L857.9 130.54L861 126L864.1 121.42L867.2 116.82L870.3 112.18L873.4 107.5L876.5 102.8L879.6 98.06L882.7 93.3L885.8 88.5L888.9 83.66L892 78.8L520 78.8Z" fill="#257de0" fill-opacity="0.13"/>
+<path d="M520 434L523.1 432.94L526.2 431.86L529.3 430.74L532.4 429.58L535.5 428.4L538.6 427.18L541.7 425.94L544.8 424.66L547.9 423.34L551 422L554.1 420.62L557.2 419.22L560.3 417.78L563.4 416.3L566.5 414.8L569.6 413.26L572.7 411.7L575.8 410.1L578.9 408.46L582 406.8L585.1 405.1L588.2 403.38L591.3 401.62L594.4 399.82L597.5 398L600.6 396.14L603.7 394.26L606.8 392.34L609.9 390.38L613 388.4L616.1 386.38L619.2 384.34L622.3 382.26L625.4 380.14L628.5 378L631.6 375.82L634.7 373.62L637.8 371.38L640.9 369.1L644 366.8L647.1 364.46L650.2 362.1L653.3 359.7L656.4 357.26L659.5 354.8L662.6 352.3L665.7 349.78L668.8 347.22L671.9 344.62L675 342L678.1 339.34L681.2 336.66L684.3 333.94L687.4 331.18L690.5 328.4L693.6 325.58L696.7 322.74L699.8 319.86L702.9 316.94L706 314L709.1 311.02L712.2 308.02L715.3 304.98L718.4 301.9L721.5 298.8L724.6 295.66L727.7 292.5L730.8 289.3L733.9 286.06L737 282.8L740.1 279.5L743.2 276.18L746.3 272.82L749.4 269.42L752.5 266L755.6 262.54L758.7 259.06L761.8 255.54L764.9 251.98L768 248.4L771.1 244.78L774.2 241.14L777.3 237.46L780.4 233.74L783.5 230L786.6 226.22L789.7 222.42L792.8 218.58L795.9 214.7L799 210.8L802.1 206.86L805.2 202.9L808.3 198.9L811.4 194.86L814.5 190.8L817.6 186.7L820.7 182.58L823.8 178.42L826.9 174.22L830 170L833.1 165.74L836.2 161.46L839.3 157.14L842.4 152.78L845.5 148.4L848.6 143.98L851.7 139.54L854.8 135.06L857.9 130.54L861 126L864.1 121.42L867.2 116.82L870.3 112.18L873.4 107.5L876.5 102.8L879.6 98.06L882.7 93.3L885.8 88.5L888.9 83.66L892 78.8" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="507.6" y1="450" x2="904.4" y2="450" fill="none" stroke="#d5d9de" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">4</text>
+<text x="582" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">6</text>
+<text x="644" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">8</text>
+<text x="706" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">10</text>
+<text x="768" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">12</text>
+<text x="830" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">14</text>
+<text x="892" y="478" font-size="19" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">16</text>
+<text x="706" y="510" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">largest group size <tspan font-style="italic">r</tspan></text>
+<rect x="515" y="438.6" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<rect x="577" y="430.6" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<rect x="639" y="419.4" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<rect x="701" y="405" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<rect x="763" y="387.4" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<rect x="825" y="366.6" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<rect x="887" y="342.6" width="10" height="10" rx="0" fill="#a9b0b8"/>
+<circle cx="551" cy="436.4" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="582" cy="425.2" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="613" cy="410.8" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="644" cy="393.2" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="657" y="400.2" font-size="17" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">71</text>
+<circle cx="706" cy="348.4" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="737" cy="321.2" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="768" cy="290.8" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="830" cy="220.4" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="892" cy="137.2" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="905" y="144.2" font-size="17" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">391</text>
+<text x="534" y="186" font-size="23" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">always enough groups</text>
+<text x="784" y="304.8" font-size="21" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">examples with</text>
+<text x="784" y="330.8" font-size="21" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">too few groups</text>
+<text x="774.2" y="427.6" font-size="19" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">known examples</text>
+<text x="520" y="48" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">people</text>
+</svg>

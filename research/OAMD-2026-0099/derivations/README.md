@@ -104,7 +104,7 @@ Written only: the worked example, the upper bounds in the table of Section 2, th
 
 **A related model.** Fang, Fang, Liu and Li [2] study agents who divide one unit of approval between the two facilities. An agent who gives everything to one facility is the same in both models. In our instances all agents are of this kind. So Theorem 1 also holds in their model when the wishes are public.
 
-We used the accepted manuscript of [2]. It has two lower bounds for all randomized strategyproof rules:
+A preliminary version by Fang and Liu [5] appeared at the conference AAMAS in May 2024. Its abstract already states the lower bounds 1.043 and 1.2 for the two cases below. We have read only this abstract. For everything else we used the accepted manuscript of [2]. It has two lower bounds for all randomized strategyproof rules:
 
 - For public wishes, Theorem 3.6 there states $\frac{24}{23}\approx1.043$. It uses four agents, one of each kind at $\frac13$ and at $\frac23$. Their proof also works for the model of [1], as [3] notes. The bound $\frac{10}9\approx1.111$ is larger.
 - For public positions, and hence also when everything is private, Theorems 4.4 and 5.6 there state $\frac65$. This is larger than $\frac{10}9$. The proof uses agents who give one half to each facility. Such agents do not exist in the model of [1], where wanting both facilities means full utility from either. So we improve nothing in their model when everything is private.
@@ -133,3 +133,5 @@ We found no earlier proof of the bound $\frac{10}9$. Novelty is not established.
 [3] OAMD. *Drawing one resident at random: the exact loss when only one of two facilities can be built*. Study [OAMD-2026-0055](https://oamd-org.github.io/research/OAMD-2026-0055/), 2026. AI-generated and not peer reviewed.
 
 [4] P. Kanellopoulos, A. A. Voudouris. *Truthful facility location with candidate locations and limited resources*. Preprint: [arXiv:2505.03391v1](https://arxiv.org/abs/2505.03391v1) (2025).
+
+[5] J. Fang, W. Liu. *Facility location games with fractional preferences and limited resources*. Proceedings of the 23rd International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2024), 553–561. [doi:10.65109/jccc4064](https://doi.org/10.65109/jccc4064). Preliminary version of [2]. Only the abstract was read.

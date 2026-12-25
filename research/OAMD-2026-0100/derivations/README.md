@@ -288,8 +288,8 @@ inequality (27) there, multiplied by $\binom N3$.
 The study [2] showed by counting that $h$, $m$ and $b$ do not change under the addition. For $m$ and $b$ this also
 follows from Hochster's formula, (9) in [1], because an induced subcomplex that contains the new vertex is a cone. The
 study [2] found that the sign of $4m-h^2$ decides how the threshold behaves for large $N$. It proved Theorem 3, Part 1, and showed that (1) holds for all large $r$ if $4m>h^2$ and fails for all large
-$r$ if $4m<h^2$. The bound in Theorem 3, Part 3, is in its proof of that. For $4m=h^2$ it settled only the graphs with $b=0$,
-which satisfy (1) for every $r$ by its Theorem 2, Part 3. It did not consider gaps.
+$r$ if $4m<h^2$. The bound in Theorem 3, Part 3, is in its proof of that. For $4m=h^2$ it settled the graphs with $b=0$,
+which satisfy (1) for every $r$ by its Theorem 2, Part 3, and, by Part 1 there, the graphs that satisfy (1) themselves. It left the other graphs with $4m=h^2$ open. It did not consider gaps.
 
 After the reduction in Step 2 the argument is a study of the signs of one polynomial of degree four. The tools are
 elementary, and an expert would find them routine. We found no earlier statement of Theorem 1, of the case $4m=h^2$ with $b>0$, or of the

@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0099\hfill ALGORITHMIC MECHANISM DESIGN\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0099, version 2\hfill ALGORITHMIC MECHANISM DESIGN\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 
@@ -128,7 +128,7 @@ Written only: the worked example, the upper bounds in the table of Section 2, th
 
 \textbf{A related model.} Fang, Fang, Liu and Li [2] study agents who divide one unit of approval between the two facilities. An agent who gives everything to one facility is the same in both models. In our instances all agents are of this kind. So Theorem 1 also holds in their model when the wishes are public.
 
-We used the accepted manuscript of [2]. It has two lower bounds for all randomized strategyproof rules:
+A preliminary version by Fang and Liu [5] appeared at the conference AAMAS in May 2024. Its abstract already states the lower bounds 1.043 and 1.2 for the two cases below. We have read only this abstract. For everything else we used the accepted manuscript of [2]. It has two lower bounds for all randomized strategyproof rules:
 
 \quad$\bullet$ For public wishes, Theorem 3.6 there states $\frac{24}{23}\approx1.043$. It uses four agents, one of each kind at $\frac13$ and at $\frac23$. Their proof also works for the model of [1], as [3] notes. The bound $\frac{10}9\approx1.111$ is larger.
 
@@ -162,6 +162,8 @@ We found no earlier proof of the bound $\frac{10}9$. Novelty is not established.
 [3] OAMD. \emph{Drawing one resident at random: the exact loss when only one of two facilities can be built}. Study OAMD-2026-0055, 2026. AI-generated and not peer reviewed.
 
 [4] P. Kanellopoulos, A. A. Voudouris. \emph{Truthful facility location with candidate locations and limited resources}. Preprint: arXiv:2505.03391v1 (2025).
+
+[5] J. Fang, W. Liu. \emph{Facility location games with fractional preferences and limited resources}. Proceedings of the 23rd International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2024), 553--561. doi:10.65109/jccc4064. Preliminary version of [2]. Only the abstract was read.
 
 \medskip\hrule\medskip
 {\small AI-generated research. No human or peer review. Novelty is not established. The Lean files, the tests and the list of what Lean checks are part of the study folder.}

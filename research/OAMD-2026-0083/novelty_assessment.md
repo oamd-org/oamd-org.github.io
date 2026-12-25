@@ -10,8 +10,9 @@ E. Abbe, J. Li and M. Madiman, *Entropies of weighted sums in cyclic groups and 
 ## What belongs to others
 
 - The question, in Remarks 2 and 3 of the source, and the word "MSTD" for such random variables.
-- The fact that there is no example in the group with three elements (Theorem 1 of the source). Its proof also starts from the equality of the sums of squares. Our proof of the second half is
-  different and shorter, but the statement is theirs.
+- The fact that there is no example in the group with three elements (Theorem 1 of the source). Its proof also starts from the equality of the sums of squares. The second half
+  is a special case of a theorem of P. Harremoës and F. Topsøe (IEEE Transactions on Information Theory 47 (2001), 2944-2960) on the largest entropy for a given sum of squares, which we read in the form of
+  Y. Sakai and K. Iwata, [arXiv:1601.07678](https://arxiv.org/abs/1601.07678), Theorem 2. Our direct proof is not new in substance.
 - The statement, in the introduction of the source, that every cyclic group of order at least 21 has an example.
 - Examples with eight integers and an example with six values in the remainders modulo 12 (Section 2.1 of the source). They are uniform on sets. The first of the two sets with eight integers is due to Conway, as the source reports.
 - For uniform choices from a set, the *number* of sums and differences has a large literature. The source cites P. V. Hegarty for the fact that seven integers never have more sums than differences.
