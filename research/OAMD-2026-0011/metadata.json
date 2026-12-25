@@ -1,0 +1,43 @@
+{
+  "id": "OAMD-2026-0011",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The sharp variance factor for tangent copies of a stationary process",
+  "field": "Probability theory",
+  "one_line": "For a stationary process with full past known, an n-term sum has at most 1+√(1−1/n) times its tangent copies' variance, and this is optimal.",
+  "summary": "Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow closely from classical prediction theory. We found no earlier link to tangent copies.",
+  "topics": [
+    "decoupling",
+    "stationary-processes",
+    "markov-chains",
+    "variance-inequalities",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.Tangent.SecondOrder.bound",
+    "OAMD.Tangent.SecondOrder.strict",
+    "OAMD.Tangent.SecondOrder.memory_bound",
+    "OAMD.Tangent.markov_bound",
+    "OAMD.Tangent.markov_strict",
+    "OAMD.Tangent.sharp_factor",
+    "OAMD.Tangent.factor_not_attained",
+    "OAMD.Tangent.memory_factor",
+    "OAMD.Tangent.memFactor_closed"
+  ],
+  "origin": {
+    "text": "De la Peña, Yao, Alemayehu and de la Peña, Electronic Communications in Probability 31 (2026), 1–11, Theorem 3.3 and Remark 3.5: the factor 2 is sharp for general sequences",
+    "url": "https://arxiv.org/abs/2512.19063v2"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "624fe0bb0ff0c646"
+}

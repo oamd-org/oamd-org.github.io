@@ -1,0 +1,57 @@
+# What is known and what may be new
+
+**Status.** Candidate discovery. We found no earlier proof of Theorems A, B or C for general functions of the class. Novelty is not
+established.
+
+## The source
+
+E. de Klerk, F. Glineur and A. B. Taylor, [arXiv:1606.09365v2](https://arxiv.org/abs/1606.09365v2) (2016), published in
+[Optimization Letters 11 (2017), 1185–1199](https://doi.org/10.1007/s11590-016-1087-4). We read the preprint and use its numbering. We did not
+compare it with the journal version.
+
+| Item | Place in the preprint |
+|---|---|
+| The class of functions | Definition 1.1 |
+| The guarantee for one step | Theorem 1.2 |
+| A quadratic function with equality at every step | Example 1.3 |
+| The certificate, a sum of squares | inequality (10) |
+| Equality in the certificate means that two slack vectors vanish | Section 4.1 |
+
+The paper does not pose the question which functions attain equality. The question for general functions is ours.
+
+## What belongs to others
+
+- The guarantee and the certificate are due to de Klerk, Glineur and Taylor. They take the example from the book of Bertsekas
+  (*Nonlinear Programming*, 1999, p. 69). The two slack relations in their paper are equivalent to equations
+  (5) in our proof. So the source already contains the first part of our argument. Theorem C follows from (5) with little extra work, and an expert
+  may regard it as a corollary.
+- For quadratic functions the case of equality is known. H. Li, Z. Peng, C. Pan and D. Zhao, [arXiv:2211.16236v3](https://arxiv.org/abs/2211.16236v3), Remark 5, state it for several
+  steps. Y.-K. Huang, H.-D. Qi and T. Yu, [arXiv:2407.04914v2](https://arxiv.org/abs/2407.04914v2), Remark 2.2, note that equality persists.
+  T. Yu, [arXiv:2305.09140v4](https://arxiv.org/abs/2305.09140v4), Proposition 3.1, gives starting points with equality at every step.
+  The guarantee for quadratic functions, with starting points that attain it, is already in H. Akaike, [Ann. Inst. Statist. Math. 11 (1959)](https://doi.org/10.1007/BF01831719), pp. 11–12.
+- Theorem C was in essence known for quadratic functions, also in Hilbert space. L. Pronzato, H. P. Wynn and A. A. Zhigljavsky, [arXiv:0802.4382v1](https://arxiv.org/abs/0802.4382v1), Section 2.4, show that the ratio of
+  successive function values above the minimum never decreases. It is at most $q^2$, so one worst-case step makes all later steps worst-case.
+- The conditions that decide whether values and gradients at finitely many points come from a function of the class are due to A. B. Taylor, J. M. Hendrickx and
+  F. Glineur, [arXiv:1502.05666](https://arxiv.org/abs/1502.05666), Theorem 4. We use them only in a numerical test.
+- A. B. Taylor's [thesis (2017)](https://hdl.handle.net/2078.5/67094), Theorem 3.14, gives formulas for the lowest and the highest function of the class with given values and gradients at finitely many points of $R^n$. The function is fixed
+  exactly where the two agree. So the rectangle can in principle be computed from known formulas. A reviewing AI session did this numerically for three pairs $\mu,L$ and found the same rectangle. We found no earlier place where it was done.
+- T. Rotaru, F. Glineur and P. Patrinos, [arXiv:2406.17506v2](https://arxiv.org/abs/2406.17506v2), Proposition 5.9, use cases of equality to derive what every worst-case function must satisfy at the iterates, for step sizes fixed in advance.
+  D. Eloi's [master's thesis (2022)](https://thesis.dial.uclouvain.be/entities/masterthesis/607c2689-f89c-4d26-891d-56391d694604), p. 24, observes for fixed step sizes in one dimension that worst-case functions are not unique away from the iterates.
+- C. He, W. Gao, B. Jiang, M. Udell and S. Zhang, [arXiv:2512.06231v3](https://arxiv.org/abs/2512.06231v3), study worst cases that persist for the Polyak step size. We found no statement there about exact line search.
+
+## The candidate contribution
+
+- The function is fixed on a whole rectangle, not only at the points of the path or on the triangle they span.
+- This property characterises the worst-case steps.
+- Nothing outside the rectangle is fixed.
+- For functions that need not be quadratic, one worst-case step makes all later steps worst-case.
+
+The proofs are short and elementary.
+
+## The search and its limits
+
+On 18 December 2026 an AI system searched the web and arXiv for the equality case, extremal functions and zigzag paths of exact line search, with no
+conclusive result. On 25 December 2026 we repeated the search with terms for equality, extremal and worst-case functions, persistence and rigidity.
+A reviewing AI session then searched the full text of 80 of the 99 works that OpenAlex lists as citing the source, by keyword, and of six more that only Semantic Scholar lists.
+The other 19 were screened by title only. The arXiv search service answered only three queries that day. Older papers by Kantorovich, Forsythe and Motzkin, Forsythe, and Henrici were not opened. We did not search Google Scholar or MathSciNet and have not contacted the
+authors. Results stated in other terms, or as remarks in papers on performance estimation, may have been missed.

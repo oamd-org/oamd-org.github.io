@@ -64,6 +64,28 @@
     "sha256sums": "42255976aaf8ac0e10c36a12c2d43d5d769f188e970890f93340626f1a5df30c"
   },
   {
+    "id": "OAMD-2026-0004",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Adding universal vertices preserves a triangle-density bound",
+    "field": "Graph theory and combinatorics",
+    "one_line": "In graphs without induced four-cycles, adding vertices joined to everything preserves a triangle-density bound and makes it strict unless the graph is complete.",
+    "topics": [
+      "extremal-graph-theory",
+      "triangle-density",
+      "clique-number",
+      "induced-four-cycles",
+      "universal-vertices"
+    ],
+    "lean_theorems": 61,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0004/",
+    "sha256sums": "f7ae3bedcac47189d0ad95c72c52f7e1c8115a8c4d86d944971501b789bfbabe"
+  },
+  {
     "id": "OAMD-2026-0005",
     "version": 1,
     "date": "2026-12-25",
@@ -193,5 +215,71 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0010/",
     "sha256sums": "fe83211254e9c8ce82db8fd52525b8aec7d0bc2e8d3c735abe6e22a3de30fed6"
+  },
+  {
+    "id": "OAMD-2026-0011",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The sharp variance factor for tangent copies of a stationary process",
+    "field": "Probability theory",
+    "one_line": "For a stationary process with full past known, an n-term sum has at most 1+√(1−1/n) times its tangent copies' variance, and this is optimal.",
+    "topics": [
+      "decoupling",
+      "stationary-processes",
+      "markov-chains",
+      "variance-inequalities",
+      "sharp-constants"
+    ],
+    "lean_theorems": 127,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0011/",
+    "sha256sums": "3c72f2596205c1351b434bf12f2284f01d85e536ed71311dd7d009de267842fa"
+  },
+  {
+    "id": "OAMD-2026-0014",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "When one exact line search step is worst possible",
+    "field": "Optimization",
+    "one_line": "For smooth strongly convex functions, gradient steps with exact line search are worst-case exactly when the function equals a specific quadratic on a specific rectangle.",
+    "topics": [
+      "gradient-descent",
+      "exact-line-search",
+      "worst-case-analysis",
+      "strong-convexity",
+      "extremal-functions"
+    ],
+    "lean_theorems": 56,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0014/",
+    "sha256sums": "aeb6d90f30130820b16bbcecb88ca2f9375a18e2add255f9836614a725cc4ba7"
+  },
+  {
+    "id": "OAMD-2026-0015",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Many triangles, small cliques, no induced four-cycle",
+    "field": "Extremal graph theory",
+    "one_line": "Some graphs without induced four-cycles have more triangles than a bound known for a special class allows, answering a 2026 question negatively.",
+    "topics": [
+      "extremal-graph-theory",
+      "triangle-density",
+      "clique-number",
+      "induced-four-cycles",
+      "counterexample"
+    ],
+    "lean_theorems": 33,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0015/",
+    "sha256sums": "de8e397eef605c817a59c91f5a845ed716b47a155a7169c402ef6c983a653cfb"
   }
 ]

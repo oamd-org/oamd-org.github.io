@@ -1,0 +1,40 @@
+1. Worked examples: path on three vertices, then one universal vertex
+   path: n=3 omega=2 edges=2 triangles=0 h=1 m=1 b=0
+     kappa=2/3 eps=2/3 tau=0  left=0 right=92/81  B=92/153
+   with a universal vertex: n=4 omega=3 edges=5 triangles=2 h=1 m=1 b=0
+     kappa=3/4 eps=5/6 tau=1/2  left=31/32 right=195/128  B=71/62
+   icosahedron, then one universal vertex
+   n=12 omega=3 edges=30 triangles=20 h=9 m=36 b=160: left=23/176 right=235/704
+   n=13 omega=4 edges=42 triangles=50 h=9 m=36 b=160: left=6425/24167 right=13748/28561
+2. Every graph without an induced four-cycle, one per isomorphism class
+   n=3: 4 graphs, bound violated by 0, equality in 2
+   n=4: 10 graphs, bound violated by 0, equality in 2
+   n=5: 28 graphs, bound violated by 0, equality in 2
+   n=6: 100 graphs, bound violated by 0, equality in 2
+   n=7: 441 graphs, bound violated by 0, equality in 2
+   n=8: 2574 graphs, bound violated by 0, equality in 2
+   least number m of missing edges for each h = n - omega, against floor((h+1)^2/4):
+   h=0: 0 >= 0  h=1: 1 >= 1  h=2: 3 >= 2  h=3: 5 >= 4  h=4: 9 >= 6  h=5: 13 >= 9  h=6: 18 >= 12  h=7: 28 >= 16
+3. Every labelled graph on 3 to 6 vertices, induced four-cycles allowed
+   n=3: 8 graphs
+   n=4: 64 graphs
+   n=5: 1024 graphs
+   n=6: 32768 graphs
+4. K_{2,2,2,2,2} joined with r universal vertices
+   n=10 omega=5 edges=40 triangles=80 h=5 m=5 b=0; 4m=20 < h^2=25
+   bound for r=0..30: +++++++------------------------
+   r=7: n=17 omega=12 edges=131 triangles=605: left=66913/39304 right=284139/167042
+5. Seeded local search for a violation without induced four-cycles, n = 8 to 13
+   n=8: least slack of the bound seen 0.02623
+   n=9: least slack of the bound seen 0.01821
+   n=10: least slack of the bound seen 0.01316
+   n=11: least slack of the bound seen 0.00981
+   n=12: least slack of the bound seen 0.00751
+   n=13: least slack of the bound seen 0.00587
+   8942 graphs inspected, no violation
+6. A violating graph without induced four-cycles, counts from study OAMD-2026-0015
+   n=483153 omega=3 edges=58461513 triangles=214358881 b=37566754564132970 4m-h^2=233204907960
+   bound fails for r <= 9, holds strictly from r = 10; Theorem 2, Part 3 guarantees r >= 483384
+7. Control: the false strengthening 4m >= h(h+4) must fail on the path
+   it fails, as it should
+ALL CHECKS PASSED

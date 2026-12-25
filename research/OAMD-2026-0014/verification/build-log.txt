@@ -1,0 +1,21 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'Audit.known_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.A_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.A_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.C_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.not_on_a_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

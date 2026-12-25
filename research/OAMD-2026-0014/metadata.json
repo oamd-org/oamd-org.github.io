@@ -1,0 +1,44 @@
+{
+  "id": "OAMD-2026-0014",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "When one exact line search step is worst possible",
+  "field": "Optimization",
+  "one_line": "For smooth strongly convex functions, gradient steps with exact line search are worst-case exactly when the function equals a specific quadratic on a specific rectangle.",
+  "summary": "Gradient descent with exact line search moves to the lowest point on each search line. De Klerk, Glineur and Taylor found the exact worst-case progress of one step for smooth strongly convex functions. For quadratic functions it was known when a step is that slow. We answer this for all functions of the class. A step from a point other than the minimum is worst-case exactly when the function agrees with a specific quadratic on an explicit rectangle. No value outside is fixed. Almost worst-case steps are not covered.",
+  "topics": [
+    "gradient-descent",
+    "exact-line-search",
+    "worst-case-analysis",
+    "strong-convexity",
+    "extremal-functions"
+  ],
+  "targets": [
+    "OAMD.LineSearch.characterisation",
+    "OAMD.LineSearch.axesUnique",
+    "OAMD.LineSearch.forced",
+    "OAMD.LineSearch.forcedSet",
+    "OAMD.LineSearch.forever",
+    "OAMD.LineSearch.manySteps",
+    "OAMD.LineSearch.attained",
+    "OAMD.LineSearch.notOnLine",
+    "OAMD.LineSearch.bound"
+  ],
+  "origin": {
+    "text": "de Klerk, Glineur and Taylor, On the worst-case complexity of the gradient method with exact line search for smooth strongly convex functions, Optimization Letters 11 (2017), Theorem 1.2 and Section 4.1. The equality question for general functions is ours.",
+    "url": "https://arxiv.org/abs/1606.09365v2"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra",
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "97b568535e3f9d89"
+}

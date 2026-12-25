@@ -1,0 +1,17 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'audit_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_question_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_no_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.TriangleDensity.bound_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.TriangleDensity.power_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

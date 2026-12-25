@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: When one exact line search step is worst possible · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← When one exact line search step is worst possible</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the paper and the Lean declarations that state or prove it. The audit file states the main
+theorems again, without the definitions of the proof file.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Proof file</th>
+<th>Audit file</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The class of functions (Section 1)</td>
+<td><a href="lean.html#L432">OAMD.LineSearch.InClass</a> (line 432)</td>
+<td><a href="audit.html#L19">Audit.Smooth</a> (line 19)</td>
+</tr>
+<tr>
+<td>Exact step and sharp step (Section 1)</td>
+<td><a href="lean.html#L645">OAMD.LineSearch.ExactStep</a> (line 645), <a href="lean.html#L649">OAMD.LineSearch.SharpStep</a> (line 649)</td>
+<td><a href="audit.html#L27">Audit.Sharp</a> (line 27)</td>
+</tr>
+<tr>
+<td>The known guarantee (Section 1)</td>
+<td><a href="lean.html#L706">OAMD.LineSearch.bound</a> (line 706)</td>
+<td><a href="audit.html#L41">Audit.known_bound</a> (line 41)</td>
+</tr>
+<tr>
+<td>Theorem A, the equivalence</td>
+<td><a href="lean.html#L921">OAMD.LineSearch.characterisation</a> (line 921)</td>
+<td><a href="audit.html#L48">Audit.A</a> (line 48)</td>
+</tr>
+<tr>
+<td>Theorem A, uniqueness of p and r and the formula for the next point</td>
+<td><a href="lean.html#L1196">OAMD.LineSearch.axesUnique</a> (line 1196)</td>
+<td><a href="audit.html#L58">Audit.A_unique</a> (line 58)</td>
+</tr>
+<tr>
+<td>Theorem A, p and r written out, p not zero, values and gradient on the rectangle</td>
+<td><a href="lean.html#L721">OAMD.LineSearch.forced</a> (line 721)</td>
+<td><a href="audit.html#L70">Audit.A_explicit</a> (line 70)</td>
+</tr>
+<tr>
+<td>Theorem B</td>
+<td><a href="lean.html#L1171">OAMD.LineSearch.forcedSet</a> (line 1171)</td>
+<td><a href="audit.html#L82">Audit.B</a> (line 82)</td>
+</tr>
+<tr>
+<td>Theorem C, the three formulas</td>
+<td><a href="lean.html#L779">OAMD.LineSearch.forever</a> (line 779)</td>
+<td><a href="audit.html#L93">Audit.C</a> (line 93)</td>
+</tr>
+<tr>
+<td>Theorem C, N steps, for a starting point with nonzero gradient</td>
+<td><a href="lean.html#L1235">OAMD.LineSearch.manySteps</a> (line 1235)</td>
+<td><a href="audit.html#L102">Audit.C_many</a> (line 102)</td>
+</tr>
+<tr>
+<td>Existence of sharp steps</td>
+<td><a href="lean.html#L1189">OAMD.LineSearch.attained</a> (line 1189)</td>
+<td><a href="audit.html#L111">Audit.nonvacuous</a> (line 111)</td>
+</tr>
+<tr>
+<td>No sharp step in dimension one</td>
+<td><a href="lean.html#L1222">OAMD.LineSearch.notOnLine</a> (line 1222)</td>
+<td><a href="audit.html#L117">Audit.not_on_a_line</a> (line 117)</td>
+</tr>
+<tr>
+<td>Estimate (1) and its converse, that (1) gives membership in the class</td>
+<td><a href="lean.html#L509">OAMD.LineSearch.between</a> (line 509), <a href="lean.html#L539">OAMD.LineSearch.ofBetween</a> (line 539)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 1, estimate (2) and the map T</td>
+<td><a href="lean.html#L42">OAMD.LineSearch.interp</a> (line 42), <a href="lean.html#L144">OAMD.LineSearch.lip</a> (line 144)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 2, estimate (4) and equations (5)</td>
+<td><a href="lean.html#L59">OAMD.LineSearch.residual</a> (line 59), <a href="lean.html#L84">OAMD.LineSearch.tight</a> (line 84)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 3, the two directions</td>
+<td><a href="lean.html#L294">OAMD.LineSearch.axes_geometry</a> (line 294)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 4, the two segments</td>
+<td><a href="lean.html#L190">OAMD.LineSearch.scaled</a> (line 190)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 5, the rectangle</td>
+<td><a href="lean.html#L337">OAMD.LineSearch.rectangle</a> (line 337), <a href="lean.html#L392">OAMD.LineSearch.sharpForces</a> (line 392)</td>
+<td></td>
+</tr>
+<tr>
+<td>Steps 6 and 7, the converse</td>
+<td><a href="lean.html#L803">OAMD.LineSearch.tightLower</a> (line 803), <a href="lean.html#L818">OAMD.LineSearch.tightUpper</a> (line 818), <a href="lean.html#L834">OAMD.LineSearch.gradOnRectangle</a> (line 834), <a href="lean.html#L856">OAMD.LineSearch.sufficient</a> (line 856)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 8, the family of functions</td>
+<td><a href="lean.html#L980">OAMD.LineSearch.model</a> (line 980), <a href="lean.html#L1056">OAMD.LineSearch.model_sharp</a> (line 1056)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 9, two different values</td>
+<td><a href="lean.html#L1095">OAMD.LineSearch.flexible</a> (line 1095)</td>
+<td></td>
+</tr>
+<tr>
+<td>Step 10, the next step</td>
+<td><a href="lean.html#L210">OAMD.LineSearch.propagate</a> (line 210), <a href="lean.html#L237">OAMD.LineSearch.orbit</a> (line 237)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li>The space <code>E</code> is any real inner product space. It need not be complete or finite-dimensional.</li>
+<li><code>Smooth f g μ L</code> says that <code>g x</code> is the gradient of <code>f</code> at <code>x</code> for every <code>x</code>, that <code>f - μ/2‖·‖²</code> is convex, and that <code>g</code> is
+<code>L</code>-Lipschitz. The condition <code>0 &lt; μ &lt; L</code> is a separate hypothesis of each theorem.</li>
+<li>In an exact step the next point is <code>x₀ - a • g x₀</code> for some real <code>a</code>, and its value is at most the value at <code>x₀ - t • g x₀</code> for
+every <code>t ≥ 0</code>. A search over the whole line satisfies this too, so both conventions are covered.</li>
+<li><code>Sharp</code> contains the condition <code>g x₀ ≠ 0</code>. The statement about <code>N</code> steps has the same condition as a hypothesis. Its right side is
+equality in the one-step bound. Under this hypothesis that is the same as &quot;the first step is sharp&quot;, which is how the paper says it.
+In the paper's wording the condition is needed: at the minimiser the <code>N</code>-step equation reads 0 = 0, but no step from there is called sharp.</li>
+<li>In <code>C</code> and <code>C_many</code> the whole sequence of exact steps is given. The theorems do not construct it.</li>
+<li>p not zero is part of <code>forced</code>. That r is not zero follows from <code>μ‖p‖ = L‖r‖</code>.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>That a minimiser and exact steps exist in the space of n real coordinates. They are hypotheses.</li>
+<li>The description of the rectangle in Section 3, in particular its side lengths and the position of the points.</li>
+<li>The numbers in Section 4 and the claim that the function h there belongs to the class. The program <code>tests/check.py</code> checks the numbers in
+exact arithmetic. The function h is the case <code>A(s) = max(s-1,0)²/2</code> of the family in Step 8, which Lean treats in general.</li>
+<li>The equivalence of equations (5) with the vanishing slack vectors of de Klerk, Glineur and Taylor.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

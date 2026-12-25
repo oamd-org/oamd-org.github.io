@@ -1,0 +1,416 @@
+{
+ "id": "OAMD-2026-0004",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "a53c4cf37a4a0a4da0a429d6e1073a4116d570288cf871415c2a305deb944b5d",
+  "Audit.lean": "712570cae7090be51e923be452311184a3000ed513622f8a5e07180a3e92461c"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 61,
+ "checked": 90,
+ "axioms": {
+  "OAMD.Join.enough": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Growth.growth": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.baseForm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.explicit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.advance": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.size.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.miss.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.rangeW": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.tri.eq_1": [],
+  "OAMD.Graph.alld": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.maxInsert": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Join.climb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.joinUniversal": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.Graph.advanceGraph": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.excess.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.edges.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.rotate": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Growth.splitB": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.tri.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.Graph.a.eq_1": [],
+  "OAMD.Graph.normalize": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.slackOf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.excess.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.edges.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.joinDensity": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.allJoins": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Growth.rangeF": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.imageSlack": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.Free.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.d.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.Join.strictStep": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.c.eq_1": [],
+  "OAMD.Simple.deficitPos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.imageFree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.edgesTwice": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.addClique": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.noSquareOf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.d.eq_1": [],
+  "OAMD.Graph.complement": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.gap.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.excessCount": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.eventually": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.excessNonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.threshold": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.densityForm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.missDouble": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.expansion": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.universalZero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.r.eq_1": [],
+  "OAMD.Graph.triples.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.sumthird": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.strictJoins": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.invariant": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.p.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.Graph.distinct3.eq_1": [],
+  "OAMD.Graph.rounding": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Join.ratio": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.maxOf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.freeInsert": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.triangles.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.gapAfter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.ceiling.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.distinct3.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.Graph.extend": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.p.eq_1": [],
+  "OAMD.Graph.sumd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.cliquePos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Growth.slope": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.c.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.Simple.joinForm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.delete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.missingEdges": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.degreeSum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.triangles.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.imageMax": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.deficit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.a.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.Simple.universalVertices": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.third.eq_1": [],
+  "OAMD.Graph.deg.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.total": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.slack.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.sixOrders": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Join.eventuallyNegative": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.freeOf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.evenMiss": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.invariantAll": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Join.positiveD": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Graph.miss.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.Simple.trianglesSix": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 6.5,
+  "audit": 1.4,
+  "axioms": 3.0,
+  "replay": 159.0
+ }
+}

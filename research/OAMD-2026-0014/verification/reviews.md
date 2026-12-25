@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived the theorems and compared them with the Lean statements. The mathematics needed no change. It proved in Lean that one of our remarks about a hypothesis was wrong, and found that the example with equality at every step should be credited to a book of Bertsekas, as the source paper itself says. Both were corrected.
+
+## Earlier work
+
+This session found no earlier characterisation for general functions, but it found that the statement about quadratic functions follows from a paper of Pronzato, Wynn and Zhigljavsky (2006), and that the rectangle can be computed from a formula in Taylor's thesis. The study now credits both and claims only the result for general functions. The session called the label "candidate discovery" defensible, but only narrowly.
+
+## Independent re-derivation
+
+This session was given only the statements, not our proof. It proved all of them independently and tested them numerically. It found one boundary case: the sentence about N steps fails if the method starts at the minimum itself, where nothing moves. The condition was added to the text; the Lean statement already had it.

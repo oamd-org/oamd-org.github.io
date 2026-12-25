@@ -1,0 +1,30 @@
+1. The graphs, from the definition
+   q=3: all pairs tested, 729 vertices, 6561 edges; expected 729 6561
+   q=3: all vertices: degree 2q^2, each edge in exactly q triangles, no induced four-cycle, 3-closed
+   q=5: same, all vertices with h=k=0 (enough, since adding constants to h and k is a symmetry)
+   q=7: same, 120 random vertices
+   q=9: same, 60 random vertices
+   q=11: same, 30 random vertices
+2. The closing identity, by expanding polynomials
+   numbers of monomials: [5, 10, 9]  sum: {}
+   h-part with weights of sum zero: {}
+3. The triangle in the worked example, q=11
+   relations hold: True True True
+4. Densities, exact fractions
+   q=3: n=729 E=6561 T=6561 tau/bound=0.336998 violated=False
+   q=5: n=9375 E=234375 T=390625 tau/bound=0.556030 violated=False
+   q=7: n=50421 E=2470629 T=5764801 tau/bound=0.777901 violated=False
+   q=9: n=177147 E=14348907 T=43046721 tau/bound=1.000045 violated=True
+   q=11: n=483153 E=58461513 T=214358881 tau/bound=1.222242 violated=True
+   q=13: n=1113879 E=188245551 T=815730721 tau/bound=1.444455 violated=True
+   q=11: kappa=6.209213e-06 epsilon=5.008776e-04 tau=1.140358e-08 bound=9.330051e-09
+5. Replacing each vertex by s adjacent copies
+   q=7 s=1: n=50421 tau/bound=0.7779
+   q=7 s=2: n=100842 tau/bound=0.9398
+   q=7 s=3: n=151263 tau/bound=0.9936
+   q=7 s=4: n=201684 tau/bound=1.0205
+   q=7 s=5: n=252105 tau/bound=1.0367
+   q=7 s=6: n=302526 tau/bound=1.0474
+   f(4+t) = c0 + c1 t + c2 t^2 has positive coefficients: True True True
+   limit of epsilon as s grows: 99/50421 = 0.00196
+all checks passed

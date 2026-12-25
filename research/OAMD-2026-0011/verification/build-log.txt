@@ -1,0 +1,18 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Tangent.sharp_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Tangent.factor_not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Tangent.memory_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Tangent.SecondOrder.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Tangent.SecondOrder.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Tangent.SecondOrder.memory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0015",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Many triangles, small cliques, no induced four-cycle",
+  "field": "Extremal graph theory",
+  "one_line": "Some graphs without induced four-cycles have more triangles than a bound known for a special class allows, answering a 2026 question negatively.",
+  "summary": "Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. Known theorems on finite quotients of buildings already imply this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.",
+  "topics": [
+    "extremal-graph-theory",
+    "triangle-density",
+    "clique-number",
+    "induced-four-cycles",
+    "counterexample"
+  ],
+  "targets": [
+    "OAMD.TriangleDensity.exact_family",
+    "OAMD.TriangleDensity.family_densities",
+    "OAMD.TriangleDensity.bound_fails",
+    "OAMD.TriangleDensity.upper_bound_fails",
+    "OAMD.TriangleDensity.no_linear_bound",
+    "OAMD.TriangleDensity.power_lower"
+  ],
+  "origin": {
+    "text": "G. Fløystad and A. F. Holmsen, Clique number and triangle densities in C4-free graphs, arXiv:2608.19686, version 1 (20 August 2026): Question 4, about inequality (6).",
+    "url": "https://arxiv.org/abs/2608.19686v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "a05d6614f756af3a"
+}

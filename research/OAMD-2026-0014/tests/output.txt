@@ -1,0 +1,6 @@
+f path: (1,1/3) (1/2,-1/6) (1/4,1/12) (1/8,-1/24)  every value is 1/4 of the one before
+h path: (1,1/3) (1/2,-1/6) (1/4,1/12) (1/8,-1/24)  every value is 1/4 of the one before
+values at (3/2,0): 9/8 11/8  value at the corner (1,-1/6): 13/24
+42 points in the rectangle, 31 of them outside the triangle: largest freedom 1.1e-16
+38 points outside the rectangle: smallest freedom 1.4e-04
+all checks passed
