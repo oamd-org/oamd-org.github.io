@@ -1,0 +1,9 @@
+1.01 relaxed max / M(u*) = 1.0
+1.5 relaxed max / M(u*) = 1.0
+2 relaxed max / M(u*) = 0.9999992
+3 relaxed max / M(u*) = 0.9999968
+3.3 relaxed max / M(u*) = 0.9999997
+4 relaxed max / M(u*) = 0.9999999
+6 relaxed max / M(u*) = 0.9999914
+10 relaxed max / M(u*) = 0.9999941
+50 relaxed max / M(u*) = 0.999994

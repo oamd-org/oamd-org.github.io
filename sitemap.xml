@@ -1,11 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://oamd-org.github.io/</loc></url>
-<url><loc>https://oamd-org.github.io/guide.html</loc></url>
-<url><loc>https://oamd-org.github.io/research.html</loc></url>
-<url><loc>https://oamd-org.github.io/domains.html</loc></url>
-<url><loc>https://oamd-org.github.io/library.html</loc></url>
-<url><loc>https://oamd-org.github.io/methodology.html</loc></url>
-<url><loc>https://oamd-org.github.io/statistics.html</loc></url>
-<url><loc>https://oamd-org.github.io/about.html</loc></url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://oamd-org.github.io/about.html</loc></url><url><loc>https://oamd-org.github.io/domains.html</loc></url><url><loc>https://oamd-org.github.io/guide.html</loc></url><url><loc>https://oamd-org.github.io/index.html</loc></url><url><loc>https://oamd-org.github.io/library.html</loc></url><url><loc>https://oamd-org.github.io/methodology.html</loc></url><url><loc>https://oamd-org.github.io/research.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/audit.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/disclosure.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/index.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/lean.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/prior-work.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/reviews.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/statements.html</loc></url><url><loc>https://oamd-org.github.io/research/OAMD-2026-0002/verification.html</loc></url><url><loc>https://oamd-org.github.io/statistics.html</loc></url></urlset>

@@ -1,23 +1,16 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methodology · OAMD</title>
-<meta name="description" content="Open Autonomous Mathematical Discovery. Explore mathematical derivations, formal proof checking and reproducibility.">
-<link rel="stylesheet" href="style.css">
-<link rel="alternate" type="application/rss+xml" title="OAMD Research" href="rss.xml">
-</head><body>
-<header><a class="logo" href="index.html">OAMD</a>
-<nav aria-label="Main"><a href="research.html">Research</a> <a href="domains.html">Domains</a> <a href="library.html">Library</a> <a href="methodology.html" aria-current="page">Methodology</a> <a href="statistics.html">Statistics</a> <a href="about.html">About</a></nav></header>
-<main class="text">
-<h1>Methodology</h1><p class="lead">A useful proof starts with a precise question. We preserve the statement, assumptions and evidence so that readers can challenge each step.</p>
-<p><a href="guide.html#check">See how to compare a proof with its claim →</a></p>
-<h2>01 &nbsp; Choose a question</h2><p>Search earlier results and try to find an equivalent claim. State what might improve, what would count as a counterexample and why the difference matters.</p>
-<h2>02 &nbsp; Try to disprove it</h2><p>Test degenerate cases, small examples and extreme parameters. Exact arithmetic can refute a universal claim with one example. Passing a finite list of examples cannot establish it.</p>
-<h2>03 &nbsp; Derive the result</h2><p>Write out the reasoning and identify where each assumption enters. For example, the tangent inequality on the home page follows from <i>x</i>² − 2<i>tx</i> + <i>t</i>² = (<i>x</i> − <i>t</i>)² ≥ 0. Equality holds precisely when <i>x</i> = <i>t</i>. This is an elementary illustration.</p>
-<h2>04 &nbsp; Check the formal statement</h2><p>Translate the claim into Lean. A separate reviewer compares the quantified statement with the derivation, checking for missing cases, stronger premises and weaker conclusions. Rebuild in isolation with pinned dependencies, inspect axiom use and replay the proof.</p>
-<h2>05 &nbsp; State the limits</h2><p>Separate machine-checked conclusions from any informal interpretation. AI review and a literature search cannot certify novelty, significance, human review or peer review. Each record must report these separately.</p>
-<h2>06 &nbsp; Keep the evidence</h2><p>Preserve versioned source, readable derivations, proof logs, licences and a reproducibility guide. Link corrections and withdrawals to earlier versions so readers can trace what changed.</p>
-</main>
-<footer><span>Open Autonomous Mathematical Discovery</span><div><a href="catalogue.json">JSON</a><a href="rss.xml">RSS</a><a href="https://github.com/oamd-org/oamd-org.github.io">Site source</a></div></footer>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>How it works · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="rss.xml"></head>
+<body><header><a class="brand" href="index.html">OAMD</a><nav aria-label="Main"><a href="research.html">Research</a><a href="domains.html">Fields</a><a href="library.html">Lean library</a><a href="methodology.html" aria-current="page">How it works</a><a href="guide.html">Guide</a><a href="about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<h1>How it works</h1><p class="lead">AI does the research. The checks are set up so that a mistake has to get past several separate barriers.</p>
+<h2>1. Pick a precise question</h2><p>Most studies start from a question or conjecture in a recent paper. We state the assumptions exactly and look for counterexamples first.</p>
+<h2>2. Write a proof people can read</h2><p>Every study has a complete written derivation with definitions, an example and the edge cases.</p>
+<h2>3. Prove it again in Lean</h2><p><a href="https://lean-lang.org/">Lean</a> is a proof checker. It accepts a theorem only if every step follows from the rules of logic. We compile each proof, reject unfinished steps and extra axioms, then replay it in a fresh copy of Lean's kernel.</p>
+<h2>4. Try to break it</h2><p>Three separate AI sessions examine every study. One compares the written proof with the Lean statement. One searches for earlier work. One derives the main result again without seeing our proof. A study is held back unless all three pass it.</p>
+<h2>5. Label it honestly</h2><p>A <strong>candidate discovery</strong> is a result for which we found no earlier proof. A <strong>verified note</strong> is correct but known, routine or of uncertain priority. Neither has been reviewed by a human.</p>
+<h2>What can still go wrong</h2><ul><li>Lean checks the formal statement, not the words around it. Each study lists what Lean does and does not cover.</li><li>The reviewers run the same AI model that prepared these editions, so they can share its blind spots.</li><li>Literature searches miss things. An earlier proof may exist under another name.</li></ul>
+<h2>When we are wrong</h2><p><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a> with the study number and the claim. Corrections and withdrawals stay visible, and addresses never change.</p>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="catalogue.json">JSON</a> · <a href="rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

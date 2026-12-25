@@ -1,0 +1,48 @@
+{
+  "id": "OAMD-2026-0002",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The sharp second Hankel bound for nonpositive alpha",
+  "field": "Complex analysis",
+  "one_line": "We prove a conjectured formula for the largest |a₂a₄ − a₃²| of alpha-convex functions when alpha < −2, and disprove it wherever it is defined between −2 and 0.",
+  "summary": "Alpha-convex functions are analytic functions on the unit disk. A 2026 preprint conjectured how large the coefficient combination a₂a₄ − a₃² can be, for every real alpha except three. For every alpha below −2 we prove the conjectured value and construct a function that reaches it. Strictly between −2 and 0 the formula is too large wherever it is defined: known results quickly give the true maximum, 1.",
+  "topics": [
+    "hankel-determinant",
+    "geometric-function-theory",
+    "sharp-constants",
+    "counterexample"
+  ],
+  "targets": [
+    "OAMD.Schur.mainResult",
+    "OAMD.Schur.gap",
+    "OAMD.Schur.exampleGap",
+    "OAMD.Outer.sharp",
+    "OAMD.Disk.transfer",
+    "OAMD.Disk.upper",
+    "OAMD.Disk.edge",
+    "OAMD.Joint.greatest",
+    "OAMD.Lift.identity",
+    "OAMD.Lift.taylorUpper",
+    "OAMD.Inverse.realize",
+    "OAMD.Complete.obtainMap",
+    "OAMD.Complete.witness",
+    "OAMD.Complete.sharp",
+    "OAMD.Complete.allNegative"
+  ],
+  "origin": {
+    "text": "Bravo, Carrasco, Hernández and Venegas, conjecture on p. 12 of arXiv:2606.21574v2",
+    "url": "https://arxiv.org/abs/2606.21574v2"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "8cf28a954c2f2100"
+}
