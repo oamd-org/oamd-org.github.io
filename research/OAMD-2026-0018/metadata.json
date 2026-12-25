@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0018",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set",
+  "field": "Graph theory",
+  "one_line": "A short machine-checked proof that a bipartite graph on n vertices with a unique minimum dominating set of size γ has at most ⌊(n−γ+1)²/4⌋ edges.",
+  "summary": "In 2025 Koch and Narayan conjectured how many edges a bipartite graph without isolated vertices can have if it has only one smallest dominating set. Demonstrandum Research refuted this in June 2026. The repository FlareZ123/sniper posted the exact maximum in December 2026, with a proof awaiting independent review. For n vertices and a smallest dominating set of γ vertices, we give a short complete proof of the upper bound ⌊(n−γ+1)²/4⌋. Lean checks it, and that it is attained for γ≥2 and n≥5γ−4.",
+  "topics": [
+    "domination",
+    "bipartite-graphs",
+    "extremal-graph-theory",
+    "sharp-bounds",
+    "formal-verification"
+  ],
+  "targets": [
+    "OAMD.UniqueDom.upper_bound",
+    "OAMD.UniqueDom.family",
+    "OAMD.UniqueDom.max_edges",
+    "OAMD.UniqueDom.conjecture_false",
+    "OAMD.UniqueDom.conjecture_fails",
+    "OAMD.UniqueDom.conjecture_three",
+    "OAMD.UniqueDom.counterexample_14"
+  ],
+  "origin": {
+    "text": "Koch and Narayan, arXiv:2511.01719v1, Conjecture 1",
+    "url": "https://arxiv.org/abs/2511.01719v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "e0426377070bcc95"
+}

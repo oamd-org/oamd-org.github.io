@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "Disconnected saturated hosts for patterns of minimum degree at least three"
+abstract: "A host hypergraph is saturated if it avoids a forbidden pattern but adding any missing edge creates one. Can a host with an edge fall into separate pieces? For connected patterns with edges of size r ≥ 4 and all degrees at least D ≥ 3, we find how many vertices the pattern needs. For some r one vertex is saved at certain D, which we list. The question is our own, and much of the proof carries over from OAMD-2026-0003."
+version: "OAMD-2026-0019-v1"
+date-released: "2026-12-25"
+keywords:
+  - "hypergraphs"
+  - "saturation"
+  - "extremal-combinatorics"
+  - "minimum-degree"
+  - "subset-sums"
+url: "https://oamd-org.github.io/research/OAMD-2026-0019/"

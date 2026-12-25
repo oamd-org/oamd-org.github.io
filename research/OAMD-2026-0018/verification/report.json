@@ -1,0 +1,391 @@
+{
+ "id": "OAMD-2026-0018",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "b7b7ddcb60529ef26e82ded0723b69a9d35b6d7a08768e2b14f5b44b3dd0d78e",
+  "Audit.lean": "1d38cee5fd553bd4b4a90d362784073e351ca4c6e1041d1d754477093f0d5fc3"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 55,
+ "checked": 92,
+ "axioms": {
+  "OAMD.UniqueDom.T.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_za": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.match_1.congr_eq_4": [],
+  "OAMD.UniqueDom.adj_ya": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.match_1.congr_eq_2": [],
+  "OAMD.UniqueDom.Y.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.kn_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.eq_4": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.sum_half'": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.edges": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.upper_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.match_1.congr_eq_3": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.match_1.congr_eq_4": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_zx": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.match_1.congr_eq_2": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.card_W": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_xx": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.W.y.sizeOf_spec": [],
+  "OAMD.UniqueDom.W.a.sizeOf_spec": [],
+  "OAMD.UniqueDom.adj_ay": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.D0.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.eq_2": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.amgm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.conjecture_fails": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.knSum.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.case_two": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_yy": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_zy": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.swap_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.case_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.W.z.sizeOf_spec": [],
+  "OAMD.UniqueDom.knPrinted_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.B.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.conjecture_three": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.X.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.match_1.congr_eq_1": [],
+  "OAMD.UniqueDom.upper_aux": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.W.y.injEq": [
+   "propext"
+  ],
+  "OAMD.UniqueDom.M.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.exists_nbr_not_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.T.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.L.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.max_edges": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.T_card_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.eq_3": [],
+  "OAMD.UniqueDom.cls.match_1.congr_eq_3": [],
+  "OAMD.UniqueDom.W.y.inj": [],
+  "OAMD.UniqueDom.W.x.sizeOf_spec": [],
+  "OAMD.UniqueDom.sum_le_of_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.conjecture_two": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.counterexample_14": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.sum_half": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.card_D0": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_yz": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.T_dom": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.arith_ne": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.knSum_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.arith_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_xy": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.eq_4": [],
+  "OAMD.UniqueDom.uniq_D0": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.match_1.congr_eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.eq_3": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.dom_D0": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.sq_div": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.W.z.injEq": [
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_xa": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.W.a.inj": [],
+  "OAMD.UniqueDom.T_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_ax": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.card_D_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.nbr_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_az": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.sum_lt_of_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.kn_three": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.deg_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.no_iso": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.conjecture_false": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_aa": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.eq_2": [],
+  "OAMD.UniqueDom.bip": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_zz": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adjL.eq_def": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_yx": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.cls.eq_1": [],
+  "OAMD.UniqueDom.Y.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.adj_xz": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.UniqueDom.sum_deg_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.UniqueDom.W.z.inj": [],
+  "OAMD.UniqueDom.W.a.injEq": [
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 5.4,
+  "audit": 1.5,
+  "axioms": 1.1,
+  "replay": 145.5
+ }
+}

@@ -1,0 +1,15 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Profile.degree_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Profile.uniformity_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Profile.leaf_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

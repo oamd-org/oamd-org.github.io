@@ -1,0 +1,36 @@
+1. weight systems: least value of Sigma + w, and the bound 2r - (Sigma + w) = M(r)
+   r =  4:  3 systems, least  3, M(r) =  5, e.g. weights (1,), missing type 2
+   r =  5:  4 systems, least  3, M(r) =  7, e.g. weights (1,), missing type 2
+   r =  8:  6 systems, least  6, M(r) = 10, e.g. weights (1, 3), missing type 2
+   r =  9:  9 systems, least  6, M(r) = 12, e.g. weights (1, 3), missing type 2
+   r = 16: 12 systems, least 11, M(r) = 21, e.g. weights (1, 3, 5), missing type 2
+   r = 17: 12 systems, least 10, M(r) = 24, e.g. weights (2, 3, 4), missing type 1
+   r = 32: 10 systems, least 24, M(r) = 40, e.g. weights (1, 2, 4, 9), missing type 8
+   r = 33: 15 systems, least 18, M(r) = 48, e.g. weights (2, 3, 4, 8), missing type 1
+   r = 64: 12 systems, least 48, M(r) = 80, e.g. weights (1, 2, 4, 8, 17), missing type 16
+   r = 65: 18 systems, least 34, M(r) = 96, e.g. weights (2, 3, 4, 8, 16), missing type 1
+2. the example r = 4, D = 5 on 17 vertices
+   edges 37 degrees [5, 10, 11] split sizes by type {1: [6], 2: [6, 11], 3: [11]}
+3. exceptional hypergraphs from their edges: least host order against 2h - 2 sigma
+   r = 4 D =   2: h = 14, minimum degree   2, m = 18
+   r = 4 D =   5: h = 17, minimum degree   5, m = 22
+   r = 5 D =   2: h = 17, minimum degree   2, m = 22
+   r = 5 D =   6: h = 20, minimum degree   6, m = 26
+   r = 5 D =  16: h = 23, minimum degree  16, m = 30
+   r = 8 D =   2: h = 35, minimum degree   2, m = 52
+   r = 8 D =   9: h = 39, minimum degree   9, m = 58
+   r = 8 D =  37: h = 43, minimum degree  37, m = 64
+   r = 9 D =   2: h = 39, minimum degree   2, m = 58
+   r = 9 D =  10: h = 43, minimum degree  10, m = 64
+   r = 9 D =  46: h = 47, minimum degree  46, m = 70
+   r = 9 D = 166: h = 51, minimum degree 166, m = 76
+4. least order over all bag trees against the theorem
+   r = 2: 9 degrees from 2 to 10 agree
+   r = 3: 23 degrees from 2 to 45 agree
+   r = 4: 24 degrees from 2 to 165 agree
+   r = 5: 24 degrees from 2 to 495 agree
+   r = 6: 24 degrees from 2 to 1287 agree
+   r = 7: 24 degrees from 2 to 3003 agree
+   r = 8: 24 degrees from 2 to 6435 agree
+   r = 9: 24 degrees from 2 to 12870 agree
+all checks passed

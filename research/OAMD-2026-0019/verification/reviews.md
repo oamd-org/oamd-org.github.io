@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived every step of the proof and found no gap. Its own programs agreed with the table of exceptional cases for edge sizes 4 to 72 and 127 to 130, and with the least orders for edge sizes 2 to 20. It wrote its own version of the main statements in Lean and proved them from ours; a deliberately false version failed. It asked for no changes.
+
+## Earlier work
+
+This session found earlier work that covers part of the setting, including a thesis and a preprint with related bounds, so the study is released as a note and not as a discovery. It asked for more credit in several places and corrected one of its own sentences about the thesis. It lists the searches it could not make.
+
+## Independent re-derivation
+
+This session was given only the four claims and the definitions, not our proof. It proved all four for every edge size, including the table of exceptional cases, and an exhaustive computation for edge sizes up to 129 agreed. It found no hidden assumption.

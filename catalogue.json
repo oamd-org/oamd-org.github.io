@@ -303,5 +303,49 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
     "sha256sums": "3ce9e097217d98351216cc5745784e08f9d726d3a2cc646275d8019da581c81c"
+  },
+  {
+    "id": "OAMD-2026-0018",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set",
+    "field": "Graph theory",
+    "one_line": "A short machine-checked proof that a bipartite graph on n vertices with a unique minimum dominating set of size γ has at most ⌊(n−γ+1)²/4⌋ edges.",
+    "topics": [
+      "domination",
+      "bipartite-graphs",
+      "extremal-graph-theory",
+      "sharp-bounds",
+      "formal-verification"
+    ],
+    "lean_theorems": 55,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0018/",
+    "sha256sums": "5c05831932da62302b9f2d6789d50d07a07bddb04770f2d3a6e4cae372d2b52e"
+  },
+  {
+    "id": "OAMD-2026-0019",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Disconnected saturated hosts for patterns of minimum degree at least three",
+    "field": "Extremal combinatorics",
+    "one_line": "For connected r-uniform patterns (r ≥ 4) with degrees at least D ≥ 3, we find the least order allowing disconnected saturated hosts with edges.",
+    "topics": [
+      "hypergraphs",
+      "saturation",
+      "extremal-combinatorics",
+      "minimum-degree",
+      "subset-sums"
+    ],
+    "lean_theorems": 153,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0019/",
+    "sha256sums": "2db208786d3d2053239bd069b4eddceb405d15b78b3ef54384a819b7e0fda7c1"
   }
 ]

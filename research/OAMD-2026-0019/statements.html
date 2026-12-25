@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Disconnected saturated hosts for patterns of minimum degree at least three · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← Disconnected saturated hosts for patterns of minimum degree at least three</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the text and the Lean declarations that state or prove it.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the text</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definitions of edge size, crossing, copy, saturated, division without crossing edges, connected (Section 1)</td>
+<td><a href="lean.html#L32">OAMD.Profile.Uniform</a> (line 32), <a href="lean.html#L33">OAMD.Profile.Cross</a> (line 33), <a href="lean.html#L34">OAMD.Profile.Copy</a> (line 34), <a href="lean.html#L36">OAMD.Profile.Sat</a> (line 36), <a href="lean.html#L38">OAMD.Profile.Closed</a> (line 38), <a href="lean.html#L221">OAMD.Profile.Connected</a> (line 221)</td>
+</tr>
+<tr>
+<td>A disconnected host with an edge, of order at most n</td>
+<td><a href="lean.html#L299">OAMD.Profile.Host</a> (line 299)</td>
+</tr>
+<tr>
+<td>All degrees are at least D</td>
+<td><a href="lean.html#L2685">OAMD.Profile.MinDeg</a> (line 2685)</td>
+</tr>
+<tr>
+<td>Exceptional degrees and the number M(r) (Section 2)</td>
+<td><a href="lean.html#L3786">OAMD.Profile.Saves</a> (line 3786), <a href="lean.html#L2861">OAMD.Profile.reach</a> (line 2861)</td>
+</tr>
+<tr>
+<td>Part (a): orders that occur, largest finite least host order, bound for all patterns</td>
+<td><a href="lean.html#L3853">OAMD.Profile.degree_threshold</a> (line 3853)</td>
+</tr>
+<tr>
+<td>The case 3 ≤ D ≤ r</td>
+<td><a href="lean.html#L3890">OAMD.Profile.middle_degrees</a> (line 3890)</td>
+</tr>
+<tr>
+<td>Part (b)</td>
+<td><a href="lean.html#L3907">OAMD.Profile.uniformity_three</a> (line 3907)</td>
+</tr>
+<tr>
+<td>Part (d): m(H) = h with a vertex of degree one</td>
+<td><a href="lean.html#L3821">OAMD.Profile.leaf_exact</a> (line 3821)</td>
+</tr>
+<tr>
+<td>Lemma 1</td>
+<td><a href="lean.html#L2731">OAMD.Profile.split_size</a> (line 2731)</td>
+</tr>
+<tr>
+<td>Lemma 2: criterion, formula with a window of split sizes, and the bound 2h−2s</td>
+<td><a href="lean.html#L422">OAMD.Profile.existence</a> (line 422), <a href="lean.html#L408">OAMD.Profile.sharp</a> (line 408), <a href="lean.html#L2752">OAMD.Profile.ceiling_degree</a> (line 2752)</td>
+</tr>
+<tr>
+<td>Lemma 3: bags and link counts, in the form of counting identities</td>
+<td><a href="lean.html#L2768">OAMD.Profile.local_edges</a> (line 2768), <a href="lean.html#L1048">OAMD.Profile.group_total</a> (line 1048), <a href="lean.html#L1141">OAMD.Profile.incidence_identity</a> (line 1141)</td>
+</tr>
+<tr>
+<td>Lemma 3, item 4: leaf bags have at least s vertices</td>
+<td><a href="lean.html#L2786">OAMD.Profile.leaf_size</a> (line 2786)</td>
+</tr>
+<tr>
+<td>Lemma 4 for D ≥ 3</td>
+<td><a href="lean.html#L2804">OAMD.Profile.middle_size</a> (line 2804)</td>
+</tr>
+<tr>
+<td>Section 6: counting types and links</td>
+<td><a href="lean.html#L1611">OAMD.Profile.split_selection</a> (line 1611), <a href="lean.html#L1839">OAMD.Count.type_cap</a> (line 1839), <a href="lean.html#L2865">OAMD.Profile.endpoint_degree</a> (line 2865)</td>
+</tr>
+<tr>
+<td>Section 6 and the conclusion of Section 7 for D ≥ 3</td>
+<td><a href="lean.html#L2973">OAMD.Profile.lower_tight</a> (line 2973)</td>
+</tr>
+<tr>
+<td>The same for D = 2, with the proof of OAMD-2026-0003</td>
+<td><a href="lean.html#L1968">OAMD.Profile.host_endpoint</a> (line 1968), <a href="lean.html#L3826">OAMD.Profile.degree_lower</a> (line 3826)</td>
+</tr>
+<tr>
+<td>Section 7: the shape of the two joining edges</td>
+<td><a href="lean.html#L2899">OAMD.Profile.pair_core</a> (line 2899)</td>
+</tr>
+<tr>
+<td>Section 7: each pair is provided once, facts (iii) and (iv)</td>
+<td><a href="lean.html#L2476">OAMD.Weights.rigid_sums</a> (line 2476)</td>
+</tr>
+<tr>
+<td>Lemma 5, last step (sums 1, 3, 5, 7 without 2)</td>
+<td><a href="lean.html#L2505">OAMD.Weights.no_seven</a> (line 2505)</td>
+</tr>
+<tr>
+<td>Lemma 5</td>
+<td><a href="lean.html#L2567">OAMD.Weights.weight_bound</a> (line 2567)</td>
+</tr>
+<tr>
+<td>Section 8: orders at least ds</td>
+<td><a href="lean.html#L3300">OAMD.Profile.binary_degree</a> (line 3300)</td>
+</tr>
+<tr>
+<td>Section 8: order ds−1 from any suitable list A and number w</td>
+<td><a href="lean.html#L3568">OAMD.Profile.save_one</a> (line 3568)</td>
+</tr>
+<tr>
+<td>Section 8: the lists for r = 4, 5 and r = 2p</td>
+<td><a href="lean.html#L3687">OAMD.Profile.save_even</a> (line 3687)</td>
+</tr>
+<tr>
+<td>Section 8: the list for r = 2p+1 ≥ 9</td>
+<td><a href="lean.html#L3718">OAMD.Profile.save_odd</a> (line 3718)</td>
+</tr>
+<tr>
+<td>Section 8: the list for r = 16</td>
+<td><a href="lean.html#L3769">OAMD.Profile.save_sixteen</a> (line 3769)</td>
+</tr>
+<tr>
+<td>Section 8: order ds−1 for every exceptional D</td>
+<td><a href="lean.html#L3788">OAMD.Profile.save_all</a> (line 3788)</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li>A hypergraph is a finite set of finite vertex sets. The vertices are all elements of a finite type, so isolated
+vertices are allowed. A host of order m has the vertices 0 to m−1.</li>
+<li><code>Host r H n</code> says that there is a disconnected host with an edge of order <strong>at most</strong> n. The statement
+&quot;<code>Host r H n</code> holds exactly when 2h−2s ≤ n&quot; says that m(H) = 2h−2s.</li>
+<li>The theorems take any number s with C(s−2, r−1) &lt; D ≤ C(s−1, r−1), and any d with 2^(d−1) ≤ r &lt; 2^d. The hypotheses
+give s ≥ r+1. They use subtraction that stops at zero, which plays no role here because s ≥ 2.</li>
+<li><code>lean/Audit.lean</code> defines a pattern and a host of order exactly m in basic terms, without the definitions of this study. It
+restates parts (a) and (b) and the formula in (d) with them, with M(r) written out, and derives them from the declarations above. It also checks that a
+number s exists for all r ≥ 2 and D ≥ 1, and the least orders 17, 21, 109 and 115 for (r, D) = (4, 5), (4, 11),
+(16, 15505) and (16, 54265).</li>
+<li>For the lower bound Lean uses a smallest set of separating edges that provides all types. The text uses all separating edges.
+Lean uses the two link counts of the tree and does not define a tree.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>Part (c), on ordinary graphs, and the claim in part (d) that every order h &gt; r occurs. Both are written proofs.</li>
+<li>That s is the least order of a nonempty r-graph with all degrees at least D.</li>
+<li>The number of exceptional degrees in the table, and the lists of least orders for r = 4 and exceptional degrees for r = 5 and 8.</li>
+<li>That the drawing in Lemma 3 is a tree.</li>
+<li>The worked example. The program <code>tests/check.py</code> checks its degrees and splits.</li>
+<li>The comparison with other work, novelty, and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

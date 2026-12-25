@@ -1,0 +1,18 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'audit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_printed_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0
