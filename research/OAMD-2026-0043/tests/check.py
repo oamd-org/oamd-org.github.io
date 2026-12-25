@@ -125,3 +125,11 @@ for k in (3, 4, 5):
         h = closed_harmonic(k, L, 3, 2)
         if L >= 40: print("   k", k, "n", n, " n^5*gap", round((max(vals)-1/k)*n**5), "  gap", f"{max(vals)-1/k:.2e}", " harmonic gap", f"{h-1/k:.2e}")
 print("   closed window matrix against direct eigenvalues:", f"{dev:.1e}")
+
+print("7. Bursts that stay inside the list: d=2, n=7, L=3, k=2, b=1")
+p, q, r = np.array([1, 0]), np.array([1, sqrt(7)])/sqrt(8), np.array([1, -sqrt(7)])/sqrt(8)
+V = np.array([p, q, r, p, q, r, p])*sqrt(2/7)
+assert is_frame(V)
+e = [np.linalg.eigvalsh(W)[-1] for W in windows(V, 3)]
+assert max(abs(x-.5) for x in e[:5]) < 1e-12 and max(e) > .5
+print("   five bursts inside the list:", round(max(e[:5]), 6), "  two bursts past the end:", round(max(e[5:]), 6))

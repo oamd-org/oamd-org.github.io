@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0047",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -14,6 +14,18 @@
         "Section 10 said that the edge version first has other graphs with the largest variance for five vertices. This happens already for four vertices. The text now says so.",
         "Section 10 now says how the two bounds on the random time give the variance bound. A reader who inserts them in the usual formula gets too little.",
         "No theorem and no Lean file changed. The longer proof is still there."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary said that the main step for even orders follows from a counting argument that Garijo, González and Márquez published in 2013. This was misleading. They published a covering and used it to bound the number of vertices. The short count of pairs that follows is added here. The summary, Section 2 and the page on earlier work now say so.",
+        "Section 2 gave a formula that stays below the claimed number of pairs for 11 vertices. The claim is right, because the number of pairs is an integer. The text now says this.",
+        "The list of what Lean does not check left out the shorter proof in Section 6 and one bound in Section 9. The text also said that the audit file states all results again. It states Theorems 1, 2 and 3 and a consequence of Proposition 6.",
+        "The headline formula did not say that the graphs are connected. It does now. The theorems always had this condition.",
+        "The last sentence of Section 9 said that in the edge version a vertex of degree three spoils many more pairs. This is false in general: in the star with three leaves, three pairs are bad in both versions. The sentence now names the fact that the proof uses.",
+        "No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -52,5 +64,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "b8d32a3d9cab67d8"
+  "content_digest": "a0e4251e002d08c6"
 }

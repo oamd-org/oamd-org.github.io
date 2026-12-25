@@ -41,7 +41,7 @@ We do not present the bound alone as a contribution.
 ## What this study adds
 
 - The link between tangent copies and prediction theory, which we have not found elsewhere.
-- Through it, the exact factor 1+√(1−1/n) for each fixed length n under stationarity, the fact that
+- Through it, the exact factor 1+√(1−1/n) for each fixed length n under stationarity with the whole past known, the fact that
   it is never attained when n > 1 and the variance of the tangent sum is positive, and the exact
   factor for finite memory. Given the link, these are short consequences of known theory. We give direct proofs.
 - Finite stationary Markov chains that approach the first factor and attain the second.

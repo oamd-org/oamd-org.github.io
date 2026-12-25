@@ -44,6 +44,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That the joint spectral radius does not depend on the norm, that it decides stability, and that a certificate with rate r bounds it by r.
 - The remark that Theorem 1 does not need quadratic functions.
 - The statement in Section 5 that n(n+1)/2 matrices and the identity are enough.
+- The two remarks in Section 2 on the pair X, Y without the identity: that the best rate for M = 0 is √2, and that the pair attains the factor for a common quadratic certificate of all products of two matrices.
 - The certificate with r² = 1.2961 for the pair J, B and the certificates of Section 6, Step 5. The program `tests/check.py` checks the first one, and the second ones at 1001
   rational values of p, in exact arithmetic. The closed form for the pair J, B is confirmed only numerically.
 - The random search for pairs, `tests/pairs.cpp`. It uses floating point numbers.

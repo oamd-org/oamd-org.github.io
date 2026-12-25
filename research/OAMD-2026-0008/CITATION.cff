@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "One multiplicity suffices for a quartic stability inequality"
-abstract: "Add up all products of four of n real numbers, where a number may be used more than once. This total is at least a fixed multiple of the square of the sum of their squares. Which weights allow two extra terms in this bound? It suffices to test lists with two different values in one fixed pair of group sizes, using at most one square root. We give sharp weights. Much of the method is known and an unpublished 1980 manuscript was unavailable, so no discovery is claimed."
-version: "OAMD-2026-0008-v1"
+abstract: "Add up all products of four of n ≥ 3 real numbers, where a number may be repeated. This total is at least a fixed multiple of the square of the sum of their squares. Which weights allow two extra terms in this bound? It suffices to test lists with two different values in one fixed pair of group sizes, using at most one square root. We give sharp weights. Much of the method is known and an unpublished 1980 manuscript was unavailable, so no discovery is claimed."
+version: "OAMD-2026-0008-v2"
 date-released: "2026-12-25"
 keywords:
   - "symmetric-polynomials"

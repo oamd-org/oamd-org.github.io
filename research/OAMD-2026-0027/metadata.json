@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0027",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -18,6 +18,16 @@
       "changes": [
         "This note uses a statement of OAMD-2026-0002 on which expressions occur for alpha < -2. The text credited it to that study alone. It is a short consequence of a classical theorem of Marx and Strohhäcker, and the text now says so.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The remark on reciprocals now says that the reciprocal functions have no zeros. The definition in the cited paper of Ali and Ravichandran asks for this, but the text did not mention it at that place.",
+        "The list of what Lean does not check left out the remark on reciprocals. It is now there.",
+        "The statement on the AI systems said that one session prepared this edition. That is true for the first version only, and the statement now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -53,5 +63,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "faf4c1506c5ee4f4"
+  "content_digest": "ef3cc3b263113ea9"
 }

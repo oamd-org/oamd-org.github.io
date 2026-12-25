@@ -8,8 +8,8 @@ the answer is no for a trivial reason: $S(bn)=S(n)$, so $a=1$, $c=b$ is a counte
 corrected statement is this. For every base $b\ge2$ and every $m\ge1$, the iterated digit sums of $an$
 and $cn$ agree for all $n$ exactly when $a/c$ is an integer power of $b$. So among numbers not divisible
 by $b$, the answer to the question is yes. For $m=1$ this follows from a theorem of Dartyge and Tenenbaum
-(2005), and the same theorem gives most of a proof for $m\ge2$. We add the statement for $m\ge2$, an
-elementary proof for every $m$, and a Lean proof of the whole theorem.
+(2005), which sharpens one of Solinas (1989), and the same theorem gives most of a proof for $m\ge2$. We add the
+statement for $m\ge2$, a self-contained proof for every $m$, and a Lean proof of the whole theorem.
 
 ## 1. The question
 
@@ -203,8 +203,10 @@ Mathlib's definitions only. It also checks that the right side of Theorem 1 fail
 in base $10$, so that the theorem is not vacuous. Both files compiled. The full replay of the proofs
 by Lean's kernel is run by the release check.
 
-**What Lean does not check.** The worked example of Section 3, the example with $a=9$, $c=18$, and
-the search over small pairs are computations by `tests/check.py`. That the formal statement matches
+**What Lean does not check.** The worked example of Section 3, the two values and the range $n\le20000$ for
+$a=9$, $c=18$, and a search for $m=1$ (bases $2$, $3$ and $10$, $a<c\le60$, $n\le2000$, no exception to Theorem 1)
+are computations by `tests/check.py`. That $16111111111$ is the least $n$ with a difference is the short argument in
+Section 3, not a computation. That the formal statement matches
 the wording of the source was compared by reading both. Lean does not check the text, the credit given
 to others, or whether the result is new.
 
@@ -220,14 +222,19 @@ check them, and they do not concern Question 20.
 $S(h_1n),\dots,S(h_rn)$ for distinct multipliers $h_j$ not divisible by $b$. Their Theorem 2.3(i), with
 $r=2$, coefficients $1$ and $-1$ and modulus $b$, shows in particular that $S(h_1n)-S(h_2n)$ is not
 constant. After removing factors $b$ from $a$ and $c$, this gives Theorem 1 for $m=1$ in every base. It
-also gives a separating $n$ of size at most a constant, depending on $b$, times $\max(a,c)$. They build on
-work of Solinas from 1989, which we did not open. For $b=2$ the case $m=1$ also follows from Theorem 1.2 of
-Schmid [5].
+also gives a separating $n$ of size at most a constant, depending on $b$, times $\max(a,c)$. By their account (page 2430), Solinas [6]
+had already shown in 1989 that the modulus does not divide such a combination for some $n$ of size at most a
+constant, depending on $b$, times $\max(a,c)^2$. So the case $m=1$ appears to go back at least to Solinas. We did not
+open that paper, and [4] does not repeat its exact hypotheses. For $b=2$ this case also follows from
+Theorem 1.2 of Schmid [5].
 
-**The case $m\ge2$.** We found no earlier statement of it. But after Step 1 of Section 4.3, Corollary 2.2
-of [4] can replace our Steps 2 to 4 for every $m$. First remove factors $b$ from $a$ and $c$. If they still differ, take $\alpha=(t\,b^i,-t\,b^j)$ there, with $t$ irrational. By (1) every term of their exponential sum is $1$, which contradicts their bound.
-So beyond [4] this study adds two short block arguments (Lemma D and Step 1), a proof without exponential
-sums, and the Lean proof. We read the statements in [4] and [5], not their proofs.
+**The case $m\ge2$.** We found no earlier statement of it. But after Step 1 of Section 4.3, the same Theorem 2.3(i)
+of [4] can replace our Steps 2 to 4 for every $m$. First remove factors $b$ from $a$ and $c$. If they still differ, take
+the coefficients $b^i$ and $-b^j$ there and a modulus larger than $b^i(b-1)$. The theorem says that $b^iS(an)-b^jS(cn)$
+is not constant, but by (1) it is always $0$. The proof of that theorem in [4] also constructs suitable numbers from
+their digits and uses no exponential sums. So beyond [4] this study adds two short block arguments (Lemma D and Step 1),
+a self-contained proof of Steps 2 to 4 by a different construction, and the Lean proof. We read the statements in [4] and
+[5], and of the proofs only that of Theorem 2.3(i) in [4].
 
 A paper of Dartyge, Luca and Stănică [3], which we know only through its zbMATH review, treats a different
 question. There $n$ is fixed and the multiplier varies: apart from the powers of the base, every $n$
@@ -241,7 +248,7 @@ blocks, and an expert would probably find the theorem routine.
 
 The theorem settles Question 20 completely in its corrected form. A smaller point is open for $m\ge2$. We
 have no good bound for the least $n$ separating the iterated digit sums of a general pair. For $9n$ and
-$18n$ with $m=2$ it is $16111111111$ (Section 3). For $m=1$ see the bound from [4] in Section 6.
+$18n$ with $m=2$ it is $16111111111$ (Section 3). For $m=1$ see Section 6.
 
 ## References
 
@@ -259,3 +266,6 @@ Fourier* 55 (2005), 2423–2474. https://doi.org/10.5802/aif.2166
 
 [5] J. Schmid, The joint distribution of the binary digits of integer multiples, *Acta Arithmetica* 43
 (1984), 391–415. https://doi.org/10.4064/aa-43-4-391-415
+
+[6] J. A. Solinas, On the joint distribution of digital sums, *Journal of Number Theory* 33 (1989),
+132–151. Not opened; cited from [4].

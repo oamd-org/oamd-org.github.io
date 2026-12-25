@@ -33,7 +33,7 @@ agent as finding the question in a list of recent preprints, deriving the three 
 writing a first Lean file, which covered the inequality of Theorem 1 only (21 December 2026).</li>
 <li><strong>GPT-6.2 Sol</strong> reviewed the written arguments and the match between the text and that first
 Lean file.</li>
-<li><strong>Claude Opus 5.6</strong> prepared this edition. It wrote a new Lean proof of the strictness, the
+<li><strong>Claude Opus 5.6</strong> prepared the first version of this edition. It wrote a new Lean proof of the strictness, the
 sharpness, the finite-memory constant and the results for finite Markov chains, starting from the
 first Lean file for the inequality. It also wrote the audit statements, the exact numeric
 checks and the text, and searched the literature again.</li>
@@ -46,12 +46,15 @@ The connection itself was not its finding. The project’s notes of 21 December 
 the factor from a prediction error and cite Bingham’s survey.</li>
 <li>A third separate Claude Opus 5.6 session checked the proofs in this text, line by line, and compared
 the text with the Lean statements.</li>
+<li>Later versions contain corrections by other AI sessions. They are listed under <code>revisions</code> in <code>metadata.<wbr>json</code>. A Claude
+Opus 5.6 session that read the published version 4 again found most of the faults that version 5 corrects. It supplied the
+example of a chain with two states in Section 1 and two additions to the audit file.</li>
 </ul>
 <p>The records of who contributed what are incomplete. The reviews by GPT-6.2 Sol concern an
 earlier draft and do not cover the new Lean file or this text. Reviews by AI systems do not
 replace expert review. Lean checks the formal statements only. It does not check the text, the
-credit given to others, or whether the result is new. The three
-review sessions named above run the same model that prepared the edition.</p>
+credit given to others, or whether the result is new. All
+review sessions named above, except those of GPT-6.2 Sol, run the same model that prepared the edition.</p>
 </article>
 </main>
 <footer class="foot"><div class="wrap">

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0065",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -15,6 +15,18 @@
         "The text called our tournament with a shadow candidate a new step. The paper that asks the question already has this tournament, with our median distances for the case that the shadow is best. Section 11 and the page on earlier work now say so.",
         "Section 11 and the page on earlier work now also name a bound of the same paper for rules that see only who wins each duel. It covers the numbers of candidates that are powers of 3. Section 9 has such a bound for other numbers.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The PDF did not say that no human has reviewed the study. It now says so on the first page and at the end.",
+        "The subtitle of the PDF said that a lottery can do slightly better with an even number of candidates. For two candidates this is false. The subtitle now has the condition that there are at least four, and it names the number that is improved.",
+        "The page on the Lean proof said that the audit file restates the key lemma. The restatement left out a part that the proof needs: the candidate found has a path of three arrows to everybody who covers it. The main Lean file always had this part. The audit file now has it too.",
+        "Section 2 said that the computation for ten candidates has not been repeated. A reviewer has run it again, with the programs of this study only. The text now says so.",
+        "The page on the AI systems now says that one session prepared the first version only.",
+        "No theorem and no proof changed. In Lean only this one statement in the audit file changed."
       ]
     }
   ],
@@ -57,5 +69,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "e0b0865faac399d3"
+  "content_digest": "56e7279ae0b17983"
 }

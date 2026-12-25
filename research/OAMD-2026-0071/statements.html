@@ -51,7 +51,7 @@
 <td><a href="lean.html#L690">OAMD.SetTuples.tupleSum_le_half</a> (line 690)</td>
 </tr>
 <tr>
-<td>Σ &lt; 1/2 for m ≥ 4</td>
+<td>Σ &lt; 1/2 for t ≥ 3 and m ≥ 4</td>
 <td><a href="lean.html#L699">OAMD.SetTuples.tupleSum_lt_half</a> (line 699)</td>
 </tr>
 <tr>
@@ -113,10 +113,10 @@
 </ul>
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>
-<li><strong>The rest of Theorem B</strong>: that k = 3 when Σ = 1/2, and that the six permutations are the only example with this value. This has a <strong>written proof only</strong> (Section 5).</li>
+<li><strong>The rest of Theorem B</strong>: that for t ≥ 3 the value Σ = 1/2 forces k = 3, and that the six permutations are the only example with t ≥ 3 and this value. This has a <strong>written proof only</strong> (Section 5).</li>
 <li>The values 13/30, 2/35035 and 1/1401400 in Section 3. The program <code>tests/check.<wbr>py</code> computes them with exact fractions.</li>
 <li>The short argument at the end of Section 4 that equality fails. Its conclusion Σ &lt; 1 also follows from Theorem A, which Lean checks.</li>
-<li>That (5) is strict for m ≥ 4, the maximum for k = t = m (both in Section 8), and that Σ tends to 0. These follow from the written text in a few lines.</li>
+<li>That (5) is strict for m ≥ 4, the maximum for k = t = m (both in Section 8), and that for t ≥ 3 the sum Σ tends to 0 when m grows. These follow from the written text in a few lines.</li>
 <li>That the formal definitions match the wording of the source. AI systems compared them with the source. No human has.</li>
 <li>Novelty, credit and the text itself.</li>
 </ul>

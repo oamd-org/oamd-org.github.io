@@ -135,8 +135,9 @@
 <h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>A hypergraph is a finite set of finite vertex sets. The vertices are all elements of a type,
-so isolated vertices are allowed. For the forbidden hypergraph the vertices are the numbers
-0 to 2r+1. In <code>ten_<wbr>tight</code>, <code>forced</code> and <code>tight_<wbr>H</code> the host may live on any vertex type,
+so isolated vertices are allowed. The construction <code>H r k</code> has the vertices 0 to 2r+1.
+In <code>Conjecture</code> and <code>ConjectureLiteral</code> the forbidden hypergraph has the vertices 0 to n−1, for every n. In <code>forced</code>
+it may have any finite vertex type. In <code>ten_<wbr>tight</code>, <code>forced</code> and <code>tight_<wbr>H</code> the host may live on any vertex type,
 finite or not. In <code>Conjecture</code> it lives on the numbers 0 to m−1, for every m ≥ r.</li>
 <li><code>Tight</code> asks for a crossing edge for each proper vertex set that contains an edge. For a host
 without edges it holds trivially, while the paper reserves the word k-tight for hosts with an
@@ -152,7 +153,7 @@ declarations above.</li>
 <li>That 1-tight and connected mean the same for hosts with an edge (Section 1).</li>
 <li>The counts 210, 200, 100 and 100 in the worked example, and the statement which added edges
 create a copy. The program <code>tests/check.<wbr>py</code> checks them.</li>
-<li>The smaller counterexamples in Section 11. They come from a review and are not part of the theorems of this study.</li>
+<li>The smaller counterexamples in Section 11. They have a written proof there and are not part of the theorems of this study.</li>
 <li>The remark after Lemma 3 in Section 5, that its condition is not sufficient. The criterion it uses is checked
 by Lean in the study OAMD-2026-0003 (<code>OAMD.<wbr>Profile.<wbr>existence</code>). Its application to this example is written.</li>
 <li>The case r = 3, k = 1 in Section 8. It is a written proof.</li>

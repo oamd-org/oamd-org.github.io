@@ -37,13 +37,15 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - In the main theorems m < M. The size 0 is allowed for the index sets. It adds only the value 0 to the set of norms, and no value to the set in Theorem 2.
 - In all three extremal examples Lean uses four coordinates for A and two columns for each of X and Y. Compared with Section 5, extra uncoupled coordinates with diagonal entry √(mM) are added:
   one for each of X and Y in case (a), and one for Y in cases (b) and (c).
-- `lean/Audit.lean` restates Theorems 1, 2 and 3, the two-sided bound and both parts of the corollary without the definitions of this study, and derives them from the declarations above.
+- `lean/Audit.lean` restates Theorems 1 and 3, the numerical radius part of Theorem 2, the two-sided bound and both parts of the corollary without the definitions of this study, and derives them from the declarations above.
+  That the upper bound for the real part is attained is stated only in `ex_radius` in `lean/Main.lean`.
 
 ## What Lean does not check
 
 - The case of operators on Hilbert spaces. It is in the written proof only.
 - The statement for ½\|Γ+Γ\*\|, inequality (3.9) of the source. It follows from the two-sided bound by the short remark in Section 7.
 - The remark at the end of Section 6 on maps that are not unital.
+- The two remarks in Section 9: partial isometries with Φ(X\*X) = Φ(Y\*Y) = 1, and the best constants for prescribed n and k.
 - That a 2×2 matrix A is enough up to the threshold. Lean uses the same example with two extra coordinates.
 - The translation of the thresholds into M/m, that is, the numbers 8.352… and 13.928…, and the table in Section 2.
 - The interpretation of Γ through predictions, and the exact value of the norm in Section 3. Lean checks the matrix Γ and its action on one vector.

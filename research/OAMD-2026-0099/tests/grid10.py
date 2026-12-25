@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Exact check of the bound 1.1115 in Section 8 (standard library only, integers and fractions, a few seconds).
 
-Two agents want facility 1, two want facility 2, all places are multiples of 1/10. A rule may be replaced by the
-average of its four images under reflection and exchange of the facilities: this keeps it strategyproof and does not raise its ratio.
+Two agents want facility 1, two want facility 2, all places are multiples of 1/10. A rule may be replaced by its average
+over reflection, exchange of the facilities, and exchange of two agents who want the same facility: this keeps it
+strategyproof and does not raise its ratio. So only the places matter, not the names of the agents.
 Between neighbouring multiples of 1/10 all utilities are linear, so facilities may be assumed to stand at such multiples.
 grid10.json lists weights: w >= 0 for a profile and s >= 0 for a lie (facility wanted, true place, reported place).
 If every expected welfare is at least t * OPT, then, because no lie pays,

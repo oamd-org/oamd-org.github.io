@@ -4,10 +4,10 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 | Claim in the paper | Lean declaration |
 |---|---|
-| Theorem 1: some burst and some signal have error above 1/k | [OAMD.BurstGap.strict](lean/Main.lean#L961) (line 961), restated in [Audit.strict](lean/Audit.lean#L34) (line 34) |
-| Theorem 2: explicit gap | [OAMD.BurstGap.explicit_gap](lean/Main.lean#L889) (line 889), restated in [Audit.explicit_gap](lean/Audit.lean#L51) (line 51) |
-| Theorem 3: the bound by the planar value, for r ≥ 2 with rL ≡ ±1 modulo n | [OAMD.BurstGap.dimension_free](lean/Main.lean#L1032) (line 1032), restated in [Audit.planar_floor](lean/Audit.lean#L91) (line 91) |
-| Theorem 3: the case n = kL+1, and that the value is larger than 1/k | [OAMD.BurstGap.one_extra](lean/Main.lean#L1134) (line 1134), restated in [Audit.one_extra](lean/Audit.lean#L70) (line 70) |
+| Theorem 1: for 1 ≤ b < min(k, d), some cyclic burst and some signal have error above 1/k | [OAMD.BurstGap.strict](lean/Main.lean#L961) (line 961), restated in [Audit.strict](lean/Audit.lean#L34) (line 34) |
+| Theorem 2: explicit gap, under the same conditions | [OAMD.BurstGap.explicit_gap](lean/Main.lean#L889) (line 889), restated in [Audit.explicit_gap](lean/Audit.lean#L51) (line 51) |
+| Theorem 3: the bound by the planar value, for d ≥ 2 and 2 ≤ r ≤ n/2 with rL ≡ ±1 modulo n | [OAMD.BurstGap.dimension_free](lean/Main.lean#L1032) (line 1032), restated in [Audit.planar_floor](lean/Audit.lean#L91) (line 91) |
+| Theorem 3: the case n = kL+1 with d, k, L ≥ 2, and that the value is larger than 1/k | [OAMD.BurstGap.one_extra](lean/Main.lean#L1134) (line 1134), restated in [Audit.one_extra](lean/Audit.lean#L70) (line 70) |
 | All squared lengths equal d/n (Section 2) | [OAMD.BurstGap.norm_count](lean/Main.lean#L725) (line 725) |
 | The slack as a form and as a vector (Section 5). Lean uses E·I − W_i, without the factor n/d | [OAMD.BurstGap.slack](lean/Main.lean#L574) (line 574), [OAMD.BurstGap.slackVec](lean/Main.lean#L577) (line 577) |
 | Trace of a slack (Section 5) | [OAMD.BurstGap.slack_trace](lean/Main.lean#L625) (line 625) |
@@ -25,7 +25,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## How to read the formal statements
 
-- A frame is a function on the natural numbers with period n. All vectors have the same length, and
+- A frame is a function on the natural numbers with period n, so a burst may run past the end of the list and continue
+  at its start. All vectors have the same length, and
   the Parseval condition is that the squares of the n readings of any signal x add up to the square of the length of x.
 - Theorem 1 is stated with a burst start j < n and a signal x. A strict inequality forces x ≠ 0.
 - Theorems 2 and 3 hold for every number E such that each burst error is at most E, that is, for every E with
@@ -38,7 +39,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - That the largest eigenvalue of a positive semidefinite matrix W is the smallest E with W ≤ E·I, and that the two
   forms of the Parseval condition are the same. Both are standard.
-- The remark on b = k in Section 2, the worked example, and Section 4.
+- The two examples at the end of Section 2 (b = k, and bursts that stay inside the list), the worked example, and Section 4.
 - The last paragraph of Section 7, on common factors and on L = 1 and L = n−1.
 - Theorem 4 and Theorem 5. They are written proofs. `tests/check.py` compares their formulas with
   direct computation for selected sizes, which is not a proof.

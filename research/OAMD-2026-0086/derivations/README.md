@@ -2,7 +2,7 @@
 
 AI-generated research · No human or peer review · Novelty not established
 
-**Summary.** In 2008 Amleh, Camouzis and Ladas studied thirty recurrences in which the next number is a fraction built from the last two. For many of them they conjectured that every solution settles down to a limit. We give one condition on the coefficients under which a certain distance between any two positive solutions never grows, and shrinks strictly within two steps. This gives one common new proof of five of their conjectures. All five were proved before, by Kulenović and Mehuljić in 2012. It also covers part of the parameters in another three.
+**Summary.** In 2008 Amleh, Camouzis and Ladas studied thirty recurrences in which the next number is a fraction built from the last two. For many of them they conjectured that every solution settles down to a limit. We give one condition on the coefficients under which a certain distance between any two positive solutions never grows, and shrinks strictly within two steps unless it is zero. This gives one common new proof of five of their conjectures. All five were proved before, by Kulenović and Mehuljić in 2012. It also covers part of the parameters in another three.
 
 ## 1. The question
 
@@ -91,7 +91,7 @@ T(u,v)=\alpha+\beta uv+\gamma v,\qquad D(u,v)=A+Buv+Cv,\qquad f=T/D.
 $$
 So $x_{n+1}=f(x_n,x_{n-1})$. The condition $\alpha A+\beta B+\gamma C>0$ makes $T$ and $D$ positive for $u,v>0$.
 
-**Step 1: two inequalities.** Let $M\ge1$ and let $s,t>0$ be such that $s$, $t$ and $st$ all lie between $1/M$ and $M$. Put $W=uv$ and
+**Step 1: two inequalities.** Let $u,v>0$, let $M\ge1$ and let $s,t>0$ be such that $s$, $t$ and $st$ all lie between $1/M$ and $M$. Put $W=uv$ and
 $$
 K=\alpha A+\beta B\,st\,W^2+\gamma C\,t\,v^2 .
 $$
@@ -155,31 +155,31 @@ In #1 this gives $a=b=-c$ with $0<c<1$. In the limiting case $c=1$ the rule $p_{
 
 ## 6. What Lean checks and what it does not
 
-Lean 4 with Mathlib checks the inequalities of Step 1, the contraction for two arbitrary positive solutions, uniqueness, attraction and stability of the equilibrium, its existence for $\alpha,B>0$, and the statements for zero starting values. It also checks the convergence statements for the eight equations of the corollary. For #11 it checks the whole of Conjecture 12.1: a positive equilibrium exists, attracts all solutions with nonnegative starting values and is stable. The file on the theorem mapping lists the names.
+Lean 4 with Mathlib checks the inequalities of Step 1, the contraction for two arbitrary positive solutions, uniqueness, attraction and stability of the equilibrium, its existence for $\alpha,B>0$, and the statements for zero starting values. For each of the eight equations of the corollary it also checks that every solution named there has a positive limit, as the conjectures ask. For #11 it checks the whole of Conjecture 12.1: a positive equilibrium exists, attracts all solutions with nonnegative starting values and is stable. The file on the theorem mapping lists the names.
 
 Only written, not checked by Lean:
 
 - the strict decrease within two steps for two arbitrary solutions. Lean checks it when one of the two is the equilibrium, which is what the convergence proof uses;
-- the stability statement written out separately for #1, #7, #14, #22, #25, #27 and #30. It follows from the general theorem by inserting the coefficients;
+- that the limit is the equilibrium, the same for all solutions, and that it is stable, written out separately for #1, #7, #14, #22, #25, #27 and #30. It follows from the general theorem by inserting the coefficients;
 - all of Section 5, the worked example, and the statements about the literature.
 
 ## 7. Earlier work and credit
 
 The equations, the numbering, the partial results and the conjectures are due to Amleh, Camouzis and Ladas [1, 2].
 
-**Conjectures 2.2, 8.1, 12.1, 3.7 and 11.1 are not new here.** M. R. S. Kulenović and M. Mehuljić [12] proved all five in 2012. Their proof is short and different from ours. They insert the recurrence into itself once and write $x_{n+2}$ as a weighted mean of $x_{n+1}$, $x_n$ and $x_{n-1}$. For Conjectures 2.2 and 8.1 they credit an earlier proof to Ladas, Lugo and Palladino, and for Conjecture 12.1 they mention another proof by E. Drymonis. A. Anisimova's paper [3] of 2016 treats equation #7 again. Only its abstract was available to us. For these five conjectures we add only one common proof, and a distance that works for any two solutions.
+**Conjectures 2.2, 8.1, 12.1, 3.7 and 11.1 are not new here.** M. R. S. Kulenović and M. Mehuljić [12] proved all five in 2012. Their proof is short and different from ours. They insert the recurrence into itself once and write $x_{n+2}$ as a weighted mean of $x_{n+1}$, $x_n$ and $x_{n-1}$. For Conjectures 2.2 and 8.1 they credit an earlier proof to Ladas, Lugo and Palladino (Sarajevo Journal of Mathematics 8 (2012), pages 311 to 321; we have not read it), and for Conjecture 12.1 they mention another proof by E. Drymonis. A. Anisimova's paper [3] of 2016 treats equation #7 again. Only its abstract was available to us. For these five conjectures we add only one common proof, and a distance that works for any two positive solutions.
 
 The first version of this study said that we had found no earlier proof of Conjectures 12.1, 3.7 and 11.1. We had overlooked [12], although [4] names it.
 
 Anisimova and Bula [4] treat #24 and #25. For #25 they prove convergence if $\gamma\le\alpha$ and $(\alpha B-1-\gamma)^2<4B(1+\gamma)$. Our range $\alpha\le\gamma$ lies on the other side. For #25 the two results leave open $\gamma<\alpha$ with $(\alpha B-1-\gamma)^2\ge4B(1+\gamma)$.
 
-For the partial results on Conjectures 14.1, 16.1 and 19.1 we found no earlier proof. Novelty is not established. We could not read these papers, which may contain related results: Kostrov and Kudlak [5] (of Part I [6] we read the opening pages, and it treats a different equation); Hu and Xia [7]; Camouzis and Ladas [8]; and DiPippo, Janowski and Kulenović [11]. The last one gives, by its abstract, explicit conditions for global stability for a general fraction of quadratic expressions that contains our recurrence (1). We do not know whether they cover some of our cases.
+For the partial results on Conjectures 14.1, 16.1 and 19.1 we found no earlier proof. But they too follow in about a dozen lines from two published theorems: Theorem 1.5 of [1], and the theorem of Janowski and Kulenović on weighted means that [12] quotes as its Theorem 1.6. Let $\beta A<\alpha B$ and $\alpha C<\gamma A$; the other cases are similar. Let $\tau>0$ be the number with $\frac{\gamma+\beta\tau}{C+B\tau}=\frac\alpha A$. Every solution enters the closed interval between $\tau$ and $\frac\alpha A$ or converges. If $\tau<\frac\alpha A$, each new term is from then on a weighted mean of the last three. If $\tau>\frac\alpha A$, the right-hand side of (1) decreases in $x_n$ and increases in $x_{n-1}$ on this interval, and (1) has no solution of prime period two. Another AI session noticed this after the first version. Novelty is not established. We could not read these papers, which may contain related results: Kostrov and Kudlak [5] (of Part I [6] we read the opening pages, and it treats a different equation); Hu and Xia [7]; Camouzis and Ladas [8]; and DiPippo, Janowski and Kulenović [11]. The last one gives, by its abstract, explicit conditions for global stability for a general fraction of quadratic expressions that contains our recurrence (1). We do not know whether they cover some of our cases.
 
 Logarithmic distances between positive solutions are a known tool for rational recurrences, under the names part metric and Thompson metric. Our distance is the part metric of the triples $(x_{n-1},x_n,x_{n-1}x_n)$. The passage from such a distance to convergence, our Step 4, is a known general principle. Kruse and Nesemann [10] prove global asymptotic stability in metric spaces under natural conditions, and apply it with the part metric to a rational recurrence. Chen [9] treats special quotients of polynomials with equilibrium $1$ in a similar way. We know both papers only through their reviews in zbMATH. An expert would find each step of the proof routine. What we have not seen elsewhere is the third entry $|p_{n-1}+p_n|$ and the order condition on the coefficients.
 
 ## 8. What stays open
 
-- Conjectures 14.1, 16.1 and 19.1 outside the ranges above.
+- Conjectures 14.1, 16.1 and 19.1 outside the ranges above, as far as this study goes. Theorems on monotone functions in the source settle some of the rest. One example is Conjecture 19.1 for $\alpha\le A$ and $\beta\ge B$: the right-hand side then increases in both terms, there is no solution of prime period two, and Theorem 1.6 of Part 1 gives convergence. We have not worked out how much remains.
 - Conjectures 2.3, 4.3, 7.1, 13.1, 15.1 and 18.1 of Part 2, about #13, #15, #18, #24, #26 and #29. The conditions of our theorem fail there for all parameters. We have not studied whether these conjectures are still open in the literature.
 - The theorem gives no rate of convergence.
 

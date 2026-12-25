@@ -1,6 +1,6 @@
 # Drawing one resident at random: the exact loss when only one of two facilities can be built
 
-**Candidate discovery** · Algorithmic mechanism design · OAMD-2026-0055 · version 2 · 2026-12-25
+**Candidate discovery** · Algorithmic mechanism design · OAMD-2026-0055 · version 3 · 2026-12-25
 
 A street can get a library or a sports hall, not both. Residents have private positions and wishes. Random dictatorship draws one resident and builds something that resident wants, right there. Deligkas, Filos-Ratsikas and Voudouris conjectured that, with ties broken in proportion to support, the expected total benefit is always at least two thirds of the best possible. We prove this and find the exact ratio for every fixed tie-breaking probability. Among random dictatorships 3/2 is optimal. Whether other strategyproof rules do better is open.
 
@@ -16,6 +16,15 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- Section 11 quoted the lower bound 24/23 for every strategyproof random rule from a paper of 2025. It did not say that the journal published a correction to that paper in April 2026. We could not open the correction and do not know what it corrects. The text now says so where it uses the number. No theorem of this study uses it.
+- The bound is older than the text said. The abstract of a conference paper by Fang and Liu of 2024 already states 1.043. This paper is now credited.
+- Our later study OAMD-2026-0099 proves the larger lower bound 10/9. The text now gives it.
+- Section 2 said without an example that neither of two rules is always better, and it left out one kind of lie. It now has two small examples and covers that lie. Section 5 now gives the reason for both bounds on the number t.
+- Three comments in the Lean files could be read as if the lower bound 3/2 were formally proved for every tie-breaking rule. The formal theorems cover the rules that use the same probability for every dictator, as Section 9 says. The comments now say so too.
+- No theorem, proof or formal statement changed.
+
 **Version 2, 2026-12-25**
 
 - The text said that for the best strategyproof rule of any kind only the upper bound 3/2 is known. That was wrong. A lower bound of 24/23 is in a paper that this study cites, by Fang, Fang, Liu and Li. The text and the page on earlier work now say so.
@@ -23,4 +32,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean now says who compared the formal definitions with the source: AI systems, and no human.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v1/research/OAMD-2026-0055)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v2/research/OAMD-2026-0055), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v1/research/OAMD-2026-0055)

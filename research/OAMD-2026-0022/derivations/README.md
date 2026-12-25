@@ -9,7 +9,7 @@ asked for the slowest one. An anonymous paper of 25 November 2026 [6] answered t
 a Steiner system. This note gives a proof of that theorem and a Lean check. The theorem is an upper bound on the expected number of boxes for every
 fair scheme. If each box misses at least two coupons, the bound is reached exactly when the sets of
 missing coupons form a Steiner system of pairs. So the question is settled for all parameters for which such a system exists. Apart from
-trivial and very small cases, it stays open for all other parameters.
+trivial and very small cases, the exact answer stays open for all other parameters.
 
 ## 1. The question
 
@@ -182,8 +182,8 @@ and Step 2 is an equality too.
 *(3) implies (1)* by summation. $\square$
 
 *Remark on unequal probabilities.* Steps 1 to 4 did not use that all blocks are equally likely. For $k\ge2$ equality in $E[T]\le M(n,\ell)$ forces this: the proof of (2) implies (4) shows that the complements of the
-blocks with positive probability form an $S(2,k,n)$, and each such block has probability $p_{uv}=\theta$ for any two points $u,v$ that it misses. So
-even among schemes with unequal probabilities but equal treatment of all coupons, nothing is slower.
+blocks with positive probability form an $S(2,k,n)$, and each such block has probability $p_{uv}=\theta$ for any two points $u,v$ that it misses. So, for $k\ge2$,
+if an $S(2,k,n)$ exists, no scheme with unequal probabilities but equal treatment of all coupons is slower than the families of Corollary 2. If none exists, we do not compare such schemes with the slowest fair family.
 
 ## 5. Proof of the corollaries
 

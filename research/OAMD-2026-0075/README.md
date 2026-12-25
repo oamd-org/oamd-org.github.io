@@ -1,6 +1,6 @@
 # How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces
 
-**Verified note** · Functional analysis · OAMD-2026-0075 · version 2 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0075 · version 3 · 2026-12-25
 
 In a complex normed space, take a circle whose centre has length 1 and let its radius grow from r to t. By what factor can its farthest distance from the origin grow? For the ℓ₁-sum of two nonzero complex Hilbert spaces we give the exact largest factor for all 0 < r < t. It does not depend on the two spaces. So the circular Dunkl–Williams constant of Li, Zhao and Li is the same for all of them, about 2.0998. For three nonzero summands it is larger.
 
@@ -16,6 +16,18 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The formula at the head of the page did not say in which space u and v lie, and it did not explain M. They are unit vectors of the ℓ₁-sum of two nonzero complex Hilbert spaces. In other spaces the formula can be false.
+- Version 2 said only for two copies of the complex numbers that one inequality in the proof also follows from a theorem of Davie, Haagerup and Tonge. The theorem gives this inequality for all pairs of nonzero complex Hilbert spaces. The text now says so and shows how.
+- The line under the title of the PDF and a sentence in Section 7 spoke of the exact growth and the exact quotient. The study finds the largest quotient over all unit vectors, and the text now says so.
+- Corollary 3 now repeats its conditions: p lies between 0 and 1, and u and v are unit vectors of the spaces in Theorem 1. The equation for p has other real solutions, and for them the formula is wrong.
+- Section 1 now defines the constant for nonzero complex spaces only, and Section 8 asks its question for nonzero spaces only.
+- The page on earlier work gave the value 2 − r to the complex plane with the maximum norm. It belongs to the space of pairs of complex numbers with that norm.
+- The page on Lean now says that Theorem 2 also allows r = 0, that the program prints two numbers of the worked example without testing them, and that Lean does not check the remark on the known theorem in Section 7 and the statements in Section 8.
+- The page on the AI systems said that one session prepared this edition. One session wrote the first version, and other sessions suggested or made corrections.
+- Apart from these conditions no theorem changed. No proof and no Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - For two copies of the complex numbers, one inequality in the proof also follows from a theorem of Davie, Haagerup and Tonge on 2×2 matrices, as version 5 of the companion study OAMD-2026-0017 says. The text now says so.
@@ -23,4 +35,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on Lean said that "we" compared the formal definitions with the source. AI systems did this, and no human. The page now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v1/research/OAMD-2026-0075)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v2/research/OAMD-2026-0075), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0075-v1/research/OAMD-2026-0075)

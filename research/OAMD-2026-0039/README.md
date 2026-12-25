@@ -1,6 +1,6 @@
 # The best randomized voting rule for the median voter
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 3 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 4 · 2026-12-25
 
 Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A December 2026 preprint placed the best guarantee of a randomized rule with m candidates between 4 − 3/m and 4 − 1/m for odd m, and asked to close the gap. Some lottery achieves 4 − 3/m for every m ≥ 3, the exact answer for odd m. For odd m ≤ 9 an earlier computer result implies this. OAMD-2026-0065 treats even m.
 
@@ -15,6 +15,15 @@ Motivated by: [Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The theorem says that the lottery depends only on who wins each pairwise vote. The proof decided ties arbitrarily, so this sentence was not proved for votes with ties: the same results could lead to two different lotteries. The proof now decides ties by a fixed list of the candidates. If the linear program has several solutions, it takes one by a fixed rule. The bounds were not affected.
+- The PDF did not say that no human has reviewed the study. It now does.
+- The page on Lean said that the file Audit.lean restates all four parts of the theorem. That was false for two sentences. That the lottery depends only on the pairwise votes is not in Lean at all, as the page said further down. That the same rankings by m voters are bad for every lottery is proved in the main file only. The page and Section 7 now say so.
+- The page on the AI systems said that separate Claude Opus 5.6 sessions check every edition. That was false, because some checks of other studies ran as Claude Opus 5.5. The page now names the model for this study only.
+- The same page said that one session prepared this edition. That was true only of version 1. Other Claude Opus 5.6 sessions made the corrections in versions 2 to 4, and the page now says so.
+- No theorem and no Lean file changed.
 
 **Version 3, 2026-12-25**
 
@@ -31,4 +40,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v3/research/OAMD-2026-0039), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)

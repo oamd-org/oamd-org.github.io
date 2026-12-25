@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0028",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,15 @@
         "The one-line summary said \"every finite group\". The statement about characters is empty for a group that has only the constant character. The summary now says \"with nontrivial characters\". Theorem 1 is stated for every finite group, but its part (c) says nothing about a group without such characters.",
         "The section on credit now says that the use of a cyclic group in Theorem 2, moving a unit past an element as a power of the generator, is already in the source.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The section on limits said that we say nothing about noncyclic groups, except one, in the restricted reading. The statement on the AI systems mentions a result about them that is left out. The section now says so, and that we do not claim this result here.",
+        "The statement on the AI systems now makes clear that one session wrote the first version only, and that the result left out was in an unpublished earlier version.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -52,5 +61,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "0388e781a5c9af62"
+  "content_digest": "cfaf64ffd5e5a69e"
 }

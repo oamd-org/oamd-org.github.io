@@ -279,7 +279,7 @@ For groups other than $C_2\times C_2$ we did not find an example in earlier work
 
 
 - We do not claim that $4|G|+5$ is the smallest possible number of elements. For $C_2\times C_2$ it is not: Theorem 1 gives 21 elements, and [2] has 14.
-- For the restricted reading we say nothing about noncyclic groups other than $C_2\times C_2$.
+- For the restricted reading this note does not decide for which noncyclic groups other than $C_2\times C_2$ an example exists. An unpublished earlier version had a statement for all noncyclic finite abelian groups. It is left out, and we do not claim it here (see AI_DISCLOSURE.md).
 - An expert would probably find both proofs routine once the statements are known. Theorem 1 needs the right multiplication table, and the rest is a direct check.
 
 

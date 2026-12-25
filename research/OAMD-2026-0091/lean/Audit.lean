@@ -42,10 +42,51 @@ example {ρ : ℝ} (h0 : ρ ≠ 0) (h1 : |ρ| < 1) (γ : Measure ℝ)
   subst hγ hP
   exact OAMD.EarthMover.eCor_lt_equal_variances h0 h1
 
-/-- Sanity: the denominator is positive. -/
-example : 0 < OAMD.EarthMover.eVar OAMD.EarthMover.stdNormal := by
-  rw [OAMD.EarthMover.eVar_stdNormal]
-  exact mul_pos (Real.sqrt_pos.2 two_pos) OAMD.EarthMover.meanAbs_pos
+/-- Sanity: the denominator of eCor is positive. -/
+example {r ρ : ℝ} (hr : 1 ≤ r) (h1 : |ρ| < 1) :
+    0 < min (OAMD.EarthMover.eVar ((OAMD.EarthMover.binormal r ρ).map Prod.fst))
+      (OAMD.EarthMover.eVar ((OAMD.EarthMover.binormal r ρ).map Prod.snd)) := by
+  have h : 0 < OAMD.EarthMover.eVar OAMD.EarthMover.stdNormal := by
+    rw [OAMD.EarthMover.eVar_stdNormal]
+    exact mul_pos (Real.sqrt_pos.2 two_pos) OAMD.EarthMover.meanAbs_pos
+  rw [OAMD.EarthMover.binormal_fst, OAMD.EarthMover.binormal_snd r h1, OAMD.EarthMover.eVar_scaled (by linarith)]
+  exact lt_min (mul_pos (by linarith) h) h
+
+/-- **Below the threshold, for all `r ≥ 1`: strictly smaller than conjectured.** -/
+example {r ρ : ℝ} (hr : 1 ≤ r) (h0 : ρ ≠ 0) (h1 : |ρ| < 1) (hlt : |ρ| * (1 + r ^ 2) < 2 * r) (γ : Measure ℝ)
+    (hγ : γ = ((volume.withDensity fun x : ℝ => ENNReal.ofReal (Real.exp (-x ^ 2 / 2))) Set.univ)⁻¹ •
+      volume.withDensity fun x : ℝ => ENNReal.ofReal (Real.exp (-x ^ 2 / 2)))
+    (P : Measure (ℝ × ℝ))
+    (hP : P = (γ.prod γ).map fun p => (r * p.1, ρ * p.1 + √(1 - ρ ^ 2) * p.2)) :
+    sInf {c : ℝ | ∃ π : Measure ((ℝ × ℝ) × (ℝ × ℝ)), π.map Prod.fst = P ∧
+        π.map Prod.snd = (P.map Prod.fst).prod (P.map Prod.snd) ∧
+        c = ∫ w, (|w.1.1 - w.2.1| + |w.1.2 - w.2.2|) ∂π} /
+      min (∫ p, |p.1 - p.2| ∂((P.map Prod.fst).prod (P.map Prod.fst)))
+        (∫ p, |p.1 - p.2| ∂((P.map Prod.snd).prod (P.map Prod.snd)))
+      < √(1 - √(1 - ρ ^ 2)) := by
+  subst hγ hP
+  exact OAMD.EarthMover.eCor_lt_conjecture hr h0 h1 hlt
+
+/-- **Theorem 2, the inequality "≥".** -/
+example {r ρ : ℝ} (hr : 1 ≤ r) (h0 : ρ ≠ 0) (h1 : |ρ| < 1) (γ : Measure ℝ)
+    (hγ : γ = ((volume.withDensity fun x : ℝ => ENNReal.ofReal (Real.exp (-x ^ 2 / 2))) Set.univ)⁻¹ •
+      volume.withDensity fun x : ℝ => ENNReal.ofReal (Real.exp (-x ^ 2 / 2)))
+    (P : Measure (ℝ × ℝ))
+    (hP : P = (γ.prod γ).map fun p => (r * p.1, ρ * p.1 + √(1 - ρ ^ 2) * p.2)) :
+    (√(1 + r ^ 2) - √(1 + r ^ 2 - 2 * |ρ| * r)) / √2 ≤
+    sInf {c : ℝ | ∃ π : Measure ((ℝ × ℝ) × (ℝ × ℝ)), π.map Prod.fst = P ∧
+        π.map Prod.snd = (P.map Prod.fst).prod (P.map Prod.snd) ∧
+        c = ∫ w, (|w.1.1 - w.2.1| + |w.1.2 - w.2.2|) ∂π} /
+      min (∫ p, |p.1 - p.2| ∂((P.map Prod.fst).prod (P.map Prod.fst)))
+        (∫ p, |p.1 - p.2| ∂((P.map Prod.snd).prod (P.map Prod.snd))) := by
+  subst hγ hP
+  exact OAMD.EarthMover.eCor_lower_bound hr h0 h1
+
+/-- Sanity: the end law in the next example is the product of the two marginals. -/
+example (r : ℝ) {ρ : ℝ} (h1 : |ρ| < 1) :
+    ((OAMD.EarthMover.binormal r ρ).map Prod.fst).prod ((OAMD.EarthMover.binormal r ρ).map Prod.snd) =
+      OAMD.EarthMover.normal2.map (OAMD.EarthMover.stretch r) := by
+  rw [OAMD.EarthMover.binormal_fst, OAMD.EarthMover.binormal_snd r h1, OAMD.EarthMover.prod_marginals]
 
 /-- Sanity: the cost of every plan in the definition of `eCov` is a convergent integral. So the infimum does
 not see the value `0` that Lean gives to divergent integrals. -/

@@ -117,7 +117,8 @@ $4-3/6=7/2$. So our lottery must sometimes use candidates for whom the bound is 
 Fix the rankings, with $m\ge3$.
 
 **Step 0. The majority tournament.** For any two candidates write $a\to b$ ("$a$ beats $b$") if more voters rank $a$ above $b$
-than the other way round. If there is a tie, choose one of the two directions arbitrarily. So exactly one of $a\to b$, $b\to a$ holds for $a\ne b$,
+than the other way round. If there is a tie, let the candidate who comes first in a fixed list of all candidates beat the other.
+(Any choice would do for the bounds. With a fixed list the tournament depends only on the results of the pairwise votes.) So exactly one of $a\to b$, $b\to a$ holds for $a\ne b$,
 and $a\to b$ implies that at least $n/2$ voters rank $a$ above $b$.
 
 **Step 1. Paths bound costs.** *If there is a path $a\to\cdots\to o$ with $\ell$ arrows, then $\mathrm{med}(a)\le(1+2\ell)\,\mathrm{med}(o)$.*
@@ -200,7 +201,7 @@ has an answer worth at least $3/m$ to every mixed strategy $q$. By the minimax t
 $$
 \sum_ap_a\,\mathrm{med}(a)\le\sum_ap_a\bigl(4-S(a,o)\bigr)\mathrm{med}(o)\le\Bigl(4-\frac3m\Bigr)\mathrm{med}(o).
 $$
-The lottery was found from the tournament alone, before any metric was chosen. It can be computed with one linear program. This proves Part 1. $\square$
+The lottery was found from the tournament alone, before any metric was chosen. It can be computed with one linear program. If there are several solutions, take one by a fixed rule, so that the same tournament always gives the same lottery. This proves Part 1. $\square$
 
 **Step 6. Other costs.** Steps 2 and 5 use Step 1 and nothing else about the median. So it is enough to prove Step 1 for the other costs. For the $t$-th smallest distance with $t>n/2$ the proof of Step 1 is the same, with the $t$-th smallest distance to $o$ as $r$. Now $Q$ contains at least $t$ voters. This is more than half of all voters, and at the end all of $Q$ is within $(1+2\ell)r$ of $a$. For the total distance $D(c)=\sum_vd(v,c)$ we show, following [4, Proposition 1]: if $a\to b$, then $D(a)\le D(b)+2D(o)$ for
 every candidate $o$. Along a path with $\ell$ arrows this gives $D(a)\le(1+2\ell)D(o)$.
@@ -253,7 +254,8 @@ Candidate $1$ is covered by candidate $2$, and it is $7$ away in this bound. The
 The Lean 4 proof covers the following statements. The theorem table of this study gives the lines.
 
 - Part 1 for every finite set of at least three candidates, every finite nonempty set of voters and all rankings without ties. The statement does not say that the lottery depends only on the tournament.
-- Part 2 as one statement: for $m=2k+1$ with $k\ge1$, the number $4-3/m$ is the least $D$ such that for all rankings some lottery has median distortion at most $D$.
+- The exact value in Part 2 as one statement: for $m=2k+1$ with $k\ge1$, the number $4-3/m$ is the least $D$ such that for all rankings some lottery has median distortion at most $D$.
+  That the same rankings by $m$ voters are bad for every lottery is a separate statement (`median_distortion_ge`).
 - The lower bound in Part 3.
 - Part 4 as one statement: a single lottery has the factor $4-3/m$ for the $t$-th smallest distance with any $t>n/2$ and for the total distance.
 - The key lemma for every tournament, and the version of the minimax theorem that is used.

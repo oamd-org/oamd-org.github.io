@@ -16,17 +16,17 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0046\hfill DIFFERENCE EQUATIONS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0046, version 2\hfill DIFFERENCE EQUATIONS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
 
 \begin{document}
 {\LARGE\bfseries Conserved quantities of a\\[2pt] fourth-order max recurrence\par}
-{\large\itshape A closed formula, no independent fourth on one region, and a Lean check\par}
+{\large\itshape A closed formula, no independent continuous fourth on one region, and a Lean check\par}
 \medskip\hrule\medskip
 \textbf{Summary.} Start with four numbers and keep adding a new one: the largest of the last three and zero, minus the one before them. Two quantities were known that never change along
-such a sequence. Linero Bas, Ma\~nosa and Nieves Rold\'an left open whether there is a third one, independent of the two. Zixuan He announced on 4 December 2026 that there is. The abstract of that record gives the value of the third quantity on the key region of starting values, its continuity
+such a sequence. Linero Bas, Ma\~nosa and Nieves Rold\'an left open whether there is a third one, independent of the two. Zixuan He announced on 4 December 2026 that there is. The abstract of that record gives the value of the third quantity inside the key region of starting values, its continuity
 there, and the density argument behind part (c) below. Zenodo removed the record on 18 December 2026. We read the abstract in the DataCite database, not the full text. \textbf{We do not claim the discovery that a third quantity exists.} This note adds a closed formula that is continuous for all starting values, the explicit statement
 with proof that on the key region no continuous conserved quantity is independent of the three, and a check of both in Lean.
 
@@ -101,12 +101,12 @@ H=\begin{cases}H\bigl(V_1,\;V_3,\;V_3,\;V_2-V_1+V_3\bigr)&\text{if }z\ge x-w,\\[
 Consequently $V_1,V_2,V_3,H$ are not independent on any nonempty open subset of $R$.
 
 \textbf{What ``independent'' means here.} We call continuous functions $U_1,\dots,U_k$ independent on an open set $W$ if $(U_1,\dots,U_k)$ maps every nonempty open subset of $W$ onto a set that contains an open ball of $\mathbf R^k$. Then no equation
-between them holds on any part of $W$, except one that is trivial on such a ball. For functions that are linear on $W$ this is the same as having rank $k$.
+between them holds on any nonempty open part of $W$, except one that is trivial on such a ball. For functions that are linear on $W$ this is the same as having rank $k$.
 
 \textbf{What ``no fourth'' means here.} By (c), each point of $R$ satisfies one of two equations $H=g(V_1,V_2,V_3)$ and $H=g'(V_1,V_2,V_3)$, with continuous functions $g,g'$ that depend only on $H$. So the values of $(V_1,V_2,V_3,H)$ on $R$ lie on two
 graphs and contain no ball of $\mathbf R^4$. Three limits of this statement matter.
 
-\quad$\bullet$ It is about the region $R$ only, with the variables in the order given above. It does not say that $F$ has ``exactly three'' independent first integrals on all of $\mathbf R^4$. In the open set $x>y>z>w>0$ every sequence has period 11, and near each point of it there are four independent continuous first integrals (Section 7).
+\quad$\bullet$ It is about the region $R$ only, with the variables in the order given above, and about first integrals $H$ that are continuous on the whole space. In [1] a first integral may be defined on an open set only, and the integral of [2] is not continuous everywhere (Section 7). Further integrals of that kind are not covered. The statement also does not say that $F$ has ``exactly three'' independent first integrals on all of $\mathbf R^4$. In the open set $x>y>z>w>0$ every sequence has period 11, and near each point of it there are four independent continuous first integrals (Section 7).
 
 \quad$\bullet$ It needs the formulas, not only the fact that $H$ does not depend on $y$. There are continuous maps from an interval onto a four-dimensional cube. The four coordinates of such a map, applied to a bounded function of $V_1$, are four continuous first integrals whose joint values fill a cube. What we exclude is a continuous $H$ that is
   independent of $V_1,V_2,V_3$ together. If four first integrals are locally Lipschitz, for instance piecewise linear, then they are never independent on a nonempty open subset of $R$, because there they are locally Lipschitz functions of the three variables $x,z,w$.
@@ -188,7 +188,7 @@ A(t)=H(x,z,w,t)\quad(0\le t\le w),\qquad B(t)=H(x,t,z,w)\quad(z\le t\le x).
 \]
 $H$ is constant along a sequence. Computing explicit stretches of the sequence gives four relations:
 
-\quad1. $B(t)=A(t)$ for $z\le t\le w$, after 22 steps.
+\quad1. $B(t)=A(t)$ for $z\le t\le w$, after 22 steps: the state $(x,t,z,w)$ becomes $(x,z,w+z-t,w)$ after 11 steps and $(x,z,w,t)$ after 11 more.
 
 \quad2. $A(t)=A(t-c)$ for $c\le t\le w$, after 11 steps.
 
@@ -196,7 +196,7 @@ $H$ is constant along a sequence. Computing explicit stretches of the sequence g
 
 \quad4. $B(t)=B(t-c)$ for $w\le t\le x$, after 11 steps.
 
-These stretches are combinations of the transitions in Table 1 of [1], which is taken from [6]. The abstract of [2] lists the same steps.
+In each relation the state on the left becomes the state on the right after the stated number of steps of $F$; for example, in relation 3 the state $(x,z,w,t)$ becomes $(x,x+t-c,z,w)$. These stretches are combinations of the transitions in Table 1 of [1], which is taken from [6]. The abstract of [2] lists the same steps.
 
 By relation 2, $A(0)=A(c)$, and there is a continuous function $Q$ on the real line with period $c$ that agrees with $A$ on $[0,w]$. By relations 1 and 4, $B=Q$ on $[z,x]$. For $0\le t\le c$ relation 3 now says
 $Q(t)=Q(x+t-c)=Q(x+t)$. As $Q$ has period $c$, this holds for all $t$. So $Q$ has the two periods $c$ and $x$.
@@ -241,7 +241,7 @@ The Lean 4 proof is in the namespace \texttt{OAMD.MaxFour}. It covers
 
 \quad$\bullet$ the values on $R$ (\texttt{V1\_value}, \texttt{V2\_value}, \texttt{V3\_value}) and the image of $R_1$ under the three integrals (\texttt{image\_open\_piece}, \texttt{independent}),
 
-\quad$\bullet$ part (c): $H$ does not depend on $y$ (\texttt{no\_fourth}), the two formulas (\texttt{function\_of\_three}, \texttt{function\_of\_three'}), and the statement that the values of $(V_1,V_2,V_3,H)$ on $R$ contain no open set (\texttt{no\_independent\_fourth}),
+\quad$\bullet$ part (c): $H$ does not depend on $y$ (\texttt{no\_fourth}), the two formulas (\texttt{function\_of\_three}, \texttt{function\_of\_three'}), and the statement that the values of $(V_1,V_2,V_3,H)$ on $R$ contain no nonempty open set (\texttt{no\_independent\_fourth}),
 
 \quad$\bullet$ the period 11 of the decreasing starts (\texttt{decreasing\_periodic}).
 
@@ -258,11 +258,11 @@ the relations in Section 6 and the examples in exact arithmetic on random and ha
 \quad$\bullet$ \textbf{The existence of a third independent first integral was announced by Zixuan He on 4 December 2026 [2].} He's integral is minus the lower limit of the sequence. He's abstract gives its value $\max\{x-w,z\}$, its continuity along the orbits of the open cell $0<z<y<w<x$, and the dense return map that also yields the first sentence of our part (c).
   Our $V_3$ agrees with He's integral on that cell and its orbits.
 
-\quad$\bullet$ The return map itself is due to Linero Bas, Ma\~nosa and Nieves Rold\'an. Section 3 of [1] shows that $x,z,w$ are unchanged each time a sequence returns to $R$ and that the second entry moves by $x$ minus a multiple of $w-z$. The proof of Theorem A in [1] uses the density of these values. The table of transitions is from [6].
+\quad$\bullet$ The return map itself is due to Linero Bas, Ma\~nosa and Nieves Rold\'an. Section 3 of [1] follows a start in $R$ with $z<w$ to a later state in $R$ with the same $x,z,w$, and shows that the second entry has then moved by $x$ minus a multiple of $w-z$. If $z=0$ or $x=w$, the sequence can also meet $R$ in between with other values of $z$ and $w$: $(5,2,0,3)$ reaches $(5,4,2,5)$ after 8 steps. The proof of Theorem A in [1] uses the density of these values. The table of transitions is from [6].
 
 \quad$\bullet$ On $R$ the number $\max\{z,x-w\}$ is also in Theorem A of [1], as the lower end of the interval of accumulation with the opposite sign.
 
-\quad$\bullet$ The recurrence was studied before [1], in particular in [3] and [6]. The integral $V_2$, the question and the guess of three are in [1].
+\quad$\bullet$ The recurrence was studied before [1], in particular in [3], in [6] and by M. Cs\"ornyei and M. Laczkovich (Monatshefte f\"ur Mathematik 132 (2001), 215--236, known to us through [1]), to whom [1] credits the proof that every sequence is bounded. The integral $V_2$, the question and the guess of three are in [1].
 
 \quad$\bullet$ An expert would find the proofs here routine once $V_3$ is written down.
 

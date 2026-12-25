@@ -4,7 +4,7 @@ AI-generated mathematics. No human or peer review. This is a verified note: the 
 
 ## The question
 
-Take $n$ real numbers and add up all products of four of them, where the same number may be used more than once. This total is never negative, and a known type of bound says how large it must be when the sum of the squares is given. Can the bound be raised by two extra terms, one for squares of unequal size and one for a sum that is not zero? Each term comes with a weight, and we ask which pairs of weights are allowed. At first sight every list of $n$ numbers has to be tested. The answer is that it suffices to test lists with only two different values, in one fixed pair of group sizes. This turns into a short calculation with at most one square root. The multiplicity in the title is the number of times a value occurs in the list.
+Take $n\ge3$ real numbers and add up all products of four of them, where the same number may be used more than once. This total is never negative, and a known type of bound says how large it must be when the sum of the squares is given. Can the bound be raised by two extra terms, one for squares of unequal size and one for a sum that is not zero? Each term comes with a weight, and we ask which pairs of weights are allowed. At first sight every list of $n$ numbers has to be tested. The answer is that it suffices to test lists with only two different values, in one fixed pair of group sizes. This turns into a short calculation with at most one square root. The multiplicity in the title is the number of times a value occurs in the list.
 
 ## The theorem
 
@@ -47,7 +47,7 @@ Let $n=4$, so $u=1$, $v=3$, $d=2$ and $K=3$. Choose $t=1$. Then $L=43/4$, $\alph
 $$
 a=\frac{78}{43},\qquad b=\frac{192}{43}.
 $$
-The theorem says that the inequality holds with these weights for all four real numbers. At $x=(-2,1,1,1)$ we have $s=1$, $U=7$, $h=11$, $D=27/4$ and $A=7$. The left side is $264-\frac92\cdot49=\frac{87}2$ and the right side is $\frac{78}{43}\cdot\frac{27}4+\frac{192}{43}\cdot7=\frac{87}2$. The two sides agree, and since $D$ and $A$ are positive, no weight can be increased.
+The theorem says that the inequality holds with these weights for all four real numbers. At $x=(-2,1,1,1)$ we have $s=1$, $U=7$, $h=11$, $D=27/4$ and $A=7$. The left side is $264-\frac92\cdot49=\frac{87}2$ and the right side is $\frac{78}{43}\cdot\frac{27}4+\frac{192}{43}\cdot7=\frac{87}2$. The two sides agree, and since $D$ and $A$ are positive, neither weight can be increased while the other is kept.
 
 The same weights fail for five numbers. At $(-4,-4,3,3,3)$ the left side minus the right side is $-1647/43$. So the allowed weights really depend on $n$.
 
@@ -131,7 +131,7 @@ Let $t>0$ and let $\alpha,\beta$ be as in the second part of the theorem. Since 
 $$
 c=1+\frac{4t}n-\frac{2\varepsilon(t+1/n)}n=\varepsilon\left(\frac Lt-\frac{2(t+1/n)}n\right)=K\varepsilon\left(t+\frac2n\right)^3=KG(t).
 $$
-Hence the weights are allowed, and $F=0$ at the vector with $r=(1+vt)/(u-v)$ and $z=-t-r$. For this vector $s=1$. Its two values are different, since $r=z$ would give $nr=1$ and $2r=-t<0$. So $V>0$, $D=t^2V>0$ and $A=U>0$. A larger $a$ or $b$ makes the right side of the inequality larger there, and the inequality fails.
+Hence the weights are allowed, and $F=0$ at the vector with $r=(1+vt)/(u-v)$ and $z=-t-r$. For this vector $s=1$. Its two values are different, since $r=z$ would give $nr=1$ and $2r=-t<0$. So $V>0$, $D=t^2V>0$ and $A=U>0$. If one of the weights is increased and the other is kept, the right side of the inequality becomes larger there, and the inequality fails.
 
 ### Step 7. Weights that work for every n
 

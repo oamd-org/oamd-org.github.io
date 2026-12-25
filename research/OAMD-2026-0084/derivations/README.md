@@ -2,7 +2,7 @@
 
 *A question from 1988 that a recent theorem on energies of point sets answers*
 
-**Summary.** In 1988 Johann Linhart conjectured that regular zonotopes have the smallest variance of the width. The conjecture is true. It follows from a theorem that S. Borodachov, P. Boyvalenkov, P. Dragnev, D. Hardin, E. Saff and M. Stoyanova published as a preprint in 2024 [2, Theorem 7.1]. Their paper treats energies of weighted point sets on spheres and does not mention Linhart's question. This note makes the link. It also gives a short elementary proof, which we wrote before we knew [2] and which uses the same steps, and a version of it that Lean has checked. We claim no discovery.
+**Summary.** In 1988 Johann Linhart conjectured that regular zonotopes have the smallest variance of the width among all zonotopes that are spanned by the same number of segments and have the same mean width. The conjecture is true. It follows from a theorem that S. Borodachov, P. Boyvalenkov, P. Dragnev, D. Hardin, E. Saff and M. Stoyanova published as a preprint in 2024 [2, Theorem 7.1]. Their paper treats energies of weighted point sets on spheres and does not mention Linhart's question. This note makes the link. It also gives a short elementary proof, which we wrote before we knew [2] and which uses the same steps, and a version of it that Lean has checked. We claim no discovery.
 
 ## 1. The question
 
@@ -20,7 +20,7 @@ The mean width is $E(b)=c_d\,(|u_1|+\dots+|u_n|)$ with a constant $c_d>0$ that d
 - the vectors form a *eutactic star*: the $n\times d$ matrix with rows $u_1,\dots,u_n$ has columns that are orthogonal to each other and have the same norm,
 - the lines spanned by any two of the vectors enclose the same angle.
 
-Examples are the square, the regular hexagon and the cube. In space the four diagonals of the cube and the six diagonals of the icosahedron also give regular zonotopes. Today such a system of vectors is known as an equiangular tight frame.
+Examples are the square, the regular hexagon and the cube. In space the four diagonals of the cube and the six diagonals of the icosahedron also give regular zonotopes. Today such a system of vectors is known as an equiangular tight frame. So regular is a property of the $n$ given segments and not of the body alone. The square spanned by its two sides is regular. The same square, spanned by its two sides and a third segment of length zero, is not.
 
 **The conjecture.** Linhart proved that regular zonotopes have the smallest variance of the width among all zonotopes spanned by the same number of segments *of the same length* [1, p. 58]. For different lengths the paper states on p. 61:
 
@@ -36,11 +36,11 @@ For $0\le s\le1$ put $f(s)=\sqrt{1-s}+\sqrt s\,\arcsin\sqrt s$. This function in
 
 (a) $E(b^2)\ \ge\ \frac{2S^2}{\pi d}\left(\left(1-\frac1n\right)f(\sigma)+\frac{\pi}{2n}\right)$.
 
-(b) Equality holds exactly when the zonotope is regular.
+(b) Equality holds exactly when the zonotope spanned by $u_1,\dots,u_n$ is regular in the sense of Section 1.
 
 **Corollary (Linhart's conjecture, with uniqueness).** Let $d\ge2$, and let $Z$ be a regular zonotope spanned by $n$ segments in $d$-dimensional space. Then every zonotope spanned by $n$ segments with the same mean width has at least the variance of the width of $Z$. The variances are equal only if the other zonotope is regular too.
 
-The lengths may differ. Segments may be parallel or have length zero, and the zonotope may lie in a subspace of lower dimension. For many pairs $(n,d)$ no regular zonotope exists. For example, at most three lines in the plane enclose pairwise equal angles. Then the conjecture says nothing, and (a) is a strict inequality.
+The lengths may differ. Segments may be parallel or have length zero, and the zonotope may lie in a subspace of lower dimension. For many pairs $(n,d)$ with $n\ge d$ no regular zonotope exists. For example, at most three lines in the plane enclose pairwise equal angles. Then the conjecture says nothing, and (a) is a strict inequality.
 
 ## 3. A worked example
 
@@ -88,9 +88,9 @@ Conversely, let the zonotope be regular. Then $w_i=\frac1n$, and $A$ is a multip
 
 ## 5. The conjecture as a consequence of a known theorem
 
-Theorem 7.1 of [2, p. 10] is about a probability measure $\mu$ on the unit sphere and the energy $\iint f((x\cdot y)^2)\,d\mu(x)\,d\mu(y)$. In the case that we need, it says the following. Let $m\in\{1,2\}$, and let the first $m$ derivatives of $f$ be positive on $(0,1)$. Let $\mu^*$ be a measure on finitely many points whose products $x\cdot y$ lie in $\{-1,1\}$ or in a set $A$ of $m$ numbers in $(-1,1)$ that is symmetric about $0$. For $m=2$ let $\mu^*$ also satisfy $\iint(x\cdot y)^2d\mu^*d\mu^*=\frac1d$. Write $\theta_\mu$ for the probability that two independent random points of $\mu$ are equal or opposite. If $\theta_\mu\ge\theta_{\mu^*}$, then the energy of $\mu$ is at least the energy of $\mu^*$. The theorem also describes the cases of equality.
+Theorem 7.1 of [2, p. 10] is about a probability measure $\mu$ on the unit sphere and the energy $\iint f((x\cdot y)^2)\,d\mu(x)\,d\mu(y)$. In the case that we need, it says the following. Let $m\in\{1,2\}$, and let $f$ be continuous on $[0,1]$ with its first $m$ derivatives positive on $(0,1)$. Let $\mu^*$ be a probability measure on finitely many points whose products $x\cdot y$ lie in $\{-1,1\}$ or in a set $A$ of $m$ numbers in $(-1,1)$ that is symmetric about $0$. For $m=2$ let $\mu^*$ also satisfy $\iint(x\cdot y)^2d\mu^*d\mu^*=\frac1d$. Write $\theta_\mu$ for the probability that two independent random points of $\mu$ are equal or opposite. If $\theta_\mu\ge\theta_{\mu^*}$, then the energy of $\mu$ is at least the energy of $\mu^*$. The theorem also describes the cases of equality.
 
-Our function $f$ has positive first and second derivatives on $(0,1)$ by Step 2. For $\mu$ take the weights $w_i$ at the points $e_i$. For $\mu^*$ take the weight $\frac1n$ at each of the $n$ directions of a regular zonotope. These directions span different lines, so $\theta_{\mu^*}=\frac1n$, and $\theta_\mu\ge\sum_iw_i^2\ge\frac1n$. For $n>d$ use $m=2$ and $A=\{-\sqrt\sigma,\sqrt\sigma\}$. For $n=d$ the directions are orthogonal, and one uses $m=1$ and $A=\{0\}$. With (1) this is Linhart's conjecture. The equality statement of the theorem gives equal weights, equal angles and a eutactic star.
+Our function $f$ is continuous on $[0,1]$. With $s=\sin^2c$ its first derivative is $\frac{c}{2\sin c}$, and its second derivative is $\frac{\sin c-c\cos c}{4\sin^3c\cos c}$. Both are positive for $0<c<\frac\pi2$, because $c\cos c<\sin c$. For $\mu$ take the weights $w_i$ at the points $e_i$. For $\mu^*$ take the weight $\frac1n$ at each of the $n$ directions of a regular zonotope. These directions span different lines, so $\theta_{\mu^*}=\frac1n$, and $\theta_\mu\ge\sum_iw_i^2\ge\frac1n$. For $n>d$ use $m=2$ and $A=\{-\sqrt\sigma,\sqrt\sigma\}$. For $n=d$ the directions are orthogonal, and one uses $m=1$ and $A=\{0\}$. With (1) this is Linhart's conjecture. The equality statement of the theorem gives equal weights, equal angles and a eutactic star.
 
 The proof in [2, pp. 11–12] works with a polynomial that touches $f$, treats the pairs of equal or opposite points separately, and uses the positive factor $D$. For $m=2$ this is our Step 5.
 
@@ -113,13 +113,13 @@ Not checked in Lean:
 - The question, the notion of a regular zonotope, the case of equal lengths, Step 1 and the convexity in Step 2 are due to Linhart [1]. For equal lengths his proof (pp. 59–60) also gives the bound (a) for all $n\ge d$, except that he does not compute two constants in it that depend only on $d$. It also shows that only regular zonotopes reach the bound. For equal lengths Step 3 is the lemma on p. 57 there. Linhart writes that it is a special case of an inequality that is probably due to Sidelnikov. With weights, Step 3 is the first case of the weighted Sidelnikov–Welch bound, see for example [6, Corollary 2.1].
 - For equal lengths and $n$ different lines the statement is also a case of a theorem of Cohn and Kumar on sharp configurations in projective spaces [3, Theorem 8.2].
 - For different lengths the conjecture follows from [2], as Section 5 shows. A review of this note by a separate AI session found that paper after our proof was written.
-- Our study [4] contains the planar case, for $n=2$ and $n=3$. For all $n$ in the plane it shows that the regular polygon with $2n$ sides has the smallest variance. That statement, too, follows from [2].
+- Our study [4] contains the planar case, for $n=2$ and $n=3$. For all $n\ge2$ in the plane it shows that the regular polygon with $2n$ sides has the smallest variance among the zonotopes spanned by $n$ segments with the same mean width. That statement, too, follows from [2].
 
 What remains for this note is the link between the question and the theorem, which we have not seen stated elsewhere, a self-contained proof, and the formal proof. A specialist in energy problems would find the proof routine.
 
 ## 8. Limits
 
-- For pairs $(n,d)$ without a regular zonotope, (a) is a strict bound. For some of these pairs the results of [2] still give the exact smallest variance, for example for all $n\ge4$ in the plane. We do not know it in general.
+- For pairs $(n,d)$ with $n\ge d$ and without a regular zonotope, (a) is a strict bound. For some of these pairs the results of [2] still give the exact smallest variance, for example for all $n\ge4$ in the plane. We do not know it in general.
 - We read [2] in the arXiv version and not in the journal.
 - We did not have access to a full citation index. The reference lists that Crossref holds show one later text that cites [1], a survey by A. Florian from 1993 [5]. We could not read it. A later paper that answers Linhart's question directly may exist.
 
@@ -136,3 +136,5 @@ What remains for this note is the link between the question and the theorem, whi
 [5] A. Florian. *Extremum problems for convex discs and polyhedra.* In: Handbook of Convex Geometry, North-Holland 1993, 177–221. [doi:10.1016/B978-0-444-89596-7.50011-0](https://doi.org/10.1016/B978-0-444-89596-7.50011-0). Not read.
 
 [6] B. Deregowska and B. Lewandowska. *From Sidelnikov–Welch bounds to projection constants.* [arXiv:2609.29422](https://arxiv.org/abs/2609.29422), 2026.
+
+AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 6 and nothing else.

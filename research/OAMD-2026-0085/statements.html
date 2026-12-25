@@ -112,7 +112,7 @@
 For k = 1 the statement <code>question</code> holds for a trivial reason: n points have only n subsets of size 1.</p>
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>
-<li>Theorem C (three odd pairs for k ≡ 3 (mod 4) only if there are n + 1 sets and n ≡ 1 (mod 4)). It has a written proof.</li>
+<li>Theorem C (three odd pairs for k ≡ 3 (mod 4) only if there are n + 1 sets and n ≡ 1 (mod 4)). It has a written proof, which uses O’Neill’s bound op(F) ≥ 3, quoted from the source.</li>
 <li>The least values 5 and 3 in the corollary. They use O’Neill’s bound op(F) ≥ 3, quoted from the source, and O’Neill’s family with five odd pairs, checked in the text and by <code>tests/check.<wbr>py</code>.</li>
 <li>The example with five singletons and the whole set, and the example after Step 5.</li>
 <li>The numbers from the exhaustive search in Section 9. They come from <code>tests/check.<wbr>py</code>.</li>

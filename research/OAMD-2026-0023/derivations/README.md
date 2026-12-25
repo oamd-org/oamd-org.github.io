@@ -93,8 +93,13 @@ paragraph settles $n=2$ and $n=3$, so the new content of Theorem 1 is in $n\ge4$
 *The cases $n=2$ and $n=3$ from a known theorem.* Theorem 2 of [1] implies that
 $|a_3-a_2^2|\le1/(1+2\alpha)$ for $\alpha>0$ and $f=z+a_2z^2+a_3z^3+\cdots$ in $M_\alpha$ with $a_2=0$, and equality is possible.
 Since $Sf(0)=6(a_3-a_2^2)$, some function in the class has $|Sf(0)|=6/(1+2\alpha)$. This is $3>\frac52$ for
-$n=2$ and $\frac{18}5>\frac{32}9$ for $n=3$. For $n=4$ it is $4<\frac{33}8$, so for larger $n$ one has to look
-away from the origin. An explicit function with equality is
+$n=2$ and $\frac{18}5>\frac{32}9$ for $n=3$. For $n\ge4$ the origin is not enough.
+Theorem 2 of [1] gives the same bound also when $a_2\ne0$, because the factor of $|a_2|^2$ in it is negative for $\alpha>0$. Here is a direct proof for $0<\alpha\le1$.
+If $J_\alpha[f]=1+p_1z+p_2z^2+\cdots$, then $(2+4\alpha)(a_3-a_2^2)=p_2-\frac{p_1^2}{1+\alpha}$, and the classical inequality
+$|p_2-\frac12p_1^2|\le2-\frac12|p_1|^2$ gives $|a_3-a_2^2|\le1/(1+2\alpha)$ for every $f\in M_\alpha$.
+So $|Sf(0)|\le6n/(n+2)$ for $\alpha=1/n$, and this is smaller than $2(3-\frac1n)(1-\frac1n)$ exactly when $2n^2-7n+2>0$, that is, for $n\ge4$.
+
+An explicit function with $a_2=0$ and $|a_3-a_2^2|=1/(1+2\alpha)$ is
 $$
 f(z)=\Bigl[\frac1\alpha\int_0^z g(\xi)^{1/\alpha}\,\frac{d\xi}{\xi}\Bigr]^{\alpha},\qquad g(z)=\frac z{1-z^2},
 $$
@@ -301,7 +306,7 @@ The Lean file proves, without unproved assumptions beyond the standard axioms of
 In the formal definition of $M_\alpha$ the condition on $J_\alpha[f](z)$ is required for $z\ne0$, since Lean assigns $0$ to a
 quotient with denominator $0$. The limit at $z=0$ is $1$ for every such $f$, so nothing is lost.
 
-Lean does not check Theorem 2 for real $\alpha$, the remarks in Section 3 on $n=1,2,3$ and on the source, or anything in Section 7, including the upper bound and the numbers in the table.
+Lean does not check Theorem 2 for real $\alpha$, the remarks in Section 3 on $n=1,2,3$, on the values at the origin for $n\ge4$ and on the source, or anything in Section 7, including the upper bound and the numbers in the table.
 The program `tests/check.py` recomputes the numbers and compares the formula for $Sf$ with values computed directly from $f$.
 
 ## 9. Prior work and credit

@@ -30,7 +30,7 @@ the number of steps from $t$ to $t'$ around the circle, the shorter way. The lar
 The **$k$-th power** $G^k$ has the same vertices as $G$, and two different vertices are neighbours in $G^k$ if their distance
 in $G$ is at most $k$.
 
-**Where the question comes from.** Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] began the study of $Z(G^k)$. They give the value for
+**Where the question comes from.** Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker [1] began the systematic study of $Z(G^k)$. They give the value for
 powers of paths and cycles, which can be read off from earlier work (Section 8), and conjectured it for rectangular grids. Study OAMD-2026-0024 [3] treats those grids. The paper [1] does not mention
 cylinders. They are the next case to try, because both the path and the cycle are understood.
 
@@ -241,7 +241,7 @@ $\varepsilon a_0[x^{N-j}]p_t$, which is nonzero for $N-j\le t$ by (i).
 
 ## 10. What Lean checks
 
-The file `lean/Main.lean` contains a complete formal proof of the Theorem, parts (a), (b) and (c), with both bounds, for all $b\ge1$, $\ell\ge3$ and $k\ge1$. The file `lean/Audit.lean` states the whole Theorem again as one statement, with Mathlib notions only,
+The file `lean/Main.lean` contains a complete formal proof of the Theorem, parts (a), (b) and (c), with both bounds, for all $b\ge1$, $\ell\ge3$ and $k\ge1$. That $G^k$ is complete in (c) is shown inside the proof of (c), not as a statement of its own. The file `lean/Audit.lean` states all values of the Theorem again as one statement, with Mathlib notions only,
 and derives it from the first file. There the distance is Mathlib's graph distance, the circle is the graph on the residues modulo $\ell$ in which $t$ and $t+1$ are neighbours, and a starting set counts as zero forcing if every vertex set that contains it and is closed under the move is the set of all vertices.
 
 Not checked by Lean: the Corollary on matrices, the examples in Section 3, the counting bound and the use of [5] for long circles in Section 8, the remarks on tori, and that the special cases in Section 2 were known before. A small program, `tests/check.py`, finds $Z$ by complete search for $157$ triples with $b\ell\le24$, and tests the pattern and the rank of the matrix $M$ modulo a prime

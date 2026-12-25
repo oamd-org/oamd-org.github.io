@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0010, version 5\hfill EXTREMAL HYPERGRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0010, version 6\hfill EXTREMAL HYPERGRAPH THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\bridgeless}{\text{-bridgeless}}
@@ -323,12 +323,13 @@ vertices each. It has edges, it is disconnected, and it is $H$-free because $H$ 
 and has more than $q$ vertices. A missing edge has two vertices in one block and one in the
 other. Map $e$ onto it, with $A$ going into the first of these blocks and $B$ into the second.
 All other edges of $H$ lie inside $A$ or inside $B$ and are sent to edges of $G$. So $G$ is
-$H$-saturated and not $1$-tight. If $H$ has only one edge, a host on three or more vertices is
-$H$-saturated exactly when it has no edge, and then it is not $1$-tight by definition. \qed
+$H$-saturated and not $1$-tight. If $H$ has only one edge, it has only the three vertices of that
+edge, because it is connected. Then a host on three or more vertices is $H$-saturated exactly when it has no edge, and
+so it is not $1$-tight by definition. \qed
 
-This is the construction the source uses for
-Corollary 1.12 and Theorem 7.1 (Corollary 1.37 and Theorem 7.6), here with two blocks. Its
-authors write that they hope to return to the case $r=3$ in a later paper. We found none.
+The source uses disjoint complete blocks too. For Corollary 1.12 (Corollary 1.37) they are the host, as here. For
+Theorem 7.1 (Theorem 7.6) it takes a saturated host that contains them. Its blocks have $h-1$ vertices. Here two blocks of $q$ vertices are enough. The
+authors of [1] write that they hope to return to the case $r=3$ in a later paper. We found none.
 
 For $r=3$ the two possible splits, two against one and one against two, are the same up to
 swapping sides. For $r\ge4$ the splits three against one and two against two are really
@@ -388,7 +389,7 @@ We found no earlier disproof of the conjecture. Novelty is not established.
 
 \topic{11. Limits}
 We refute only one direction, and only for $r\ge4$ and $1\le k\le r-2$. For $r\ge3$ the case
-$k=r-1$ is not settled here. The spectral theorems of [1] are not affected. Counterexamples with fewer edges exist, and for $k\ge2$ also with fewer vertices. An AI session that reviewed this study found them, for all $r\ge4$. For $2\le k\le r-2$, fix three of $r+1$ vertices and take the three edges that each leave out one of them. For $k=1$, take disjoint sets $P$ and $Q$ of $r+1$ vertices, the edges $P\setminus\{p_1\}$, $P\setminus\{p_2\}$, $Q\setminus\{q_1\}$ and $Q\setminus\{q_2\}$, and one more edge $\{p_1,p_2,q_1,\dots,q_{r-2}\}$. These hypergraphs have $k$-bridges, but none is split as in Lemma 3, so every saturated host with an edge is $k$-tight. This rests on a written argument in that review. It is not part of the theorems of this study, and Lean has not checked it.
+$k=r-1$ is not settled here. The spectral theorems of [1] are not affected. Counterexamples with fewer edges exist, and for $k\ge2$ also with fewer vertices. They are given at the end of this section. We do not determine the smallest possible numbers.
 
 The statement about edge-maximal hosts is meaningful mainly for ordinary saturation. Taken
 literally, the sentence in [1] leaves very few hosts. If $H$ has at least two edges, then every
@@ -399,6 +400,30 @@ ordinary saturation as the intended meaning.
 
 We compared the first arXiv version, the only one listed on 25 December 2026, with the published
 article.
+
+\textbf{Smaller counterexamples.} An AI session that reviewed this study found them, for all $r\ge4$. For $2\le k\le r-2$, fix
+three of $r+1$ vertices and take the three edges that each leave out one of them. For $k=1$, take disjoint sets $P$ and
+$Q$ of $r+1$ vertices, the edges $P\setminus\{p_1\}$, $P\setminus\{p_2\}$, $Q\setminus\{q_1\}$ and
+$Q\setminus\{q_2\}$, and the joining edge $\{p_1,p_2,q_1,\dots,q_{r-2}\}$. These hypergraphs are connected and have
+$k$-bridges, but none is split as in Lemma 3. So every saturated host with an edge is $k$-tight. This is not part of the
+theorems of this study, and Lean has not checked it.
+
+\emph{Proof for the three edges.} Let $V$ be the set of the $r+1$ vertices and $E_i=V\setminus\{v_i\}$ for $i=1,2,3$. Any two
+of these edges share vertices and together cover $V$, so the hypergraph is connected. Let $A$ be a set of $a$ vertices.
+Then $|E_i\cap A|$ is $a-1$ if $v_i$ is in $A$, and $a$ if not. Suppose that $C(A)=\{E_1\}$. Then $|E_1\cap A|$ differs
+from $|E_2\cap A|$ and from $|E_3\cap A|$. If $v_1$ is in $A$, then $v_2$ and $v_3$ are not, so $a\le r-1$ and
+$|E_2\cap A|=a>|E_1\cap A|\ge k$. Then $E_2$ is in $C(A)$ too, a contradiction. So $v_1$ is not in $A$, but $v_2$ and
+$v_3$ are. Now $|E_1\cap A|=a$ lies between $k$ and $r-1$, and $|E_2\cap A|=a-1$ does not, so $a=k$. Hence $E_1$ has
+$k\le r-2$ vertices in $A$, not $r-1$. Such a set $A$ exists: take $v_2$, $v_3$ and $k-2$ further vertices other than
+$v_1$. By symmetry the same holds for $E_2$ and $E_3$. \qed
+
+\emph{Proof for the five edges.} Take a division of the vertices that at most one edge crosses. If one of the edges
+$P\setminus\{p_1\}$ and $P\setminus\{p_2\}$ crosses it, then the other one and the joining edge do not. These two share
+$p_1$ or $p_2$ and together cover $P$, so $P$ lies on one side, a contradiction. So neither of the two edges in $P$ crosses
+the division. They share vertices and together cover $P$, so $P$ lies on one side. The same holds for $Q$, because
+$r-2\ge2$ puts $q_1$ and $q_2$ into the joining edge. So the division is the one into $P$ and $Q$. Only the joining edge
+crosses it, with $2$ vertices on one side and $r-2$ on the other. Neither number is $r-1$. This also shows that the
+hypergraph is connected and that the joining edge is a $1$-bridge. \qed
 
 \topic{References}
 \small

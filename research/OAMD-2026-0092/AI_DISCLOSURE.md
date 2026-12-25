@@ -2,10 +2,11 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the study and prepared this edition in one session on 25 December 2026. It chose the question, found the examples, wrote the proofs, the Lean files, the audit statements, the exact checks and the text, and searched
+- **Claude Opus 5.6** did the study and prepared the first version in one session on 25 December 2026. It chose the question, found the examples, wrote the proofs, the Lean files, the audit statements, the exact checks and the text, and searched
   the literature.
 - Another Claude session coordinated the work and asked for this edition. A third one, which searched the literature, found that both questions had been answered earlier, in part or in general. The study was then changed and extended.
 - A fourth one, which proved the claims again from their statements, pointed out that Theorem 1(b) needs a lower bound on ρ. The remark at the end of Section 4 follows this up.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 - The earlier refutations and answers are the work of others. They are cited in the paper.
 
 The blind check was given Theorems 1 to 4. It was not given the remark at the end of Section 4 or the statement that 4 is the least order. The endpoint t = 1/n was added to its task after the first report.

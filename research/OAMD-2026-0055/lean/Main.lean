@@ -14,7 +14,7 @@ A. Deligkas, A. Filos-Ratsikas, A. A. Voudouris, "Heterogeneous facility locatio
 Games and Economic Behavior 139 (2023). The two facilities are the Booleans `true` and `false`.
 
 * `proportional_ratio`: Conjecture 7.3 there. With proportional tie-breaking the approximation ratio is exactly `3/2`.
-* `any_tie_lower`: no tie-breaking rule brings random dictatorship below `3/2`.
+* `any_tie_lower`: no tie-breaking weights that depend only on the approvals, and are the same for every dictator, give less than `3/2`.
 * `fixed_ratio`: the exact ratio of `p`-RD is `1 / (√((5 + min p (1-p)) / 2) - 1)`.
 * `fixed_half`, `fixed_best`: the smallest of these values is `2 (2 + √11) / 7`, attained at `p = 1/2`.
 * `proportional_strategyproof`: the proportional rule is strategyproof when positions and approvals are private.
@@ -491,7 +491,7 @@ theorem lower_instance :
   · simp [rdWelfare, welfare, util, choice, Fin.sum_univ_succ]
     norm_num
 
-/-- No tie-breaking rule at all brings random dictatorship below `3/2`. -/
+/-- No tie-breaking weights that depend only on the approvals, and are the same for every dictator, bring random dictatorship below `3/2`. -/
 theorem any_tie_lower (w : ∀ (ι : Type) [Fintype ι], (ι → Bool → Bool) → Bool → ℝ) {ρ : ℝ} (h : Guarantee w ρ) :
     3 / 2 ≤ ρ := by
   obtain ⟨x, t, hv, h1, h2⟩ := lower_instance

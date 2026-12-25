@@ -24,7 +24,7 @@ $\sum_{j\sim i}z_j=\mu z_i$ written out.
 | $a_s\le s(1-1/r)e_s$ (Step 4) | [terminal](lean/Main.lean#L164) | 164 |
 | Spectral radius of a complete graph (Step 5) | [fullRadius](lean/Main.lean#L805) | 805 |
 | Equality on complete graphs (Step 5) | [fullEq](lean/Main.lean#L847) | 847 |
-| No weight can be lowered (Step 5) | [localSharp](lean/Main.lean#L888) | 888 |
+| No weight can be lowered on its own (Step 5) | [localSharp](lean/Main.lean#L888) | 888 |
 
 ## Claims Lean does not check
 

@@ -36,7 +36,7 @@ version 1.
 After Theorem 5 in the 1988 paper, on p. 123, Pavlović writes without proof: "Note that if q ≤ 2 then Theorem 5 holds for every (non-trivial) Lᵖ-space." Read literally for q = 2 and
 complex ℓₚ² with p < 2, this contradicts the second half of Theorem 1. Section 5 of the paper shows by a direct calculation for p = 1 that the literal reading is wrong: the
 smallest average for unit vectors is 1 + 2/π ≈ 1.6366, and not 16/π² ≈ 1.6211. The theorem itself, which is about infinite-dimensional spaces, does not
-  conflict. For q ≤ p ≤ 2 the remark is true, so "q ≤ 2" may be a misprint for "q ≤ p". This is our guess.
+  conflict. For 0 < q ≤ p ≤ 2 the remark is true, so "q ≤ 2" may be a misprint for "q ≤ p". This is our guess.
 
 ## What this study adds
 

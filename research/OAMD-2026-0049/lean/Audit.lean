@@ -302,11 +302,57 @@ example {r : ℝ} (sq : r^2 = 1/2) : CriticalPoint [-r,0,r] 8 := by
   simp only [List.mem_cons,List.not_mem_nil,or_false] at hz
   rcases hz with rfl|rfl|rfl <;> norm_num [Hunter.hom,Hunter.horner] <;> ring
 
+theorem homPerm {x y : List ℝ} (p : x.Perm y) : Hunter.hom x = Hunter.hom y := by
+  induction p with
+  | nil => rfl
+  | cons a _ ih =>
+    funext n
+    change Hunter.horner (Hunter.hom _) n a = Hunter.horner (Hunter.hom _) n a
+    rw [ih]
+  | swap a b w => exact Hunter.swapH b a w
+  | trans _ _ h1 h2 => exact h1.trans h2
+
+/-- `(-r,0,r)` with `r² = 1/2` is a critical point in every even degree. -/
+theorem symmetricPoint (m : ℕ) {r : ℝ} (sq : r^2 = 1/2) : CriticalPoint [-r,0,r] (2*m+2) := by
+  have r0 : r ≠ 0 := by rintro rfl; norm_num at sq
+  have odd : (-1:ℝ)^(2*m+1) = -1 := (show Odd (2*m+1) from ⟨m,rfl⟩).neg_one_pow
+  have neg (z : ℝ) : Hunter.hom [-z,-r,0,r] (2*m+1) = -Hunter.hom [z,-r,0,r] (2*m+1) := by
+    have h := Hunter.homNeg [z,-r,0,r] (2*m+1)
+    simp only [List.map_cons,List.map_nil,neg_neg,neg_zero,odd] at h
+    have p : List.Perm [-z,-r,0,r] [-z,r,0,-r] :=
+      List.Perm.cons _ (List.reverse_perm [r,0,-r])
+    rw [homPerm p,h]
+    ring
+  refine ofStationary (d := 2*m+1) (by norm_num [dot]; linear_combination 2*sq) ?_
+  refine Hunter.ofRoots (L := Hunter.hom [r,-r,0,r] (2*m+1)/r) (fun z hz => ?_)
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hz
+  rcases hz with rfl|rfl|rfl
+  · rw [neg r]
+    field_simp
+  · have h := neg 0
+    rw [neg_zero] at h
+    rw [mul_zero]
+    linarith only [h]
+  · field_simp
+
+/-- The constant is attained in every degree `2k ≥ 6`. -/
+theorem constantAttained {k : ℕ} (hk : 3 ≤ k) : ∃ r : ℝ, 0 < r ∧ CriticalPoint [-r,0,r] (2*k) ∧
+    2*k*h [-r,0,r] (2*k)*(1/slope [-r,0,r] k (-r) + 1/slope [-r,0,r] k 0 + 1/slope [-r,0,r] k r) =
+      -((k:ℝ)-2)/(k-1) := by
+  have pos : (0:ℝ) < √(1/2) := Real.sqrt_pos.mpr (by norm_num)
+  have crit : CriticalPoint [-√(1/2),0,√(1/2)] (2*k) := by
+    have h := symmetricPoint (k-1) (Real.sq_sqrt (show (0:ℝ) ≤ 1/2 by norm_num))
+    rwa [show 2*(k-1)+2 = 2*k by omega] at h
+  obtain ⟨_,_,_,_,_,eq,_⟩ := sharp hk le_rfl le_rfl le_rfl (Or.inl (by omega))
+    (neg_lt_zero.mpr pos) pos (List.Perm.refl _) crit
+  exact ⟨_,pos,crit,eq.mpr rfl⟩
+
 #print axioms sharp
 #print axioms prediction
 #print axioms factor
 #print axioms saddle
 #print axioms vectorFails
+#print axioms constantAttained
 
 end
 end OAMD.HunterAudit

@@ -123,8 +123,9 @@ so these boards form a space of dimension $9$. The eigenvalue $2$ therefore has 
 least $9$. In fact it is exactly $9$, and the other eigenvalues are $18$ (once) and $-6$ (six times).
 
 Here $n=16$ and $\lceil(n+1)/2\rceil=9$, so $i=7$ is the largest value in the range of the
-conjecture. On the $3\times3$ board the multiplicity is $4$ of $9$, which is not enough. So this is
-the smallest square board with the property. A rectangular board can be smaller: with $3$ rows and
+conjecture. On the $3\times3$ board the multiplicity is $4$ of $9$, and on the $2\times2$ board it is
+$2$ of $4$. Neither is more than half, and the $1\times1$ board has only the eigenvalue $0$. So the board with $16$
+squares is the smallest square board with the property. A rectangular board can be smaller: with $3$ rows and
 $5$ columns the same argument gives the eigenvalue $2$ with multiplicity at least $2\cdot4=8$ of $15$.
 There are smaller graphs still: Section 7 has one with $13$ vertices.
 
@@ -169,8 +170,8 @@ did not open that paper. For the rook's graphs and the triangular graphs $\lambd
 The theorem is a short consequence of a known product formula. The idea is to use more than two
 directions, and to replace one factor when the sign is wrong.
 
-**Step 1. Products.** The Cartesian product $G\,\square\,H$ has as vertices the pairs $(g,h)$, and
-one moves by changing one coordinate along an edge. So distances add:
+**Step 1. Products.** Let $G$ and $H$ be connected. The Cartesian product $G\,\square\,H$ is then connected. It
+has as vertices the pairs $(g,h)$, and one moves by changing one coordinate along an edge. So distances add:
 $d((g,h),(g',h'))=d(g,g')+d(h,h')$. Suppose that all eccentricities in $G$ are equal to $p$ and
 all eccentricities in $H$ are equal to $q$. Then all eccentricities in $G\,\square\,H$ are $p+q$,
 and two vertices are at distance $p+q$ exactly when they are at the largest distance in both
@@ -322,7 +323,7 @@ In all of them the multiplicity is that of a root of the characteristic polynomi
 
 The following is written only: that the multiplicity in Theorem 1 is not larger, the other two
 eigenvalues there, the case $a=0$, the remark on numbers that are not integers, the median, and the
-comparison with the wording of the source. The triangular graphs, the board with $3$ rows
+comparison with the wording of the source. The triangular graphs, the square boards with fewer than $16$ squares, the board with $3$ rows
 and $5$ columns, the rule for diameter $2$, Theorems 4 and 5, the remarks on how fast $i$ may grow and on
 sharpness, and the counterexamples drawn from other papers in Section 9 are also written only.
 

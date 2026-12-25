@@ -39,8 +39,15 @@ The proofs use elementary algebra. An expert would find the method routine once 
 
 ## What remains open
 
-3/2 is optimal only among random dictatorships. The best ratio of all randomized strategyproof rules in the general setting remains open. We
-prove no lower bound for them. Theorem 3.6 of Fang, Fang, Liu and Li (2025) gives the lower bound 24/23 for a related model, and its proof also holds here.
+3/2 is optimal only among random dictatorships. The best ratio of all randomized strategyproof rules in the general setting remains open. This study
+proves no lower bound for them. Our later study [OAMD-2026-0099](https://oamd-org.github.io/research/OAMD-2026-0099/) proves the lower bound 10/9.
+
+The best earlier published lower bound that we found is 24/23, in Theorem 3.6 of Fang, Fang, Liu and Li (2025), for a related model. Its proof also holds here.
+A preliminary version by J. Fang and W. Liu appeared at AAMAS 2024 ([doi:10.65109/jccc4064](https://doi.org/10.65109/jccc4064)). Its abstract, the only part that we read, already states the bound 1.043.
+
+**Not read:** the correction to the paper of 2025, [doi:10.1007/s10458-026-09746-8](https://doi.org/10.1007/s10458-026-09746-8) (April 2026, volume 40, article 19). The publisher's site did not answer,
+and the other records that we found give only the title, so we do not know what it corrects. We checked the proof of Theorem 3.6 in the accepted manuscript and found no error, so 24/23 should remain a valid lower bound.
+We cannot exclude that the correction states a larger one. The theorems of this study use nothing from that paper.
 
 ## The search and its limits
 

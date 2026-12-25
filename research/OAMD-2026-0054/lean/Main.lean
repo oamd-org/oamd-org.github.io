@@ -13,12 +13,12 @@ import Mathlib.Tactic.LinearCombination
 
 C. Schötz, "Quadruple inequalities: between Cauchy-Schwarz and triangle", arXiv:2307.01361v5, Section 5.4, asks for the exact
 values of the constants `K_a`, `J_a` (`1 ≤ a ≤ 2`) and `K_{S₀}`, `J_{S₀}`. They are suprema over four pairwise distinct points
-`y, z, q, p` of a metric space with `d(y,q)² - d(y,p)² - d(z,q)² + d(z,p)² ≤ 2 d(q,p) d(y,z)` (condition (5) of the paper).
+`y, z, q, p` of a metric space with `d(y,q)² - d(y,p)² - d(z,q)² + d(z,p)² ≤ 2 d(q,p) d(y,z)` (inequality (Q) of our text, (5) in that paper).
 
 The values are `K_a = 2`, `J_a = 1`, `K_{S₀} = 4`, `J_{S₀} = 2`: theorem `quadruple_constants` at the end.
 In the lemmas, `A, B, C, D, u, v` are `d(y,q), d(y,p), d(z,q), d(z,p), d(q,p), d(y,z)`.
 
-Theorem `snowflake`: if four points satisfy (5) for `d`, then they satisfy it for `d^a`, `0 < a ≤ 1`. For `1/2 < a < 1` this was
+Theorem `snowflake`: if four points satisfy (Q) for `d`, then they satisfy it for `d^a`, `0 < a ≤ 1`. For `1/2 < a < 1` this was
 left open in C. Schötz, "Convergence rates for the generalized Fréchet mean via the quadruple inequality", arXiv:1812.08037.
 -/
 

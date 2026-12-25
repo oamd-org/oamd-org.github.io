@@ -1,8 +1,8 @@
 # The zero forcing number of every power of a rectangular grid
 
-**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 4 · 2026-12-25
+**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 5 · 2026-12-25
 
-In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, the printed version fails for some grids. We prove the corrected conjecture, and find the answer for all larger powers. Up to three rows the corrected conjecture was known (J. Budnitz and others). Part of the rest follows from known results.
+In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How few black vertices can turn everything black? For k-th powers of b×l grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, it fails for some grids. We prove the corrected conjecture and a formula for larger powers. Up to three rows the conjecture was known (J. Budnitz and others). For l ≥ b ≥ 4 it follows from known theorems, except for the b−3 largest k < l.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0024/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -15,6 +15,14 @@ Motivated by: [Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker, arXiv:2610.03892v1,
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The text said, on the basis of a computation, which part of the lower bound follows from known theorems. It now gives the short argument for this part, which is k at most l - b + 2 for a grid with b rows and l columns, b at most l. It also says that the argument through the pathwidth cannot give more.
+- The text counted the lower bound as new for all k from 2 on when the grid has at least four rows and four columns. That was too much. For all but the b - 3 largest values of k below l it follows from known theorems, and the text now says so everywhere.
+- The page on earlier work said that the manuscript of J. Budnitz came ten days before our first version. The number was false: the dates are 14 and 25 December. The page now says only that the manuscript came before.
+- The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.
+- No theorem, proof or Lean file changed.
 
 **Version 4, 2026-12-25**
 
@@ -38,4 +46,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v3/research/OAMD-2026-0024), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v4/research/OAMD-2026-0024), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v3/research/OAMD-2026-0024), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)

@@ -39,7 +39,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That a point where f′ vanishes is the minimiser of f. This is standard for convex functions.
-- That the formal class is the class F(μ,L) as described by slopes in Section 1. We compared the two descriptions while writing the text.
+- That the formal class is the class F(μ,L) as described by slopes in Section 1. AI systems compared the two descriptions by reading both. No human has.
 - That the function in Theorem 2 consists of two parabolas, and the formula for it. The Lean theorem says that some function has the stated property.
 - The numbers of the worked example and of the example at the end of Section 5. The program `tests/check.py` recomputes them.
 - The paragraph on what the failing runs do in Section 4, and the remark that Theorem 1 is the same as failure outside a bounded interval.

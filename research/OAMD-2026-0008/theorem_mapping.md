@@ -12,7 +12,7 @@ written out.
 | Theorem, the test for each $n\ge3$ | [originalCriterion](lean/Main.lean#L1215) | 1215 |
 | The same with all definitions written out | [Audit.lean](lean/Audit.lean#L14) | 14 |
 | Sharp weights, allowed and with equality | [tightWeights](lean/Main.lean#L1326) | 1326 |
-| Neither sharp weight can be increased | [last example of Audit.lean](lean/Audit.lean#L92) | 92 |
+| Neither sharp weight can be increased while the other is kept | [Audit.lean](lean/Audit.lean#L92) | 92 |
 | Worked example for $n=4$ | [four](lean/Main.lean#L1360) | 1360 |
 | Failure of the same weights for $n=5$ | [five](lean/Main.lean#L1374) | 1374 |
 | Newton's identities (Step 1) | [newton](lean/Main.lean#L143) | 143 |
@@ -30,6 +30,7 @@ written out.
 | $c=KG(t)$ for the sharp weights (Step 6) | [frontier](lean/Main.lean#L1255) | 1255 |
 | $D>0$ and $A>0$ at the vector of equality (Step 6) | [positiveDefects](lean/Main.lean#L1286) | 1286 |
 | Weights that work for every $n$ (Step 7) | [allWeights](lean/Main.lean#L449) | 449 |
+| The same with all definitions written out | [Audit.lean](lean/Audit.lean#L103) | 103 |
 
 ## Claims Lean does not check
 

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0026",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,14 +11,24 @@
         "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 8 quotes the density of the skewness of four normal observations, but left out its range. The formula holds only for values between −2/√3 and 2/√3, as the cited paper says, and the density is 0 outside. Both are now in the text and in the comment of the numerical check. The short derivation in that section uses the density only near 0 and is not affected.",
+        "The summaries spoke of bounds for every ε up to 1/100. They now say that ε is positive, as the theorem does. The headline formula and the one-line text now say that they are meant for ε tending to 0.",
+        "The statement on the AI systems said that one session prepared this edition. That is true for the first version only, and the statement now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
   "title": "Four random points and three moments",
   "field": "Probability",
-  "one_line": "Four independent uniform points on [−1,1] match the first three moments within ε/2 with probability 3ε³(log(1/ε)+log(2/√3)+3/2), up to relative error O(ε).",
-  "summary": "Pick four points independently and uniformly from [−1,1]. How likely are their averages of x, x² and x³ all to lie within ε/2 of the true values 0, 1/3 and 0? Peled (2010) asked in general how such probabilities scale as ε tends to 0. This note works out one case, where an extra factor log(1/ε) appears beside ε³. The expansion follows in a few lines from a density published in 1933. We add two-sided bounds for every ε up to 1/100, an elementary proof and a machine check.",
+  "one_line": "Four independent uniform points on [−1,1] match the first three moments within ε/2 with probability 3ε³(log(1/ε)+log(2/√3)+3/2), up to relative error O(ε) as ε → 0.",
+  "summary": "Pick four points independently and uniformly from [−1,1]. How likely are their averages of x, x² and x³ all to lie within ε/2 of the true values 0, 1/3 and 0? Peled (2010) asked in general how such probabilities scale as ε tends to 0. This note works out one case, where an extra factor log(1/ε) appears beside ε³. The expansion follows in a few lines from a density published in 1933. We add two-sided bounds for every positive ε up to 1/100, an elementary proof and a machine check.",
   "topics": [
     "small-ball-probability",
     "quadrature",
@@ -50,5 +60,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "09b129346abdbf93"
+  "content_digest": "94b2b62343ad3ba7"
 }

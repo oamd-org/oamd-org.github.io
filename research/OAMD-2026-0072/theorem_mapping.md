@@ -19,8 +19,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | Section 5, the bounds with H(p, q) | [OAMD.CircularMeans.bound_H](lean/Main.lean#L536) (line 536) |
 | Section 5, one coordinate: E(1 + h cos t)^m against k(q) | [OAMD.CircularMeans.wave_int](lean/Main.lean#L276) (line 276) |
 | Section 5, the bounds with k(q) | [OAMD.CircularMeans.W_int_k](lean/Main.lean#L302) (line 302), [OAMD.CircularMeans.bound_K](lean/Main.lean#L552) (line 552) |
-| The pair (1, 1), (1, −1) has quotient H(p, q) | [OAMD.CircularMeans.mem_H](lean/Main.lean#L580) (line 580) |
-| The pair (1, 0), (1, 0) has quotient k(q) | [OAMD.CircularMeans.mem_K](lean/Main.lean#L616) (line 616) |
+| Some pair has quotient H(p, q); the proof uses (1, 1), (1, −1) | [OAMD.CircularMeans.mem_H](lean/Main.lean#L580) (line 580) |
+| Some pair has quotient k(q); the proof uses (1, 0), (1, 0) | [OAMD.CircularMeans.mem_K](lean/Main.lean#L616) (line 616) |
 | **Theorem 1(a)**, q ≤ p: H(p, q) is the largest quotient for 2 ≤ p < ∞ | [OAMD.CircularMeans.max_H](lean/Main.lean#L666) (line 666) |
 | **Theorem 1(a)**, q ≥ p: k(q) is the largest quotient for 2 ≤ p < ∞ | [OAMD.CircularMeans.max_K](lean/Main.lean#L677) (line 677) |
 | **Theorem 1(b)**, q ≥ p: H(p, q) is the smallest quotient for 1 ≤ p ≤ 2 | [OAMD.CircularMeans.min_H](lean/Main.lean#L689) (line 689) |
@@ -44,5 +44,5 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The remarks at the end of Section 5, in particular the range 0 < p < 1.
 - All of Section 6: Proposition 2 and Corollaries 3 and 4 have written proofs only.
 - That the formal definitions match those of the source. An AI system compared them. No human has.
-- The mathematical remarks in Sections 8 and 9: the case of one coordinate as stated there, the argument with two applications of Minkowski's inequality, the remark on p = 2, and the values at the pair (1,0), (0,1).
+- The mathematical remarks in Sections 8 and 9: the case of one coordinate as stated there, the argument with two applications of Minkowski's inequality, the remark on p = 2, the values at the pair (1,0), (0,1), and the remarks on more coordinates (the largest value for even p = 2d, q ≤ p and at least d + 1 coordinates, and the smallest value for p = 2 and q ≥ 2).
 - Every statement about the work of others, novelty, credit and the text itself.

@@ -19,7 +19,7 @@ three moments. All other cases stay open here.
 - **The logarithm has a known counterpart.** For four normal observations, the sample skewness is a function of a uniform direction on the sphere, through the
   same product of three coordinates that appears in our proof. A. T. McKay found its density in
   [Biometrika 25 (1933), 204–210](https://doi.org/10.2307/2332278). S. Lawford,
-  [arXiv:2609.29976v1](https://arxiv.org/abs/2609.29976v1) (24 September 2026), Corollary 2, restates it and notes the
+  [arXiv:2609.29976v1](https://arxiv.org/abs/2609.29976v1) (24 September 2026), Corollary 2, restates it, with its range, and notes the
   logarithmic singularity at zero. We read Lawford's preprint. We know McKay's paper only through it.
 - The whole expansion, including the constant log(2/√3) + 3/2, can be derived from that density by integrating it over the box. An expert would find this routine.
 - The logarithm is an instance of general theory. On the sphere the product of three coordinates has six saddle points at height 0, and a saddle point in two dimensions gives a density a logarithmic singularity. See M. Kastner, O. Schnetz and S. Schreiber, [arXiv:0803.1550v2](https://arxiv.org/abs/0803.1550v2), Proposition 1. H. P. Mulholland developed such a theory for sampling distributions in [Biometrika 57 (1970), 155–174](https://doi.org/10.1093/biomet/57.1.155). We know that paper only through its abstract and through Lawford.
@@ -27,7 +27,7 @@ three moments. All other cases stay open here.
 ## What the note contains
 
 - The expansion of the box probability for four uniform points, stated as an answer to one case of Peled's request.
-- Two-sided bounds with explicit constants for every ε ≤ 1/100.
+- Two-sided bounds with explicit constants for every 0 < ε ≤ 1/100.
 - A short proof without special functions, using coordinates in which the volume element is constant.
 - A machine-checked proof of the probability statement itself, not only of its ingredients.
 

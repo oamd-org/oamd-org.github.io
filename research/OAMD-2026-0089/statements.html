@@ -118,8 +118,9 @@ iterated digit sums of <code>2n</code> and <code>3n</code> for every <code>m ≥
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>That the formal statements match the wording of the source. We compared them by reading both.</li>
-<li>The worked example of Section 3, the example with <code>a = 9</code>, <code>c = 18</code> and the search over small pairs.
-The program <code>tests/check.<wbr>py</code> computes them.</li>
+<li>The worked example of Section 3, the two values and the range <code>n ≤ 20000</code> for <code>a = 9</code>, <code>c = 18</code>, and a search for <code>m = 1</code>
+(bases 2, 3 and 10, <code>a &lt; c ≤ 60</code>, <code>n ≤ 2000</code>). The program <code>tests/check.<wbr>py</code> computes them.</li>
+<li>That 16111111111 is the least <code>n</code> with a difference for <code>a = 9</code>, <code>c = 18</code>, <code>m = 2</code>. This is a short written argument in Section 3.</li>
 <li>Novelty, credit and the text itself.</li>
 </ul>
 </article>

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0069",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,17 @@
         "The text gave no credit to the source for two things. The source also writes down what the entropy method loses and uses it, and it states that the function is strictly concave with a unique maximiser. Both are credited now.",
         "Section 3 said that the new value cannot be improved by much. The known room below it is about six times its gain, and the text now gives both numbers.",
         "The record of the search now names the later searches.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 2 called the random-order bound R a row factor, but gave it no value at a row of zeros. The value there is now set to 0. No proof uses this case.",
+        "The page on the Lean proof gave a wrong reason why a term with p_j = 0 in the formula for Lambda is 0. The reason is the factor p_j itself, not the rule of Lean for division by zero.",
+        "The text version of the paper now says at the top that it is AI-generated and that no human has reviewed it. The PDF already said so. Two printing errors in the PDF are repaired.",
+        "The page on the AI systems said that one session prepared this edition. That is true for the first version only, and the page now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -46,5 +57,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "863d3a34da290044"
+  "content_digest": "e9e7b9dacf863b43"
 }

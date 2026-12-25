@@ -11,7 +11,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | The rook's graph and its distances (Section 3) | [OAMD.Eccentricity.rook](lean/Main.lean#L477) (line 477), [OAMD.Eccentricity.rook_dist](lean/Main.lean#L489) (line 489), [OAMD.Eccentricity.rook_connected](lean/Main.lean#L486) (line 486) |
 | The eigenvalue 2 has multiplicity at least m² on a board with m+1 rows, m ≥ 1 (Theorem 1, "at least"; the spectrum is known) | [OAMD.Eccentricity.rook_mult](lean/Main.lean#L756) (line 756) |
 | The conjecture with one bound for all i is false (Section 2) | [OAMD.Eccentricity.conjecture_false](lean/Main.lean#L761) (line 761) |
-| Distances add in a product (Section 5, Step 1) | [OAMD.Eccentricity.dist_boxProd](lean/Main.lean#L468) (line 468) |
+| Distances add in a product of two connected graphs (Section 5, Step 1) | [OAMD.Eccentricity.dist_boxProd](lean/Main.lean#L468) (line 468) |
 | The two factors (Section 5, Step 2) | [OAMD.Eccentricity.good_complete](lean/Main.lean#L572) (line 572), [OAMD.Eccentricity.good_bip](lean/Main.lean#L621) (line 621) |
 | Multiplying by a complete graph (Section 5, Step 3) | [OAMD.Eccentricity.good_step](lean/Main.lean#L654) (line 654) |
 | The two families (Section 5, Step 4) | [OAMD.Eccentricity.good_pow](lean/Main.lean#L706) (line 706), [OAMD.Eccentricity.good_pow'](lean/Main.lean#L711) (line 711) |
@@ -44,7 +44,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - That the formal statements match the wording of the source, and which reading was meant. AI systems compared them by reading both. No human has.
 - That the multiplicity in Theorem 1 is exactly (m−1)², the other two eigenvalues of the rook's graph, and
-  that the 3 by 3 board is not enough.
+  that no smaller square board is enough.
 - The board with 3 rows and 5 columns (Section 3), the triangular graphs and the rule for diameter 2
   (Section 4), and Theorems 4 and 5 (Section 7). They are written proofs. The program `tests/check.py` computes the
   multiplicity in Theorem 4 for 13 ≤ n ≤ 40 and tests Theorem 5 on small graphs.

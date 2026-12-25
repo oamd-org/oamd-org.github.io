@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The circular von Neumann–Jordan constant of the complex ℓₚ plane"
 abstract: "Fix vectors x, y in a complex normed space and average the squared length of x+ζy over all rotations ζ. In a Hilbert space this gives ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the extreme factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2. This result is a short consequence of a classical rearrangement theorem."
-version: "OAMD-2026-0034-v3"
+version: "OAMD-2026-0034-v4"
 date-released: "2026-12-25"
 keywords:
   - "banach-spaces"

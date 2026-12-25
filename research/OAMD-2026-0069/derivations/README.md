@@ -1,5 +1,7 @@
 # The random-order bound for permanents is not the best row-by-row bound
 
+AI-generated. No human has reviewed this text and it has not been peer reviewed. Novelty is not established.
+
 ## 1. The question
 
 Take a square table of nonnegative numbers. Choose one entry from every row, so that no two chosen entries share a column, and multiply them. The sum of these products over all possible choices is the permanent of the table. If the entries are $0$ and $1$, it counts the ways to pair every row with its own column. The permanent is hard to compute, so simple upper bounds are useful.
@@ -30,7 +32,7 @@ where $\pi$ is a uniformly random order of the coordinates and $p(\pi_{\ge j})$ 
 
 $$\log\mathcal R(a)=\max_p\Bigl\{\Lambda(p)+\sum_j p_j\log a_j\Bigr\},$$
 
-the maximum over all probability vectors $p$ that vanish where $a$ vanishes. The source shows that $\mathcal R$ is a row factor (Proposition 1.1 there, described as implicit in work of Anari and Rezaei [2]).
+the maximum over all probability vectors $p$ that vanish where $a$ vanishes. For the zero vector put $\mathcal R(0)=0$. The source shows that $\mathcal R$ is a row factor (Proposition 1.1 there, stated for nonzero rows and described as implicit in work of Anari and Rezaei [2]).
 
 We say that $\mathcal R$ is **minimal at** $a$ if $\mathcal N(a)\ge\mathcal R(a)$ for every row factor $\mathcal N$. This is what $J_k$ shows at uniform vectors: if $a$ has $k$ entries, all equal to $1$, then $\mathcal N(a)^k\ge\mathrm{per}\,J_k=k!=\mathcal R(a)^k$.
 

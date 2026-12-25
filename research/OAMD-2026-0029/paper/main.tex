@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0029, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0029, version 4\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 
@@ -398,20 +398,20 @@ A small program, \texttt{tests/check.py}, solves $(\ast)$ numerically and compar
 \quad$\bullet$ \textbf{Theorem 1.} For $\alpha\ge0$ the statement is known. Miller and Mocanu use it in [8, p. 39], and for $\alpha>0$ it follows from an integral formula quoted in [2, formula (4)]. For $\alpha<-2$ it was proved in our study [6].
 Kazantsev [1] gives a function that is missed when $-1<\alpha<0$, and [6] proves the restriction on $a_2$ that rules out equality on all of $(-2,0)$. We found no earlier statement for $\alpha=-2$, which completes the answer. But the whole range $\alpha\le-2$ is a short consequence of a classical theorem. Let $zh'/h=F$ and $b=-1/\alpha\le\frac12$. The function $k=z\sqrt{h/z}$ has $zk'/k=\frac{1+F}2$, with real part above $\frac12$. By Marx and Strohh\"acker (quoted in [3, p. 14]) it follows that $\operatorname{Re}\sqrt{h/z}>\frac12$, that is $|W-1|<1$ for $W=(h/z)^{-1/2}$. Let $H=(h/z)^{-b}=e^{-B}$. Then $H=W^{2b}$ with $0<2b\le1$, and the binomial series gives $|H-1|\le1-(1-|W-1|)^{2b}<1$. So $|H(z)-1|\le|z|$ by the Schwarz lemma. The function $R$ of Step 3 is $1-b\int_0^1t^{-b-1}(H(tz)-1)\,dt$. Hence $|R-1|\le\frac b{1-b}|z|<1$, so $R$ and $Q=R/H$ have no zeros, and Step 1 gives $f$. New here is a Lean proof of the whole statement.
 
-\quad$\bullet$ \textbf{Theorem 2.} The inequality is from [2]. For $a_2=0$ equality in (9) says that $|a_3|$ can reach $1/|1+2\alpha|$ when $\alpha<-1$. This was a hypothesis in [1], and it is proved in our note [7]. The case is not new here.
+\quad$\bullet$ \textbf{Theorem 2.} The inequality is from [2]. For $\alpha\le-2$ equality follows quickly from Theorem 1. For $a_2=0$ equality in (9) says that $|a_3|$ can reach $1/|1+2\alpha|$ when $\alpha<-1$. This was a hypothesis in [1], and it is proved in our note [7]. The case is not new here.
 
 \quad$\bullet$ \textbf{Theorem 3.} The bounds (14) and (15) are in [9] and [2]. For $\alpha>0$ the sharp bound for $|a_2|$ goes back to Miller [11, Theorem 2]. The bounds $1$ and $\frac12$ are classical for starlike functions. The maximum of
 $|a_2|$ for all $\alpha\le0$, and so everything about $\gamma_1$, is in [7]. We found no earlier statement of the exact maximum of $|\gamma_2|$. It follows quickly from these facts, the Koebe function and Theorem 1.
 
 \quad$\bullet$ \textbf{Theorem 4.} The formula in (a), with the claim that it is sharp, is in [9]. What was missing is a proof that extremal functions exist. For real $\alpha\le-2$ they do by Theorem 1, which is a short consequence of a classical theorem, as explained above. The upper bounds in (b) and (c) are classical for starlike functions.
-The extremal functions in (b) and (c), and their membership in $M_\alpha$, are in [1] and [8]. Part (d) is new as far as we know.
+The extremal functions in (b) and (c), and their membership in $M_\alpha$, are in [1] and [8]. The extremal functions in (d) are known as well, from [7] and [8]. For $\lambda\ge1$ part (d) is contained in (c). For $\lambda<1$ we found no earlier statement of the upper bound in (d), but it follows quickly from known ones. For $|\kappa|\le1$ it is the bound in [9]. Between this range and $\lambda=1$, the linear function through the values $1/|1+2\alpha|$ and $1$ at the two ends is $|3-4\lambda|$, and it is an upper bound because $m_\alpha$ is convex in $\lambda$, as a maximum of the convex functions $|a_3-\lambda a_2^2|$.
 
 \quad$\bullet$ \textbf{Theorem 5.} The estimate and its sharpness for $0\le\beta\le1$ are from [3]. The estimate is also the case $p(z)=\frac{1+(1-\beta)z}{1-z}$, $\alpha=1-\beta$ of a general theorem of Dziok [9, Theorem 2], which is stated there as sharp. For $\beta<0$ we found no earlier statement of the sharpness, but the Claim in Step 7 is known in another form for every $\beta<1$. Let $p=1/\alpha$ and $zh'/h=F$. The function $u=z(h/z)^p$ is starlike of order $\frac{1-p}2$. Multiplying its coefficient of $z^{n+1}$ by $\frac p{p+n}$ gives a function $v$ with $(1-p)v-zv'=-pu$. Ruscheweyh states without proof that $v$ is then starlike of order $1-\frac p2$ [12, Lemma 3]. It also follows at once from a theorem of Suffridge on prestarlike functions [12, Theorem B]. This gives $f$, because $v=z(f/z)^p$. New here is the failure for $1<\beta<\frac32$, where the claim is not correct if $|1-\lambda|<m$. Two steps are close to [3]. The computation with Jack's lemma in Step 7 is the one in Lemma 3.2 there.
 And [3, p. 10] already notes that the functions in $\mathcal M_\beta$ are starlike and one-to-one for $0\le\beta<2$. Together with the classical inequality $|a_3-a_2^2|\le1$, this gives the answer no for $\frac43<\beta<\frac32$, although [3] does not say so.
 
 \quad$\bullet$ Lemma 1 is due to Miller, Mocanu and Reade [5]. Lemma 3 is a standard form of the boundary Schwarz lemma. In Lemma 4 the case $c=0$ is known from [7]. It follows from [6] with a substitution of Coonce and Miller [10, Theorem 1].
 
-An expert would find most single steps routine. The parts for which we know no shortcut through a published theorem are Lemma 4 for $-2<\alpha<-1$ and $c>0$, the upper bound in Theorem 4 (d), and Step 8.
+An expert would find most single steps routine. The parts for which we know no shortcut through a published theorem are Lemma 4 for $-2<\alpha<-1$ and $0<c<|1+\alpha|$, and Step 8. For $c=|1+\alpha|$ the function in Lemma 4 is $z/(1+z)^2$, a rotated Koebe function.
 
 The remark in [2] about (15) is cautious and does not claim a proof. The search reported there ran over pairs of numbers that satisfy (1), and not over functions in $M_\alpha$. For $-2<\alpha<0$ such a pair need not come from a function in $M_\alpha$. That is
 why the search could reach the right side of (15) although no function does.
@@ -420,8 +420,8 @@ We found no earlier proof of the parts called new above. Novelty is not establis
 
 \topic{What remains open}
 
-\quad$\bullet$ \textbf{A window in Theorem 4.} For $-2<\alpha<-1$ we do not know $m_\alpha(\lambda)$ when $\lambda$ is real and $(2\alpha^2+4\alpha+1)/|1+2\alpha|<3-4\lambda<1$, nor when $\lambda$ is not real and $|3-4\lambda|<1$. Steps 5 and 6 give
-$\max(1/|1+2\alpha|,|3-4\lambda|)\le m_\alpha(\lambda)\le1$.
+\quad$\bullet$ \textbf{A window in Theorem 4.} Let $-2<\alpha<-1$, $n=|1+2\alpha|$ and $k=3-4\lambda$. If $\lambda$ is complex and $|kn+1-(1+\alpha)^2|\le(1+\alpha)^2$, the first estimate for (d) in Step 6 still holds and its right side is at most $1$, so $m_\alpha(\lambda)=1/n$ by Lemma 4 with $c=0$. We do not know $m_\alpha(\lambda)$ for the other non-real $\lambda$ with $|k|<1$, nor for real $\lambda$ with $(2\alpha^2+4\alpha+1)/n<k<1$. Steps 5 and 6 give
+$\max(1/n,|k|)\le m_\alpha(\lambda)\le1$ there.
 
 \quad$\bullet$ \textbf{Question A, first half.} We do not describe $J_\alpha(M_\alpha)$ for $-2<\alpha<0$.
 

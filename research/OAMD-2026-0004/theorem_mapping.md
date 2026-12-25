@@ -39,6 +39,7 @@ constant $3$ in the numerator of (1) was changed to $2$ in a copy of that file, 
 
 * That $T+m(n-2)-\binom n3$, and the Lean term `excess` divided by six, equal the count of triples that defines $b$.
 * Corollary 4, about a smallest violating graph.
+* The remarks that a graph with no induced four-cycle satisfies $m\ge\lfloor(h+1)^2/4\rfloor+1$ for $h\ge2$, and $m\ge2h-1$ for $h\ge1$ by a theorem of Han and Kwak.
 * Equality in (1) for complete graphs.
 * The numerical values of the densities in the examples, and the statement that
   $K_{2,2,2,2,2}$ satisfies the bound for $r\le6$ and fails it for $r\ge7$. These are written

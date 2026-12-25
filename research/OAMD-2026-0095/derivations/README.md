@@ -8,7 +8,7 @@ least some $n_0(r)$. Such a cycle needs $n$ different edges. We ask for which $n
 note extends an earlier OAMD study [3], which treated $r=3$. For an additive constant $d\le2r-3$, the condition forces at least $n$ edges
 as soon as $n>(r-1)(2r-1)-d$. In the other direction, if $r-3$ is a prime power and $0\le d\le2r-7$, there are examples with fewer than $n$ edges for
 $n=2(r-2)^2-d$. So $n_0(r)$ is at least about $2r^2$ for large $r$ whenever $0\le d_0(r)\le r-2$. A construction in the question's own
-source gives $\frac12r^2$. **The question of Li, Lu and Luo stays open.**
+source gives $\frac12r^2$, and coverings of a known kind give about $r^2$ (Section 9). **The question of Li, Lu and Luo stays open.**
 
 ## 1. The question
 
@@ -55,7 +55,7 @@ it has no Hamiltonian Berge cycle.
 
 These hypergraphs satisfy $(O_d)$ for every $d$, because there are no non-adjacent pairs. They have no Hamiltonian Berge cycle.
 
-For $d\ge0$ let $N_d(r)$ be the largest $n$ for which some $[r]$-graph on $n$ vertices satisfies $(O_d)$ and has fewer
+For $d\ge0$ let $N_d(r)$, where $r\ge2$, be the largest $n$ for which some $[r]$-graph on $n$ vertices satisfies $(O_d)$ and has fewer
 than $n$ edges. (There is such an $n$: take $r$ vertices and one edge that contains them all. By Theorem 1 there is a largest one.) We do not claim that every smaller $n$ has an example too.
 
 **Corollary 4.**
@@ -84,7 +84,7 @@ points and seven blocks,
 $$
 11'22'4,\quad 22'33'5,\quad 11'33'7,\quad 33'46,\quad 11'56,\quad 22'67,\quad 457 .
 $$
-No block has more than five points, and any two of the ten points lie in a common block. So there are fewer blocks than points.
+No block has more than five points, and any two of the ten points lie in a common block. There are ten points and only seven blocks.
 
 Now take a second copy of this system that shares exactly the points $4,5,6$ with the first one. Together there are $10+10-3=17$
 vertices and $14$ edges. Each vertex lies in a copy, where it is adjacent to the other nine points. So all shadow degrees are at least $9$,

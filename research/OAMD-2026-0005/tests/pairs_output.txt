@@ -1,0 +1,5 @@
+(1,8): resultant of degree 14, one root a <= 0, it is <= -459/100; H3(-459/100,1) = -1430377/125000 < 0
+(1,10): resultant of degree 14, one root a <= 0, it is <= -573/100; H3(-573/100,1) = -7488371/125000 < 0
+(2,20): resultant of degree 15, one root a <= 0, it is <= -36/5; H3(-36/5,1) = -6004/25 < 0
+(10,60): resultant of degree 15, one root a <= 0, it is <= -111/20; H3(-111/20,1) = -851253/4000 < 0
+no critical point for these four pairs

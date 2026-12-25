@@ -260,8 +260,8 @@ number, edge set and set of triangles. It checks:
 
 For Theorem 1 it follows the second proof. For Theorem 2 and Theorem 3, Part 2, it uses formula (3).
 For Theorem 3, Part 1, it shows that the threshold $B$ rises at every step when $4m\ge h^2$. For Part 3 it uses the formula for $B$ in [2].
-[lean/Audit.lean](../lean/Audit.lean) states Theorems 1 to 4 again from scratch, with the missing
-edges of the two examples as explicit lists.
+[lean/Audit.lean](../lean/Audit.lean) states Theorems 1 to 3 and the sets $R$ of Theorem 4 again from scratch, with the missing
+edges of the two examples as explicit lists. The equality $4m=h^2$ in Theorem 4, Part 1, follows from the counts in `lean/Main.lean`.
 
 Lean does not check Step 3 or the use of Descartes' rule in Step 4, so it does not check the first proof of Theorem 1. Of Step 4 it
 checks only the case $4m=h^2$ with $12b\ge h^2(h+2)$. It also does not check the
@@ -269,9 +269,10 @@ other rows of the table, or anything said about other papers and studies. The
 [theorem map](../theorem_mapping.md) gives exact locations.
 
 A separate script, [tests/check.py](../tests/check.py), works with exact fractions. It counts both
-examples directly and checks formula (3) and Step 3 on many values. It tests the theorems on all noncomplete labelled graphs
+examples directly. On many values it checks formula (3), the order of $g_1,g_2,g_3$ in Step 3, and that $X_0,X_1,X_2,X_3$ have no valley. It tests the theorems on all noncomplete labelled graphs
 with three to six vertices. All of these have $4m>h^2$, so they test only the first case. Graphs whose missing edges
-form random disjoint pieces reach the other two cases. The [output](../tests/output.txt) reports no failure.
+form random disjoint pieces reach the other two cases. Among them no graph has $4m=h^2$ and empty $R$, and no $R$ starts after $0$. Only the
+graphs built for the purpose test these. The [output](../tests/output.txt) reports no failure.
 
 ## Prior work and credit
 

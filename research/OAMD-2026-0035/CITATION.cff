@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Edge-count counterexamples to an Ore-type conjecture on Berge cycles stop at nine vertices"
 abstract: "Li, Lu and Luo conjectured that a hypergraph on n ≥ 6 vertices, with edges of size at most three, has a Hamiltonian Berge cycle if non-adjacent vertices have shadow degree sums at least n+1. The open-math-results project refuted this for n = 6 and 7 in November 2026, with fewer than n edges. We add examples for n = 8 and 9. By an elementary count, for n ≥ 10 the condition forces at least n edges, so this obstruction disappears. For n ≥ 10 the conjecture stays open."
-version: "OAMD-2026-0035-v1"
+version: "OAMD-2026-0035-v2"
 date-released: "2026-12-25"
 keywords:
   - "hypergraphs"

@@ -12,7 +12,9 @@
 
 The linked names are principal targets. Unqualified names above belong to OAMD.Profile. Lean proves the counting
 identities without requiring a separate graph-theoretic tree object.
-Audit.lean checks three numerical pairs. The opening example and final literature comparison are in prose. See the definitions
+Audit.lean states the threshold and the upper bound $m(H)\le2h-2(r+1)$ again for all $r\ge4$ and $h>r$, and checks
+three numerical pairs, where it also shows that the bound is attained. That it is attained at every feasible order is stated in Main.lean only, in
+every_order and extremal_order. The opening example and final literature comparison are in prose. See the definitions
 of Copy, Sat, Closed, Host, Admissible, Attains and Limit for the exact
 scope. Host uses at most the given budget. The statement about one
 separating edge in the exposition is a written observation.

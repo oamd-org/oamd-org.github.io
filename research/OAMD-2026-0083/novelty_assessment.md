@@ -16,14 +16,14 @@ E. Abbe, J. Li and M. Madiman, *Entropies of weighted sums in cyclic groups and 
 - The statement, in the introduction of the source, that every cyclic group of order at least 21 has an example.
 - Examples with eight integers and an example with six values in the remainders modulo 12 (Section 2.1 of the source). They are uniform on sets. The first of the two sets with eight integers is due to Conway, as the source reports.
 - For uniform choices from a set, the *number* of sums and differences has a large literature. The source cites P. V. Hegarty for the fact that seven integers never have more sums than differences.
-- That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is a theorem of A. Lapidoth and G. Pete, which we know through the source.
+- That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is Theorem 1 of A. Lapidoth and G. Pete, On the entropy of the sum and of the difference of independent random variables (2008).
 - The bound $2\sqrt{p(1-p)}$, in bits, for the entropy of a biased coin is well known.
 
 ## The candidate contribution
 
 - The answer to Remark 3: the smallest modulus is 4, and every modulus from 4 on has an example (the source already had 12 and every modulus from 21 on).
 - The list of all abelian groups with an example (Theorem 1).
-- An example with five integers, where eight was the known bound, and a written proof that three integers are not enough. This does not settle Remark 2: the smallest number is 4 or 5.
+- An example with five integers, where the source has eight, and a written proof that three integers are not enough. This does not settle Remark 2: the smallest number is 4 or 5.
 - Over all abelian groups the smallest number of values is exactly three.
 
 The examples were found by a computer search. Anyone who searches among non-uniform distributions can find the example modulo 4 quickly. So it is possible that it is known to somebody or was
@@ -40,3 +40,7 @@ All searches were made by an AI system on 25 December 2026.
   collections of AI-generated mathematics. Nothing on this question. GitHub refused some of the queries because of its rate limit.
 - The author session made no general web search and did not use Google Scholar, MathSciNet or zbMATH for this question. We have not contacted the authors.
 - A separate AI session then checked the literature. It read the four arXiv versions of the source, looked at the papers that cite it or the paper of Lapidoth and Pete, and made one general web search for the exact question. It found no earlier answer.
+- A later AI session read all three pages of the paper of Lapidoth and Pete and Sections 3.1 and 3.2, up to page 60, of the doctoral thesis of J. Li, [Some topics in probability theory, combinatorics and information theory](http://udspace.udel.edu/handle/19716/19957) (University of Delaware, 2016).
+  Page 57 of the thesis has the three examples of the source and says again that the smallest support in the integers is not known. It found no smaller example in either work.
+- **Not read:** A. S. Cohen and R. Zamir, Entropy amplification property and the loss for writing on dirty paper, [IEEE Transactions on Information Theory 54 (2008), 1477-1487](https://doi.org/10.1109/TIT.2008.917675). According to Lapidoth and Pete, it shows the existence of i.i.d. X, Y
+  for which |H(X+Y) − H(X−Y)| is as close to 1 bit as desired. We do not know which of the two entropies is larger there, or whether the paper contains small examples. The source cites it and still asks both questions.

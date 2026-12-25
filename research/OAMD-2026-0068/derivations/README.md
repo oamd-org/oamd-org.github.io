@@ -11,7 +11,7 @@ analysis of a known mechanism, not a new mechanism.
 
 ## 1. The question
 
-**The game.** The street is the interval $[0,1]$. There are $n$ residents, called *agents*, at points $x_1,\dots,x_n$ of $[0,1]$. A facility
+**The game.** The street is the interval $[0,1]$. There are $n\ge1$ residents, called *agents*, at points $x_1,\dots,x_n$ of $[0,1]$. A facility
 such as a landfill will be built at a point $y$. Agent $i$ wants it far away, so the utility of agent $i$ is the distance $|x_i-y|$. The
 *social utility* of $y$ is the sum
 $$
@@ -38,7 +38,8 @@ profile $x$.
 The two candidate places have the same distance from $T$. So the selected agent gets the one that is farther away, and no agent gains by a false
 report. This is Lemma 1 of [1].
 
-**What was known.** Cheng, Yu and Zhang [2] gave a randomised strategyproof mechanism with ratio $\frac32$ in 2013. Theorem 1 of [1] says that $M_{93/100}$ has ratio at most
+**What was known.** Cheng, Yu and Zhang [2] gave a randomised strategyproof mechanism with ratio $\frac32$. Their journal paper is from 2013, and [1] says that preliminary work appeared
+at a conference in 2011. Theorem 1 of [1] says that $M_{93/100}$ has ratio at most
 $1.47359$. In the other direction, [1] proves that no randomised strategyproof mechanism has a ratio below $\frac{105}{88}\approx1.19318$. The proof for $M_{93/100}$ bounds a function of
 two variables, the *kernel*, from below by an expression $A+B(x+z)+Cxz$. The conclusion of the arXiv version (p. 18) says:
 
@@ -97,7 +98,7 @@ $T\ge\frac12$ it is at $1$. The function $\frac14(2T-x)|2T-x|$ has derivative $|
 $$
 U(x,z)=zx+\tfrac14\bigl((1-x)^2-(2z-x)|2z-x|\bigr)+\tfrac12(1-x) .
 $$
-With $t|t|=t^2-2(-t)_+^2$ for $t=2z-x$ this is the formula, because $(2z-1-x)_+=0$. The case $z>\frac12$ is similar, or follows from the reflection $x\mapsto1-x$, $z\mapsto1-z$, $T\mapsto1-T$. $\square$
+With $t|t|=t^2-2(-t)_+^2$ for $t=2z-x$ this is the formula, because $(2z-1-x)_+=0$. The case $z>\frac12$ is similar, or follows from the reflection $x\mapsto1-x$, $z\mapsto1-z$, $T\mapsto1-T$, which changes the rule only at the single threshold $T=z$. $\square$
 
 The mechanism selects every agent with probability $\frac1n$. So its expected social utility is
 $$
@@ -228,7 +229,7 @@ With three agents at $a$ and four at $1$ the expected social utility is
 $$
 S_\lambda=\tfrac17\bigl(9K_\lambda(a,a)+12K_\lambda(a,1)+12K_\lambda(1,a)+16K_\lambda(1,1)\bigr) .
 $$
-It has degree one in $\lambda$. The quotient $\mathrm{OPT}/S_\lambda$, with $\mathrm{OPT}=\frac{151}{28}$, is therefore monotone in $\lambda$. It is $\frac{1057}{739}\approx1.43031$ for $\lambda=0$ and $\frac{29596}{20691}\approx1.43038$ for $\lambda=1$. Both are
+It has degree one in $\lambda$ and is positive for $\lambda=0$ and $\lambda=1$, so it is positive in between. The quotient $\mathrm{OPT}/S_\lambda$, with $\mathrm{OPT}=\frac{151}{28}$, is therefore monotone in $\lambda$. It is $\frac{1057}{739}\approx1.43031$ for $\lambda=0$ and $\frac{29596}{20691}\approx1.43038$ for $\lambda=1$. Both are
 larger than $1.4303$. $\square$
 
 ## 7. What Lean checks

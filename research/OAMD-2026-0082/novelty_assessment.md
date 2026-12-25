@@ -29,7 +29,7 @@ We quote the conjecture from Y. Sun, Z.-G. Wang and H. Tang, [J. Math. Inequal. 
 - All functions with equality on the left. This part has a written proof only.
 
 **What an expert would find routine.** The numbers 1, a₂, a₃, … are the moments of a probability measure, and the matrix is the classical Toeplitz matrix of these moments. Once this is said, the conjecture takes three lines. It may be known to experts.
-The second part combines three known results: the theorem of Brickman and coauthors in the table, the positivity of the matrix of moments, and Oppenheim's inequality. A first version of this text did not know the theorem of Brickman and coauthors. A review session of this project pointed it out.
+The second part combines three known results: the theorem of Brickman and coauthors in the table, the positivity of the matrix of moments, and Oppenheim's inequality. For convex functions it also uses the theorem of Marx and Strohhäcker. A first version of this text did not know the theorem of Brickman and coauthors. A review session of this project pointed it out.
 
 ## Search and its limits
 

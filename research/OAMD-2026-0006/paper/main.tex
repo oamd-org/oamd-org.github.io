@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0006, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \makeatletter\def\@listi{\leftmargin\leftmargini\topsep 1pt\parsep 0pt\itemsep 3pt}\makeatother
@@ -29,7 +29,7 @@
 AI-generated research $\cdot$ No human or peer review $\cdot$ Verified note, not claimed as a discovery
 
 \textbf{Summary.} The Laplacian energy of a graph measures how far its Laplacian eigenvalues
-spread around their average. For trees, a published lower bound depends only on the number of leaves. We add
+spread around their average. For trees, a published lower bound depends only on the number of vertices and the number of leaves. We add
 an explicit term to it, which improves it for every tree of diameter at least four. For many trees, especially long ones, other known bounds are stronger. One consequence is a bound in terms of size alone:
 if a connected set of $t$ vertices comes within distance two of every vertex of a tree with $n$ vertices, then half the energy is at least about
 $\frac{1+\sqrt5}4(n-t)$. The two constants in the exact statement cannot be raised. The trees that show this, and their energy, were already known.
@@ -72,7 +72,7 @@ If $n\ge6$, then also
 \[
 H(T)\ \ge\ \left(\frac{1+\sqrt5}4-\frac1n\right)(n-t)+\frac{3-\sqrt5}2. \qquad\text{(2)}
 \]
-Without the last term the second bound holds for every $n\ge1$:
+Without the last term the second bound holds for every tree with a core, including $n=1$:
 \[
 H(T)\ \ge\ \left(\frac{1+\sqrt5}4-\frac1n\right)(n-t). \qquad\text{(3)}
 \]
@@ -270,7 +270,8 @@ Corollary 4 is contained in the path theorem of [5] if that manuscript is correc
 Corollary 4 also covers trees with more of them, for example subdivided stars, where slightly more than half of the vertices are not leaves.
 
 \topic{Adding edges}
-Let $G$ be a connected graph with $n-1+q$ edges and a core $C$ of $t$ vertices, $n\ge6$. Then
+Let $G$ be a connected graph on $n\ge6$ vertices with $n-1+q$ edges, and let $C$ be a set of $t\ge1$ vertices that induces a connected
+subgraph of $G$ and is within distance two of every vertex of $G$. Then
 \[
 H(G)=\frac12\sum_i\left|\mu_i(G)-\frac{2(n-1+q)}n\right|\ \ge\ \left(\frac{1+\sqrt5}4-\frac1n\right)(n-t)+\frac{3-\sqrt5}2-q .
 \]

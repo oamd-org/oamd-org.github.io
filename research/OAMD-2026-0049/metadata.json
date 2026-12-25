@@ -1,7 +1,21 @@
 {
   "id": "OAMD-2026-0049",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 3 said that the constant of Theorem 1 is attained in every degree and cited Eriksson's Theorem 1.4(4) for it, but gave no proof except in the example of degree eight. A short proof that the symmetric point is critical is now given, and Lean checks in every even degree from six on that this point attains the constant.",
+        "The headline formula did not say that the middle value occurs once. It says so now. The theorems always had their conditions.",
+        "The list of formal statements said that nothing in the Lean files covers a middle value that occurs more than 2k-2 times in degree eight and higher. This was not true. The files prove the signs of the slopes, the slope formula and the case in which the middle value is zero for these points too. Only the inequality is not proved there.",
+        "Section 5 now says what a quotient means where its denominator is zero, and Section 3 repeats Eriksson's short proof that a point whose middle value occurs more than once is never a minimum.",
+        "No theorem and no step of the proofs changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "Hunter's problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails",
@@ -41,5 +55,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "931d2ce4ef255cd7"
+  "content_digest": "634784d031e946a3"
 }

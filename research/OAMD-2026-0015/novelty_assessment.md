@@ -13,8 +13,8 @@ relevant sections of version 1.
   Our result does not affect it.
 - **Question 4.** Does (6) hold for every graph without an induced four-cycle? The authors write that
   they know of no violation. Our answer is no.
-- **The last section.** It states a weaker bound for 3-Leray clique complexes. Our graphs have 3-Leray
-  clique complexes and satisfy that bound.
+- **The last section.** It states a weaker bound for graphs without induced four-cycles whose clique complex is 3-Leray.
+  Our graphs are of this kind and satisfy that bound.
 - **After Theorem 20.** The authors say that they do not know whether (6) survives gluing along a clique
   with an arbitrary graph without induced four-cycles, or adding universal vertices. Our remark on
   gluing settles only a literal reading of the first of these, for a trivial reason.

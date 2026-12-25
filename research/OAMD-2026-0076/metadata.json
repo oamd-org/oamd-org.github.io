@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0076",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -10,6 +10,15 @@
       "changes": [
         "The value for k = 1 was credited to a paper of 2017. That paper credits it to the AIM group (2008), and the text now says so.",
         "The existence of real symmetric matrices with prescribed eigenvalues and a given graph is now also credited to Monfared and Shader. The text said that the preprint of Abiad and others began the study of these numbers. It now says the systematic study.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 10 quotes a computation from our study OAMD-2026-0024, on a simpler bound for grids. We had left out the condition that the grid has at least as many layers as the graph H has vertices. Without it the sentence was false: for three vertices, two layers and k = 1 the bound is 2 and not 3. The sentence now gives the whole range, 2 ≤ n ≤ 14, n ≤ ℓ ≤ 33 and 1 ≤ k < ℓ. The page on earlier work had the same gap and is corrected too.",
+        "The summary of the text now says that k is at least 1. The theorems always said so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -44,5 +53,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "43601cd08ad1d33c"
+  "content_digest": "123c79ad201a726a"
 }

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0080",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,18 @@
         "Two parts of the result were implied by known work that the text did not name. The inequality at the end of Step 3 follows in a few lines from a paper of Páles and Pasteczka (2019). For increasing concave functions with a finite limit at 0 the conjecture follows from results on Cesàro–Orlicz spaces, mainly by Kiwerski and Kolwicz (2018). Both are now credited. We found nothing that implies the conjecture as a whole.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary said that one direction was known and that we prove the other. It did not say that for some generating functions the other direction also followed from known results. The summary and Section 1 now say so. The credit itself was already in Section 8.",
+        "The section on limits said that the example in Section 3 shows that more is not true in general. This was false. The proof gives the Hardy property below every bound in the interval, not only below some bound. The section now says this and gives the argument. Lean did not check this remark. The example shows only that the property can fail on the whole interval.",
+        "The same section said that the proof gives no value for the bound. For quasi-arithmetic means every bound in the interval works, by a result of Pasteczka that the text already quoted. The sentence now says so.",
+        "Section 3 described the second operation of the proof wrongly. It keeps every L-th term and leaves out all others.",
+        "Section 8 now says more exactly what we add to a known inequality, and that the derivation of the known special case needs a short argument that we leave out.",
+        "One comment in the Lean file gave the wrong number of a theorem of the source. No theorem and no proof changed."
+      ]
     }
   ],
   "status": "published",
@@ -29,7 +41,7 @@
   "title": "Weak Hardy quasi-arithmetic means are Hardy means near zero",
   "field": "Real analysis",
   "one_line": "We prove a 2018 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
-  "summary": "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two properties differ. Pasteczka conjectured in 2018 that such a mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known. We prove the other, for all symmetric, monotone, repetition-invariant means.",
+  "summary": "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known, and for some generating functions the other followed from known results. We prove it for all symmetric, monotone, repetition-invariant means.",
   "topics": [
     "means",
     "hardy-inequality",
@@ -56,5 +68,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "15084acb75b07737"
+  "content_digest": "0b0a4fe1a81ff6fd"
 }

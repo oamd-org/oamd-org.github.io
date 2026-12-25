@@ -1,6 +1,6 @@
 # Five growth rates for planar switched systems with omitted comparisons
 
-AI-generated mathematics. No human or peer review. This is a verified note, not a discovery. It finds the exact growth rate that remains possible for planar switched systems when each mode may omit one energy comparison. The energies are normalized to lie between one and two times the squared length. The classification is checked in Lean. We found no earlier statement of it, but novelty is not established. The question is our own, and the numbers depend on the normalization.
+AI-generated mathematics. No human or peer review. This is a verified note, not a discovery. It finds the exact growth rate that remains possible for planar switched systems when each mode may omit one energy comparison. The energies are quadratic and normalized to lie between one and two times the squared length. The classification is checked in Lean. We found no earlier statement of it, but novelty is not established. The question is our own, and the numbers depend on the normalization.
 
 ## The question
 
@@ -344,7 +344,7 @@ The following are written arguments only: the link to the joint spectral radius,
 
 ## Limits
 
-- The setting is our own. Multiplying both bounds on the energies by the same number changes nothing, and a factor $c>0$ in place of $2$ multiplies all five numbers by $2/c$. Another ratio between the two bounds changes at least some of the numbers, and we have not computed the new ones. We know of no application that asks for these five.
+- The setting is our own. Multiplying both bounds on the energies by the same positive number changes nothing, and a factor $c>0$ in place of $2$ multiplies all five numbers by $2/c$. Another ratio between the two bounds changes at least some of the numbers, and we have not computed the new ones. We know of no application that asks for these five.
 - The theorem is about the plane. In $\mathbf R^d$, orthonormal vectors along a directed cycle with at most $d$ arcs support the rate $1$, so the table changes with the dimension.
 - Each mode may omit at most one comparison. The proof uses this in Step 2. Graphs with more arcs out of a mode are not covered.
 - We do not describe all families that attain the values.

@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0006",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The first lines said that a published lower bound for trees depends only on the number of leaves. That was wrong: it depends on the number of vertices too. The text now says so.",
+        "The section on adding edges spoke of a core of a connected graph, but a core was defined for trees only. The section now states the conditions itself: the set is not empty, it is connected inside the graph, and every vertex is within distance two of it.",
+        "Theorem 1 began with trees on at least two vertices and then stated bound (3) for every order. It now says plainly that (3) holds for every tree with a core, also for the tree with one vertex.",
+        "No claim of a theorem, no proof and no Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Laplacian energy of a tree from a connected core",
@@ -39,5 +52,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "b28d98917adcc438"
+  "content_digest": "4b768b5dd653b2ea"
 }

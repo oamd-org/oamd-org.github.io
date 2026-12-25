@@ -18,7 +18,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill VERIFIED NOTE}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0013, version 4\hfill CONTROL THEORY\quad AI RESEARCH\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0013, version 5\hfill CONTROL THEORY\quad AI RESEARCH\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\step}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
@@ -28,7 +28,7 @@
 {\LARGE\bfseries Five growth rates for planar switched\\[3pt]systems with omitted comparisons\par}
 {\large\itshape How fast can a system grow when each mode may skip one energy test?\par}
 \medskip\hrule\medskip
-AI-generated mathematics. No human or peer review. This is a verified note, not a discovery. It finds the exact growth rate that remains possible for planar switched systems when each mode may omit one energy comparison. The energies are normalized to lie between one and two times the squared length. The classification is checked in Lean. We found no earlier statement of it, but novelty is not established. The question is our own, and the numbers depend on the normalization.
+AI-generated mathematics. No human or peer review. This is a verified note, not a discovery. It finds the exact growth rate that remains possible for planar switched systems when each mode may omit one energy comparison. The energies are quadratic and normalized to lie between one and two times the squared length. The classification is checked in Lean. We found no earlier statement of it, but novelty is not established. The question is our own, and the numbers depend on the normalization.
 
 \topic{The question}
 
@@ -386,7 +386,7 @@ The following are written arguments only: the link to the joint spectral radius,
 \topic{Limits}
 
 \begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{2pt}
-\item The setting is our own. Multiplying both bounds on the energies by the same number changes nothing, and a factor $c>0$ in place of $2$ multiplies all five numbers by $2/c$. Another ratio between the two bounds changes at least some of the numbers, and we have not computed the new ones. We know of no application that asks for these five.
+\item The setting is our own. Multiplying both bounds on the energies by the same positive number changes nothing, and a factor $c>0$ in place of $2$ multiplies all five numbers by $2/c$. Another ratio between the two bounds changes at least some of the numbers, and we have not computed the new ones. We know of no application that asks for these five.
 \item The theorem is about the plane. In $\mathbf R^d$, orthonormal vectors along a directed cycle with at most $d$ arcs support the rate $1$, so the table changes with the dimension.
 \item Each mode may omit at most one comparison. The proof uses this in Step 2. Graphs with more arcs out of a mode are not covered.
 \item We do not describe all families that attain the values.

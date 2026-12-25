@@ -8,7 +8,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | The sets A_{j,i}(φ), the blocks D_j, the reciprocal multinomial coefficient, the sum Σ (Section 1) | [OAMD.SetTuples.merged](lean/Main.lean#L398) (line 398), [OAMD.SetTuples.block](lean/Main.lean#L172) (line 172), [OAMD.SetTuples.invMultinomial](lean/Main.lean#L176) (line 176), [OAMD.SetTuples.weight](lean/Main.lean#L179) (line 179), [OAMD.SetTuples.tupleSum](lean/Main.lean#L404) (line 404) |
 | **Theorem A**, first inequality in (2) | [OAMD.SetTuples.tupleSum_le](lean/Main.lean#L662) (line 662) |
 | **Theorem A**, the bound 1/2 | [OAMD.SetTuples.tupleSum_le_half](lean/Main.lean#L690) (line 690) |
-| Σ < 1/2 for m ≥ 4 | [OAMD.SetTuples.tupleSum_lt_half](lean/Main.lean#L699) (line 699) |
+| Σ < 1/2 for t ≥ 3 and m ≥ 4 | [OAMD.SetTuples.tupleSum_lt_half](lean/Main.lean#L699) (line 699) |
 | **Theorem B**, part: for t ≥ 3, Σ = 1/2 forces t = m = 3 | [OAMD.SetTuples.eq_half_only](lean/Main.lean#L708) (line 708) |
 | **Theorem B**, part: the six permutations form a Bollobás (3,3)-tuple with Σ = 1/2 (Section 3) | [OAMD.SetTuples.perms_tuple](lean/Main.lean#L724) (line 724), [OAMD.SetTuples.perms_sum](lean/Main.lean#L726) (line 726) |
 | Theorem A restated without the definitions of this study | [audit_bound](lean/Audit.lean#L10) (line 10) |
@@ -34,9 +34,9 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
-- **The rest of Theorem B**: that k = 3 when Σ = 1/2, and that the six permutations are the only example with this value. This has a **written proof only** (Section 5).
+- **The rest of Theorem B**: that for t ≥ 3 the value Σ = 1/2 forces k = 3, and that the six permutations are the only example with t ≥ 3 and this value. This has a **written proof only** (Section 5).
 - The values 13/30, 2/35035 and 1/1401400 in Section 3. The program `tests/check.py` computes them with exact fractions.
 - The short argument at the end of Section 4 that equality fails. Its conclusion Σ < 1 also follows from Theorem A, which Lean checks.
-- That (5) is strict for m ≥ 4, the maximum for k = t = m (both in Section 8), and that Σ tends to 0. These follow from the written text in a few lines.
+- That (5) is strict for m ≥ 4, the maximum for k = t = m (both in Section 8), and that for t ≥ 3 the sum Σ tends to 0 when m grows. These follow from the written text in a few lines.
 - That the formal definitions match the wording of the source. AI systems compared them with the source. No human has.
 - Novelty, credit and the text itself.

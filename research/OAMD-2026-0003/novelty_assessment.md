@@ -125,7 +125,11 @@ the cut. The necessity half of our split test applies that argument to every typ
 add is the use of all types together and the choice of block sizes, which gives the exact
 minimum. The [cut-edge correspondence](https://arxiv.org/pdf/1504.04274)
 of Bahmanian and Šajna and [compatible partition trees](https://arxiv.org/pdf/1405.2225v1#page=9)
-of Huber and coauthors provide structural precedents.
+of Huber and coauthors provide structural precedents. The tree in our proof is a case of a more
+general theorem. A split is a minimum cut of a connected hypergraph that one edge can disconnect.
+Cunningham, Cheng, and Fleiner and Jordán describe all minimum cuts of any hypergraph by a
+tree-like hypergraph. We read this in [Chekuri and Xu, Section 4.6](https://arxiv.org/pdf/1607.08682),
+not in the original papers. That theorem does not count types or sizes, so it gives neither the threshold nor the maximum.
 
 For ordinary graphs the crossing argument goes back at least to Tuza,
 [C4-saturated graphs of minimum size](http://dml.cz/dmlcz/701810) (1989), Proposition 2(b): a connected

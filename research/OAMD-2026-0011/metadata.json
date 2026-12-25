@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0011",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -28,6 +28,17 @@
         "The text said that the example of the source is not stationary because its two terms have different innovation variances. The two terms are equal. What is not stationary is the terms together with the information about them, because nothing is known at the start. The text now says this.",
         "Section 1 used this example a second time without naming its source. It now does.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The subtitle of the PDF said that the factor two is never needed at a fixed length. This is false without the condition that the whole past is known, as the first example in Section 1 shows. The subtitle now has the condition. Section 3 said that no process reaches the limit. This too is true only under our assumptions, and the text now says so.",
+        "Section 1 now has a second warning example. A stationary Markov chain with two states can come as close to the factor two as one likes, if the first copy is drawn without use of the state at time 0. Section 2 now says which information we use for Markov chains.",
+        "The first comment in the Lean file Audit.lean said that only the last section uses definitions of this study. Four statements before it use them too. The comment and the page on Lean now say which, and the end of the file writes out two more of these definitions. No Lean theorem and no Lean proof changed.",
+        "Section 11 said that a smaller factor may hold for reversible chains. Our later study OAMD-2026-0064 shows that one does. The text now says this.",
+        "No theorem and no proof changed."
       ]
     }
   ],
@@ -68,5 +79,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "f8b8063bd4b3c82f"
+  "content_digest": "d8696cc8e31cda32"
 }

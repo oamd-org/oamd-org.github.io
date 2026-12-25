@@ -70,8 +70,8 @@ special sets of binomials, always identifying a binomial with its negative. We n
   $i\ne j$. The circuit of $\{a_i,a_j\}$ has degree $\operatorname{lcm}(a_i,a_j)$.
 - **Markov bases**: binomial generating sets of $I_A$ that are minimal for inclusion. The
   **universal Markov basis** $\mathcal M_A$ is the union of all Markov bases.
-- **Graver basis** $\mathrm{Gr}_A$: the **primitive** binomials. A binomial $x^u-x^v\in I_A$ is
-  primitive if no other binomial $x^{u'}-x^{v'}\in I_A$ has $x^{u'}\mid x^u$ and $x^{v'}\mid x^v$.
+- **Graver basis** $\mathrm{Gr}_A$: the **primitive** binomials. A nonzero binomial $x^u-x^v\in I_A$ is
+  primitive if no other nonzero binomial $x^{u'}-x^{v'}\in I_A$ has $x^{u'}\mid x^u$ and $x^{v'}\mid x^v$.
 - **Universal Gröbner basis** $\mathcal U_A$: the union of all reduced Gröbner bases of $I_A$.
 - **Betti degrees** $\operatorname{Betti}(A)$: the degrees of the elements of any minimal
   homogeneous generating set of $I_A$.
@@ -234,7 +234,7 @@ reaches $360$, so (T) fails and $A$ is not universally free.
 
 ### 4.1 Two elementary facts
 
-**Lemma 1 (distributivity).** For positive integers $a$ and a finite set $T$,
+**Lemma 1 (distributivity).** For a positive integer $a$ and a nonempty finite set $T$ of positive integers,
 $\operatorname{lcm}(a,\gcd T)=\gcd_{t\in T}\operatorname{lcm}(a,t)$.
 
 *Proof.* For a prime $p$ let $v_p$ be the exponent of $p$. Then
@@ -380,8 +380,8 @@ on $P_1$. For a general common multiple $N=kM$, apply the case just proved $k$ t
 remove from $u$ a piece of degree $M$. The difference of degrees stays a positive multiple of $M$
 until $k$ pieces are found. $\square$
 
-The computer check in `tests/` found the conclusion of Lemma 4 true on 150 random universally free
-sets. The hypothesis matters: the lemma fails for $P=\{4,6,9\}$, which is not universally free, and
+The computer check in `tests/` found the conclusion of Lemma 4 true in 150 random runs. In 144 of them the
+set has two elements and in 6 it has three, so this is only a light test. The hypothesis matters: the lemma fails for $P=\{4,6,9\}$, which is not universally free, and
 $N=36$. Take $u$ to be six $4$s and two $9$s, of degree $42$, and $v$ to be one $6$. No part of $u$ has
 degree $36$.
 
@@ -541,6 +541,7 @@ two elements.
 
 The following are **written only**:
 
+- The converse direction of Lemma 2, from divisibility at every centre to (T). No later proof uses it.
 - Lemma 3, which identifies Lean's `Markov` with the universal Markov basis, the union of all
   minimal binomial generating sets. Lean's theorem is about the fibre-graph form.
 - Lemma 5(3), the equality $\mathcal U_A=\mathcal C_A$ and the statement on initial ideals.
@@ -549,11 +550,13 @@ The following are **written only**:
   also cites $\mathcal F_1\subseteq\mathcal F_4$ and $\mathcal F_2\subseteq\mathcal F_3$ from
   [1, Proposition 5.3].
 
-The computer checks in `tests/` are exact but cover finitely many cases. They compare (UF) over
-all arrangements, (T), the gluing condition and the fibre test for "every circuit lies in
-$\mathcal M_A$" on 900 random minimal generating sets with three to five elements. The fibre test
-was run on 213 of them. They also check Lemma 4 on 150 random universally free sets, the
-implication of Theorem B on 328 four-element sets, and the count $170$ of Section 3.
+The computer checks in `tests/` are exact but cover finitely many cases. The samples are random and
+contain repetitions. The checks compare (UF) over all arrangements, (T), the gluing condition and the
+fibre test for "every circuit lies in $\mathcal M_A$" in 900 runs on minimal generating sets with three
+to five elements (892 different sets). The fibre test was part of 213 of these runs (208 different
+sets). They also check Lemma 4 in 150 runs, 144 of them on two-element sets, the implication of
+Theorem B in 328 runs (198 different four-element sets), and the count $170$ for $\mathcal M_A$ in
+Section 3. They do not compute a Graver basis.
 
 ## 6. Prior work and credit
 

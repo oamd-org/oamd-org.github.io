@@ -3,7 +3,7 @@
 AI-generated research · Verified note, no discovery claimed · No human or peer review
 
 **Summary.** Start with four numbers and keep adding a new one: the largest of the last three and zero, minus the one before them. Two quantities were known that never change along
-such a sequence. Linero Bas, Mañosa and Nieves Roldán left open whether there is a third one, independent of the two. Zixuan He announced on 4 December 2026 that there is. The abstract of that record gives the value of the third quantity on the key region of starting values, its continuity
+such a sequence. Linero Bas, Mañosa and Nieves Roldán left open whether there is a third one, independent of the two. Zixuan He announced on 4 December 2026 that there is. The abstract of that record gives the value of the third quantity inside the key region of starting values, its continuity
 there, and the density argument behind part (c) below. Zenodo removed the record on 18 December 2026. We read the abstract in the DataCite database, not the full text. **We do not claim the discovery that a third quantity exists.** This note adds a closed formula that is continuous for all starting values, the explicit statement
 with proof that on the key region no continuous conserved quantity is independent of the three, and a check of both in Lean.
 
@@ -73,12 +73,12 @@ $$
 Consequently $V_1,V_2,V_3,H$ are not independent on any nonempty open subset of $R$.
 
 **What "independent" means here.** We call continuous functions $U_1,\dots,U_k$ independent on an open set $W$ if $(U_1,\dots,U_k)$ maps every nonempty open subset of $W$ onto a set that contains an open ball of $\mathbb R^k$. Then no equation
-between them holds on any part of $W$, except one that is trivial on such a ball. For functions that are linear on $W$ this is the same as having rank $k$.
+between them holds on any nonempty open part of $W$, except one that is trivial on such a ball. For functions that are linear on $W$ this is the same as having rank $k$.
 
 **What "no fourth" means here.** By (c), each point of $R$ satisfies one of two equations $H=g(V_1,V_2,V_3)$ and $H=g'(V_1,V_2,V_3)$, with continuous functions $g,g'$ that depend only on $H$. So the values of $(V_1,V_2,V_3,H)$ on $R$ lie on two
 graphs and contain no ball of $\mathbb R^4$. Three limits of this statement matter.
 
-- It is about the region $R$ only, with the variables in the order given above. It does not say that $F$ has "exactly three" independent first integrals on all of $\mathbb R^4$. In the open set $x>y>z>w>0$ every sequence has period 11, and near each point of it there are four independent continuous first integrals (Section 7).
+- It is about the region $R$ only, with the variables in the order given above, and about first integrals $H$ that are continuous on the whole space. In [1] a first integral may be defined on an open set only, and the integral of [2] is not continuous everywhere (Section 7). Further integrals of that kind are not covered. The statement also does not say that $F$ has "exactly three" independent first integrals on all of $\mathbb R^4$. In the open set $x>y>z>w>0$ every sequence has period 11, and near each point of it there are four independent continuous first integrals (Section 7).
 - It needs the formulas, not only the fact that $H$ does not depend on $y$. There are continuous maps from an interval onto a four-dimensional cube. The four coordinates of such a map, applied to a bounded function of $V_1$, are four continuous first integrals whose joint values fill a cube. What we exclude is a continuous $H$ that is
   independent of $V_1,V_2,V_3$ together. If four first integrals are locally Lipschitz, for instance piecewise linear, then they are never independent on a nonempty open subset of $R$, because there they are locally Lipschitz functions of the three variables $x,z,w$.
 - We do not say that $H$ is a single function of $V_1,V_2,V_3$ on all of $R$. If $z\ne x-w$, the points with $(x,z,w)$ and $(x,\,x-w,\,x-z)$ have the same $V_1,V_2,V_3$ and lie in different halves of $R$. For example, $(5,2,1,3)$ and $(5,3,2,4)$ both have the values $5,7,2$, but they lie on different orbits.
@@ -155,12 +155,12 @@ A(t)=H(x,z,w,t)\quad(0\le t\le w),\qquad B(t)=H(x,t,z,w)\quad(z\le t\le x).
 $$
 $H$ is constant along a sequence. Computing explicit stretches of the sequence gives four relations:
 
-1. $B(t)=A(t)$ for $z\le t\le w$, after 22 steps.
+1. $B(t)=A(t)$ for $z\le t\le w$, after 22 steps: the state $(x,t,z,w)$ becomes $(x,z,w+z-t,w)$ after 11 steps and $(x,z,w,t)$ after 11 more.
 2. $A(t)=A(t-c)$ for $c\le t\le w$, after 11 steps.
 3. $A(t)=B(x+t-c)$ for $0\le t\le c$, after 10 steps.
 4. $B(t)=B(t-c)$ for $w\le t\le x$, after 11 steps.
 
-These stretches are combinations of the transitions in Table 1 of [1], which is taken from [6]. The abstract of [2] lists the same steps.
+In each relation the state on the left becomes the state on the right after the stated number of steps of $F$; for example, in relation 3 the state $(x,z,w,t)$ becomes $(x,x+t-c,z,w)$. These stretches are combinations of the transitions in Table 1 of [1], which is taken from [6]. The abstract of [2] lists the same steps.
 
 By relation 2, $A(0)=A(c)$, and there is a continuous function $Q$ on the real line with period $c$ that agrees with $A$ on $[0,w]$. By relations 1 and 4, $B=Q$ on $[z,x]$. For $0\le t\le c$ relation 3 now says
 $Q(t)=Q(x+t-c)=Q(x+t)$. As $Q$ has period $c$, this holds for all $t$. So $Q$ has the two periods $c$ and $x$.
@@ -202,7 +202,7 @@ The Lean 4 proof is in the namespace `OAMD.MaxFour`. It covers
 - the invariance of $V_1$, $V_2$ and $V_3$ (`V1_invariant`, `V2_invariant`, `V3_invariant`) and the continuity of $V_3$ (`V3_continuous`),
 - the failure of ten blocks at $(90,100,40,0)$ (`ten_not_enough`),
 - the values on $R$ (`V1_value`, `V2_value`, `V3_value`) and the image of $R_1$ under the three integrals (`image_open_piece`, `independent`),
-- part (c): $H$ does not depend on $y$ (`no_fourth`), the two formulas (`function_of_three`, `function_of_three'`), and the statement that the values of $(V_1,V_2,V_3,H)$ on $R$ contain no open set (`no_independent_fourth`),
+- part (c): $H$ does not depend on $y$ (`no_fourth`), the two formulas (`function_of_three`, `function_of_three'`), and the statement that the values of $(V_1,V_2,V_3,H)$ on $R$ contain no nonempty open set (`no_independent_fourth`),
 - the period 11 of the decreasing starts (`decreasing_periodic`).
 
 Parts of this were already proved in Lean by others. The repository *formal-papers-2023* of Google DeepMind contains an AI-generated formalisation of [1], with the invariance of $V_1$ and $V_2$, their independence, the period 11 of decreasing starts and Theorem A [8]. We read its description, not its proofs. The description
@@ -217,9 +217,9 @@ the relations in Section 6 and the examples in exact arithmetic on random and ha
 
 - **The existence of a third independent first integral was announced by Zixuan He on 4 December 2026 [2].** He's integral is minus the lower limit of the sequence. He's abstract gives its value $\max\{x-w,z\}$, its continuity along the orbits of the open cell $0<z<y<w<x$, and the dense return map that also yields the first sentence of our part (c).
   Our $V_3$ agrees with He's integral on that cell and its orbits.
-- The return map itself is due to Linero Bas, Mañosa and Nieves Roldán. Section 3 of [1] shows that $x,z,w$ are unchanged each time a sequence returns to $R$ and that the second entry moves by $x$ minus a multiple of $w-z$. The proof of Theorem A in [1] uses the density of these values. The table of transitions is from [6].
+- The return map itself is due to Linero Bas, Mañosa and Nieves Roldán. Section 3 of [1] follows a start in $R$ with $z<w$ to a later state in $R$ with the same $x,z,w$, and shows that the second entry has then moved by $x$ minus a multiple of $w-z$. If $z=0$ or $x=w$, the sequence can also meet $R$ in between with other values of $z$ and $w$: $(5,2,0,3)$ reaches $(5,4,2,5)$ after 8 steps. The proof of Theorem A in [1] uses the density of these values. The table of transitions is from [6].
 - On $R$ the number $\max\{z,x-w\}$ is also in Theorem A of [1], as the lower end of the interval of accumulation with the opposite sign.
-- The recurrence was studied before [1], in particular in [3] and [6]. The integral $V_2$, the question and the guess of three are in [1].
+- The recurrence was studied before [1], in particular in [3], in [6] and by M. Csörnyei and M. Laczkovich (Monatshefte für Mathematik 132 (2001), 215–236, known to us through [1]), to whom [1] credits the proof that every sequence is bounded. The integral $V_2$, the question and the guess of three are in [1].
 - An expert would find the proofs here routine once $V_3$ is written down.
 - As far as we found, the following is new: the formula for $V_3$ as a maximum over eleven blocks, which is a continuous first integral on all of $\mathbb R^4$; the explicit statement that on $R$ no continuous first integral is independent of the three; and Lean proofs of both. We searched the web, the arXiv, Zenodo, DataCite and GitHub on 25 December 2026. Novelty is not established, and the full text of [2]
   is not available to compare.

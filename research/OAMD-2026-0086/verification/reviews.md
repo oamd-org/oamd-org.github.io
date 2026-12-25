@@ -1,8 +1,12 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it.
-The review of the mathematics ran on Claude Opus 5.5, and The independent proof ran on Claude Opus 5.5, and the other review ran on Claude Opus 5.6.
+Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
+The review of the mathematics ran mostly on Claude Opus 5.5, and the independent proof ran on Claude Opus 5.5, and the other review ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
+`revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
+re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
@@ -10,7 +14,7 @@ This session derived the theorem again step by step, expanded both inequalities 
 
 ## Earlier work
 
-This session found no earlier proof of three of the conjectures. It read the abstract of a paper of 2016 that says it confirms another one, so the study claims nothing new there. It added credit for a theorem of 1999 behind the last step, and named a related paper of 2015 of which only the abstract could be read.
+For version 1 this session found no earlier proof of three of the conjectures. That was wrong: Kulenović and Mehuljić had proved all five in 2012. Another session found their paper, and the study has been a note since version 2. This session had also read the abstract of a paper of 2016 that says it confirms another one. It added credit for a theorem of 1999 behind the last step, and named a related paper of 2015 of which only the abstract could be read.
 
 ## Independent re-derivation
 

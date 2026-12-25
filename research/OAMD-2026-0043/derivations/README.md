@@ -4,9 +4,9 @@ AI-generated mathematics. No human or peer review. This is a verified note: Theo
 
 ## 1. The question
 
-A sensor sends $n$ readings of a signal one after another. A burst wipes out $L$ readings in a row, and the receiver puts zeros in their place. If the number of readings is $kL+b$, then $k$ separate bursts can remove everything except $b$ readings. If $b$ is smaller than the dimension $d$ of the signal, a simple count then shows that for some burst and some signal the error is at least $1/k$ of the size of the signal. If bursts are not too short, $L\ge d$, and the readings may have different strengths, a good design does no more damage than that.
+A sensor sends $n$ readings of a signal one after another. The receiver adds up the readings, each times its measuring vector, and without losses this sum is the signal (a Parseval frame, Section 2). A burst wipes out $L$ readings in a row, and the receiver puts zeros in their place. Bursts are cyclic: a burst may run past the last reading and continue with the first. If the number of readings is $kL+b$, then $k$ separate bursts can remove everything except $b$ readings. If $b$ is smaller than the dimension $d$ of the signal, a simple count then shows that for some burst and some signal the error is at least $1/k$ of the size of the signal. If bursts are not too short, $L\ge d$, and the readings may have different strengths, a good design does no more damage than that.
 
-What if every reading must have the same strength, as with identical sensors or a fixed transmission power? We show that for $1\le b<k$ and $b<d$ the value $1/k$ can then never be reached. How large is the unavoidable extra damage? For $b=1$ we find it to leading order.
+What if every reading must have the same strength, as with identical sensors or a fixed transmission power? We show that for $1\le b<k$ and $b<d$ the value $1/k$ can then never be reached. How large is the unavoidable extra damage? For $b=1$, with $d$ and $k$ fixed and $L\to\infty$, we find it to leading order.
 
 The question is our own. We did not find it posed in a paper. It continues our note [OAMD-2026-0009](https://oamd-org.github.io/research/OAMD-2026-0009/) [1], which finds the exact optimum for signals in the plane.
 
@@ -20,7 +20,7 @@ If all lengths are equal, the value $d/n$ is forced by taking traces. The readin
 $$
 W_i=\sum_{j=0}^{L-1}v_{i+j}v_{i+j}^T .
 $$
-The **worst burst error** is $E=\max_i\|W_i\|$, where $\|W_i\|$ is the largest eigenvalue of $W_i$. Equivalently, $E$ is the smallest number with $\sum_{j<L}\langle v_{i+j},x\rangle^2\le E|x|^2$ for all $i$ and $x$. We write $E_*$ for the smallest $E$ over all equal-norm Parseval frames with the given $n$, $L$ and $d$.
+The **worst burst error** is $E=\max_i\|W_i\|$, where $\|W_i\|$ is the largest eigenvalue of $W_i$. Equivalently, $E$ is the smallest number with $\sum_{j<L}\langle v_{i+j},x\rangle^2\le E|x|^2$ for all $i$ and $x$. We write $E_*$ for the smallest $E$ over all equal-norm Parseval frames with the given $n$, $L$ and $d$, where $n\ge d$.
 
 Throughout, $n=kL+b$ with integers $k,L,b\ge1$.
 
@@ -48,6 +48,8 @@ A real harmonic frame, described in Section 8, attains this limit.
 So, for fixed $d$ and $k$, the extra damage is of exact order $n^{-3}$ for one extra reading, but for two extra readings, $d=3$ and fixed $k\ge3$, no lower bound of the form constant times $n^{-3}$ can hold for all $L$.
 
 The condition $b<k$ in Theorem 1 cannot simply be dropped. If $b=k<d\le L+1$, take an equal-norm Parseval frame with $L+1$ vectors, scale it by $1/\sqrt k$ and repeat it $k$ times. A burst misses exactly one vector of a period, so it has error $\frac1k$ when $d\ge2$. Here $n=kL+k$.
+
+Bursts that run past the end cannot be left out either. Let $d=2$, $k=2$, $L=3$ and $n=7$, so that $b=1$. Put $p=(1,0)$, $q=\frac1{\sqrt8}(1,\sqrt7)$ and $q'=\frac1{\sqrt8}(1,-\sqrt7)$. The list $p,q,q',p,q,q',p$, multiplied by $\sqrt{2/7}$, is an equal-norm Parseval frame. Each of the five bursts that stay inside the list contains $p,q,q'$ once and has error exactly $\frac12$. The two bursts that run past the end have error about $0.631$.
 
 ## 3. A worked example
 
@@ -91,12 +93,12 @@ x_{i+L}\le x_i+\sqrt{\tau t_i}+\sqrt{\tau t_{i+1}}\le x_i+2\sqrt{t_{i+1}}+\sqrt\
 $$
 Hence $x_{i+L}\le R\,(x_i+2\sqrt{t_{i+1}})$.
 
-**Step 2. From one block to the block before it.** Let $Q_j=\eta|z|^2+\sum_{a<b}x_{j+a}^2$. By (b), each of $t_{j+b},t_{j+b+L},\dots,t_{j+b+(k-1)L}$ is at most $Q_j$. Start at position $j+b-1$, where $x_{j+b-1}\le\sqrt{Q_j}$, and take $k$ steps of length $L$. By induction, after $m$ steps the value is at most $(2m+1)R^m\sqrt{Q_j}$. After $k$ steps the position is $j+b-1+kL\equiv j-1$. So $x_{j-1}^2\le(2k+1)^2R^{2k}Q_j$, and therefore
+**Step 2. From one block to the block before it.** Let $Q_j=\eta|z|^2+\sum_{a<b}x_{j+a}^2$. Here $\eta\ge0$, because $E\ge\frac1k$ by Section 4. By (b), each of $t_{j+b},t_{j+b+L},\dots,t_{j+b+(k-1)L}$ is at most $Q_j$. Start at position $j+b-1$, where $x_{j+b-1}\le\sqrt{Q_j}$, and take $k$ steps of length $L$. By induction, after $m$ steps the value is at most $(2m+1)R^m\sqrt{Q_j}$. After $k$ steps the position is $j+b-1+kL\equiv j-1$. So $x_{j-1}^2\le(2k+1)^2R^{2k}Q_j$, and therefore
 $$
 Q_{j-1}\le Q_j+x_{j-1}^2\le G\,Q_j,\qquad G=1+(2k+1)^2R^{2k}.
 $$
 
-**Step 3. Once around.** Since $b<d$, there is a $z\ne0$ orthogonal to $u_0,\dots,u_{b-1}$. For this $z$ we have $Q_0=\eta|z|^2$, and (b) shows $\eta\ge0$. Going backwards around the circle, $x_i^2\le G^n\eta|z|^2$ for every $i$. The Parseval condition says $\sum_ix_i^2=\frac nd|z|^2$. So $\frac nd\le nG^n\eta$, which is
+**Step 3. Once around.** Since $b<d$, there is a $z\ne0$ orthogonal to $u_0,\dots,u_{b-1}$. For this $z$ we have $Q_0=\eta|z|^2$. Going backwards around the circle, $x_i^2\le G^n\eta|z|^2$ for every $i$. The Parseval condition says $\sum_ix_i^2=\frac nd|z|^2$. So $\frac nd\le nG^n\eta$, which is
 $$
 kE-1\ \ge\ \frac1{n\,G^n}.
 $$
@@ -153,7 +155,7 @@ because $E-\frac1k=\frac{d\eta}{kn}$. Constants in $O(\cdot)$ depend only on $d$
 $$
 \sum_{i=s}^{s+k-1}S_i=w_sw_s^T+\eta I,\qquad \operatorname{tr}S_i=\tau=\frac{1+d\eta}k .
 $$
-Let $z$ be a unit vector orthogonal to $w_s$. Step 1 of Section 6, with $x_i=0$ and $t_{i+1}\le\eta$, gives $|\langle w_{s+1},z\rangle|=O(h)$. So $|w_{s+1}-w_s|=O(h)$.
+Let $z$ be a unit vector orthogonal to $w_s$. Step 1 of Section 6, with $x_i=0$ and $t_{i+1}\le\eta$, gives $|\langle w_{s+1},z\rangle|=O(h)$. The number $R$ there stays bounded, because $\tau\to\frac1k\le\frac12$. So $|w_{s+1}-w_s|=O(h)$.
 
 **Step 2. The slacks look like averages.** Let $s\le i\le s+k-1$. Then $S_i\preceq w_sw_s^T+\eta I$, meaning that the difference is positive semidefinite. So $S_i$ has trace at most $(d-1)\eta$ on the space orthogonal to $w_s$, and $\alpha=\langle w_s,S_iw_s\rangle$ satisfies $\frac1k-O(\eta)\le\alpha\le\frac{1+d\eta}k$. For a unit vector $z\perp w_s$, Cauchy–Schwarz gives $\langle z,S_iw_s\rangle^2\le\alpha\langle z,S_iz\rangle$. Adding over $i$,
 $$
@@ -233,11 +235,11 @@ For comparison, the computation of Section 8 with $\sin(2(a-a')x)$ in the numera
 
 Lean checks Theorems 1, 2 and 3. The formal statements speak about periodic lists of vectors with real coordinates and equal squared lengths, for which $\sum_i\langle v_i,x\rangle^2=|x|^2$ for all $x$. Theorem 1 is stated as: some burst and some signal $x$ satisfy $\sum_{j<L}\langle v_{i+j},x\rangle^2>\frac1k|x|^2$. Theorems 2 and 3 are stated for every number $E$ that satisfies $\sum_{j<L}\langle v_{i+j},x\rangle^2\le E|x|^2$ for all bursts and signals. The frequency estimate used for Theorem 3 is included, with the Lean proof written for [1]. That the bound in Theorem 3 is the exact optimum for $d=2$ is checked in the Lean files of [1], not here.
 
-The following parts are written arguments only: the standard fact that the smallest such $E$ is the largest of the norms $\|W_i\|$, that $\sum_iv_iv_i^T=I$ means the same as $\sum_i\langle v_i,x\rangle^2=|x|^2$ for all $x$, the example with $b=k$ in Section 2, the worked example, Section 4, the last paragraph of Section 7 (common factors, $L=1$ and $L=n-1$), and all of Theorems 4 and 5. A program checks the formulas numerically for selected sizes. That is an illustration and not a proof.
+The following parts are written arguments only: the standard fact that the smallest such $E$ is the largest of the norms $\|W_i\|$, that $\sum_iv_iv_i^T=I$ means the same as $\sum_i\langle v_i,x\rangle^2=|x|^2$ for all $x$, the two examples at the end of Section 2, the worked example, Section 4, the last paragraph of Section 7 (common factors, $L=1$ and $L=n-1$), and all of Theorems 4 and 5. A program checks the formulas numerically for selected sizes. That is an illustration and not a proof.
 
 ## 11. Prior work and credit
 
-**The model.** Replacing lost readings by zero and measuring the worst error by an operator norm goes back at least to Holmes and Paulsen [5], which we know through [2], and Bodmann and Paulsen [4], for lost readings in arbitrary positions. Kalra [3] defines burst errors in this sense in Section 6 and notes that for equiangular cyclic frames the norm of the burst error does not depend on where the burst starts (Proposition 6.2). Singh's dissertation [2] studies cyclic bursts in Chapter 2. It mentions the operator norm as the measure for the worst input (PDF page 26) and then works with the mean-square error. We found no lower bound for the worst burst error there.
+**The model.** Replacing lost readings by zero and measuring the worst error by an operator norm goes back at least to Holmes and Paulsen [5], which we know through [2], and Bodmann and Paulsen [4], for lost readings in arbitrary positions. Kalra [3] uses this measure for bursts in Section 6. There a burst is a set of consecutive positions and does not run past the end of the list. For equiangular cyclic frames the norm of the burst error does not depend on where the burst starts (Proposition 6.2). Singh's dissertation [2] studies cyclic bursts, as we do, in Chapter 2 (Definition 2.1.5). It mentions the operator norm as the measure for the worst input (PDF page 26) and then works with the mean-square error. We found no lower bound for the worst burst error there.
 
 **What is taken from the note on the plane.** Theorem 3 is a short combination of the frequency estimate in [1] with the inequality $\|T\|_F\le\operatorname{tr}T$. For the estimate, [1] credits an eigenvalue inequality of Fabris [10, Theorem 3.2, equation (17)]. The case $d=2$ is contained in [1]. The strict inequality for $d=2$ is Step 7 there.
 
@@ -251,6 +253,7 @@ We did not have the full texts of Bodmann [6] and Bodmann and Singh [7] and know
 
 - The exact value of $E_*$ for $d\ge3$ in general. The harmonic frame is not always optimal. For $d=4$, $n=13$, $L=4$ a computer search found a frame with worst error about $0.3704$, and the harmonic frame of Section 8 has $0.3716$. For very short bursts it can be far from optimal. The list $e_1,e_2,e_3$, repeated three times and scaled by $\frac1{\sqrt3}$, has $n=9$ and worst error $\frac13$ for bursts of length $2$. This is optimal, since $E\ge\|v_i\|^2=\frac dn$ always. The harmonic frame of Section 8 has about $0.431$ there. For $d=3$, $b=1$ and $L\ge3$ our searches with up to $16$ readings found nothing better than the harmonic frame.
 - The true size of the extra damage for $b\ge2$. Theorem 2 gives a lower bound that decreases exponentially in $n$. For $d=3$, $b=2$, $k=3$ and even $L$, numerical searches with $n=44$ and $n=62$ found frames with several times less extra damage than the frames of Section 9 with the best choice of $\psi$. We do not know whether it can decrease exponentially.
+- Bursts that may not run past the end of the list. The bound of Theorem 1 can fail for them (Section 2). We did not study how small their worst error can be.
 - Receivers that know which readings are missing can often do better than putting zeros. Nothing here applies to them.
 
 ## References

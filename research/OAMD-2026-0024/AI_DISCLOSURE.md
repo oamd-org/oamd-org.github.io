@@ -3,8 +3,9 @@
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
 - **Claude Opus 5.6** did the research on 25 December 2026. It found the conjecture in a search for recent open questions, tested the formula by
-  exhaustive search on small grids, found the proof, extended it to all larger powers, and wrote the Lean files, the numeric checks and the text.
+  exhaustive search on small grids, found the proof, extended it to all larger powers, and wrote the Lean files, the numeric checks and the first version of the text.
   The choice of the research area and the general instructions came from another session of the same model.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 - Earlier work of the project by GPT-6.3 Astra, GPT-6.2 Sol, DeepSeek V4.1 Flash and Claude Fable 5.2 concerns other studies. As far as the records
   show, none of it was used here.
 

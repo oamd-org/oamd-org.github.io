@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill VERIFIED NOTE}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0001\hfill AI RESEARCH\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0001, version 2\hfill AI RESEARCH\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\step}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
@@ -25,19 +25,19 @@
 {\LARGE\bfseries A growth bound for switched systems,\\[3pt]attained by equiangular lines\par}
 {\large\itshape How well can a system do that only avoids losses along a cycle?\par}
 \medskip\hrule\medskip
-AI-generated mathematics. No human or peer review. This is a verified note, not a discovery. Its main statement is an upper bound for all admissible systems, in which every energy lies between one and two times the squared length of the state. The bound is checked in Lean. We found no earlier statement of it, but novelty is not established. The setting is our own, and the proof is a routine combination of standard tools: maps of rank one built from equiangular lines, a weighted form of the Welch bound, and an energy argument.
+AI-generated mathematics. No human or peer review. This is a verified note, not a discovery. Its main statement is an upper bound on the long-run growth of all admissible systems. In these, every map has its own energy, a quadratic form between one and two times the squared length of the state. The energy of the map in use must at least halve at every step, also when a map is used twice in a row, except when a map is followed by the next one in a fixed cyclic order. The bound is checked in Lean. We found no earlier statement of it, but novelty is not established. The setting is our own, and the proof is a routine combination of standard tools: maps of rank one built from equiangular lines, a weighted form of the Welch bound, and an energy argument.
 
 \topic{The question}
 
 A switched system is a state that is moved, at every step, by one of several fixed linear maps. Someone else picks the map, and we plan for the worst choice. Think of a controller that jumps between operating modes. The basic question is how fast the state can grow, or how slowly it can be made to decay.
 
-A standard tool is to give every mode its own energy, a quadratic form in the state, and to compare energies across a switch. Suppose there are $n$ modes in a fixed cyclic order, and every energy lies between the squared length and twice the squared length. We ask that the energy at least halves whenever mode $i$ is followed by mode $j$, with one exception: nothing is asked when $i$ is followed by the next mode $i+1$. The worst switching will try to live off the exceptions. How well can it do when the state has only $d$ coordinates?
+A standard tool is to give every mode its own energy, a quadratic form in the state, and to compare energies across a switch. Suppose there are $n$ modes in a fixed cyclic order, and every energy lies between the squared length and twice the squared length. We ask that the energy at least halves whenever mode $i$ is followed by mode $j$, with one exception: nothing is asked when $i$ is followed by the next mode $i+1$. The case $j=i$ is included, so using a mode twice in a row must at least halve the energy too. The worst switching will try to live off the exceptions. How well can it do when the state has only $d$ coordinates?
 
-\textbf{Leaving the cycle is expensive.} Any switch other than $i$ to $i+1$ costs half of the energy. That is the comparison itself.
+\textbf{Leaving the cycle is expensive.} Any step other than from mode $i$ to mode $i+1$ costs at least half of the energy. That is the comparison itself.
 
-\textbf{Staying on the cycle has a hidden price.} After mode $i$ acts, the new state must still look small to every mode except $i+1$. To lose little, it has to point in a direction that mode $i+1$ rates high and all other modes rate low. So each mode wants a direction of its own. If $n\le d$, perpendicular directions do this and nothing is lost. If $n>d$, there is not enough room. The directions overlap, and going around the cycle loses something.
+\textbf{Staying on the cycle has a hidden price.} After mode $i$ acts, the new state must still look small to every mode except $i+1$. To lose little, it has to point in a direction that mode $i+1$ rates high and all other modes rate low. So each mode wants a direction of its own. If $2\le n\le d$, perpendicular directions do this and nothing is lost. If $n>d$, there is not enough room. The directions overlap, and going around the cycle loses something.
 
-\textbf{That is why equiangular lines appear.} The loss is smallest when the $n$ directions overlap as little as possible, all by the same amount. A classical inequality, the Welch bound, says how small the overlap can be. It leads to an explicit upper bound $R_n$ for the squared growth per step. The bound holds for all maps and all energies in this range, under a condition on $n$ and $d$ stated below. When $n$ equiangular lines reach the Welch bound, it is attained. Ten lines in five dimensions are a famous case: every two of them meet at the same angle, with cosine $1/3$. There the best rate is exactly $9/10$.
+\textbf{That is why equiangular lines appear.} The loss is smallest when the $n$ directions overlap as little as possible, all by the same amount. A classical inequality, the Welch bound, says how small the overlap can be. It leads to an explicit upper bound $R_n$ for the long-run growth of the squared length per step. The bound holds for all maps and all energies in this range, under a condition on $n$ and $d$ stated below. When $n$ equiangular lines reach the Welch bound, it is attained. Ten lines in five dimensions are a famous case: every two of them meet at the same angle, with cosine $1/3$. There the best rate is exactly $9/10$.
 
 \topic{The theorems}
 
@@ -49,7 +49,7 @@ Let $n>d\ge1$ be integers. Modes are $0,1,\dots,n-1$, counted modulo $n$, so mod
 \end{aligned}
 \]
 
-A trajectory starts at a unit vector $x_0$ and follows $x_{t+1}=F_{a_t}x_t$ for some sequence of modes $a_0,a_1,\dots$, chosen freely. The family supports a number $r\ge0$ if for every $k\ge0$ some trajectory has $|x_k|^2\ge r^k$. The trajectory may depend on $k$. Let $S(n,d)$ be the supremum of all supported $r$ over all admissible families. It is the largest growth rate of the squared length per step that any admissible family allows. For one family, the largest supported $r$ is the square of a quantity known as the joint spectral radius.
+A trajectory starts at a unit vector $x_0$ and follows $x_{t+1}=F_{a_t}x_t$ for some sequence of modes $a_0,a_1,\dots$, chosen freely. The family supports a number $r\ge0$ if for every $k\ge0$ some trajectory has $|x_k|^2\ge r^k$. The trajectory may depend on $k$. Let $S(n,d)$ be the supremum of all supported $r$ over all admissible families. It is the largest long-run growth rate of the squared length per step that any admissible family allows. For one family, the largest supported $r$ is the square of a quantity known as the joint spectral radius.
 
 For integers $m>d$ put
 \[
@@ -214,7 +214,7 @@ Lean checks these statements for the definitions above.
 
 The Lean proof of Theorem 1 follows Steps 1 to 7. It works with the numbers $p_j$ in place of $z_j$, and it builds them by adding one direction at a time instead of using a projection matrix.
 
-The following are written arguments only: the statement that the Welch bound limits the largest overlap, the picture with six points and two teams, the link with the joint spectral radius, the remark about $n\le d$, the whole section on the condition, and everything about earlier work. In that section the values in the first two rows are also checked in Lean. A separate numeric check confirms the ten vectors, all comparisons, the growth $(9/10)^k$, the numbers $R_n$ and $R_n^{d+1}$ in the table, and the family behind its last row.
+The following are written arguments only: the statement that the Welch bound limits the largest overlap, the picture with six points and two teams, the link with the joint spectral radius, the remark about $2\le n\le d$, the whole section on the condition, and everything about earlier work. In that section the values in the first two rows are also checked in Lean. A separate numeric check confirms the ten vectors, all comparisons, the growth $(9/10)^k$, the numbers $R_n$ and $R_n^{d+1}$ in the table, and the family behind its last row.
 
 \topic{Prior work and credit}
 

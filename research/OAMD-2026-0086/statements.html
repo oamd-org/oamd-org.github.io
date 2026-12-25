@@ -116,12 +116,12 @@ are <code>x 0</code> and <code>x 1</code>, and the recurrence reads <code>x (n +
 <li>An equilibrium <code>e</code> is a positive number with <code>F … e e = e</code>, written out as a fraction in the main statements.</li>
 <li>Lean divides by zero without an error, with the value 0. In all main statements the denominators are positive, because the terms are positive or because <code>A &gt; 0</code>.</li>
 <li>“Has a finite limit” is the statement that some <code>e &gt; 0</code> exists to which the solution converges.</li>
-<li><code>Audit.<wbr>lean</code> restates the theorem and the corollary without using any definition of this study. It also shows on one example that the conditions can be met.</li>
+<li><code>Audit.<wbr>lean</code> restates the main Lean theorems without using any definition of this study. It also shows on one example that the conditions can be met.</li>
 </ul>
 <h2 id="not-checked-by-lean">Not checked by Lean<a class="anchor" href="#not-checked-by-lean" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>Strict decrease of the distance in two steps for two arbitrary solutions. Only the case in which one of them is the equilibrium is a Lean theorem.</li>
-<li>Stability written out for #1, #7, #14, #22, #25, #27 and #30. The Lean theorems for these equations state convergence. Stability follows by inserting the coefficients into the general theorem.</li>
+<li>For #1, #7, #14, #22, #25, #27 and #30: that the limit is the equilibrium, the same for all solutions, and that it is stable. The Lean theorems for these equations state only that each solution has a positive limit. The rest follows by inserting the coefficients into the general theorem.</li>
 <li>Section 5: the origin of the distance, and the proof that the first three conditions cannot be weakened for it.</li>
 <li>The worked example of Section 3. The script <code>tests/check.<wbr>py</code> recomputes it with exact fractions.</li>
 <li>That the formal statements say what the source says, all statements about the literature, and novelty.</li>

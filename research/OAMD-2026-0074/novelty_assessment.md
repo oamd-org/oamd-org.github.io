@@ -1,6 +1,6 @@
 # What is known and what this study adds
 
-**Status.** Discovery, for one statement: the lower half of Conjecture 5.3 of Boppana and Lewis for trees of odd order. We found no earlier proof. Novelty is not established.
+**Status.** Candidate discovery, for one statement: the lower half of Conjecture 5.3 of Boppana and Lewis for trees of odd order. We found no earlier proof. Novelty is not established.
 
 ## The source
 

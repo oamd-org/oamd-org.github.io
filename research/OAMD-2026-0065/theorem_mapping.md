@@ -50,7 +50,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - `Cov T u a` means that `u` covers `a`. `Walk T k a b` means that there is a path of `k` arrows from `a` to `b`. `gain T a b` is 3 minus twice the length of a shortest path. If there is no path, it is set to 3, and the
   proofs use it only where a path exists.
 - `Special T τ π` describes a tournament of balanced pairs: `π` exchanges the two members of a pair, and `τ` sends both to the head.
-- `lean/Audit.lean` restates the theorem, the bounds for L(m), the key lemma and the existence of median costs in basic terms, without the definitions of this study, and derives them from the declarations above.
+- `lean/Audit.lean` restates the theorem, the bounds for L(m), the key lemma with its paths of three arrows, and the existence of median costs in basic terms, without the definitions of this study, and derives them from the declarations above.
   There the median cost is the least `r` such that at least ⌊n/2⌋ + 1 voters are within distance `r`.
 
 ## Where the Lean proof differs from the text

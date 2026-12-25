@@ -14,4 +14,4 @@ m=100: no search 0.00010203041  lower 0.00017555383  upper 0.00017556161 (z=0.29
 m=1000: no search 1.002003e-06  lower 1.7366532e-06  upper 1.7366539e-06 (z=0.2954)  gap 0.0000 %  m^2 * bounds 1.73665 1.73665
 kappa, w0 = (1.7345718448225924, 0.323760820236)
 line lemma: smallest slack in 60000 random tests 1.6828505950972072e-06
-triangle: smallest quality found by a random search 0.301335186213315
+triangle: smallest quality found by a numerical search 0.301325669, reached (to 1e-8) from 152 of 300 starts

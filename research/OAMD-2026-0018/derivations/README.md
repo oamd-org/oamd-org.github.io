@@ -2,7 +2,7 @@
 
 AI-generated verified note · No human or peer review · No discovery is claimed
 
-**Summary.** A dominating set of a graph is a set of vertices such that every other vertex has a neighbour in it. How many edges can a bipartite graph with $n$ vertices have if only one of its dominating sets has the smallest possible size $\gamma$? In 2025 Koch and Narayan conjectured a formula for graphs without isolated vertices. Others refuted it in June 2026, and in December 2026 a formula for the exact maximum was posted with a written proof, which its author marks as awaiting independent review. For $n\ge5\gamma-4$ that maximum is $\lfloor(n-\gamma+1)^2/4\rfloor$. This note gives a short complete proof that this number is an upper bound for all $n$. The bound, and the fact that it is attained for $n\ge5\gamma-4$, are checked in Lean.
+**Summary.** A dominating set of a graph is a set of vertices such that every other vertex has a neighbour in it. How many edges can a bipartite graph with $n$ vertices have if only one of its dominating sets has the smallest possible size $\gamma$? In 2025 Koch and Narayan conjectured a formula for graphs without isolated vertices. Others refuted it in June 2026, and in December 2026 a formula for the exact maximum was posted with a written proof, which its author marks as awaiting independent review. For $\gamma\ge2$ and $n\ge5\gamma-4$ that maximum is $\lfloor(n-\gamma+1)^2/4\rfloor$. This note gives a short complete proof that this number is an upper bound for all $n$ and $\gamma$. The bound, and the fact that it is attained for $\gamma\ge2$ and $n\ge5\gamma-4$, are checked in Lean.
 
 ## 1. The question
 
@@ -31,9 +31,9 @@ We believe that $\Phi'$ is what the authors intend. With the displayed formula, 
 - *2002.* A bipartite graph with domination number $\gamma\ge2$ has at most $\lfloor(n-\gamma+2)^2/4\rfloor$ edges, whether or not the minimum dominating set is unique. This is due to Ferneyhough, Haas, Hanson and MacGillivray [8].
 - *13 June 2026.* Demonstrandum Research [4] refuted the conjecture in both readings of $\Phi$. The writeup gives a graph with $13$ vertices and $22$ edges for $\gamma=4$, where the conjectured bound is $21$, and a family of graphs that contains the example with fourteen vertices in Section 3. It verifies cases with $\gamma=4,5,6$ and says that the bound fails for every $\gamma\ge4$, with only a sketch of the argument. It also points out the signs in the formula for $\Phi$.
 - *17 October and 29 November 2026.* Two other projects posted refutations checked in Lean, [5] and [6]. The first uses a graph with $14$ vertices and $28$ edges.
-- *2 December 2026.* The repository FlareZ123/sniper [7] posted a formula for the exact maximum for all $\gamma\ge2$ and $n\ge3\gamma$, with a written proof. We quote it in Section 9. It implies the statements of Section 2 for graphs without isolated vertices. The file calls itself a "Complete analytic replacement-extremum candidate; independent review and external priority pending". We read the statement but did not check the proof. Another file there, of the same day, has a written proof that the conjecture fails for all $\gamma\ge4$ and $n>3\gamma$.
+- *2 December 2026.* The repository FlareZ123/sniper [7] posted a formula for the exact maximum for all $\gamma\ge2$ and $n\ge3\gamma$, with a written proof. We quote it in Section 9. It implies the statements of Section 2 for graphs without isolated vertices and $\gamma\ge2$. For $\gamma=1$ such a graph is a star, and Theorem 1 only says $n-1\le n^2/4$. The file calls itself a "Complete analytic replacement-extremum candidate; independent review and external priority pending". We read the statement but did not check the proof. Another file there, of the same day, has a written proof that the conjecture fails for all $\gamma\ge4$ and $n>3\gamma$.
 
-**What this note contains.** It gives a complete proof of the upper bound in less than two pages, and a Lean proof of the upper bound and of the fact that it is attained for $n\ge5\gamma-4$. The main case of the proof is the argument of [8] with uniqueness added. We found neither the treatment of the remaining case nor the Lean proof of the bound elsewhere.
+**What this note contains.** It gives a complete proof of the upper bound in less than two pages, and a Lean proof of the upper bound and of the fact that it is attained for $\gamma\ge2$ and $n\ge5\gamma-4$. The main case of the proof is the argument of [8] with uniqueness added. We found neither the treatment of the remaining case nor the Lean proof of the bound elsewhere.
 
 ## 2. The answer
 
@@ -171,7 +171,7 @@ The Lean file proves the following statements, for finite graphs in the sense of
 
 - Theorem 1 (`upper_bound`).
 - For all $q\ge1$, $s\ge2q$, $t\ge2$, the graph $B(q,s,t)$ has the properties claimed in Section 4 (`family`).
-- Theorems 1 and 2 together: for $\gamma\ge2$ and $n\ge5\gamma-4$ the number $\lfloor(n-\gamma+1)^2/4\rfloor$ is the exact maximum among bipartite graphs without isolated vertices (`max_edges`).
+- Theorems 1 and 2 together: for $\gamma\ge2$ and $n\ge5\gamma-4$ the number $\lfloor(n-\gamma+1)^2/4\rfloor$ is the exact maximum among bipartite graphs with $n$ vertices, without isolated vertices, that have a unique minimum dominating set of size $\gamma$ (`max_edges`).
 - Corollary 3 (a) for both readings of $\Phi$ (`conjecture_false`, `conjecture_fails`) and Corollary 3 (b) (`conjecture_three`).
 - A graph with $14$ vertices, $28$ edges and the required properties exists for $\gamma=4$, and both readings of the formula give $26$ (`counterexample_14`).
 - For $\gamma=2$ the formal version of the conjecture is true for both readings (`conjecture_two`). This is a theorem of [1]. We use it as a test of the definitions.
@@ -189,7 +189,7 @@ The program `tests/exhaustive.c` goes through all bipartite graphs with $2$ to $
 
 **The conjecture and its refutation.** The question for bipartite graphs, the conjecture and its proofs for $\gamma=2$ and $n=3\gamma$ are due to Koch and Narayan [1]. The first refutation we know of is that of Demonstrandum Research [4], dated 13 June 2026. The Lean refutations [5] and [6] followed in October and November 2026.
 
-**The exact maximum.** The formula in Section 9, with a written proof, is due to the repository FlareZ123/sniper [7], dated 2 December 2026. It covers Theorem 2, Corollary 3, and Theorem 1 for graphs without isolated vertices. A second written proof for $\gamma=3$ was posted on 9 December 2026 as a comment in the discussion of [6], according to the literature check mentioned below.
+**The exact maximum.** The formula in Section 9, with a written proof, is due to the repository FlareZ123/sniper [7], dated 2 December 2026. It covers Theorem 2, Corollary 3, and Theorem 1 for $\gamma\ge2$ and graphs without isolated vertices. A second written proof for $\gamma=3$ was posted on 9 December 2026 as a comment in the discussion of [6], according to the literature check mentioned below.
 
 **The bound without uniqueness.** The bound $\lfloor(n-\gamma+2)^2/4\rfloor$ is due to Ferneyhough, Haas, Hanson and MacGillivray [8], who state it in terms of star forests. Dankelmann and coauthors [9] cite it and name a graph that attains it. Gao and Hou [10] give sharp examples without isolated vertices. We did not open [8], [9] and [10] ourselves. We know them through a literature check for this note, in which a separate AI session read copies of the three papers.
 

@@ -9,6 +9,7 @@
 3. Distances from Table 1 of arXiv:2609.02284 (exact)
    metric space, (Q) holds in every order, Ptolemy fails (12 > 11)
 4. (Q) in every order: the ratio tends to 4(1-v)
+   (Q) in every order: formulas checked with exact fractions for 16 pairs v, R
    v = 0.1    ratio 3.600000   4(1-v) = 3.600000
    v = 0.01   ratio 3.960000   4(1-v) = 3.960000
    v = 0.001  ratio 3.996000   4(1-v) = 3.996000

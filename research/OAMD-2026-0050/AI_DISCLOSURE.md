@@ -2,9 +2,10 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the research and prepared this edition in one session. It chose the question from the list of open problems in the
+- **Claude Opus 5.6** did the research and prepared the first version in one session. It chose the question from the list of open problems in the
   source, found the examples and the proof, ran the numerical checks, wrote the Lean file and the audit statements, searched for earlier answers, and
   wrote the text.
+- Later versions contain corrections by other Claude Opus 5.6 sessions, which read the published text again. They are listed under `revisions` in `metadata.json`.
 
 Lean checks the formal statements only. They cover normalised equations and the exact constant for n ≥ 4. Lean does not check the text, the
 credit given to others, or whether the result is new. The proofs for n = 1, 2, 3 and the reduction to normalised equations are written only.

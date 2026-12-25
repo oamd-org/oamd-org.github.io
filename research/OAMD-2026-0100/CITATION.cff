@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "When does adding universal vertices repair a triangle-density bound?"
 abstract: "Fløystad and Holmsen bound the triangle density of certain graphs, and did not know whether the bound survives adding universal vertices, which are joined to all others. Study OAMD-2026-0004 settled this and began the case of arbitrary graphs, continued here. For every graph with at least three vertices that is not complete, the numbers of added vertices for which the bound holds have no gaps. We say exactly when they are unbounded. One graph on 32 vertices obeys the bound only after 9 to 16 additions."
-version: "OAMD-2026-0100-v2"
+version: "OAMD-2026-0100-v3"
 date-released: "2026-12-25"
 keywords:
   - "extremal-graph-theory"

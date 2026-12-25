@@ -48,6 +48,6 @@ Each row gives a claim of the paper and the Lean declarations that state or prov
 
 - The upper half of Conjecture 5.3, P(T) ≤ P(Pₙ). It is Stone's result. So Lean does not check the whole conjecture.
 - Section 7: the values of double stars (Proposition 3) and the remarks on equality.
-- The values for n = 3 and n = 5. The program `tests/check.py` computes them.
+- The values of the double star and the path with n = 5. The program `tests/check.py` computes them.
 - That the formal rule of the game matches the game in the source. An AI system compared them. No human has.
 - Every statement about the work of others, novelty, credit and the text itself.

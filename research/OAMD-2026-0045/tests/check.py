@@ -77,3 +77,22 @@ for m in list(range(16, 61)) + [100, 1000]:
 print("largest relative gap for 16 <= m <= 60: %.3e at m=%d" % worst)
 kap = lambda w: (1 + sqrt(1 + 4*w*w) + w*w) / (1 + w)
 x = argmin(kap); print("kappa =", kap(x), "at w =", x)
+
+# --- 5. The numbers W of Section 5, Step 1 (exact rationals) ------------------------------------------
+def root_up(q, N=10**15):                             # a rational s with s >= sqrt(q), very close to it
+    s = Q(int(sqrt(q) * N), N)
+    while s * s < q: s += Q(1, N)
+    return s
+for m in range(2, 16):
+    W = Q(1, 5) if m == 2 else Q(591, 2000) if m == 15 else Q(3, 10); K = Q(4 * (m + 1), m - 1)
+    w0 = Q(round(argmin(lambda w: phi(m, w), n=2000) * 10**6), 10**6); s = root_up(1 + K * w0 * w0)
+    c = (m * (1 + s) + (m + 1) * w0 * w0) / ((m + 1) * (1 + w0) * (m * m + w0))       # c >= phi_m(w0)
+    # sqrt(1 + K w^2) >= (1 + K w0 w)/s, so phi_m(w) > c on [W, 1] if the quadratic p is positive there
+    p = lambda w: m * (1 + (1 + K * w0 * w) / s) + (m + 1) * w * w - c * (m + 1) * (1 + w) * (m * m + w)
+    slope = m * K * w0 / s + 2 * (m + 1) * W - c * (m + 1) * (m * m + 1 + 2 * W)
+    assert c < 1 and w0 < W and 2 * W <= m - 1 and p(W) > 0 and slope > 0
+    # condition of Step 1 at W; a lower bound for X gives an upper bound for delta, the bad direction
+    X = 1 + root_up(1 + K * W * W) - Q(2, 10**15); assert (X - 1) ** 2 <= 1 + K * W * W
+    d = 2 * W * (m + 1) / (m * (m - 1) * X); r = Q(m + 1, m); be = r - m * (m - 1) * d * d
+    assert be > 0 and (r + m * (m - 1) * d) ** 2 <= 2 * m * be
+print("W = 0.2 for m = 2, 0.3 for m = 3 to 14, 0.2955 for m = 15: exact check passed")

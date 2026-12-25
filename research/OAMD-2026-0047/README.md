@@ -1,6 +1,6 @@
 # Cycles and short paths minimise the variance of the random resolving time
 
-**Verified note** · Graph theory · OAMD-2026-0047 · version 2 · 2026-12-25
+**Verified note** · Graph theory · OAMD-2026-0047 · version 3 · 2026-12-25
 
 Draw random vertices of a connected graph until the distances to them tell all vertices apart. Geneson, Lu and Worley asked which graphs of each order minimise and maximise the variance of the number of draws. We settle the minimum for every order n ≥ 4: the path for n = 4, 6, 8, 10, and the cycle otherwise. The same holds when edges must be told apart. The proofs combine known facts. The mixed version stays open. The asymptotic maximum was found earlier by Blake Stone.
 
@@ -16,6 +16,15 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The summary said that the main step for even orders follows from a counting argument that Garijo, González and Márquez published in 2013. This was misleading. They published a covering and used it to bound the number of vertices. The short count of pairs that follows is added here. The summary, Section 2 and the page on earlier work now say so.
+- Section 2 gave a formula that stays below the claimed number of pairs for 11 vertices. The claim is right, because the number of pairs is an integer. The text now says this.
+- The list of what Lean does not check left out the shorter proof in Section 6 and one bound in Section 9. The text also said that the audit file states all results again. It states Theorems 1, 2 and 3 and a consequence of Proposition 6.
+- The headline formula did not say that the graphs are connected. It does now. The theorems always had this condition.
+- The last sentence of Section 9 said that in the edge version a vertex of degree three spoils many more pairs. This is false in general: in the star with three leaves, three pairs are bad in both versions. The sentence now names the fact that the proof uses.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - Version 1 claimed too much. It called the statement that many pairs of vertices fail to resolve the graph its main step. For 11 or more vertices this follows in a few lines from an argument that D. Garijo, A. González and A. Márquez published in 2013, in a paper that this study already cited for something else. The same argument is enough for the answer in the vertex version for every even order from 6 on.
@@ -25,4 +34,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Section 10 now says how the two bounds on the random time give the variance bound. A reader who inserts them in the usual formula gets too little.
 - No theorem and no Lean file changed. The longer proof is still there.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v1/research/OAMD-2026-0047)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v2/research/OAMD-2026-0047), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0047-v1/research/OAMD-2026-0047)

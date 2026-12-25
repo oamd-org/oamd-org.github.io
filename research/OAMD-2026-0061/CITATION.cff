@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Polyak's heavy ball in one dimension can fail from every distant start at rest"
-abstract: "A sequel to our study OAMD-2026-0021, on two questions of our own. That study showed that Polyak's heavy-ball method with its classical parameters can fail from one special start at rest, for every condition number from 9+4√5 (about 17.94) on. Here, for any distance, one function fails from every start farther from the minimiser. From 73.0041 on, two joined parabolas make every start fail except the minimiser. Beyond that number the runs are unbounded. Up to 9+4√5 all runs are bounded. In between, unbounded runs remain open."
-version: "OAMD-2026-0061-v2"
+abstract: "A sequel to our study OAMD-2026-0021, on two questions of our own. That study showed that Polyak's heavy-ball method with its classical parameters can fail from one special start at rest, for every condition number from 9+4√5 (about 17.94) on. Here, for any distance, one function fails from every start at rest farther from the minimiser. From 73.0041 on, two joined parabolas make every start at rest fail except the minimiser, with unbounded runs. Up to 9+4√5 all runs are bounded. In between, unbounded runs remain open."
+version: "OAMD-2026-0061-v3"
 date-released: "2026-12-25"
 keywords:
   - "optimization"

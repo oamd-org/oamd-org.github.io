@@ -11,7 +11,7 @@ Numbering follows the [paper](paper/main.pdf) and the [derivation](derivations/R
 | Theorem 3, Part 1 | [OAMD.Simple.upward](lean/Main.lean#L983) | All of it |
 | Theorem 3, Part 2 | [OAMD.Simple.neverRepaired](lean/Main.lean#L1029) | The reverse strict inequality for every $r\ge0$ |
 | Theorem 3, Part 3 | [OAMD.Simple.bounded](lean/Main.lean#L1006) | The bound $2(n+r)\le h^2(h+2)$ |
-| Theorem 4, Part 1 | [OAMD.Examples.hopelessNever](lean/Main.lean#L1334) | For the explicit graph `hopeless` on 35 vertices |
+| Theorem 4, Part 1 | [OAMD.Examples.hopelessNever](lean/Main.lean#L1334) | $R$ is empty for the explicit graph `hopeless` on 35 vertices |
 | Theorem 4, Part 2 | [OAMD.Examples.windowExactly](lean/Main.lean#L1355) | For the explicit graph `window` on 32 vertices: (1) holds if and only if $9\le r\le16$ |
 | Counts in Theorem 4 | [OAMD.Examples.hopelessMissing](lean/Main.lean#L1254), [OAMD.Examples.hopelessTriangles](lean/Main.lean#L1259), [OAMD.Examples.hopelessClique](lean/Main.lean#L1302), [OAMD.Examples.windowMissing](lean/Main.lean#L1244), [OAMD.Examples.windowTriangles](lean/Main.lean#L1249), [OAMD.Examples.windowClique](lean/Main.lean#L1273) | Missing edges, triangles and clique number of both graphs |
 | The number $b$ | [OAMD.Simple.weightMeaning](lean/Main.lean#L1202) | `weight`, which is $T+m(n-2)-\binom n3$, equals the number of triples with exactly two missing edges plus twice the number with three |
@@ -28,9 +28,10 @@ Numbering follows the [paper](paper/main.pdf) and the [derivation](derivations/R
 
 ## The separate statement file
 
-[lean/Audit.lean](lean/Audit.lean) states Theorems 1 to 4 again. It defines the addition of universal vertices, the
+[lean/Audit.lean](lean/Audit.lean) states Theorems 1 to 3 and the sets $R$ of Theorem 4 again. It defines the addition of universal vertices, the
 densities, the bound and the numbers $h$, $m$ and $b$ afresh. There $b$ is the count of triples from the text. The two graphs of
-Theorem 4 are given by explicit lists of their missing edges.
+Theorem 4 are given by explicit lists of their missing edges. The equality $4m=h^2$ in Theorem 4, Part 1, is not stated there or in
+`Main.lean` as one formula. It follows from the counts `hopelessMissing` and `hopelessClique`.
 
 ## Claims that Lean does not check
 

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0017",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -39,6 +39,17 @@
         "One step of the proof is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex Grothendieck constant for 2×2 matrices is 1. The text now says so.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 7 and the page on Lean gave the impression that Lean states the bound 4 for the quotients in every complex normed space. The formal statement says only that the quotients are bounded above. The bound 4 is true, but it stands only inside the formal proof. The text now says so.",
+        "Section 7 said that a small program checks the numerical values. This was false for three of them, namely 0.7808, 1.2578 and 2.2222. Version 3 had corrected this on the page on Lean only.",
+        "Section 8 and the page on earlier work said that Step 3 of our proof follows from a theorem of Davie, Haagerup and Tonge. This was false. What follows from their theorem is the inequality that the proof takes from Step 3. The text now says so and shows how.",
+        "Section 3 now says which pair of vectors it uses. It is the pair of Section 4 with d = 3/4.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -73,5 +84,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "aacbb0962b297edc"
+  "content_digest": "eb06569323de4fb5"
 }

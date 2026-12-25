@@ -49,7 +49,7 @@ A separate search (see below) also found the question in the conference version 
 
 - Adding the identity turns every certificate with path length M into a common quadratic certificate (Theorem 1).
 - The factor is attained in every dimension for M ≥ 1, by one finite set for all path lengths (Theorem 2).
-- For 2 by 2 matrices and M = 1, three matrices attain the factor, and the ratios for pairs stay below a constant smaller than the factor (Theorem 3).
+- For real 2 by 2 matrices and M = 1, three matrices attain the factor, and the ratios for pairs stay below a constant smaller than the factor (Theorem 3).
 
 Theorem 1 is a short observation, and Theorem 2 is the example of 2005 combined with it. An expert may call this easy. Its value is that it answers a
 question that was stated in print more than once.
@@ -74,6 +74,11 @@ tightness: [1503.06984](https://arxiv.org/abs/1503.06984), [1504.03761](https://
 A second search by a separate AI session found the paper of 2005, which the first search had missed. It also covered the titles of the 152 works that cite
 arXiv:1503.06984. It found no earlier use of the identity matrix for this purpose and no answer for M ≥ 1.
 
+A third search by another AI session, on the same day, found an open copy of a paper that earlier versions of this page listed as unread: M. Della Rossa, M. Pasquini and D. Angeli,
+[Path-complete Lyapunov functions for continuous-time switching systems](https://hal.science/hal-02971179v1), CDC 2020. The session searched its text and read the sections that matter here.
+For continuous time, Lemma 2 of that paper shows that complete and co-complete graphs already give a common Lyapunov function. It is a minimum or maximum of the pieces, so it need not be quadratic.
+The paper has no accuracy factor.
+
 **Works that could not be read.** No open copy was found, or access was refused:
 
 - T. Ando and M.-H. Shih, [Simultaneous contractibility](https://doi.org/10.1137/S0895479897318812) (1998). Only the abstract was read. The source refers to it for the
@@ -84,8 +89,8 @@ arXiv:1503.06984. It found no earlier use of the identity matrix for this purpos
   state](https://doi.org/10.1016/S1474-6670(17)36452-2) (2003).
 - J.-W. Lee and G. E. Dullerud, [Uniform stabilization of discrete-time switched and Markovian jump linear
   systems](https://doi.org/10.1016/j.automatica.2005.08.019), Automatica 42 (2006).
-- The papers on path-complete Lyapunov functions in continuous time by M. Della Rossa, M. Pasquini and D. Angeli
-  ([CDC 2020](https://doi.org/10.1109/cdc42340.2020.9304192), [Automatica 2022](https://doi.org/10.1016/j.automatica.2021.110099)). There a mode can be held for an arbitrarily short time,
+- The journal paper on path-complete Lyapunov functions in continuous time by M. Della Rossa, M. Pasquini and D. Angeli
+  ([Automatica 2022](https://doi.org/10.1016/j.automatica.2021.110099)). In continuous time a mode can be held for an arbitrarily short time,
   which plays the role of the identity. So a relative of Theorem 1 may be there.
 - [A complete ordering of path-complete Lyapunov functions with composition-closed templates](https://doi.org/10.1145/3801146.3805680) (2026), of which only the abstract was read.
 

@@ -43,7 +43,8 @@ know that result through Remark 40 of [Aguilar, Chávez, Garcia and Volčič](ht
 - one group size that detects every violation, for every $n\ge3$
 - a test whose number of operations does not depend on $n$, with at most one square root
 - an explicit counterexample for every pair of weights that is not allowed
-- a family of sharp weights with an explicit vector of equality
+- a family of sharp weights, neither of which can be increased while the other is kept, with an explicit
+  vector of equality
 - a formal proof of these statements, apart from the counterexamples
 
 We found no earlier statement of this criterion. Novelty is not established.

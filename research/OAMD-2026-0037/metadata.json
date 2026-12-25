@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0037",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -25,6 +25,17 @@
       "date": "2026-12-25",
       "changes": [
         "The page on earlier work described the case n = 2 as a statement about all sets of permutations of the projective line. It holds only for permutations that come from PGL(2,q). The page now says so and gives an example.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The PDF did not say that no human has reviewed the work. It now says so under the title. The online text always did.",
+        "The summary at the start of the paper left out the condition that n is at least 2. For n = 1 the description is true for every q. The condition is now there. Theorem 1 always had it.",
+        "The example with 64 matrices said that a 1 in row 1, column 2 alone makes the order of a matrix even. As a statement about all matrices this was false. It holds for the matrices of the example, which fix the first unit vector and send the second one to itself plus a multiple of the first. The text now says so. Step 2 of the proof always had this condition.",
+        "The lists of what Lean does not check left out Lemma 2, which says that scalar factors do not matter. Lean proves only the case that Step 1 uses. The lists now name the lemma.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -62,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "485d2b0c6f36def1"
+  "content_digest": "bfc1523b85243404"
 }

@@ -10,6 +10,7 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
   the mathematics: to drop an assumption in Lean that the space is compact, and to prove in Lean that 5/2 is the largest welfare. The session that prepared this edition wrote the code for both.
 - The session that reviews the mathematics also computed the value 1.1115 in Section 8, which shows that 10/9 is not the best bound. The weights in
   `tests/grid10.json` are its numbers, rounded. The session that prepared this edition wrote the program that checks them.
+- After publication, further Claude Opus 5.6 sessions read the text again and corrected it. Every change is listed under `revisions` in `metadata.json`.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text, the
 credit given to others, or whether the result is new.

@@ -1,7 +1,20 @@
 {
   "id": "OAMD-2026-0035",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The headline formula left out that every edge has at most three vertices. Without this condition it was false for every n ≥ 10: the hypergraph whose only edge contains all n vertices satisfies the degree condition. The formula now names the condition. Theorems 1 and 2 always had it.",
+        "The sentence that joins the two theorems, the page on Lean and the page on earlier work now name the same condition.",
+        "The introduction quoted Ore's theorem without its condition that the graph has at least three vertices. The condition is now there.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Edge-count counterexamples to an Ore-type conjecture on Berge cycles stop at nine vertices",
@@ -35,5 +48,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "15b5c7ae0745d974"
+  "content_digest": "c32a56cae179f722"
 }

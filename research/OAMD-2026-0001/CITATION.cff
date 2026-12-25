@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "A growth bound for switched systems, attained by equiangular lines"
-abstract: "A switched system applies one of n linear maps in d dimensions at each step, chosen by an adversary. Each map has an energy, between one and two times the squared length of the state. Every switch must at least halve the energy, except the switch to the next map in a cycle. We bound the growth per step of the squared length, under a condition on n and d. Equiangular lines that meet the Welch bound attain it: ten maps in five dimensions give exactly 9/10. The proof combines standard tools."
-version: "OAMD-2026-0001-v1"
+abstract: "In a switched system, an adversary applies one of n linear maps in d dimensions at each step. Each map has a quadratic energy, between one and two times the squared length. Every step must at least halve the energy, repeated maps included, except steps to the next map in a cycle. Under a condition on n and d, we bound the squared length's long-run growth per step. Equiangular lines that meet the Welch bound attain it: ten maps in five dimensions give exactly 9/10. The proof combines standard tools."
+version: "OAMD-2026-0001-v2"
 date-released: "2026-12-25"
 keywords:
   - "switched-systems"

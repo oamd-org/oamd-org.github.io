@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0005",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -30,13 +30,25 @@
         "The text spoke of every even degree where the cited theorems need degree four or more. It now says that even degrees are at least four.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on Lean said that the statement main is the theorem of the paper, with part 4 in block sums. In part 2 this was false. The paper says that equality holds if and only if b = 0, and that then a = -c and A = C. The statement main says only that equality holds exactly when all three hold together. The rest is proved in two other statements of the main Lean file, and the page now says so.",
+        "The same page said that an example covers the version without unit length. That example gives only that L is positive and the bound of part 2. The page now says this, and where the rest is proved. It also says that one statement assumes that L is positive.",
+        "For four pairs of multiplicities the text said that a numerical search found no critical point of the kind studied here. An exact computation now shows that there is none. The text gives the argument, and the program is included.",
+        "The one-line result did not say that the critical points are taken on the sphere. It does now.",
+        "The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "discovery",
   "title": "A sharp residue bound for three-value critical points in degree six",
   "field": "Symmetric polynomial inequalities",
-  "one_line": "At three-value critical points of h6 with a single middle entry, the scaled sum of three reciprocal slopes is never below -1/2, as predicted.",
+  "one_line": "At three-value critical points of h6 on the sphere with one middle entry, the scaled sum of reciprocal slopes is at least -1/2, as predicted.",
   "summary": "Where is the degree-six complete homogeneous polynomial smallest on the unit sphere? Critical points with three different values are the hard case. When the middle value occurs once, such a point is a saddle if one number is positive, and the uncertain part of that number is a scaled sum of three reciprocal slopes. We prove Eriksson's numerically predicted bound of -1/2 for that sum. The saddle property was announced earlier by Zixuan He. The candidate contribution is the proof of the bound and that only symmetric points attain it.",
   "topics": [
     "symmetric-polynomials",
@@ -67,5 +79,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "534673b05c915383"
+  "content_digest": "c2f05c7c07663261"
 }

@@ -2,10 +2,11 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the study and prepared this edition in one session on 25 December 2026. The session chose the question, found the proof, tested it on all small trees, wrote the Lean files, the audit statements, the numerical checks and the text.
+- **Claude Opus 5.6** did the study and prepared the first version in one session on 25 December 2026. The session chose the question, found the proof, tested it on all small trees, wrote the Lean files, the audit statements, the numerical checks and the text.
   It first proved that the first player has a chance of at least 1/2 for every fixed target, and then found that Blake Stone had published this result two days earlier. Stone's note names the odd case as open, and the session turned to that case.
 - The first written proof was longer. It was shortened while it was put into Lean. The text contains the short version.
 - Another Claude session coordinated the work and asked for the Lean proof and for this edition. Further sessions reviewed the first written version and the literature before this text was written.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text, the credit given to others, or whether the result is new.
 

@@ -72,7 +72,7 @@ bound is no longer sharp. By [1] the constant of $L_1(\mu)$ stays below $20/9\ap
 
 ## 3. A worked example
 
-The extremal pair involves $\sqrt{17}$. A nearby pair, also used in [1], has simple numbers. Take
+The extremal pair involves $\sqrt{17}$. The pair of Section 4 with $d=\frac34$ in place of $\frac{\sqrt{17}-1}4$, also used in [1], has simple numbers. Take
 $$
 u=\left(\tfrac78,-\tfrac18\right),\qquad v=\left(\tfrac12,\tfrac12\right),\qquad r=\tfrac7{16}.
 $$
@@ -238,12 +238,13 @@ The Lean 4 proof covers the following statements. The theorem table of this stud
   $(1+d)\sqrt{2-d^2}$. Both halves are proved from scratch, including the lower bound of [1].
 - Theorem 2 in full, with the explicit pair in $\ell_1^3$.
 - That the supremum over rotations in the formal definition is attained, so that it is the maximum in formula (1) of [1].
-- For every complex normed space, the quotients are at most $4$. This is only used to know that the supremum
-  makes sense.
+- For every complex normed space, the set of quotients is bounded above. The proof uses the bound $4$, but the formal
+  statement does not name it. This is only used to know that the supremum makes sense.
 
 The following is written only: the closed form $\sqrt{(71+17\sqrt{17})/32}$, the decimals, the worked example with
 $d=\frac34$, the consequence for $L_1(\mu)$, the interpretation in Section 1, and every statement credited to [1] or [2]
-other than the lower bound just mentioned. A small program checks the numerical values and searches for larger quotients.
+other than the lower bound just mentioned. A small program checks most of the numerical values (not
+$0.7808$, $1.2578$ and $2.2222$) and searches for larger quotients.
 It found none.
 
 ## 8. Prior work and credit
@@ -255,7 +256,14 @@ bound for $\ell_1^2$ and the strict inequality for $\ell_1^3$.
 
 A specialist would find the ingredients familiar. Step 1 is contained in formula (2) of [1], which is proved there by the same alignment argument, and Step 4 is elementary
 algebra. The step that makes the proof short is the interpolation in Step 3, which reduces a problem with several free
-parameters to three numbers $P$, $R$ and $r$. This step is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex Grothendieck constant for $2\times2$ matrices is $1$ [5]. Applied to the matrix with rows $u$ and $rv$, this gives the inequality $\sqrt{1-ks^2}+rsR\le M(r)$ that Case B uses. Our proof does not use it.
+parameters to three numbers $P$, $R$ and $r$.
+
+What Case B needs from Step 3 is also a short consequence of a known theorem. Davie, Haagerup and Tonge showed that the complex
+Grothendieck constant for $2\times2$ matrices is $1$ [5]. Applied to the matrix with rows $u$ and $rv$, this says that
+$\|u_1y_1+u_2y_2\|+r\|v_1y_1+v_2y_2\|\le M(r)$ for all unit vectors $y_1,y_2$ of a complex Hilbert space. Take
+$u=(a,b)$ as in Step 1, and choose $y_1$ and $y_2$ with the inner product $1-s^2+s^2w$ (linear in $y_2$), which has modulus at
+most $1$. Then the first norm is $\sqrt{1-ks^2}$ and the second is at least $sR$, so $\sqrt{1-ks^2}+rsR\le M(r)$. Our proof does
+not use this.
 
 We found no earlier determination of this value. Novelty is not established. The question was two
 days old at the time of writing, so there may be parallel work that we cannot see.

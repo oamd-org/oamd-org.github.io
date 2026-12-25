@@ -33,13 +33,14 @@ ingredients in Lean, including the fact that the cube imposes no condition for s
 proved in Lean at that stage. The project records do not name the author of every step.</li>
 <li>An AI review of that earlier derivation found no error. According to the project notes, <strong>GPT-6.2 Sol</strong> wrote such
 reviews at the time.</li>
-<li><strong>Claude Opus 5.6</strong> prepared this edition on 25 December 2026. It checked the claim numerically, found the
+<li><strong>Claude Opus 5.6</strong> prepared the first version of this edition on 25 December 2026. It checked the claim numerically, found the
 elementary proof given here, with its coordinates and explicit bounds, wrote the new Lean files, the audit statements,
 the numerical checks and the text, and searched for earlier work.</li>
 <li>A separate <strong>Claude Opus 5.6</strong> session that searched the literature supplied the short derivation of the expansion from
-McKay’s density in Section 8, and the wording that credits earlier work there. The session that prepared this edition
+McKay’s density in Section 8, and the wording that credits earlier work there. The session that prepared the first version
 checked that derivation before including it.</li>
 <li>Another Claude Opus 5.6 session coordinated the work and asked for this edition.</li>
+<li>Later versions contain corrections by other AI sessions. They are listed under <code>revisions</code> in <code>metadata.<wbr>json</code>.</li>
 </ul>
 <p>Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research. In this edition there is one exception: the literature session proposed the short derivation in Section 8, as said above. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in <code>verification/reviews.<wbr>md</code>. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.</p>
 <p>The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text,

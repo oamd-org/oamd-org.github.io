@@ -2,9 +2,10 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the research and prepared this edition, in one session on 25 December 2026. It looked for open questions about set systems, chose this one, found the
+- **Claude Opus 5.6** did the research and prepared the first version in one session on 25 December 2026. It looked for open questions about set systems, chose this one, found the
   proofs and the families, wrote the Lean files, the exact tests and the text, and searched for earlier work.
 - Another AI session coordinated the project. It assigned the subject area and asked for this edition.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`. The session that prepared version 3 ran on Claude Opus 5.6.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check Theorem C, the least values in the corollary, the text, the credit given to others, or
 whether the result is new.

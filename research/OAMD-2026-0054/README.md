@@ -1,6 +1,6 @@
 # Power metrics keep the Cauchy–Schwarz quadruple inequality
 
-**Candidate discovery** · Metric geometry · OAMD-2026-0054 · version 3 · 2026-12-25
+**Candidate discovery** · Metric geometry · OAMD-2026-0054 · version 4 · 2026-12-25
 
 The quadruple inequality is the Cauchy–Schwarz inequality written with the six distances of four points. Statisticians use such inequalities to bound how fast averages converge in spaces without addition. Christof Schötz asked whether the inequality survives when the distance d is replaced by a power dᵃ with ½ < a < 1. It does, in every metric space. We also find the best constants for powers and a wider class. For CAT(0) spaces the first answer was known, and for a ≤ 0.85 it follows quickly from known results.
 
@@ -16,6 +16,15 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 4, 2026-12-25**
+
+- The remark at the end of Section 5 said without a reason that the example with the constant 4 satisfies the inequality in every order of the points. The claim is true, and the remark now proves it. A program checks the formulas with exact fractions.
+- The two constants for the wider class divide by values of the function. Section 5 now proves that these are positive unless the function is zero everywhere. Lean does not check this, and the list of what Lean does not check now says so.
+- At four places, comments in the two Lean files used the formula number and the notation of the source without saying so. They now use the names of this study. No Lean statement and no Lean proof changed.
+- The page on earlier work called the list of papers that cite the first paper incomplete. A later session read the titles of all 57 entries on the list of Semantic Scholar and searched some of the papers in full text. It found no answer. The page now says so.
+- The statement on the AI systems said that one session prepared the edition. This is true for the first version only.
+- No theorem of this study changed.
+
 **Version 3, 2026-12-25**
 
 - The study said that for four points without Ptolemy's inequality Theorem 1 does not follow from the paper of Schötz of September 2026. For exponents a up to about 0.8548 it does, by a short argument that is now given. The new part for powers is the range from there to 1.
@@ -28,4 +37,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two sentences called this study a "note". On this site a note claims no discovery, but this study is a candidate discovery. They now say "study".
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v2/research/OAMD-2026-0054), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v1/research/OAMD-2026-0054)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v3/research/OAMD-2026-0054), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v2/research/OAMD-2026-0054), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0054-v1/research/OAMD-2026-0054)

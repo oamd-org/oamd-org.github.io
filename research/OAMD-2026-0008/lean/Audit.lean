@@ -88,7 +88,7 @@ example (u v : ℕ) (hu : 0 < u) (hv : v=u+1 ∨ v=u+2) (t : ℝ) (ht : 0 < t) :
     OAMD.Quartic.D,OAMD.Quartic.p,OAMD.Quartic.sample,pow_one,sub_sub_cancel] at h ⊢
   exact h
 
-/-- Equality with both defects positive means that neither weight can be increased. -/
+/-- Equality with both defects positive: neither weight can be increased while the other is kept. -/
 example {n : ℕ} (x : Fin n → ℝ) (a b : ℝ) (he : OAMD.Quartic.loss a b x = 0)
     (hd : 0 < OAMD.Quartic.D x) (ha : 0 < OAMD.Quartic.p x 1^2*OAMD.Quartic.p x 2)
     (ε : ℝ) (hp : 0 < ε) :
@@ -99,8 +99,20 @@ example {n : ℕ} (x : Fin n → ℝ) (a b : ℝ) (he : OAMD.Quartic.loss a b x 
   · linarith only [he,hc,mul_pos hp hd]
   · linarith only [he,hc,mul_pos hp ha]
 
+/-- Step 7: the weights for which the inequality holds for every n ≥ 1 at the same time. -/
+example (a b : ℝ) :
+    (∀ n : ℕ, 0 < n → ∀ x : Fin n → ℝ,
+      a*(∑ i, (x i^2 - (∑ j, x j^2)/(n:ℝ))^2) + b*((∑ i, x i)^2*(∑ i, x i^2)) ≤
+      24*(∑ i, ∑ j, ∑ k, ∑ l, if i ≤ j ∧ j ≤ k ∧ k ≤ l then x i*(x j*(x k*x l)) else 0)
+        - (3+6/(n:ℝ))*(∑ i, x i^2)^2) ↔
+    0 < 6-a ∧ 0 < 6-b ∧ 16 ≤ (6-a)*(6-b) := by
+  have h := OAMD.Quartic.allWeights a b
+  simpa only [OAMD.Quartic.works,OAMD.Quartic.D,OAMD.Quartic.p,OAMD.Quartic.ordered4,
+    OAMD.Quartic.region,pow_one] using h
+
 #print axioms OAMD.Quartic.fixedOriginal
 #print axioms OAMD.Quartic.originalCriterion
 #print axioms OAMD.Quartic.tightWeights
 #print axioms OAMD.Quartic.four
 #print axioms OAMD.Quartic.five
+#print axioms OAMD.Quartic.allWeights

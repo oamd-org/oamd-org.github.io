@@ -5,7 +5,7 @@ AI-generated research · No human or peer review · Verified note, no discovery 
 **Summary.** Colour some vertices of a graph black. Whenever a black vertex has exactly one white
 neighbour, that neighbour turns black. The zero forcing number is the smallest number of starting
 vertices that turns the whole graph black. Take any finite graph with $n$ vertices, stack at least $n$ copies of it, and
-let every vertex see everything within $k$ steps, where $k$ is smaller than the number of copies. We show that the zero forcing number is then exactly $kn$. The shape of the
+let every vertex see everything within $k\ge1$ steps, where $k$ is smaller than the number of copies. We show that the zero forcing number is then exactly $kn$. The shape of the
 graph plays no role. For rectangular grids this is contained in the main theorem of our study OAMD-2026-0024, and Budnitz had proved it before for two rows and, if $k\ge2$, for three rows. The case $k=1$ is known, and for all $k\le\ell-n+1$, where $\ell$ is the number of copies, known theorems lead to the result in a few lines (Section 10).
 For larger $k$ we know no earlier argument that works for every graph. We know no source that asks the general question.
 Lean checks this theorem (Theorem 1) and its addition on complex symmetric matrices. A second theorem, on boxes in any dimension, has a written proof only.
@@ -250,7 +250,7 @@ Since $H$ is connected, at least $\min(n,|X|+j)$ vertices of $H$ have distance a
 $\min(n,|S_s|+k-|s-t|)$ with $S_s$ not empty. For $S'$ it is equal to it, because the sets in question are nested. Hence $S'$ has at most as many outside neighbours in the $k$-th power of the grid as $S$ has in $(H\,\square\,P_\ell)^k$. For $k=1$, Otachi and Suda quote a related statement from Bollobás and Leader. It compares the largest of these bounds over all sizes of $S$ ([11], Lemma 2.10).
 
 The second step is the theorem of Moghadam and of Bollobás and Leader (see [11], Theorem 2.5) on grids. It implies that among all sets of $n(n-1)/2$ vertices, the set of all $(r,t)$ with $r+t\le n-2$ has the fewest vertices within one step, and, applied again and again, within $k$ steps. Its outside neighbours in the $k$-th power are the vertices with $n-1\le r+t\le n-2+k$. If $n-2+k\le\ell-1$, there are $n$ of them for each value of $r+t$, together $kn$. If $H$ is not connected, add up the components. A component with one vertex gives a power of a path, for which the number $k$ is known ([1], Proposition 7; for $\ell=k+1$ the power is a complete graph).
-For $H=P_n$ this bound was computed in [3] for $n\le14$ and $\ell\le33$. There it gives $kn$ exactly if $n\le3$ or $k\le\ell-n+2$. By the first step it then gives $kn$ for every connected $H$ and these $n,\ell,k$.
+For $H=P_n$ this bound was computed in [3] for $2\le n\le14$, $n\le\ell\le33$ and $1\le k<\ell$. There it gives $kn$ exactly if $n\le3$ or $k\le\ell-n+2$. By the first step it then gives $kn$ for every connected $H$ and these $n,\ell,k$.
 
 For boxes the same theorem and the set of all $p$ with $\sum_ip_i<\sum_{i<d}(n_i-1)$ give Theorem 2 for $k\le\ell-\sum_{i<d}(n_i-1)$, if not all $n_i$ are $1$. Apart from the case $k=1$ and the grids in [3] and [12], we have not seen these consequences stated.
 

@@ -50,5 +50,7 @@ On 25 December 2026 we searched the web, Zenodo, GitHub (issues and code, by the
 and the papers that Semantic Scholar lists as citing the second paper. We found no answer for general metric spaces. Some GitHub
 code searches failed because of a rate limit. A separate literature review on the same day
 added zbMATH Open, OpenCitations, alphaXiv, isitsolved.com, evidencepress.org and the author's later papers. It found no answer either.
-Its list of papers that cite the first paper is incomplete. It could not open the journal version of the first paper or the author's
+Its list of papers that cite the first paper was incomplete. A later session read the titles of all 57 entries that Semantic
+Scholar lists as citing it and searched some of these papers in full text. It found no answer. A few papers are listed twice there, and others
+may be missing, because OpenAlex counts 69 citing works. The separate review could not open the journal version of the first paper or the author's
 thesis of 2021. MathSciNet and Google Scholar were not searched. We have not contacted the author, who may know the answers by now.

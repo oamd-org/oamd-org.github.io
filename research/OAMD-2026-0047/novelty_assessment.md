@@ -22,9 +22,9 @@ random resolving time, for three versions: vertices, edges, and the mixed versio
   Zhang (Congressus Numerantium 145, 2000), which we have not read. This is the equality case for odd n
   in the vertex version. So that part of Theorem 1 is a short combination of known facts, and an expert
   would find it routine.
-- **Graphs of even order.** The proof of Proposition 3.5 of the paper by Garijo, González and Márquez contains a counting argument (Case 5). The paper states it for
-  graphs of girth above five and maximum degree three, and uses it to bound the number of vertices. It does not count pairs that do not resolve. But the argument works at every vertex
-  of degree at least three, and with a convexity estimate it gives at least (n+2)(n−4)/12 such pairs for a graph with n vertices. This is enough for all even n ≥ 6. For n = 4 the theorem on graphs in which
+- **Graphs of even order.** The proof of Proposition 3.5 of the paper by Garijo, González and Márquez contains a covering argument (Case 5). The paper states it for
+  graphs of girth above five and maximum degree three, and uses it to bound the number of vertices. It does not count pairs that do not resolve. But the covering works at every vertex
+  of degree at least three, and followed by a short count it gives at least (n+2)(n−4)/12 such pairs for a graph with n vertices. This is enough for all even n ≥ 6. For n = 4 the theorem on graphs in which
   every two vertices resolve is enough. So the even case of Theorem 1 is also a short combination of known facts. Our first literature check missed this. It used the statement of Proposition 3.5 but not its proof.
 - **The maximum, for large n.** Blake Stone published a
   [manuscript](https://github.com/blakestone-x/math/tree/0502a6a4242b2a6d9bfda9443e1b007bc8535beb/Graph-Theory/Geneson-Lu-Worley-Q86-Maximal-Variance-Asymptotic-20261224)
@@ -42,7 +42,7 @@ random resolving time, for three versions: vertices, edges, and the mixed versio
 - **The answer for every order n ≥ 4, vertex version.** The path is the only minimiser for n = 4, 6, 8, 10, and the cycle for all other n. We found no earlier
   statement of it. The proof is a short combination of published facts with an estimate of the variance.
 - **Theorem 3.** A connected graph with n vertices and a vertex of degree at least three has at least n−3 pairs
-  of vertices that do not resolve it. For n ≥ 11 this follows from the published counting argument named above, which gives much more for large n. Only the cases n ≤ 10 need a further argument.
+  of vertices that do not resolve it. For n ≥ 11 this follows from the published covering named above and a short count, which gives much more for large n. Only the cases n ≤ 10 need a further argument.
   Our proof is long. Another AI session, given only the statement, found a shorter elementary proof.
 - **The edge version, for every n ≥ 4.** The proof is short, and its main step is known:
   [Kelenc, Tratnik and Yero](https://arxiv.org/abs/1602.00291v1), Proposition 24, with k = 2.

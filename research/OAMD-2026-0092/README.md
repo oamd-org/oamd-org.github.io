@@ -1,6 +1,6 @@
 # Irreducible counterexamples to a conjecture on doubly stochastic matrices
 
-**Verified note** · Matrix analysis · OAMD-2026-0092 · version 2 · 2026-12-25
+**Verified note** · Matrix analysis · OAMD-2026-0092 · version 3 · 2026-12-25
 
 Which symmetric doubly stochastic matrices can be recovered from their eigenvalues, up to renaming the places? Mourad and Abbas conjectured that those with positive trace lie on certain line segments. This was already refuted by matrices that split into blocks, and for odd orders from five by He with irreducible ones. We give irreducible counterexamples in every order from four on, which is the least possible, with a proof in Lean. A second part extends a known answer about graphs. This is not a discovery.
 
@@ -16,9 +16,15 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The remark at the end of Section 4 and the list of open points speak of parameters for which Theorem 1(b) makes no statement. They named this range only for n at least 6. It also exists for n = 4, where it is the range of rho above 1 and up to 2. The text now says so, and it says that this study does not settle the range.
+- The table of what Lean checks did not say that the two formal statements of Theorem 2 differ. The one in the main file is about the graph of the theorem. The one in the separate statement file says only that a graph with these properties exists. The table now says this.
+- The page on the AI systems said that one session prepared this edition. That was true only of the first version, and the page now says so. No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - For t between 0 and 1/n, the matrix in Theorem 1(a) lies on the segment from the starting matrix to the matrix of He, and the same argument works for it. The text had listed this case next to the even orders without saying so. The credit is now given.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v1/research/OAMD-2026-0092)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v2/research/OAMD-2026-0092), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0092-v1/research/OAMD-2026-0092)

@@ -6,7 +6,7 @@
 true growth rate by at most a known factor, which depends on the dimension $n$ and on a path length $M$.
 Is this factor ever reached? For $M=0$ Gurvits and Samorodnitsky proved in 2005 that it is, for every $n$. For $M=1$ the
 authors of the bound stated the question as open in 2014, and a thesis of 2017 repeats it for all $M$. We show that the factor is reached for every $n$ and every $M$. The
-argument is short: put the identity matrix into the set of 2005, and the case $M=0$ gives all other cases. For
+argument is short: put the identity matrix into the set of 2005, and the case $M=0$ gives all other cases. For real
 $2\times2$ matrices and $M=1$ we also show that three matrices can reach the factor and that two cannot.
 
 ## 1. The question
@@ -147,7 +147,7 @@ certificate with rate $r^{M+1}$. $\square$
 
 $$A_j^{T}P_{i_2\cdots i_Mj}A_j\ \preceq\ r^2\,P_{i_1i_2\cdots i_M}, \qquad (3)$$
 
-which are (5.2) there when $M=1$. These are the path-dependent functions in the strict sense of [1] and [3]: the word lists the last $M$ letters. In (1) it lists the next $M$ letters. The same window gives the same conclusion. Now the moves with the identity give
+which are (5.2) there when $M=1$. These are the path-dependent functions in the strict sense of [1] and [3]: the word lists the last $M$ letters. In (1) it lists the next $M$ letters in reverse order: the last letter of the word is used first. The same window gives the same conclusion. Now the moves with the identity give
 $Q(A_jx)\le r^{2M}P_{o\cdots oj}(A_jx)$, and the move with letter $j$ gives $P_{o\cdots oj}(A_jx)\le r^2Q(x)$. The proof does not
 use that the functions are quadratic. Passing to the inverse matrices $P_w^{-1}$ turns (3) for $\mathcal A$ into (1) for the transposed matrices (Theorem 5.1 of [1], which refers to an earlier proof by others for some families of graphs), and transposing does not change $\rho$. So (2) holds for (3) as well, as [1] states in Remark 6.1. The same is true of Theorem 3(b), and the sets of Theorem 2 attain the factor for both kinds of certificate. The rate itself has a certificate of the kind (3) too: Step 3 of Section 5 also works for the transposed matrices, because $|Hx|^2\le n|x|^2$ for all $x$ implies $|H^{T}x|^2\le n|x|^2$ for all $x$.
 
@@ -367,7 +367,8 @@ The following is written only:
 - the inequality (2), which is a theorem of [1] and which we use only to say that the factor is best possible and in Step 1 of Section 6,
 - the independence of $\rho$ from the norm, and the link between $\rho$ and stability,
 - the remarks in Section 4 that Theorem 1 holds for functions that are not quadratic, and that (2), Theorem 3(b) and the attained rate carry over to (3),
-- the statement on fewer matrices at the end of Section 5.
+- the statement on fewer matrices at the end of Section 5,
+- the two remarks in Section 2 on the pair $X,Y$ without the identity: that $\hat\rho_0=\sqrt2$, and that the pair attains the factor for a common quadratic certificate of all products of two matrices.
 
 A small program checks the certificate for $r^2=1.2961$ in exact arithmetic, and the certificate of Step 5 at 1001 rational values of $p$.
 
@@ -441,5 +442,5 @@ results and open problems.* Proceedings of the 44th IEEE Conference on Decision 
 Conference 2005, 2350–2355, [doi:10.1109/CDC.2005.1582513](https://doi.org/10.1109/CDC.2005.1582513). We used the
 [proceedings text](https://skoge.folk.ntnu.no/prost/proceedings/cdc-ecc05/pdffiles/papers/2081.pdf).
 
-[8] F. Grundbacher and T. Kobos. *On certain extremal Banach–Mazur distances and Ader's characterization of distance ellipsoids.* Mathematika,
-2026, [doi:10.1112/mtk.70062](https://doi.org/10.1112/mtk.70062). We used [arXiv:2407.08829](https://arxiv.org/abs/2407.08829).
+[8] F. Grundbacher and T. Kobos. *On certain extremal Banach–Mazur distances and Ader's characterization of distance ellipsoids.* Mathematika
+72(1) (2026), e70062, [doi:10.1112/mtk.70062](https://doi.org/10.1112/mtk.70062). We used [arXiv:2407.08829](https://arxiv.org/abs/2407.08829).

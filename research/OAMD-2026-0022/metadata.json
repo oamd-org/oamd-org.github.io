@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0022",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -18,6 +18,17 @@
       "changes": [
         "The text said that the question stays open where no Steiner system exists. For the exact maximum this is right, but Theorem 4.1 of the paper [6] already gives the largest expected value approximately in many of these cases, when the number of coupons is large. The text now says so.",
         "The list of what [6] proves beyond our theorem now also names its results on the fastest schemes and one more small case.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The last sentence of Section 4 said that no scheme with unequal probabilities but equal treatment of all coupons is slower. We prove this only when a Steiner system with the right parameters exists. The text now states this condition, and it says that otherwise we make no comparison with the slowest fair family.",
+        "The summary said that the question stays open where no Steiner system exists, apart from trivial and very small cases. It now speaks of the exact answer, because the paper [6] gives the largest expected value approximately in many of these cases.",
+        "The formula shown with the title left out that the bound is for fair families. It says so now.",
+        "The statement on the AI systems said that one session wrote the text. This holds for the first version only, and the statement now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -62,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "64d1aaab748da996"
+  "content_digest": "f703b415725b0f16"
 }

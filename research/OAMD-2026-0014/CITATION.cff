@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "When one exact line search step is worst possible"
 abstract: "Gradient descent with exact line search moves to the lowest point on each search line. De Klerk, Glineur and Taylor found the exact worst-case progress of one step for smooth strongly convex functions. For all functions of the class, a step from a point other than the minimum is worst-case exactly when the function agrees with a specific quadratic on an explicit rectangle. No value outside is fixed. This follows in about a page from known results, mainly a theorem of Wells (1973). We found no one who said so."
-version: "OAMD-2026-0014-v3"
+version: "OAMD-2026-0014-v4"
 date-released: "2026-12-25"
 keywords:
   - "gradient-descent"

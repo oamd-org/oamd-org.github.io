@@ -57,12 +57,13 @@ example : ∃ (D : ℝ) (a h : Fin 2 → ℝ → ℝ) (x : ℝ → ℝ),
 /-- The stability side is not about an empty class: such equations exist for all `M ≥ 0`, `D ≥ 0`,
 with the solution `exp (-t)`. -/
 example (n : ℕ) (hn : 1 ≤ n) (M D : ℝ) (hM : 0 ≤ M) (hD : 0 ≤ D) :
-    ∃ a h : Fin n → ℝ → ℝ, (∀ j t, 0 ≤ a j t) ∧ (∀ t, ∑ j, a j t = 1) ∧ (∀ j t, h j t ≤ t) ∧
+    ∃ a h : Fin n → ℝ → ℝ, (∀ j, Measurable (a j)) ∧ (∀ j, Measurable (h j)) ∧
+      (∀ j t, 0 ≤ a j t) ∧ (∀ t, ∑ j, a j t = 1) ∧ (∀ j t, h j t ≤ t) ∧
       (∀ j t, t - D ≤ h j t) ∧ (∀ t, ∑ j, ∫ u in (h j t)..t, a j u ≤ M) ∧
       ∀ s t, 0 ≤ s → s ≤ t → Real.exp (-t) - Real.exp (-s) =
         -∫ u in s..t, ∑ j, a j u * Real.exp (-(h j u)) := by
   obtain ⟨a, h, H, S⟩ := OAMD.DelayConstant.class_nonempty n hn M D hM hD
-  exact ⟨a, h, H.nonneg, H.sum_one, H.le, H.bdd, H.int, S.eq⟩
+  exact ⟨a, h, H.meas_a, H.meas_h, H.nonneg, H.sum_one, H.le, H.bdd, H.int, S.eq⟩
 
 #print axioms OAMD.DelayConstant.best_constant
 #print axioms OAMD.DelayConstant.unstable_two

@@ -135,8 +135,9 @@
 <li><code>optimal_<wbr>odd</code> says that <code>4 - 3/(2k+1)</code> is the least element of the set of all achievable <code>D</code>, so it contains both the upper and the lower bound.</li>
 <li>In <code>lower_<wbr>even</code> the candidates are the numbers 0 to 2k and one more element.</li>
 <li>In <code>S</code>, <code>Cov b a</code> means that <code>b</code> covers <code>a</code>. <code>Unc a</code> means that nobody covers <code>a</code>.</li>
-<li><code>lean/Audit.<wbr>lean</code> restates the four parts of the theorem, the key lemma and the existence of median costs in basic terms, without the definitions of this study, and derives them from the
-declarations above.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates the bounds in the four parts of the theorem, the key lemma and the existence of median costs in basic terms, without the definitions of this study, and derives them from the
+declarations above. For Part 2 it says that no factor below 4 − 3/m works for all rankings. The theorem says more: the same rankings by m voters are bad for every lottery.
+This is proved in <code>median_<wbr>distortion_<wbr>ge</code>, and <code>lean/Audit.<wbr>lean</code> does not restate it.</li>
 </ul>
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>

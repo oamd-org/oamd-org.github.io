@@ -15,10 +15,11 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0004, version 2\hfill GRAPH THEORY AND COMBINATORICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0004, version 3\hfill GRAPH THEORY AND COMBINATORICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\step}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\ogonek}[1]{\leavevmode\vtop{\baselineskip0pt\lineskip-.35ex\halign{##\cr #1\cr\hidewidth\kern.28em$\scriptscriptstyle\varsigma$\hidewidth\cr}}}
 \begin{document}
 {\LARGE\bfseries Adding universal vertices preserves a triangle-density bound\par}
 {\large\itshape What happens to a density inequality when a new vertex sees everything?\par}
@@ -48,7 +49,8 @@ question. The companion study OAMD-2026-0015 [4] answers it in the negative.
 A vertex is \emph{universal} if it is adjacent to every other vertex. Write $G*K_r$ for the graph
 obtained from $G$ by adding $r$ new universal vertices. After Lemma 21 the authors of [1] say that
 they do not know whether (1) survives this operation. For the graphs covered by their theorem the
-answer is an immediate yes, as explained under prior work below. The remaining graphs are the case left open there.
+answer is an immediate yes, as explained under prior work below. The paper does not state this deduction.
+The remaining graphs are the ones its theorem does not reach.
 
 \topic{The results}
 Let $h=n-\omega$ be the number of vertices outside a largest clique, and let $m$ be the number of
@@ -250,7 +252,7 @@ the equality for complete graphs, or any statement about other papers or the com
 
 A separate exact computation recounted everything for all graphs without an induced four-cycle on
 three to eight vertices, one from each isomorphism class, with up to four universal vertices
-added. It also covered all labelled graphs on three to six vertices, with up to two added, and the examples. For the violating graph with
+added. It also covered all labelled graphs on three to six vertices, with up to two added, and the examples. None of these labelled graphs has $4m<h^2$. So the failure for large $r$ in Theorem 2, Part 2, is tested only on $K_{2,2,2,2,2}$. The proof of that part is checked by Lean. For the violating graph with
 $483153$ vertices it used the counts from the companion study and did not build the graph. No failure occurred.
 
 \topic{Prior work and limits}
@@ -271,10 +273,17 @@ missing edges along a largest family of disjoint missing edges. Applied to a who
 gives a lower bound for $m$ of order $h^2/8$, against $h^2/4$ here.
 
 Theorem 1 assumes (1) for the starting graph and does not decide Question 4. By the companion study
-OAMD-2026-0015 the answer to Question 4 is no, so this assumption is a real restriction. The violating
+OAMD-2026-0015 the answer to Question 4 is no, so this assumption is a real restriction. That answer also
+follows from a theorem of Januszkiewicz and \'Swi\ogonek{a}tkowski of 2006, as that study explains. The violating
 graphs given there are large. No graph with at most eight vertices and no induced four-cycle violates (1),
 and a small random search with up to thirteen vertices found none.
-We claim no sharpness for the lemma or for Part 3 of Theorem 2. We found no earlier
+The lemma is not best possible. For $h=2$ it gives $m\ge2$. But two missing edges with $h=2$ would be disjoint
+and form an induced four-cycle, so $m\ge3$. Starting the induction of Step 6 there gives
+$m\ge\lfloor(h+1)^2/4\rfloor+1$ for every $h\ge2$. This remark is not checked by Lean.
+For small $h$ the lemma is already implied by a known theorem on quadrics with linear syzygies.
+Han and Kwak [5, Corollary 3.8] give $m\ge2h-1$ when $G$ is not complete and has no induced four-cycle, as the novelty assessment of this study
+explains. This implies the lemma for $h\le5$ and is weaker for $h\ge6$.
+We claim no sharpness for Part 3 of Theorem 2. We found no earlier
 proof of Theorem 1 or Theorem 2, but novelty is not established.
 
 \topic{References}
@@ -289,4 +298,6 @@ Combinatorica 22 (2002), 269--274. doi:10.1007/s004930200012.
 Combinatorica 40 (2020), 527--537. arXiv:1903.00245.
 
 [4] OAMD-2026-0015, companion study in this collection. AI-generated, with no human or peer review.
+
+[5] K. Han and S. Kwak, Analysis on some infinite modules, inner projection, and applications, Trans.\ Amer.\ Math.\ Soc.\ 364 (2012), 5791--5812. doi:10.1090/S0002-9947-2012-05755-2. arXiv:0807.4976, Corollary 3.8.
 \end{document}

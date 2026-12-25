@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0059, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
 \renewcommand{\labelitemi}{$\bullet$}
@@ -35,7 +35,7 @@ the number of transversals, the parities of the transversals and the number of d
 transversals. Both conjectures were proved before this note: the GitHub user burgerge published Lean proofs on 13 December 2026 [7]. We found our proof
 separately and later, on 25 December 2026, and learned of [7] when it was complete. This note claims no discovery. It gives a complete written proof and a second proof in Lean, by a partly different route.
 For a square of even order, one bit decides the remainders modulo four of the number
-of transversals and of the near misses: whether the number of transversals left after deleting one row and one column is even or odd.
+of transversals and of the number of diagonals that miss exactly one symbol: whether the array left after deleting one row and one column has an even or an odd number of transversals.
 
 \topic{1. The question}
 
@@ -66,7 +66,7 @@ of order $n$ with entry $L_{ij}$ in row $i$ and column $j$.
 \item $E_n^{\pm}$ is the number of transversals with $\sigma_r$ even minus the number with $\sigma_r$ odd.
 \end{itemize}
 
-The two conjectures read as follows in the journal version of [1]. In the preprint, arXiv:1912.11230v1, they have the numbers 15 and 44.
+The two conjectures read as follows in the journal version of [1]. In the preprint, \mbox{arXiv:1912.11230v1}, they have the numbers 15 and 44.
 
 \begin{quote}
 \textbf{Conjecture 2.13.} Let $L$ be a Latin square of even order $n$. Let $w$, $x$, $y$ and $z$ be the number of transversals in $L$ of types
@@ -140,7 +140,7 @@ $E_0\equiv2\equiv0\pmod2$, as is the case.
 
 
 
-It has $E_8=42$ transversals. After the first row and the first column are deleted, $67$ transversals remain, so $h=1$. The theorem says that all $64$ numbers $t_{ij}$ are odd and that
+It has $E_8=42$ transversals. The array left after deleting the first row and the first column has $67$ transversals, so $h=1$. The theorem says that all $64$ numbers $t_{ij}$ are odd and that
 \[
 E_8=42\equiv2,\qquad E_7=1994\equiv2\pmod4,\qquad E_6=10575\equiv1\pmod2 .
 \]
@@ -151,8 +151,8 @@ $E_8^{\pm}=7+9-17-9=-10\equiv2\pmod4$. The program \texttt{tests/check.py} count
 \topic{4. Plan of the proof and conventions}
 
 The proof counts one more kind of diagonal. For a symbol $y$ let $H_y=H_y(L)$ be the number of diagonals whose set of symbols consists of all symbols except $y$. We show
-that $H_y$ has the parity $h$ (Section 6), that this parity does not change when rows, columns and symbols exchange their roles (Section 7), and that every other count can be
-expressed through it (Sections 8 and 9). The exchange of roles is the main step. It explains why so many different counts agree.
+that $H_y$ has the parity $h$ (Section 6), that this parity does not change when rows, columns and symbols exchange their roles (Section 7), and that it fixes the remainders of
+$N_r$, $E_{n-1}$, $E_n$, $E_n^{\pm}$ and $E_{n-2}$ in Theorem 1 (Sections 8 and 9). It does not fix the common parity of $w,x,y,z$. The exchange of roles is the main step. It explains why so many different counts agree.
 
 Throughout $n=2m$ is even. The letters $R$, $C$ and $S$ denote sets of rows, columns and symbols, and $R^c$, $C^c$, $S^c$ their complements. Because $n$ is even, $|S|$ and $|S^c|$ have the
 same parity. We often use the following remark.
@@ -188,7 +188,7 @@ We write $C(S)$ and $F(S)$ for the values at $M=A_S$. By (2) and (3), $F(S^c)=F(
 
 \topic{6. The numbers $t_{ij}$ and $H_y$ have the same parity}
 
-Fix $i$, $j$ and $y$. For a set $I$ of symbols, the number of sets $S$ with $I\subseteq S$ and $y\notin S$ is odd only if $I=\{y\}^c$. Summing the number of diagonals with symbols in $S$ over all $S\not\ni y$ therefore counts modulo $2$ just the diagonals with set of symbols
+Fix $i$, $j$ and $y$. For a set $I$ of symbols, the number of sets $S$ with $I\subseteq S$ and $y\notin S$ is odd exactly if $I=\{y\}^c$. Summing the number of diagonals with symbols in $S$ over all $S\not\ni y$ therefore counts modulo $2$ just the diagonals with set of symbols
 $\{y\}^c$, and
 \[
 H_y\equiv\sum_{S\not\ni y}\det A_S\equiv\sum_{S\not\ni y}|S|\,F(S)\pmod2. \tag{4}
@@ -327,7 +327,7 @@ This completes the proof of Theorem 1. If $4$ divides $n$, then $E_{n-1}\equiv2E
 
 \topic{10. What Lean checks and what is only written}
 
-The Lean files state and prove Theorem 1 and both conjectures for all even orders. The conjectures are stated with the definitions of Section 1, with rows, columns and symbols numbered from $0$ to $n-1$. For order two in Section 3, Lean also checks $E_1$, $E_2$, one of the numbers $t_{ij}$ and one of the numbers $N_r$ directly.
+The Lean files state and prove Theorem 1 and both conjectures for all positive even orders. The conjectures are stated with the definitions of Section 1, with rows, columns and symbols numbered from $0$ to $n-1$. For order two in Section 3, Lean also checks $E_1$, $E_2$, one of the numbers $t_{ij}$ and one of the numbers $N_r$ directly.
 
 Not checked by Lean: the example of order eight, which a program counts; the two consequences after Corollary 2; the remarks about which combinations of parities occur; and the comparison with the literature. The formal proof follows the steps above, with small differences in the order of the arguments. It was written without knowledge of [7] and shares no code with it.
 
@@ -340,7 +340,7 @@ by Akbari and Alipour [3] and in [1]. Lemma 3 refines determinant identities of 
 
 \textbf{The proof in [7].} The first proof of both conjectures that we know of is the Lean proof [7]. We read its description, its main statements and several of its proof files. We did not run Lean on it. The two proofs have much in common. Both apply inclusion and exclusion to sets of rows or columns and
 sets of symbols at the same time, both pair sets with their complements, both compare determinants of complementary symbol sets for the signed count, and both exchange the three coordinates for the four types. They differ in the middle. In [7] the products are expanded modulo $4$, and the terms that remain are summed with the help of linear maps over the field
-with two elements. Here all counts are reduced to the auxiliary numbers $H_y$, the identity $N_r=2H_r(L')$ is used, and the exchange of roles is proved with sums of signs and a free action (Section 7).
+with two elements. Here the congruences are reduced to the parity of the auxiliary numbers $H_y$, the identity $N_r=2H_r(L')$ is used, and the exchange of roles is proved with sums of signs and a free action (Section 7).
 
 \textbf{What this note adds.} A proof that can be read without Lean, a worked example, and a second formal proof, written separately. The congruence for $E_{n-2}$ when $n\equiv2\pmod4$ is not stated in [7], but it follows at once from the congruences given there.
 

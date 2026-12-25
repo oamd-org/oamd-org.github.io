@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0071",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,17 @@
         "Theorem B says which examples reach the value 1/2. Its statement did not repeat the condition t ≥ 3. Without that condition it is false: for t = 2 other examples also reach 1/2. The condition is now in the theorem and wherever it is repeated. The proof always used it, and the Lean statement always had it.",
         "Section 3 now says that the sequences in its last examples have t distinct indices.",
         "No proof, number or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Version 3 put the missing condition t ≥ 3 into Theorem B. Its note said that the condition is now wherever the theorem is repeated. That was false. The summary, Sections 2 and 6 and the page about the Lean proof still said, without this condition, that only the six permutations reach the value 1/2. For t = 2 other examples reach it too. All these places now have the condition. Section 2 and the page about the Lean proof also said, without this condition, that the sum is less than 1/2 for m ≥ 4. For t = 2 it can be 1 for every m. Both now have the condition, and Section 6 states it for all three Lean results.",
+        "Section 8 says that the bound is reached only for t = m = 3. It now adds that this, too, is meant for t ≥ 3.",
+        "Section 7 and the page on earlier work now say that the question is older than the published paper. The first arXiv version of December 2018 already asks it, and J. O'Neill lists it as an open problem in slides of March 2019. The record of the search now includes a third search.",
+        "The page on the AI systems now says that one session prepared the first version only, and that later corrections come from other sessions.",
+        "No theorem, proof, number or Lean file changed."
       ]
     }
   ],
@@ -55,5 +66,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "0880f53a0150aef0"
+  "content_digest": "badf280a22f228bf"
 }

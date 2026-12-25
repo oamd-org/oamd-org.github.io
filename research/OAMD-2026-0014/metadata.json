@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0014",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,16 @@
         "A paper on the step size of Polyak was described wrongly. Its examples show that the order of the known guarantee cannot be improved, not that the guarantee is reached.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 2 said that all statements hold in every real inner product space with a minimiser. This left out a condition. In a space that is not complete a differentiable function may have no gradient at some points, and then the method is not defined there. The text now says that the function must have a gradient at every point. For n real coordinates nothing changes, and the Lean statements already had the condition.",
+        "Section 10 said that a known result on quadratic functions is what Theorem A says for a quadratic function. This is true only if the smallest and the largest eigenvalue are the two constants of the class. Other quadratic functions of the class have no step of this kind. The text now says so.",
+        "The statement on existence in Section 2 now says that the function belongs to the class and has the given minimiser. The headline formula now says what its two vectors are.",
+        "No proof and no Lean file changed."
       ]
     }
   ],
@@ -61,5 +71,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "e8b0e22dae1c8621"
+  "content_digest": "48a8beda83b8eaee"
 }

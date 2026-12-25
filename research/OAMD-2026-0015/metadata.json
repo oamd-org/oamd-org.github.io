@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0015",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -30,6 +30,17 @@
       "date": "2026-12-25",
       "changes": [
         "The negative answer already follows from a single theorem of 2006, Theorem H of Januszkiewicz and Świątkowski, in a paper that this study cites. Earlier versions missed this theorem and credited only a longer way through buildings. The text now puts it first and gives the short argument.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The first remark of Section 8 quoted a weaker bound of Fløystad and Holmsen without its condition that the graph has no induced four-cycle. As printed, the sentence was false. The condition is there now, and we have compared it with the source. No theorem of the study uses this bound.",
+        "Section 10 said that we did not read a preprint of Haglund from 2003. An AI session has read parts of it since, and the text now says what it found there.",
+        "The formula shown with the title left out that the graphs have no induced four-cycle and that q is an odd prime power. It says so now.",
+        "The statement on the AI systems said that one session prepared this edition. This holds for the first version only, and the statement now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -68,5 +79,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "48dbb817e613273a"
+  "content_digest": "768c1549133a0894"
 }

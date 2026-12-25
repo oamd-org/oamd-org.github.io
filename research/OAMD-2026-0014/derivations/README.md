@@ -49,7 +49,10 @@ $$
 
 ## 2. The theorems
 
-All statements hold in $R^n$ for every $n$, and in every real inner product space if a minimiser $x_*$ is given.
+All statements hold in $R^n$ for every $n$. They also hold in every real inner product space, if a minimiser $x_*$ is given and the class
+is restricted to functions that have a gradient at every point. A gradient of $f$ at $x$ is a vector $\nabla f(x)$ of the space such that the derivative of $f$ at $x$
+in every direction $v$ is $\langle\nabla f(x),v\rangle$. In a complete space every differentiable function has one. In a space that is not complete a
+differentiable function may have none.
 
 **Theorem A (which functions).** Let $f$ be as above and let $x_1$ be reached from $x_0$ by an exact step, with $\nabla f(x_0)\ne0$. The step
 is sharp if and only if there are vectors $p$ and $r$ with
@@ -87,8 +90,8 @@ f(x_k)-f(x_*)&=q^{2k}(f(x_0)-f(x_*)).
 $$
 Moreover, if $x_0$ is not the minimiser and $N\ge1$, then a sequence of exact steps satisfies $f(x_N)-f(x_*)=q^{2N}(f(x_0)-f(x_*))$ if and only if its first step is sharp.
 
-**Existence.** For every $x_*$ and all vectors $p\ne0$ and $r$ with $\langle p,r\rangle=0$ and $\mu\|p\|=L\|r\|$ there is a function with a
-sharp step from $x_*+p+r$. In dimension one there is no sharp step.
+**Existence.** For every $x_*$ and all vectors $p\ne0$ and $r$ with $\langle p,r\rangle=0$ and $\mu\|p\|=L\|r\|$ there is a function
+of the class with minimiser $x_*$ and a sharp step from $x_*+p+r$. In dimension one there is no sharp step.
 
 ## 3. The rectangle in words
 
@@ -260,7 +263,7 @@ which means $x_{k+1}=x_k-\frac2{L+\mu}\nabla f(x_k)$. This proves the three form
 
 ## 9. What Lean checks
 
-The Lean 4 proof covers the following statements, for every real inner product space. The class of functions is defined by the two conditions of Section 1, with the gradient given as the derivative.
+The Lean 4 proof covers the following statements, for every real inner product space. The class of functions is defined by the two conditions of Section 1. The gradient is a hypothesis: at every point a vector of the space is given that represents the derivative, as in Section 2.
 
 - The known guarantee, for a ray search or a line search.
 - Theorem A with the uniqueness of $p$ and $r$, the formula for $x_1$ and the formula for the gradient.
@@ -280,7 +283,7 @@ expert could derive Theorem C from (5) with little extra work. The paper does no
 For quadratic functions more was known. Akaike [7, pp. 11–12] proved the guarantee in 1959, with starting points that attain it, and reported that Kantorovich had proved it first. Pronzato, Wynn and Zhigljavsky [8, Section 2.4] show for
 quadratic functions, also in Hilbert space, that the ratio of $f(x_{k+1})-f(x_*)$ to $f(x_k)-f(x_*)$ never decreases with $k$. As it is at most $q^2$, one sharp step makes all later steps sharp. So Theorem C was in essence known for quadratic functions.
 Li, Peng, Pan and Zhao [3, Remark 5] state, for the bound over several steps, that equality holds exactly when the first gradient is a combination of eigenvectors for the largest and the
-smallest eigenvalue with coefficients of equal size. This is what Theorem A says for a quadratic function. Huang, Qi and Yu [4, Remark 2.2] note that equality persists for quadratic functions, and Yu
+smallest eigenvalue with coefficients of equal size. This is what Theorem A says for a quadratic function whose smallest and largest eigenvalues are $\mu$ and $L$. Other quadratic functions of the class have no sharp step. Huang, Qi and Yu [4, Remark 2.2] note that equality persists for quadratic functions, and Yu
 [5, Proposition 3.1] gives starting points with equality at every step. He, Gao, Jiang, Udell and Zhang [6] construct functions on which a different step size rule, due to Polyak, converges at the order of its known guarantee, so that this order cannot be improved.
 
 The conditions of Taylor, Hendrickx and Glineur [2] decide which finite sets of values and gradients come from a function of our class. Taylor's thesis [9, Theorem 3.14] goes further. It

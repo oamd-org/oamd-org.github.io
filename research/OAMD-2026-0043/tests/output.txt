@@ -22,3 +22,5 @@
    k 5 n 202  n^5*gap 316956   gap 9.42e-07  harmonic gap 6.72e-06
    k 5 n 802  n^5*gap 304670   gap 9.18e-10  harmonic gap 1.07e-07
    closed window matrix against direct eigenvalues: 5.6e-16
+7. Bursts that stay inside the list: d=2, n=7, L=3, k=2, b=1
+   five bursts inside the list: 0.5   two bursts past the end: 0.630602

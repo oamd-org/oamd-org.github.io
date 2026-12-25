@@ -11,7 +11,7 @@ All names are in `lean/Main.lean` (namespace `EBLift`); the audit restatements a
 | Corollary B (equality case) | `EBLift.corollaryB` | 521 | `audit_corollaryB` (41) |
 | Theorem A for $\mathbb Z/n$, product form | `EBLift.zmod_hasIdemSub` | 674 | `audit_zmod` (53) |
 | Theorem A for products of rings in which any $k_i$ non-units multiply to $0$ | `EBLift.hasIdemSub_of_hasOneSub` | 628 | — |
-| Hypothesis of Theorem A is satisfiable: every sequence of length equal to the order of a finite group has a product-one subsequence | `EBLift.hasOneSub_of_card` | 697 | `audit_nonvacuous` (63) |
+| Hypothesis of Theorem A is satisfiable: every sequence of length equal to the order of a finite abelian group has a product-one subsequence | `EBLift.hasOneSub_of_card` | 697 | `audit_nonvacuous` (63) |
 | Key step: an element of every $M^{\operatorname{Ind}M}$ is $0$ | `EBLift.eq_zero_of_mem_pow_all` | 219 | — |
 | Key step: the unit part $xe+1-e$ agrees with $x$ modulo powers of $M$ when $x\notin M$ | `EBLift.gUnit_sub_mem` | 112 | — |
 

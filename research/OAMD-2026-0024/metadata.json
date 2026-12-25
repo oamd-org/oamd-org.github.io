@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0024",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -34,6 +34,17 @@
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said, on the basis of a computation, which part of the lower bound follows from known theorems. It now gives the short argument for this part, which is k at most l - b + 2 for a grid with b rows and l columns, b at most l. It also says that the argument through the pathwidth cannot give more.",
+        "The text counted the lower bound as new for all k from 2 on when the grid has at least four rows and four columns. That was too much. For all but the b - 3 largest values of k below l it follows from known theorems, and the text now says so everywhere.",
+        "The page on earlier work said that the manuscript of J. Budnitz came ten days before our first version. The number was false: the dates are 14 and 25 December. The page now says only that the manuscript came before.",
+        "The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -41,7 +52,7 @@
   "title": "The zero forcing number of every power of a rectangular grid",
   "field": "Graph theory",
   "one_line": "Proof of a corrected conjecture: for 1 ≤ k < max(b, l), the k-th power of a b×l grid has zero forcing number k·min(b, l).",
-  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, the printed version fails for some grids. We prove the corrected conjecture, and find the answer for all larger powers. Up to three rows the corrected conjecture was known (J. Budnitz and others). Part of the rest follows from known results.",
+  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How few black vertices can turn everything black? For k-th powers of b×l grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, it fails for some grids. We prove the corrected conjecture and a formula for larger powers. Up to three rows the conjecture was known (J. Budnitz and others). For l ≥ b ≥ 4 it follows from known theorems, except for the b−3 largest k < l.",
   "topics": [
     "zero-forcing",
     "graph-powers",
@@ -67,5 +78,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "e696c20241f1ddbc"
+  "content_digest": "fb88ef13930eadb2"
 }

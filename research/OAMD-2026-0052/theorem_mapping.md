@@ -30,7 +30,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | **Theorem, part (a)** | [OAMD.CylinderPowers.zeroForcingNumber_cylPower](lean/Main.lean#L1795) (line 1795) |
 | **Theorem, part (b)** | [OAMD.CylinderPowers.zeroForcingNumber_cylPower_large](lean/Main.lean#L1819) (line 1819) |
 | **Theorem, part (c)**. That the power is complete is shown inside the proof. | [OAMD.CylinderPowers.zeroForcingNumber_cylPower_complete](lean/Main.lean#L1833) (line 1833) |
-| The whole Theorem as one statement in Mathlib notions | [audit_cylinder](lean/Audit.lean#L54) (line 54 of `lean/Audit.lean`) |
+| All values of the Theorem as one statement in Mathlib notions | [audit_cylinder](lean/Audit.lean#L54) (line 54 of `lean/Audit.lean`) |
 
 ## How to read the formal statements
 

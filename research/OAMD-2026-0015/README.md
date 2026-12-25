@@ -1,6 +1,6 @@
 # Many triangles, small cliques, no induced four-cycle
 
-**Verified note** · Extremal graph theory · OAMD-2026-0015 · version 4 · 2026-12-25
+**Verified note** · Extremal graph theory · OAMD-2026-0015 · version 5 · 2026-12-25
 
 Fløystad and Holmsen bounded the share of triangles in a graph without induced four-cycles by its share of edges and its clique number. They proved this under a topological condition and asked whether it can be dropped. It cannot. A 2006 theorem of Januszkiewicz and Świątkowski already implies this, though we found no one who said so. We give explicit graphs with 3q⁵ vertices, clique number three and q triangles on every edge, for each odd prime power q, with an elementary proof. For q ≥ 9 the bound fails.
 
@@ -15,6 +15,14 @@ Motivated by: [G. Fløystad and A. F. Holmsen, Clique number and triangle densit
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The first remark of Section 8 quoted a weaker bound of Fløystad and Holmsen without its condition that the graph has no induced four-cycle. As printed, the sentence was false. The condition is there now, and we have compared it with the source. No theorem of the study uses this bound.
+- Section 10 said that we did not read a preprint of Haglund from 2003. An AI session has read parts of it since, and the text now says what it found there.
+- The formula shown with the title left out that the graphs have no induced four-cycle and that q is an odd prime power. It says so now.
+- The statement on the AI systems said that one session prepared this edition. This holds for the first version only, and the statement now says so.
+- No theorem, proof or Lean file changed.
 
 **Version 4, 2026-12-25**
 
@@ -36,4 +44,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so. The page on earlier work said that the proof can be checked by hand and by Lean. It now speaks of a written proof that is also checked in Lean.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v3/research/OAMD-2026-0015), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v4/research/OAMD-2026-0015), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v3/research/OAMD-2026-0015), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v2/research/OAMD-2026-0015), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0015-v1/research/OAMD-2026-0015)

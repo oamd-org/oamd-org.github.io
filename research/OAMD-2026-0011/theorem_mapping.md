@@ -61,16 +61,18 @@ Each row gives a claim of the paper and the Lean declarations that state or prov
   for a nonempty set, so `sharp_factor` is not true for a trivial reason.
 - `HasMemory` asks that the forecast from the state at time d is uncorrelated with the innovation at
   time 1, for all d > m.
-- `lean/Audit.lean` restates the main theorems with every sum and constant written out, and derives
-  them from the declarations above. It also proves that L_r counts what the paper says.
+- `lean/Audit.lean` restates the main theorems with the sums and constants written out, and derives
+  them from the declarations above. Two kinds of statements there use names of this study: the exact constant with
+  memory m uses `ErgodicChain`, `varOriginal` and `varCopy`, and the special values use `memFactor`. The end of the
+  file writes out `factor`, `varOriginal`, `varCopy` and `memFactor`. It also proves that L_r counts what the paper says.
 
 ## What Lean does not check
 
 - That conditional expectations and Assumption (S) give the hypotheses of `SecondOrder` for general
   processes, and Step 2 for general processes. These are the short written arguments of Section 4.
 - That a general stationary process and its information satisfy Assumption (S).
-- The worked example of Section 3, the example with information starting at time 1, the numerical values, and the
-  expansion for large n. The program `tests/check.py` checks the second of these.
+- The worked example of Section 3, the two examples in Section 1 with information starting at time 1, the numerical
+  values, and the expansion for large n. The program `tests/check.py` checks the two examples in Section 1.
 - The link to prediction theory and the determinants in Section 10, and the equality example without
   stationarity in Section 11. The program compares the determinants with the closed form.
 - The equivalence of a positive matrix power with irreducible and aperiodic.

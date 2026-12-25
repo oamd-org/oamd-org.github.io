@@ -116,7 +116,7 @@ The sum of $y^2-1$ over the $n-2$ other places is $q-m^2-m'^2-(n-2)=T$. So the c
 
 *The segments from $C_n$ to a vertex $P$.* Let $A=uC_n+(1-u)P$ with $0\le u\le1$. All entries of $C_n$ off the diagonal are equal. So $(1-u)P_{ij}>(1-u)P_{ii'}\ge0$, and the same holds for the other three entries. So $P$ is positive at the four places, and by Step 5 it is not a vertex. This contradiction proves Theorem 1. $\square$
 
-**Remark (a bound on $\rho$ is needed).** For $n\ge6$ and $1<\rho\le\frac{n-2}2$ the matrix in (b) is still in $\Delta_n^s$, but it is not DS there. The vector $u$ with $s$ entries $c$ and $s$ entries $-c$, where $c^2=q/n$, satisfies (3), because $q\le n\rho$ is the same as $(\rho-1)(2\rho-n+2)\le0$. The matrix $B$ in (2) then has a constant diagonal, and $A$ has not. We do not know what happens for $\frac{n-2}2<\rho\le n-2$.
+**Remark (a bound on $\rho$ is needed).** For $n\ge6$ and $1<\rho\le\frac{n-2}2$ the matrix in (b) is still in $\Delta_n^s$, but it is not DS there. The vector $u$ with $s$ entries $c$ and $s$ entries $-c$, where $c^2=q/n$, satisfies (3), because $q\le n\rho$ is the same as $(\rho-1)(2\rho-n+2)\le0$. The matrix $B$ in (2) then has a constant diagonal, and $A$ has not. This text does not settle the range $\frac{n-2}2<\rho\le n-2$. For $n=4$ this is the range $1<\rho\le2$.
 
 ## 5. Graphs: the octahedron and its relatives
 
@@ -230,7 +230,7 @@ Our search was short, and novelty is not established. We claim no discovery. An 
 ## 8. Limits
 
 - We do not know a description of all matrices that are DS in $\Delta_n^s$, and we do not propose a corrected conjecture.
-- For even $n\ge6$ we do not know whether the matrix in Theorem 1(b) is DS for $\frac{n-2}2<\rho\le n-2$.
+- For even $n\ge4$ this text does not settle whether the matrix in Theorem 1(b) is DS for $\frac{n-2}2<\rho\le n-2$.
 - We do not say which regular DS graphs have a scaled matrix that is DS in $\Delta_n^s$. We answer this only for the graphs $K_{m\times r}$ and for at most five vertices.
 - We read [1] only in version 1 on arXiv, and [5] only in its abstract.
 

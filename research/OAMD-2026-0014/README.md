@@ -1,6 +1,6 @@
 # When one exact line search step is worst possible
 
-**Verified note** · Optimization · OAMD-2026-0014 · version 3 · 2026-12-25
+**Verified note** · Optimization · OAMD-2026-0014 · version 4 · 2026-12-25
 
 Gradient descent with exact line search moves to the lowest point on each search line. De Klerk, Glineur and Taylor found the exact worst-case progress of one step for smooth strongly convex functions. For all functions of the class, a step from a point other than the minimum is worst-case exactly when the function agrees with a specific quadratic on an explicit rectangle. No value outside is fixed. This follows in about a page from known results, mainly a theorem of Wells (1973). We found no one who said so.
 
@@ -16,6 +16,13 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 4, 2026-12-25**
+
+- Section 2 said that all statements hold in every real inner product space with a minimiser. This left out a condition. In a space that is not complete a differentiable function may have no gradient at some points, and then the method is not defined there. The text now says that the function must have a gradient at every point. For n real coordinates nothing changes, and the Lean statements already had the condition.
+- Section 10 said that a known result on quadratic functions is what Theorem A says for a quadratic function. This is true only if the smallest and the largest eigenvalue are the two constants of the class. Other quadratic functions of the class have no step of this kind. The text now says so.
+- The statement on existence in Section 2 now says that the function belongs to the class and has the given minimiser. The headline formula now says what its two vectors are.
+- No proof and no Lean file changed.
+
 **Version 3, 2026-12-25**
 
 - The study called its theorems a candidate discovery. They follow in about a page from known results, the equality relations of the source and a theorem of J. C. Wells of 1973. We found no one who had said so. The study is now called a note, and Section 10 shows the way from these results to the theorems.
@@ -28,4 +35,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The text said that a theorem in the thesis of Adrien Taylor gives formulas for the lowest and the highest function with given data. The theorem describes them as solutions of small optimisation problems. The credit is now exact.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v2/research/OAMD-2026-0014), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v1/research/OAMD-2026-0014)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v3/research/OAMD-2026-0014), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v2/research/OAMD-2026-0014), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0014-v1/research/OAMD-2026-0014)

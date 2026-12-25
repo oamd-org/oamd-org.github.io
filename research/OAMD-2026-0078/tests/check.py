@@ -114,5 +114,5 @@ if __name__ == "__main__":
         equality(r)
     print("equality cases for nine lengths r, maximum norm and hexagonal norm: ok")
     dunkl_williams(rng, 20000)
-    print("Corollary 3 on 20000 random pairs: ok, never weaker than the Dunkl-Williams inequality")
+    print("Corollary 3 on 20000 random pairs: ok, and its second bound is never weaker than the Dunkl-Williams inequality")
     print(f"phi(1) = {phi(1):.6f} = 2*sqrt(2) - 2, phi(1/5)/(1/5) = {phi(0.2) / 0.2:.6f} = 5/9")

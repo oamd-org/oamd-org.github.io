@@ -19,7 +19,7 @@ on that list is answered here.
 
 ## What is known
 
-- The constants, the two bounds and the extremal pair for n = 2 are due to Li, Zhao and Li.
+- The constants and the two bounds are due to Li, Zhao and Li. For n = 2 the extremal pair is the one that gives their upper bound. For every n ≥ 2 the same pair, up to the order of the coordinates, is in their proof of Theorem 7.3, where it attains the upper constant of ℓ∞ⁿ.
 - The value 1/2 + 1/π for n = 2 is in our earlier study [OAMD-2026-0034](https://oamd-org.github.io/research/OAMD-2026-0034/), which treats all norms ℓₚ in two dimensions. That study
   does not determine the value for n ≥ 3, and its present version refers to this one. It also prints the quotients of the pairs used here for n = 2, 3, 4, 8 and 20, without a claim that they are smallest.
 - The limit 8/π² is a known lower bound for every n. It follows from Theorem 5 of M. Pavlović,

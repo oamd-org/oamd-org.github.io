@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill VERIFIED NOTE}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0007\hfill AI RESEARCH\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0007, version 2\hfill AI RESEARCH\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\step}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
@@ -29,7 +29,7 @@ AI-generated mathematics. No human or peer review. This is a verified note: the 
 
 \topic{The question}
 
-Every network has a number called its spectral radius. It measures how densely connected the network is, for example how fast the number of walks grows with their length. How large can it be if we only know the small tightly knit groups, called cliques, in which everyone is joined to everyone? We count the cliques up to a chosen size $s$. For each clique of size $s$ we also record how large a clique it can be extended to. The answer is an upper bound in which each clique of size $s$ carries its own weight. No weight can be lowered if the bound is to hold for every graph. If all cliques of every size can be counted, an older bound that uses all the counts is always at least as strong, and we prove that here too.
+Every network has a number called its spectral radius. It measures how densely connected the network is, for example how fast the number of walks grows with their length. How large can it be if we only know the small tightly knit groups, called cliques, in which everyone is joined to everyone? We count the cliques up to a chosen size $s$. For each clique of size $s$ we also record how large a clique it can be extended to. The answer is an upper bound in which the weight of a clique of size $s$ depends only on $s$ and on the size of the largest clique around it. If the weight for one such size is lowered and nothing else is changed, the bound fails for some graph. If all cliques of every size can be counted, an older bound that uses all the counts is always at least as strong, and we prove that here too.
 
 \topic{The theorem}
 
@@ -129,7 +129,7 @@ a_s=s\,e_s-\sum_it_ib_i\le s\left(1-\frac1r\right)e_s .
 \]
 If $s>r$, both sides are zero. Each $s$-clique inside $P$ has $c(S)\ge r$ and so a weight of at least $s(1-1/r)$. With Step 3 this gives $F\ge1$ on $P$. The cost never increased on the way, so $F\ge1$ at the start. The argument used only $c(S)\ge r$, so larger labels are allowed as well.
 
-\step{Step 5. No weight can be lowered}
+\step{Step 5. No weight can be lowered on its own}
 
 In the complete graph on $r\ge s$ vertices the quadratic form is $(\sum z_i)^2-\sum z_i^2$, so $\rho=r-1$ with $z$ constant. All $s$-cliques have $c(S)=r$. With masses $1/(r-1)$ we have $t_i=1/r$ and $T=1$, and every inequality in Steps 3 and 4 is an equality. So the theorem holds with equality:
 \[
@@ -175,7 +175,7 @@ The following parts are written arguments only: that a finite graph has a larges
 
 We found no earlier statement of the theorem for the values of $s$ in between. By Step 6 it follows from Nikiforov's inequality together with a known kind of argument. This is why we publish it as a note and not as a discovery.
 
-\textbf{What the local version offers.} It needs counts only up to size $s$ and some upper bound on how far each $s$-clique extends. For the same $s\ge3$ it is at least as strong as Theorem 1 of [2], and strictly stronger whenever $G$ contains an $s$-clique. If the numbers $d(S)$ are known, then so is $k_{s+1}$, because $\sum_Sd(S)=(s+1)k_{s+1}$, and Theorem 1 of [2] can be used with $s+1$ in place of $s$. Neither of these two bounds is always the stronger one. In the worked example the local bound with $s=3$ gives $3.3579$ and Theorem 1 of [2] with last term $4k_4$ gives $3.3652$. For two joined vertices with six common neighbours, two of which are joined, the values are $4.2434$ and $4.2420$. Each weight of the local bound is best possible.
+\textbf{What the local version offers.} It needs counts only up to size $s$ and some upper bound on how far each $s$-clique extends. For the same $s\ge3$ it is at least as strong as Theorem 1 of [2], and strictly stronger whenever $G$ contains an $s$-clique. If the numbers $d(S)$ are known, then so is $k_{s+1}$, because $\sum_Sd(S)=(s+1)k_{s+1}$, and Theorem 1 of [2] can be used with $s+1$ in place of $s$. Neither of these two bounds is always the stronger one. In the worked example the local bound with $s=3$ gives $3.3579$ and Theorem 1 of [2] with last term $4k_4$ gives $3.3652$. For two joined vertices with six common neighbours, two of which are joined, the values are $4.2434$ and $4.2420$. Each weight of the local bound is best possible in the sense of the theorem.
 
 \topic{Limits}
 

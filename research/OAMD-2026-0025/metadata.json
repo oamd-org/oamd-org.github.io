@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0025",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,16 @@
         "The text said that the study of large multiplicities for this matrix begins, as far as we know, with a paper of 2024. An earlier paper by J. Wang, X. Lei, M. Lu, S. Sorgun and H. Küçük, on arXiv since 2021, already has such a result. The text now names it.",
         "That paper also gives the multiplicity of the eigenvalue 0 for paths, which Section 5 uses as an example. The credit was missing.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The PDF did not say that AI systems produced this work and that no human has reviewed it. It says so now.",
+        "Section 3 calls the board with 16 squares the smallest square board with the property. The claim is right, but the reason was incomplete, because only the board with 9 squares was compared. The boards with 4 squares and with 1 square are now included, and the test program computes the case of 4 squares.",
+        "Step 1 in Section 5 and the headline formula left out that the graphs must be connected. The word is now there. Every graph used in the proof is connected, so the proof was not affected.",
+        "The statements of the theorems and the Lean files are the same."
       ]
     }
   ],
@@ -57,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "a40cdcfceb5b44b7"
+  "content_digest": "2c123ffa91d5ae60"
 }

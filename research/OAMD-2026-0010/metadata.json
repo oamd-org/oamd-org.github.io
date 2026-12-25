@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0010",
-  "version": 5,
+  "version": 6,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -41,6 +41,19 @@
         "The page on earlier work said that a correct characterisation has to look at which splits occur among the bridges. Version 3 had removed nearly the same sentence from the summary, because it says too much. It is now removed there too.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 11 describes smaller counterexamples, but it gave no proof and only pointed to a review that readers cannot see. The two short proofs now stand at the end of Section 11.",
+        "The argument for edge size 3 in Section 8 left out one reason. A forbidden hypergraph with a single edge has no further vertices, because it is connected. Without this the sentence on a single edge would be false.",
+        "Section 8 said that our construction for edge size 3 is the one of the source, with two blocks. This was not exact. The source uses larger blocks, and for its general theorem it extends them to a saturated host. The text now says what is the same and what is not.",
+        "The page on Lean said that the forbidden hypergraph has the vertices 0 to 2r+1. This is true only for our construction. The formal conjecture is about forbidden hypergraphs with any finite number of vertices, and the page now says so.",
+        "The headline formula now says that the forbidden hypergraph is connected.",
+        "The statement on the AI systems spoke of three reviewing sessions. That was the number for the first version. Two further sessions checked versions 2 to 5, and the statement now says so.",
+        "Neither theorem changed, and no Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -80,5 +93,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "df818096af0b8767"
+  "content_digest": "e9d8426e90346616"
 }

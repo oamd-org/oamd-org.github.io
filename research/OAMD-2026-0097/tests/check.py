@@ -87,12 +87,24 @@ def quality(th, a, b, c):
         if all(e[0] * x[0] + e[1] * x[1] <= 1 for e in E): vals.append(q(x))
     s = [e[0] * u[0] + e[1] * u[1] for e in E]; hi = 1 / max(s); lo = 1 / min(s)
     return (max(vals) - min(on((lo * u[0], lo * u[1]), (hi * u[0], hi * u[1])))) / (max(vals) - min(vals))
-rnd = random.Random(3); best = 9.0
-for _ in range(250):
-    x = [rnd.uniform(0, 2 * pi)] + [rnd.gauss(0, 1) for _ in range(3)]; f = quality(*x); st = 0.5
-    for _ in range(2500):
-        y = [v + rnd.gauss(0, st) for v in x]; g = quality(*y)
-        if g < f: x, f, st = y, g, st * 1.3
-        else: st = max(st * 0.97, 1e-9)
-    best = min(best, f)
-print("triangle: smallest quality found by a random search", best); assert best > 0.300996
+def simplex(f, x, step, n=1500):
+    """Nelder-Mead search for a local minimum of f"""
+    d = len(x); S = [(f(x), x)] + [(f(y), y) for y in ([x[j] + (step if j == i else 0) for j in range(d)] for i in range(d))]
+    for _ in range(n):
+        S.sort(); m = [sum(S[i][1][j] for i in range(d)) / d for j in range(d)]; w = S[-1][1]
+        if S[-1][0] - S[0][0] < 1e-15: break
+        at = lambda r: (lambda y: (f(y), y))([m[j] + r * (w[j] - m[j]) for j in range(d)])
+        r = at(-1)
+        if r[0] < S[0][0]: S[-1] = min(r, at(-2))
+        elif r[0] < S[-2][0]: S[-1] = r
+        else:
+            c = at(0.5) if r[0] >= S[-1][0] else at(-0.5)
+            if c[0] < min(r[0], S[-1][0]): S[-1] = c
+            else: S = S[:1] + [(f(y), y) for y in ([(S[0][1][j] + s[1][j]) / 2 for j in range(d)] for s in S[1:])]
+    return min(S)
+rnd = random.Random(3); F = lambda x: quality(*x); res = []
+for _ in range(300):
+    x = min(([rnd.uniform(0, 2 * pi)] + [rnd.gauss(0, 1) for _ in range(3)] for _ in range(40)), key=F)
+    f, x = simplex(F, x, 0.1); f, x = simplex(F, x, 0.01); res.append(f)
+best = min(res)
+print(f"triangle: smallest quality found by a numerical search {best:.9f}, reached (to 1e-8) from {sum(f < best + 1e-8 for f in res)} of {len(res)} starts"); assert best > 0.300996

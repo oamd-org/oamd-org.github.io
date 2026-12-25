@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0052",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,19 @@
         "The counting bound in Section 8 is a known bound, by way of the pathwidth of a graph. The text now names the sources.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The formula at the top of the study page was printed without its conditions, which are k at least 1 and circles of length at least 3. The conditions are now there. The theorem in the text always had them.",
+        "The short summary said that the number is k times min(2b, l) for small powers, without saying which powers these are or what b and l are. It now says so: the cylinder is made of b circles of length l, and 1 ≤ k < b.",
+        "The introduction said that Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker began the study of this number for powers of graphs. Others had treated single cases before, for example powers of cycles. It now says that the four authors began the systematic study.",
+        "Section 10 said that Lean states the whole theorem. Lean states all its values. That the power is a complete graph in part (c) is shown there only inside a proof, not as a statement of its own, and the text now says so.",
+        "The page on earlier work said that we have no answer for real symmetric matrices. We know it in special cases, such as b = 1, and the page now says so.",
+        "The page on the AI systems now says that one AI session wrote the first version and that other AI sessions made the later corrections.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -27,7 +40,7 @@
   "title": "The zero forcing number of every power of a cylinder",
   "field": "Graph theory",
   "one_line": "The zero forcing number of every power of a cylinder P_b □ C_ℓ with b ≥ 1 and ℓ ≥ 3, checked in Lean.",
-  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? We answer this for all powers of cylinders, that is, of grids whose rows are closed up to circles. For small powers the number is k·min(2b, ℓ). Lean checks the complete theorem. This naturally continues our study of rectangular grids and a 2026 paper by Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker. We know no source that asks this.",
+  "summary": "In a colouring game on a graph, a black vertex with exactly one white neighbour turns that neighbour black. How many black vertices must we start with to turn everything black? We answer this for all powers of a cylinder made of b circles of length ℓ. If 1 ≤ k < b, the k-th power needs k·min(2b, ℓ). Lean checks the complete theorem. This naturally continues our study of rectangular grids and a 2026 paper by Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker. We know no source that asks this.",
   "topics": [
     "zero-forcing",
     "graph-powers",
@@ -53,5 +66,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "c7240759211c1b80"
+  "content_digest": "bc00041e5316972f"
 }

@@ -104,7 +104,7 @@
 <ul>
 <li><code>E</code> and <code>F</code> are any nonzero complex inner product spaces. Completeness is not assumed. <code>WithLp 1 (E × F)</code> is Mathlib’s space of pairs with the norm ‖x‖ + ‖y‖.</li>
 <li>The maximum over rotations is written as a supremum over the complex numbers of modulus one. The third row shows that it is attained.</li>
-<li>Lean divides by zero without complaint, giving zero. This does not matter here, because M(r) is at least 1 for unit vectors (<code>one_<wbr>le_<wbr>circ</code>), and r and p are positive in the theorems.</li>
+<li>Lean divides by zero without complaint, giving zero. This does not matter here, because M(r) is at least 1 for unit vectors (<code>one_<wbr>le_<wbr>circ</code>), and r and p are positive in Theorem 1 and Corollary 3, the only theorems that divide by them. Theorem 2 also allows r = 0.</li>
 <li>Theorem 1 is split in two. <code>exists_<wbr>unique_<wbr>p</code> gives the number p. <code>two_<wbr>radii</code> holds for every p in (0,1) that satisfies the equation. <code>lean/Audit.<wbr>lean</code> puts the two together. <code>IsGreatest</code> says that the number belongs to the set of quotients and that no quotient is larger.</li>
 <li>Mathlib’s inner product is linear in the second argument, the one in the paper in the first. This only exchanges the two places.</li>
 <li><code>lean/Audit.<wbr>lean</code> restates the theorems without any definition of this study and derives them from the declarations above. It also prints the axioms used, and it contains the case H₁ = H₂ = ℂ of Theorem 2.</li>
@@ -113,8 +113,8 @@
 <ul>
 <li>That the formal definition of the constant matches formula (1) of arXiv:2612.38658v1. AI systems compared them by reading both. No human has. The source defines the constant for Banach spaces.</li>
 <li>The closed form √((71+17√17)/32) and all decimals. The program <code>tests/check.<wbr>py</code> compares the closed form with the formula numerically.</li>
-<li>The worked example. The program tests its numbers.</li>
-<li>The remark on three summands.</li>
+<li>The worked example. The program tests its numbers, except the values 14/11 and 10/7 for a Hilbert space and for the maximum norm, which it only prints.</li>
+<li>The remark on three summands, the remark on the Grothendieck constant in Section 7, and the statements in Section 8.</li>
 <li>The bound 1 + t − r for every space, and the statements about Hilbert spaces and about the maximum norm in Section 1.</li>
 <li>The results of arXiv:2612.38658v1 and arXiv:2612.28383v1 in the generality stated there: the range of the constant, the case of Hilbert spaces, formula (2) for all Banach spaces, the value 2 − r for the maximum norm, and the result on Jarosz constants. Lean proves again their special cases used here (Step 1, and the pair of Step 8 with the lower bound in Theorem 2), and also the case H₁ = H₂ = ℂ of Theorem 2, which is due to the companion study OAMD-2026-0017.</li>
 <li>Novelty, credit and the text itself.</li>

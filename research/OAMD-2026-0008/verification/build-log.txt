@@ -62,6 +62,7 @@ $ lean Audit.lean
 'OAMD.Quartic.tightWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OAMD.Quartic.four' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OAMD.Quartic.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Quartic.allWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0
 
 $ lean Names.lean

@@ -1,10 +1,11 @@
 """Numerical checks for OAMD-2026-0090. Needs numpy and scipy. These are checks, not proofs.
 
-1. The table and the examples of Section 3.
+1. The extremal system and the table of Section 3.
 2. The closed formula of Theorem 3 against direct maximisation of Re z |(z - A)^-1|, random matrices.
 3. The bound |exp(tA)| <= K + sqrt(K^2 - 1) of Theorem 1 on a grid of times, random matrices.
 4. The Lemma of Step 2 and the factorisation in Step 4, at random points.
 5. The matrices with ratio close to 2 in Step 6.
+6. The matrices A_c of Section 3.
 """
 
 import math
@@ -110,4 +111,11 @@ for h in (2, 5, 20, 100):
     value = peak(A, math.pi, 20001) / ((k + 1 / k) / 2)
     print(f"   h = {h:<4d} ratio {value:.5f}, lower bound 2 - 6/(h^2 + 1) = {2 - 6 / (h * h + 1):.5f}")
     assert 2 - 6 / (h * h + 1) <= value < 2
+print("6. The matrices A_c")
+print("   c      (c^2 + 4)/(4c)    Kr by Theorem 3   Kr by search")
+for c in (2, 3, 5, 10, 50):
+    A = np.array([[-1.0, c], [0, -1.0]])
+    h, formula, found = closed_h(A), (c * c + 4) / (4 * c), kreiss_search(A)
+    print(f"   {c:<6d} {formula:<17.6f} {(h + 1 / h) / 2:<17.6f} {found:.6f}")
+    assert abs((h + 1 / h) / 2 - formula) < 1e-9 and abs(found - formula) < 1e-6
 print("all checks passed")

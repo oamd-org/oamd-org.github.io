@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0013",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -29,14 +29,27 @@
         "The list of what Lean does not check left out the remarks on limits and the section on prior work. It now names them.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary said that every switch must at least halve the energy. It left out that a step within the same mode must do so too. Without this condition the squared length need not shrink even if no comparison is omitted, so the summary was false as it stood. The theorem always had the condition, and the summary now names it.",
+        "The summary, the one-line description and the opening paragraph did not say that the energies are quadratic. With other energies between the same bounds other values occur, for example about 0.794 for two omitted comparisons in a row, so the summary was false in this respect too. The theorem always had the condition, and these texts now name it.",
+        "The headline formula now says that there are at least two modes, as the theorem does.",
+        "The section on limits said that multiplying both bounds on the energies by the same number changes nothing. The number must be positive, and the text now says so.",
+        "The page on Lean now also lists the bound for a longest chain of omitted comparisons, in the section on prior work, among the claims that Lean does not check.",
+        "The page on the use of AI listed the work of the session that prepared the first version as if it described every version. It now says that later versions contain corrections by other AI sessions.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
   "title": "Five growth rates for planar switched systems with omitted comparisons",
   "field": "Control theory",
-  "one_line": "Planar switched systems, energies between one and two squared lengths, at most one omitted energy comparison per mode: the largest growth rate takes five values.",
-  "summary": "A planar switched system applies one of n ≥ 2 linear maps at each step, chosen by an adversary. Each mode has an energy between one and two times the squared length. Every switch must at least halve the energy, but each mode may omit one such comparison. The largest growth factor of the squared length per step, over all such systems, is attained. It is 1, 4/5, (81/200)^(1/3), 1/√2 or 1/2. Short patterns of omitted comparisons decide which, and n plays no role.",
+  "one_line": "Planar switched systems, quadratic energies between one and two squared lengths, at most one omitted comparison per mode: the largest growth rate takes five values.",
+  "summary": "A planar switched system applies one of n ≥ 2 linear maps at each step, chosen by an adversary. Each mode has a quadratic energy between one and two times the squared length. Every step, even within the same mode, must at least halve the energy, but each mode may omit one such comparison. The largest growth factor of the squared length per step, over all such systems, is attained. It is 1, 4/5, (81/200)^(1/3), 1/√2 or 1/2. Short patterns of omitted comparisons decide which, and n plays no role.",
   "topics": [
     "switched-systems",
     "joint-spectral-radius",
@@ -62,5 +75,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "1228455225151761"
+  "content_digest": "812f5269e96572b4"
 }

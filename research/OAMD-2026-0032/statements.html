@@ -51,7 +51,7 @@
 <td><a href="lean.html#L45">UnivFree.lcm_gcd_distrib</a> (line 45), <a href="lean.html#L66">UnivFree.lcm_finset_gcd</a> (line 66)</td>
 </tr>
 <tr>
-<td>Lemma 2 (chains)</td>
+<td>Lemma 2 (chains), the direction from (T) to divisibility</td>
 <td><a href="lean.html#L155">UnivFree.chain</a> (line 155)</td>
 </tr>
 <tr>
@@ -91,11 +91,11 @@
 <td><a href="lean.html#L582">UnivFree.arith</a> (line 582), <a href="lean.html#L622">UnivFree.iterate_piece</a> (line 622), <a href="lean.html#L660">UnivFree.claimY</a> (line 660)</td>
 </tr>
 <tr>
-<td>Lemma 5(1) and the projection argument for Case 1</td>
+<td>Lemma 5(1) (a step inside the proof, not a separate Lean statement) and the projection argument for Case 1</td>
 <td><a href="lean.html#L731">UnivFree.proj</a> (line 731), <a href="lean.html#L741">UnivFree.inside</a> (line 741), <a href="lean.html#L900">UnivFree.graver_markov_aux</a> (line 900)</td>
 </tr>
 <tr>
-<td>Lemma 5(2) and Case 2 of the inclusion Gr_A ⊆ M_A</td>
+<td>Lemma 5(2) (a step inside the proof, not a separate Lean statement) and Case 2 of the inclusion Gr_A ⊆ M_A</td>
 <td><a href="lean.html#L814">UnivFree.cross_case</a> (line 814)</td>
 </tr>
 <tr>
@@ -123,6 +123,7 @@
 <p><a href="audit.html">lean/Audit.lean</a> restates <code>graver_<wbr>iff_<wbr>markov</code> (line 16), the primitivity condition of the sanity check (line 35), <code>conjecture_<wbr>glue</code> (line 43) and <code>universallyFree_<wbr>iff_<wbr>triples</code> (line 59) with all definitions written out in Mathlib terms.</p>
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>
+<li>The converse direction of Lemma 2, from divisibility at every centre to (T). No later proof uses it.</li>
 <li>Lemma 3: that the fibre-graph condition <code>Markov</code> describes the universal Markov basis, the union of all minimal binomial generating sets of the toric ideal. The Lean theorem <code>graver_<wbr>iff_<wbr>markov</code> is about the fibre-graph form.</li>
 <li>Lemma 5(3), the description of the Graver basis as Gr_B ∪ Gr_C ∪ {cross binomials of degree lcm A}, and the count 170 in Section 3.</li>
 <li>The statement on initial ideals and the equality U_A = C_A in Theorem A.</li>

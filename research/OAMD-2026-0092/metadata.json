@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0092",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -10,6 +10,15 @@
       "changes": [
         "For t between 0 and 1/n, the matrix in Theorem 1(a) lies on the segment from the starting matrix to the matrix of He, and the same argument works for it. The text had listed this case next to the even orders without saying so. The credit is now given.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The remark at the end of Section 4 and the list of open points speak of parameters for which Theorem 1(b) makes no statement. They named this range only for n at least 6. It also exists for n = 4, where it is the range of rho above 1 and up to 2. The text now says so, and it says that this study does not settle the range.",
+        "The table of what Lean checks did not say that the two formal statements of Theorem 2 differ. The one in the main file is about the graph of the theorem. The one in the separate statement file says only that a graph with these properties exists. The table now says this.",
+        "The page on the AI systems said that one session prepared this edition. That was true only of the first version, and the page now says so. No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -45,5 +54,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "91d291745eda9ac2"
+  "content_digest": "8d049a1f6339d0ed"
 }

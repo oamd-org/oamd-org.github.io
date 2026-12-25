@@ -31,12 +31,12 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - An equilibrium `e` is a positive number with `F … e e = e`, written out as a fraction in the main statements.
 - Lean divides by zero without an error, with the value 0. In all main statements the denominators are positive, because the terms are positive or because `A > 0`.
 - "Has a finite limit" is the statement that some `e > 0` exists to which the solution converges.
-- `Audit.lean` restates the theorem and the corollary without using any definition of this study. It also shows on one example that the conditions can be met.
+- `Audit.lean` restates the main Lean theorems without using any definition of this study. It also shows on one example that the conditions can be met.
 
 ## Not checked by Lean
 
 - Strict decrease of the distance in two steps for two arbitrary solutions. Only the case in which one of them is the equilibrium is a Lean theorem.
-- Stability written out for #1, #7, #14, #22, #25, #27 and #30. The Lean theorems for these equations state convergence. Stability follows by inserting the coefficients into the general theorem.
+- For #1, #7, #14, #22, #25, #27 and #30: that the limit is the equilibrium, the same for all solutions, and that it is stable. The Lean theorems for these equations state only that each solution has a positive limit. The rest follows by inserting the coefficients into the general theorem.
 - Section 5: the origin of the distance, and the proof that the first three conditions cannot be weakened for it.
 - The worked example of Section 3. The script `tests/check.py` recomputes it with exact fractions.
 - That the formal statements say what the source says, all statements about the literature, and novelty.

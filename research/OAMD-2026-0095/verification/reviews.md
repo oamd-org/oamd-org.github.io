@@ -1,7 +1,11 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+Three separate AI sessions examined this study. None of them wrote it, with two exceptions: the session that reviewed the mathematics contributed Theorem 3 (a), and the proof of the lower bound on the number of edges came from the session that proved the claims without seeing our proof. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
+`revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
+re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 

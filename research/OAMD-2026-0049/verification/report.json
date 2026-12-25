@@ -5,7 +5,7 @@
  "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
  "source_sha256": {
   "Main.lean": "ef40da2c660f71e609bc07485a2199ff004a13ceaf2642d4491d02df1145e7d5",
-  "Audit.lean": "360ed7618e9e5a067b4947a7e3c85342c87823bcb5110709a322ecac0a09b0bf"
+  "Audit.lean": "61a433e9931ef24578ec308144f79ebe1f77fa89a71c83013380faf8e6ba49e6"
  },
  "placeholders": [],
  "missing_targets": [],
@@ -590,9 +590,9 @@
   ]
  },
  "seconds": {
-  "compile": 37.6,
-  "audit": 3.9,
-  "axioms": 3.2,
-  "replay": 553.7
+  "compile": 17.1,
+  "audit": 2.7,
+  "axioms": 2.6,
+  "replay": 280.4
  }
 }

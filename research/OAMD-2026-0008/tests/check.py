@@ -100,7 +100,7 @@ for n in range(3, 15):
         for _ in range(20):
             assert fast([rng.randint(-5, 5) for _ in range(n)], a, b) >= 0
         cases += 1
-print(f"sharp weights: equality and failure after any increase in {cases} cases")
+print(f"sharp weights: equality, and failure if one weight grows by 1/1000 and the other is kept, in {cases} cases")
 
 # 4. The worked example.
 a, b = Q(78, 43), Q(192, 43)

@@ -29,5 +29,5 @@ Lean does not check:
 - the integral formula for Q and Lemma 4 in the form given in the paper,
 - part (c) of the theorem, that is, the explicit formulas for f, and Step 7,
 - the worked example's formula for f (the radius 1/2 at n = 2, α = −3/2 is checked in lean/Audit.lean),
-- the remarks on the second coefficient, the number 1/3 and positive α,
+- the remarks on the second coefficient, the number 1/3, positive α and reciprocals,
 - any statement about earlier literature.

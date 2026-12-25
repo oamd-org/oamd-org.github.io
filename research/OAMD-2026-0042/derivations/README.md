@@ -59,7 +59,7 @@ Part 1 of our theorem follows from it (Section 9).
 
 **What this study adds.** For $p=1$ we show that the coefficient $\sqrt{1+\sin^2\alpha}$ cannot be lowered
 in the block condition. It cannot be lowered in inequality (3) of [1] either, if one coefficient has to work for
-sums of every number of matrices. We also give a short direct proof that it is enough, and a machine check. This note does not settle the case $p>1$.
+sums of every number of matrices of every size. We also give a short direct proof that it is enough, and a machine check. This note does not settle the case $p>1$.
 
 ## 2. The theorem
 
@@ -77,9 +77,11 @@ for all $T$ in the class. This is so for each fixed size $n\ge2$. For larger siz
 $2\times2$ matrix and an identity matrix on the diagonal. For size one the least number is $1$, and
 for $\alpha=0$ it is also $1$, because then $T$ is positive definite and $|T|_1=T$.
 
-The number $c$ is also the best coefficient in the triangle inequality (3) for sums in [1], and in the operator
-norm bound that follows from it, when $p=1$ and all angles equal $\alpha$. Step 7 in Section 6 proves this. For some
-other norms a smaller coefficient is enough (Section 10).
+If one coefficient has to work for sums of every number of matrices of every size, then $c$ is also the best
+coefficient in the triangle inequality (3) for sums in [1], and in the operator norm bound that follows from it, when
+$p=1$ and all angles equal $\alpha$. Step 7 in Section 6 proves this. The proof uses $2r$ matrices of size $2(r+1)$, where $r$
+depends on $\alpha$, for example 8 matrices of size 10 at $60^\circ$. For fewer matrices, for instance one, we do not know the
+best coefficient. For some other norms a smaller coefficient is enough (Section 10).
 
 Some values for $p=1$:
 
@@ -215,7 +217,7 @@ So $\gamma\ge c$. The example in Section 3 is this matrix for $\alpha=45^\circ$,
 **Step 6. Comparison with the source.** $c^2\cos^2\alpha=(1+s^2)(1-s^2)=1-s^4<1$ gives $c<1/\cos\alpha$, and
 $c^2=1+s^2<2$ gives $c<\sqrt2<2$. $\square$
 
-**Step 7. The same coefficient is best for sums in the operator norm.** Theorem 5.1 of [1] implies, for $p=1$ and matrices
+**Step 7. The same coefficient is best in the operator norm if it has to serve all finite sums.** Theorem 5.1 of [1] implies, for $p=1$ and matrices
 $T_1,\dots,T_m$ of the same angle $\alpha$, the operator norm bound $\|\sum_jT_j\|\le\gamma\,\|\sum_j|T_j|_1\|$ with
 $\gamma=c_1(\alpha)$. By part 1 it also holds with $\gamma=c$ (see Section 7). We show that no $\gamma<c$ works for all finite
 sums. The matrix of Step 5 alone does not show this, but several
@@ -237,10 +239,11 @@ The matrices $T_{j,\pm}$ are singular, so they are not sectorial. For $\varepsil
 $T_{j,\pm}+\varepsilon(I-V_{j,\pm}V_{j,\pm}^*)$. This matrix is unitarily similar to the block diagonal matrix with blocks $T$ and
 $\varepsilon I$, so it is sectorial of angle $\alpha$. Both norms change continuously, and $\varepsilon\to0$ gives $\gamma\ge c$.
 Inequality (3) of [1] with coefficient $\gamma$ implies the operator norm bound with $\gamma$, so $c$ is best in (3) as
-well. $\square$
+well, again for one coefficient that serves all finite sums. $\square$
 
-The same construction works for every $p\ge1$ and every sectorial $T$, with $|T|_p$ in place of $S$. So for every order the best coefficient for sums, in (3) or in the operator norm, is the same number as the best
-coefficient in the block condition.
+The same construction works for every $p\ge1$ and every sectorial $T$, with $|T|_p$ in place of $S$. So for every order the best
+coefficient that serves all finite sums, in (3) or in the operator norm, is the same number as the best coefficient in
+the block condition.
 
 ## 7. The earlier coefficient
 

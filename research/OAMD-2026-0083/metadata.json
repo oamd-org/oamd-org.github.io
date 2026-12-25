@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0083",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,17 @@
         "Our direct proof for groups with three elements was called different and shorter. It is a special case of a theorem of Harremoës and Topsøe (2001) on the largest entropy for a given sum of squares. The text now credits them.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary said that eight was the best known number of values for whole numbers. That claimed more than we know. Eight is the number in the examples of the source, and the text now says so.",
+        "Four short steps were missing in the proofs and are now written out: inequality (1) holds for all weights that are not negative and not only for probabilities, the function in Step 3 of Section 6 is continuous up to t = 1, the last bound in Step 5 decreases, and Corollary 2 for m = 3.",
+        "Section 9 now names a paper of Cohen and Zamir (2008) that we could not read. According to Lapidoth and Pete, it shows that the two entropies can differ by almost one bit. We do not know whether it contains small examples. The section also repeats the credit to Harremoës and Topsøe for the case of three elements.",
+        "The headline formula now says that the group is abelian. The theorem always said so.",
+        "No theorem and no Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -27,7 +38,7 @@
   "title": "When can the entropy of a sum exceed the entropy of a difference?",
   "field": "Information theory",
   "one_line": "In every abelian group, except when all elements are their own inverses or there are exactly three, i.i.d. sums can have more entropy than differences.",
-  "summary": "Roll the same die twice. Is the sum less predictable than the difference? Measured by entropy, it sometimes is. Abbe, Li and Madiman asked for the smallest modulus with such an example. We show that it is 4, and we determine all abelian groups that have an example. For whole numbers we lower the known number of values from 8 to 5. A written proof, not checked by Lean, shows that three values are not enough. Whether four are enough stays open.",
+  "summary": "Roll the same die twice. Is the sum less predictable than the difference? Measured by entropy, it sometimes is. Abbe, Li and Madiman asked for the smallest modulus with such an example. We show that it is 4, and we determine all abelian groups that have an example. For whole numbers we give an example with 5 values, where the source had 8. A written proof, not checked by Lean, shows that three whole numbers are not enough. Whether four are enough stays open.",
   "topics": [
     "entropy",
     "information-theory",
@@ -56,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "f7da312fa237e9f1"
+  "content_digest": "9065c93b3895b041"
 }

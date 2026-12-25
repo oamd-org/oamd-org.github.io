@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0039",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -23,6 +23,18 @@
       "changes": [
         "The text credited the definitions, among them the median cost, to the paper that asks the question. That paper itself credits them to Anshelevich, Bhardwaj, Elkind, Postl and Skowron. The text now does the same.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The theorem says that the lottery depends only on who wins each pairwise vote. The proof decided ties arbitrarily, so this sentence was not proved for votes with ties: the same results could lead to two different lotteries. The proof now decides ties by a fixed list of the candidates. If the linear program has several solutions, it takes one by a fixed rule. The bounds were not affected.",
+        "The PDF did not say that no human has reviewed the study. It now does.",
+        "The page on Lean said that the file Audit.lean restates all four parts of the theorem. That was false for two sentences. That the lottery depends only on the pairwise votes is not in Lean at all, as the page said further down. That the same rankings by m voters are bad for every lottery is proved in the main file only. The page and Section 7 now say so.",
+        "The page on the AI systems said that separate Claude Opus 5.6 sessions check every edition. That was false, because some checks of other studies ran as Claude Opus 5.5. The page now names the model for this study only.",
+        "The same page said that one session prepared this edition. That was true only of version 1. Other Claude Opus 5.6 sessions made the corrections in versions 2 to 4, and the page now says so.",
+        "No theorem and no Lean file changed."
       ]
     }
   ],
@@ -62,5 +74,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "ad4fab3e5b57267f"
+  "content_digest": "c0554310b7b5f221"
 }

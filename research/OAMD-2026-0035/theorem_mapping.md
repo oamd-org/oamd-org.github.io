@@ -12,10 +12,10 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | Theorem 1. The cases n = 6 and n = 7 are due to [2] | [OAMD.OreBerge.counterexamples](lean/Main.lean#L70) (line 70) |
 | The example on six vertices has four edges and all sums equal to n + 2 (Section 4) | [OAMD.OreBerge.six_vertices](lean/Main.lean#L88) (line 88) |
 | The conjecture is false with d = 0, 1 and 2. For d = 0 this is Remark 1 of [1]. For d = 1 and d = 2 it was first shown in [2] | [OAMD.OreBerge.claim_false](lean/Main.lean#L82) (line 82) |
-| Theorem 2, Step 1: the degrees sum to at most 6 times the number of edges | [OAMD.OreBerge.sum_deg_le](lean/Main.lean#L98) (line 98) |
+| Theorem 2, Step 1: if every edge has size at most three, the degrees sum to at most 6 times the number of edges | [OAMD.OreBerge.sum_deg_le](lean/Main.lean#L98) (line 98) |
 | Theorem 2, Step 3: only p = 5, r = 4 remains | [OAMD.OreBerge.arith](lean/Main.lean#L118) (line 118) |
 | Theorem 2, including the case n = 10 | [OAMD.OreBerge.card_ge](lean/Main.lean#L125) (line 125) |
-| For n at least 6, fewer than n edges are possible exactly when n is at most 9 | [OAMD.OreBerge.few_edges_iff](lean/Main.lean#L208) (line 208) |
+| For n at least 6, a hypergraph with edges of size at most three that satisfies the degree condition can have fewer than n edges exactly when n is at most 9 | [OAMD.OreBerge.few_edges_iff](lean/Main.lean#L208) (line 208) |
 | Check of the definitions: all triples on six vertices satisfy the degree condition and have a Hamiltonian Berge cycle | [OAMD.OreBerge.T6](lean/Main.lean#L220) (line 220), [OAMD.OreBerge.sane](lean/Main.lean#L224) (line 224) |
 
 ## How to read the formal statements

@@ -91,7 +91,7 @@
 <td><a href="lean.html#L995">OAMD.MaxFour.two_graphs</a> (line 995)</td>
 </tr>
 <tr>
-<td>(c) No fourth: the values of (V₁, V₂, V₃, H) on R contain no open subset of ℝ⁴</td>
+<td>(c) No independent fourth: for a continuous first integral H the values of (V₁, V₂, V₃, H) on R contain no nonempty open subset of ℝ⁴</td>
 <td><a href="lean.html#L1008">OAMD.MaxFour.no_independent_fourth</a> (line 1008)</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@ The file also prints the axioms on which the main theorems depend.</p>
 <td><a href="audit.html#L42">example</a> (line 42)</td>
 </tr>
 <tr>
-<td>(a), (b) and (c) together: a continuous first integral V exists such that (V₁, V₂, V) takes every value in the open set, and no continuous first integral H gives values (V₁, V₂, V, H) on R that contain an open subset of ℝ⁴. V₁, V₂ and R are written out</td>
+<td>(a), (b) and (c) together: a continuous first integral V exists such that (V₁, V₂, V) takes every value in the open set, and no continuous first integral H gives values (V₁, V₂, V, H) on R that contain a nonempty open subset of ℝ⁴. V₁, V₂ and R are written out</td>
 <td><a href="audit.html#L53">example</a> (line 53)</td>
 </tr>
 <tr>
@@ -166,11 +166,12 @@ The file also prints the axioms on which the main theorems depend.</p>
 <li><code>V3</code> takes the maximum over j = 0, ..., 10 of the level of the first three entries of the j-th iterate of <code>F</code>. In the paper the blocks are numbered from 1 to 11.</li>
 <li><code>independent</code> and <code>image_<wbr>open_<wbr>piece</code> state only which values occur. They do not mention functional independence.</li>
 <li>The name <code>no_<wbr>fourth</code> belongs to the statement that <code>H</code> does not depend on y. The statement that there is no independent fourth is <code>no_<wbr>independent_<wbr>fourth</code>.</li>
+<li>Some comments in the Lean files are too strong, but the theorems are right. The comment above <code>independent</code> says that no relation R(V₁, V₂, V₃) = 0 holds on the set. In fact such a relation can hold, but only if R is 0 at all values in the open set. The heading before part (c) and the comments above <code>no_<wbr>fourth</code> and <code>no_<wbr>independent_<wbr>fourth</code> leave out the word “independent”. Where a comment says “no open subset”, a nonempty one is meant.</li>
 <li>In the theorems for part (c), <code>H</code> is continuous on all of ℝ⁴ and invariant at every point. The lemmas for relations 1 to 4 need only the invariance. The conclusion is about points of R only.</li>
 </ul>
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>
-<li>That (V₁, V₂, V₃) maps every open part of R₁ and of R₂ onto a set with an interior point. The paper gives the short argument by rank. For R₂ only the values are checked.</li>
+<li>That (V₁, V₂, V₃) maps every nonempty open part of R₁ and of R₂ onto a set with an interior point. The paper gives the short argument by rank. For R₂ only the values are checked.</li>
 <li>That fewer than ten blocks fail. The paper gives the argument.</li>
 <li>The remarks after the theorem on locally Lipschitz functions, on maps from an interval onto a cube, and on pairs of points with equal V₁, V₂, V₃ in different halves of R.</li>
 <li>That V₁ = V₂ = x on the set x &gt; y &gt; z &gt; w &gt; 0 (Section 7).</li>

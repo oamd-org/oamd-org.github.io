@@ -1,4 +1,4 @@
-# Further cases of the Hao–Wang–Zhang conjecture, from $n=60$ on: a Davenport bound for Erdős–Burgess constants
+# Further cases of the Hao–Wang–Zhang conjecture, such as $n=60$: a Davenport bound for Erdős–Burgess constants
 
 AI-generated mathematics. No human has reviewed this text. Novelty is not established: we found no earlier proof of these cases.
 
@@ -36,9 +36,9 @@ For $R=\mathbb Z/n$ with $n=\prod_p p^{e_p}$ this reads $I(\mathbb Z/n)\le D\big
 
 **Corollary D (further cases of the conjecture).** The Hao–Wang–Zhang conjecture holds for the following $n$.
 
-1. $n=2^a m$, where $a\in\{0,1,2,4,8,\dots\}$ and $m$ is a product of distinct Fermat primes. This is new exactly when $a\ge2$ and $m$ has at least two prime factors. The smallest new case is $n=60$, then $204, 240, 340, 816, 1020, 1360,\dots$
+1. $n=2^a m$, where $a\in\{0,1,2,4,8,\dots\}$ and $m$ is a product of distinct Fermat primes. The earlier results quoted in Section 1 cover this except when $a\ge2$ and $m$ has at least two prime factors. The smallest case that they do not cover is $n=60$, then $204, 240, 340, 816, 1020, 1360,\dots$
 2. $n=4qr$ for distinct odd primes $q,r$ with $\gcd(q-1,r-1)=2$. This includes $n=12q$ for every prime $q\ge5$. The smallest case is $n=60=4\cdot3\cdot5$, which is also in item 1; the smallest case not in item 1 is $n=84$.
-3. $n=q^2rs$ and $n=2q^2rs$ for distinct odd primes $q,r,s$ such that $q(q-1)$, $r-1$, $s-1$ have pairwise greatest common divisor $2$. The smallest cases are $495=9\cdot5\cdot11$ and $990$.
+3. $n=q^2rs$ and $n=2q^2rs$ for distinct odd primes $q,r,s$ such that $q(q-1)$, $r-1$, $s-1$ have pairwise greatest common divisor $2$. The smallest case of the first form is $495=9\cdot5\cdot11$, and of the second form $990$.
 
 Items 2 and 3 rest on a classical value of the Davenport constant that neither we nor an independent checking session proved again: $D(C_2^3\oplus C_M)=M+3$ for every even $M\ge2$. It is stated for every even $M$ in [CS, p. 2], and it follows from Remark 2.1.1(c) and (d) of [Z]. Item 3 has not been tested by any computation.
 
@@ -84,7 +84,7 @@ Hence $I(R)\ge D(U(R))+\sum_i(k_i-1)$. $\square$
 **Step 5: Corollary C.** If $U(R)\cong\bigoplus_jC_{2^{a_j}}$ and every $k_i$ is $1$ or a power of $2$, then $\tilde G$ is a $2$-group. Olson's theorem [O] says that for a $p$-group $\bigoplus C_{p^{e_j}}$ one has $D=1+\sum_j(p^{e_j}-1)$. Hence $D(\tilde G)=D(U(R))+\sum_i(k_i-1)$, and Corollary B applies. For the description of the factors: a field factor $\mathbb F_q$ contributes $C_{q-1}$. A non-field local factor $R_i$ has $|U(R_i)|=(|R_i/\mathfrak m_i|-1)\,|\mathfrak m_i|$, where $|\mathfrak m_i|>1$ is a power of the residue characteristic. This order is a power of $2$ exactly when the residue field is $\mathbb F_2$. $\square$
 
 **Step 6: Corollary D.**
-1. $U(\mathbb Z/n)$ is a $2$-group exactly when $n=2^a m$ with $m$ a product of distinct Fermat primes. The indices are $e_2=a$ and $e_p=1$ for odd $p$. Apply Corollary C with $a\in\{0,1\}$ or $a$ a power of $2$. The cases $a\le1$ and $\omega(m)\le1$ were known: they are squarefree, twice squarefree, or have at most two prime factors.
+1. $U(\mathbb Z/n)$ is a $2$-group exactly when $n=2^a m$ with $m$ a product of distinct Fermat primes. The indices are $e_2=a$ and $e_p=1$ for odd $p$. Apply Corollary C with $a\in\{0,1\}$ or $a$ a power of $2$. The cases $a\le1$ and $\omega(m)\le1$ were known: they are squarefree or have at most two distinct prime factors.
 2. For $n=4qr$, $U=C_2\oplus C_{q-1}\oplus C_{r-1}$. When $\gcd(q-1,r-1)=2$ this is $C_2^2\oplus C_L$ with $L=\operatorname{lcm}(q-1,r-1)$. For $n_1\mid\dots\mid n_s$ write $D^*(C_{n_1}\oplus\dots\oplus C_{n_s})=1+\sum_j(n_j-1)$; always $D^*\le D$. The prime $2$ has index $2$ and contributes a factor $C_2$, so $\tilde G\cong C_2^3\oplus C_L$. The classical value $D(C_2^3\oplus C_L)=L+3$ applies [CS, p. 2 and p. 28]. It also follows from the list in [Z]. If $4\mid L$, it is [Z, Remark 2.1.1(c)] with $G_1=C_2^3$ and $p^k=2^{v_2(L)}\ge4=D^*(G_1)$. If $L\equiv2\pmod4$, it is [Z, Remark 2.1.1(d)]. Hence $D(U)=L+2$: $D(U)\ge D^*(U)=L+2$, and $D(U)\le D(\tilde G)-1=L+2$, because a sequence over $U$ with no nonempty product $1$ stays so when a generator of the extra factor $C_2$ is added. So Theorem A gives $I(\mathbb Z/n)\le L+3=D(U)+1=D(U)+\Omega(n)-\omega(n)$, and the lower bound gives equality. For $n=12q$ the condition $\gcd(2,q-1)=2$ always holds.
 3. For $n=q^2rs$, $U=C_{q(q-1)}\oplus C_{r-1}\oplus C_{s-1}$. If the three orders have pairwise greatest common divisor $2$, their odd parts are pairwise coprime and at most one of them is divisible by $4$. So $U\cong C_2^2\oplus C_L$ with $L$ their least common multiple. The prime $q$ has index $2$, so again $\tilde G\cong C_2^3\oplus C_L$ and the argument of item 2 applies. For $2q^2rs$, use $I(\mathbb Z/2m)=I(\mathbb Z/m)$ for odd $m$ [KS, Thm 1.6]. Both $D(U)$ and $\Omega-\omega$ are unchanged when $m$ is replaced by $2m$. $\square$
 
@@ -92,7 +92,7 @@ Hence $I(R)\ge D(U(R))+\sum_i(k_i-1)$. $\square$
 
 ## 5. What Lean checks
 
-The file `lean/Main.lean` compiles with Lean 4 and Mathlib, without `sorry`, axioms or `native_decide`. The fresh kernel replay is run separately at release.
+The file `lean/Main.lean` compiles with Lean 4 and Mathlib, without `sorry`, added axioms or `native_decide`. The fresh kernel replay is run separately at release.
 
 * `EBLift.ring_hasIdemSub_ind`: **Theorem A** for every finite commutative ring. If every sequence of length $\ell$ over $U(R)\times\prod_MC_{\operatorname{Ind}M}$ has a nonempty subsequence with product $1$, then every sequence of length $\ell$ over $R$ has a nonempty subsequence with idempotent product. $\operatorname{Ind}$ is defined exactly as in [W]: the least $k$ with $M^k=M^{k+1}$. `EBLift.ring_hasIdemSub` proves the same with any $k_M$ such that $M^{k_M}=M^{k_M+1}$.
 * `EBLift.exists_free_seq`: **Step 3**, Wang's lower bound. From $L_0$ units with no nonempty subproduct $1$ it builds a sequence of length $L_0+\sum_M(\operatorname{Ind}M-1)$ over $R$ with no nonempty idempotent subproduct.

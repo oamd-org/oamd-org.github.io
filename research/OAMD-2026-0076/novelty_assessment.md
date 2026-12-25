@@ -14,9 +14,9 @@ rectangular grids (Conjecture 12). OAMD-2026-0024 proves the corrected conjectur
 - Zero forcing and the bound through the kernel of a matrix come from the AIM Minimum Rank – Special Graphs Work Group,
   [Linear Algebra and its Applications 428 (2008), 1628–1648](https://doi.org/10.1016/j.laa.2007.10.009). We did not open this paper. We know it through the works below.
 - **k = 1.** For 2 ≤ n ≤ ℓ the value n is known for every graph H: B. Brešar and others, [arXiv:1702.00828v1](https://arxiv.org/abs/1702.00828v1), Corollary 2.4(iii) with Theorem 2.2, in the language of Grundy domination. They credit the value to the AIM paper named above.
-- **Smaller k.** For connected H and k ≤ ℓ−n+1 the lower bound follows in a few lines from the vertex-isoperimetric theorem for grids of Moghadam and of Bollobás and Leader, as stated by Y. Otachi and R. Suda,
+- **Smaller k.** In this item 1 ≤ k < ℓ, as in both theorems. For connected H and k ≤ ℓ−n+1 the lower bound follows in a few lines from the vertex-isoperimetric theorem for grids of Moghadam and of Bollobás and Leader, as stated by Y. Otachi and R. Suda,
   [arXiv:1101.0964](https://arxiv.org/abs/1101.0964), Theorem 2.5, and from a comparison of H with a path (Lemma 2.10 there is a related statement for one step, credited to Bollobás and Leader). Section 10 of the paper gives the argument. The same works for boxes with k ≤ ℓ−Σ(n_i−1).
-  By computation (n ≤ 14, ℓ ≤ 33) the argument also covers k = ℓ−n+2, and all k if n ≤ 3.
+  By computation (2 ≤ n ≤ 14, n ≤ ℓ ≤ 33) the argument also covers k = ℓ−n+2, and all k if n ≤ 3.
 - **Boxes, k = 1.** Theorem 3.1 of arXiv:1101.0964 gives the pathwidth, which is a lower bound for Z ([arXiv:2508.18104](https://arxiv.org/abs/2508.18104), Lemma 4.20 and the text before it). If ℓ is the longest side, it needs one layer less than our Theorem 2.
 - **The matrix with prescribed eigenvalues (Lemma 2).** This is a weak form of a theorem of S. Friedland, Israel Journal of Mathematics 11 (1972), 184–189. We know it through [arXiv:2601.09604v1](https://arxiv.org/abs/2601.09604v1), page 1.
 - **Cycles in place of the path, k = 1.** Y. H. Kim, Y. Kim and B. Lee, [arXiv:2611.13244](https://arxiv.org/abs/2611.13244), Theorem 6.4.

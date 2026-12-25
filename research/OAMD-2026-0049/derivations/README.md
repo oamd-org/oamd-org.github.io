@@ -110,8 +110,9 @@ positive value. The point is a positive multiple of approximately $(-4.046367,\ 
 
 - *Middle multiplicity.* For $B=1$, the case of Conjecture 7.1, the condition $B\le2k-2$ always holds. In degree six Theorem 1 holds for every $B$. For
   $2k\ge8$ and $B>2k-2$ the bound is open here. We found no violation at the points we computed. Hunter's problem does not need this case,
-  because a point with $B\ge2$ is never a minimum.
-- *What sharp means.* For each $k$ the constant is attained, for example at $x=(-1,0,1)/\sqrt2$. That symmetric points attain it is Eriksson's
+  because a point with $B\ge2$ is never a minimum. This is Eriksson's Theorem 1.4(3) in [1], with this short proof: take $v$ with entries $1$ and $-1$ at two coordinates equal to $b$ and $0$ elsewhere. It is orthogonal to $x$, and $S(v)=2\delta(b)<0$.
+- *What sharp means.* For each $k$ the constant is attained, for example at $x=(-1,0,1)/\sqrt2$. This list is critical in every degree: $-x$ is $x$ in another order, so $t\mapsto h_{2k-1}(t,x)$ is odd. It vanishes at $0$ and takes
+  opposite values at $\pm1/\sqrt2$, so its values at the three entries are a multiple of the entries. That symmetric points attain it is Eriksson's
   result [1, Theorem 1.4(4)].
 - *Unit length* is a normalisation. If $x$ is multiplied by $r>0$, then $L$ and all slopes are multiplied by $r^{2k-2}$, so $LR$ and $\Delta$
   do not change. For a list of any length the number $L$ is given by $h_{2k-1}(z,x)=Lz$ at $z=a,b,c$.
@@ -188,7 +189,7 @@ $$
 t\,Q'(t)=K\,Q(t)-\sum_zW_z\,z\,\frac{Q(t)-Q(z)}{t-z}.
 $$
 
-Multiply by $F(t)$. By Step 3, $W_z\,z\,Q(z)=L(Mz-\sigma)/F'(z)$. So $\sum_zW_z\,z\,Q(z)\frac{F(t)}{t-z}$ is the polynomial of degree at most two that takes the values
+Here the quotient stands for the polynomial $h_{K-1}(t,z,y)$, also at $t=z$. Multiply by $F(t)$. By Step 3, $W_z\,z\,Q(z)=L(Mz-\sigma)/F'(z)$. So $\sum_zW_z\,z\,Q(z)\frac{F(t)}{t-z}$ is the polynomial of degree at most two that takes the values
 $L(Mz-\sigma)$ at $z=a,b,c$ (Lagrange interpolation), which is $L(Mt-\sigma)$ itself. Hence
 
 $$
@@ -377,7 +378,7 @@ is the exact constant in the slope bound with its case of equality, and the fail
 
 ## 10. What Lean checks
 
-The Lean files prove Theorem 1, the bound and the case of equality in Theorem 2, the existence of $v$ in Theorem 2, and both inequalities in Theorem 3. In the statement file, critical points, slopes and second
+The Lean files prove Theorem 1, that its constant is attained in every degree $2k\ge6$, the bound and the case of equality in Theorem 2, the existence of $v$ in Theorem 2, and both inequalities in Theorem 3. In the statement file, critical points, slopes and second
 derivatives are defined with the usual derivatives of real functions. Hunter's positivity theorem is proved in the files too, so it is not an assumption. The Lean proof follows the steps above.
 
 These parts are written or computed only:

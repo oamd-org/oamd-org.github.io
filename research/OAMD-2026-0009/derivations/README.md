@@ -4,7 +4,7 @@ AI-generated mathematics. No human or peer review. This is a verified note: the 
 
 ## The question
 
-A sensor records a signal in the plane along $n$ directions, one after another, always with the same strength. The receiver rebuilds the signal as a sum of the directions, each multiplied by its reading, all with the same weight. Without losses this is exact. A burst then wipes out $L$ consecutive readings, and the receiver simply treats the missing readings as zero. How should the directions be chosen and ordered so that the worst possible error is as small as it can be? The answer is exact for every $n$ and $L$. If $L$ and $n$ share a common factor, the best worst-case error is $L/n$ times the size of the signal. If they do not, an extra term of at most $1/n$ is unavoidable, and turning by the same well-chosen angle at every step attains it.
+A sensor records a signal in the plane along $n$ directions, one after another, always with the same strength. The receiver rebuilds the signal as a sum of the directions, each multiplied by its reading, all with the same weight. Without losses this is exact. A burst then wipes out $L$ consecutive readings, and the receiver simply treats the missing readings as zero. Bursts are cyclic: a burst may run past the last reading and continue with the first. How should the directions be chosen and ordered so that the worst possible error is as small as it can be? The answer is exact for all $1\le L<n$. If $L$ and $n$ share a common factor greater than $1$, the best worst-case error is $L/n$ times the size of the signal. If they do not, an extra term of at most $1/n$ is unavoidable, and turning by the same well-chosen angle at every step attains it.
 
 ## The theorem
 
@@ -147,7 +147,8 @@ Combining the three gives the theorem for coprime $L$ and $n$. What this note ad
 ## Limits
 
 - The receiver replaces lost readings by zero. A receiver that knows which readings are missing can often do better, and the theorem says nothing about that.
-- Only bursts of consecutive readings are covered, only the plane, and only equal strength except in Step 7. The receiver gives all readings the same weight. Fixed but different weights have the same effect as different strengths, so by Step 7 they can do better.
+- Bursts are cyclic. If bursts cannot run past the last reading, the best value can be smaller. For $n=5$ and $L=3$ take the numbers $z_0,\dots,z_4$ of Step 1 to be $a,\overline a,1,a,\overline a$ with $a=(-1+i\sqrt{15})/4$. They add up to zero, and each of the three bursts inside the list has the sum $\frac12$ and hence the error $0.7$. The theorem gives $(5+\sqrt5)/10\approx0.724$ for cyclic bursts.
+- Only bursts of consecutive readings are covered, only the plane, and only equal strength except in Step 7. The receiver gives all readings the same weight. Fixed but different weights have the same effect as different strengths, so by Step 7 a suitable choice of weights does better when $n=kL+1$ with $k,L\ge2$. No choice does better when $\gcd(L,n)>1$, because the matrices $W_j$ of every Parseval frame add up to $L\,I$. The same holds when $L=1$, where the errors $\|v_j\|^2$ add up to $2$, and when $L=n-1$, where a signal perpendicular to the one remaining vector is lost completely. We did not study the other cases.
 - The value is for a fixed length $L$. The best order for one length need not be good for another.
 - The literature search was limited, and the full texts of [4] and [5] were not available to us. Chapter 2 of [1] has the same title as [5] and treats only the mean-square error, but we cannot exclude that [4] or [5] contains this statement or more.
 

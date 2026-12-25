@@ -28,7 +28,7 @@ For k = 1 the statement `question` holds for a trivial reason: n points have onl
 
 ## What Lean does not check
 
-- Theorem C (three odd pairs for k ≡ 3 (mod 4) only if there are n + 1 sets and n ≡ 1 (mod 4)). It has a written proof.
+- Theorem C (three odd pairs for k ≡ 3 (mod 4) only if there are n + 1 sets and n ≡ 1 (mod 4)). It has a written proof, which uses O'Neill's bound op(F) ≥ 3, quoted from the source.
 - The least values 5 and 3 in the corollary. They use O'Neill's bound op(F) ≥ 3, quoted from the source, and O'Neill's family with five odd pairs, checked in the text and by `tests/check.py`.
 - The example with five singletons and the whole set, and the example after Step 5.
 - The numbers from the exhaustive search in Section 9. They come from `tests/check.py`.

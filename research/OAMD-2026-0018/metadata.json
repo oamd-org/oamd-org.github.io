@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0018",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -27,6 +27,16 @@
         "The page on earlier work said that the bound is attained exactly when n is at least 5γ−4. This rests on a formula by others whose proof we did not check. The paper said so, and this page now says it too.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The summary of the paper left out the condition γ ≥ 2, and two sentences in it were false without it. They said that for n ≥ 5γ−4 the exact maximum is ⌊(n−γ+1)²/4⌋, and that Lean checks that this number is attained. For γ = 1 this is wrong: the only such graphs are stars, with n−1 edges, and for n = 5 the formula gives 6 instead of 4. The introduction and the page on earlier work had the same fault. All three now state the condition. Theorem 2 and the Lean statement always had it.",
+        "The paper said that the formula posted by FlareZ123/sniper implies our upper bound for graphs without isolated vertices. That formula is for γ ≥ 2 only, and the paper now says so and adds the easy case γ = 1.",
+        "The short summary and the list of what Lean checks now repeat that the graph has only one smallest dominating set.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -34,7 +44,7 @@
   "title": "A short machine-checked proof of the edge bound for bipartite graphs with a unique minimum dominating set",
   "field": "Graph theory",
   "one_line": "A short machine-checked proof that a bipartite graph on n vertices with a unique minimum dominating set of size γ has at most ⌊(n−γ+1)²/4⌋ edges.",
-  "summary": "In 2025 Koch and Narayan conjectured how many edges a bipartite graph without isolated vertices can have if it has only one smallest dominating set. Demonstrandum Research refuted this in June 2026. The repository FlareZ123/sniper posted the exact maximum in December 2026, with a proof awaiting independent review. For n vertices and a smallest dominating set of γ vertices, we give a short complete proof of the upper bound ⌊(n−γ+1)²/4⌋. Lean checks it, and that it is attained for γ≥2 and n≥5γ−4.",
+  "summary": "In 2025 Koch and Narayan conjectured how many edges a bipartite graph without isolated vertices can have if it has only one smallest dominating set. Demonstrandum Research refuted this in June 2026. The repository FlareZ123/sniper posted the exact maximum in December 2026, with a proof awaiting independent review. For n vertices and only one smallest dominating set, of γ vertices, we give a short complete proof of the upper bound ⌊(n−γ+1)²/4⌋. Lean checks it, and that it is attained for γ≥2 and n≥5γ−4.",
   "topics": [
     "domination",
     "bipartite-graphs",
@@ -64,5 +74,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "7724635a06ee1601"
+  "content_digest": "e6a48f5d7c391845"
 }

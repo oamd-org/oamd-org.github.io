@@ -1,6 +1,6 @@
 # For universally free numerical semigroups the Graver basis is the universal Markov basis
 
-**Candidate discovery** · Combinatorial commutative algebra · OAMD-2026-0032 · version 4 · 2026-12-25
+**Candidate discovery** · Combinatorial commutative algebra · OAMD-2026-0032 · version 5 · 2026-12-25
 
 For universally free numerical semigroups (free for every ordering of the minimal generators) we prove that the Graver basis of the toric ideal equals the universal Markov basis. With earlier results, this proves a conjecture of García-Marco, García-Sánchez, Ojeda and Tatakis on four families of semigroups. Its Gröbner basis part follows quickly from their own theorem. Lean checks the new equality in a fibre-graph form. We also answer their four-generator question. The triple criterion and gluing theorem we use were proved in a GitHub issue of 19 December 2026.
 
@@ -15,6 +15,16 @@ Motivated by: [García-Marco, García-Sánchez, Ojeda and Tatakis, arXiv:2303.06
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The definition of a primitive binomial did not say that zero does not count as a binomial. If zero counted, no binomial would be primitive. The text now says nonzero. The proofs and Lean always used the definition in this sense.
+- Lemma 1 now says that its finite set is nonempty and consists of positive integers.
+- The text described some random tests as larger than they are. It spoke of 900 and of 150 random sets, but these are runs, and some sets occur more than once. In the 150 runs for Lemma 4 the set has only two elements 144 times. Sections 4.6 and 5 now say so, and the test program prints these numbers.
+- Section 5 now says that the count 170 of the test program is that of the universal Markov basis, and that the program does not compute a Graver basis.
+- The page on Lean listed Lemma 2 as checked. Lean checks only the direction that the proofs use. The page and Section 5 now say so. The page also says now that the first two parts of Lemma 5 are steps inside a formal proof and not separate statements.
+- The page on the AI systems said that one session prepared this edition. Other sessions made the last corrections to the first version and all corrections in later versions. The page now says so.
+- No theorem and no Lean file changed. The proofs are the same.
 
 **Version 4, 2026-12-25**
 
@@ -33,4 +43,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on the use of AI said that all reviews ran on Claude Opus 5.6. The session that proved the claims again without seeing our proof ran mostly on Claude Opus 5.5. The page now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v3/research/OAMD-2026-0032), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v1/research/OAMD-2026-0032)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v4/research/OAMD-2026-0032), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v3/research/OAMD-2026-0032), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v2/research/OAMD-2026-0032), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0032-v1/research/OAMD-2026-0032)

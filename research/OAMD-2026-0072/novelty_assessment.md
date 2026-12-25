@@ -18,7 +18,7 @@ This is a project, not a question with one answer, and the source does not say w
 | p = 2 (Hilbert space) | Elementary |
 | q ≤ p ≤ 2, the value k(q) | Known. Theorem 2 of M. Pavlović, [Uniform c-convexity of Lᵖ, 0 < p ≤ 1](http://elib.mi.sanu.ac.rs/files/journals/publ/63/n057p117.pdf) (1988), with the remark after it (p. 118) that extends it to exponents up to 2, the inequality in the proof of Theorem 5 there (p. 123), and the case of one coordinate |
 | q ≥ p ≥ 2, the value k(q) | Standard. Two applications of Minkowski's inequality and the case of one coordinate. For q = p also from Theorem 1 of J. Jenkins and T. Tkocz, [arXiv:2207.09122v2](https://arxiv.org/abs/2207.09122v2) |
-| q < p with p > 2, and q > p with p < 2, the value H(p, q), each with q ≠ 2 | No earlier statement found |
+| q < p with p > 2, and q > p with p < 2, the value H(p, q), each with q ≠ 2 | No earlier statement found. A short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953), see Section 8 of the paper |
 
 - H. Li, Y. Zhao and Y. Li, [arXiv:2612.38658v1](https://arxiv.org/abs/2612.38658v1) (23 December 2026), Section 6, already work with averages of a q-th power, 1 ≤ q < ∞, for another constant. Their formula on p. 45 for L₄ contains the bound for p = q = 4 and
   unit vectors. Their Proposition 6.6 (p. 52) gives the smallest value of V_q for q ≥ p ≥ 2, which is not part of Theorem 1.

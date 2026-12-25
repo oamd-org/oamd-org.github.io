@@ -262,10 +262,12 @@ $$\Bigl\|\sum T_{j,\pm}\Bigr\|\ge \mu\,\Bigl\|\sum|T_{j,\pm}|_2\Bigr\| .$$
 
 The matrices $T_{j,\pm}$ are singular, so they are not sectorial. Replace each by $T_{j,\pm}+\varepsilon(I-V_{j,\pm}V_{j,\pm}^*)$ with $\varepsilon>0$. This is
 unitarily similar to the block diagonal matrix with blocks $T$ and $\varepsilon I$, so it is sectorial of angle $\alpha$. Both norms change continuously,
-and $\varepsilon\to0$ shows that a coefficient $\gamma$ valid for all sums satisfies $\gamma\ge \mu$. The same holds for inequality (3) of [1], because it implies
+and $\varepsilon\to0$ shows that a coefficient $\gamma$ valid for all sums satisfies $\gamma\ge \mu$. The same holds for inequality (3) of [1], a bound for $|\sum_kT_k|$ that contains a geometric mean and is not our (3), because it implies
 the operator norm bound.
 
-This does not cover a fixed number of matrices, or other norms. For the trace norm the coefficient $1$ is enough, since
+The proof uses $2r$ matrices of size $2(r+1)$, where $r$ depends on $\alpha$, for example 4 matrices of size 6 at $45^\circ$. So for each angle $\mu$ is also
+the best coefficient for sums of $2r$ matrices. It stays the best one for every larger fixed number, because one can add matrices $\varepsilon I$ to the sum.
+We do not claim that $2r$ is the smallest such number. The argument does not cover other norms. For the trace norm the coefficient $1$ is enough, since
 $\operatorname{tr}|T|=\operatorname{tr}|T|_1\le\operatorname{tr}|T|_2$ and the trace norm satisfies the triangle inequality.
 
 ## 8. What Lean checks
@@ -320,8 +322,7 @@ working on it.
   numerical search over matrices of size two and three, at a few angles, found nothing larger than these lower bounds. This is no proof, and that search is not part of the files of
   this study. Our proof starts from $|T|_2^2=R^2+J^2$, and we know no replacement for this at other orders.
 - "Best" refers to one number for the whole class of matrices of a given angle. Many matrices in the class need less.
-- For sums, "best" means one coefficient for every number and every size of the matrices, in the operator norm. For a fixed number of matrices, for
-  instance one, the best constant in inequality (3) of [1] is open.
+- For sums, "best" means one coefficient for every number and every size of the matrices, in the operator norm. Section 7 covers every fixed number of matrices that is large enough for the angle. For a single matrix we do not know the best constant in inequality (3) of [1].
 - For every $p>2$ our $\mu$ is a valid coefficient, but we do not claim that it is the best one there. For large $p$ it is not, since the coefficient $c_p(\alpha)\le2^{1/p}$ of [1] already tends to $1$.
 - We compared the first arXiv version of [1], the only one listed on 25 December 2026.
 

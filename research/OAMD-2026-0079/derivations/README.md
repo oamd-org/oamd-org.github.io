@@ -10,9 +10,9 @@ AI-generated research · No human or peer review · Novelty not established
 $$
 \sum_{t=1}^n\bigl(f_t(x_t)-f_t(u)\bigr)
 $$
-is the **regret** against $u$. The regret of the game is its largest value over all $u\in Q$. If $Q$ is not closed, there may be no largest value. The bound of Section 2 then holds for the regret against every $u\in Q$.
+is the **regret** against $u$. The regret of the game is its largest value over all $u\in Q$. If $Q$ is not closed, or if the space around it has infinite dimension and is not complete, there may be no largest value. The bound of Section 2 then holds for the regret against every $u\in Q$.
 
-**The rule.** **Follow the leader** plays any point $x_1\in Q$ first. In round $t\ge2$ it plays a **leader**, that is, a point $x_t$ of $Q$ where $f_1+\dots+f_{t-1}$ is smallest. If there are several leaders, any of them may be played.
+**The rule.** **Follow the leader** plays any point $x_1\in Q$ first. In round $t\ge2$ it plays a **leader**, that is, a point $x_t$ of $Q$ where $f_1+\dots+f_{t-1}$ is smallest. If there are several leaders, any of them may be played. In the same cases as above there may be no leader. We consider only games in which a leader exists in every round $t\ge2$.
 
 **The assumptions.** $Q$ is a convex set in a space with the usual Euclidean distance $|x-y|$, and no two points of $Q$ are further apart than $D$. Every $f_t$ is convex and $M$-Lipschitz on $Q$, which means $|f_t(x)-f_t(y)|\le M|x-y|$.
 
@@ -152,10 +152,10 @@ The files `lean/Main.lean` and `lean/Audit.lean` contain a formal proof of
 
 These are written only and not checked by Lean:
 
-- part 4, the case of equality;
+- part 4, the case of equality, and the remark in Section 8 on dimensions below $n$;
 - that dimension $n$ is enough in part 2. In Lean the game takes place in $\mathbb R^{n+1}$;
 - that the bound is attained with linear losses. The proof in Lean uses linear losses, but the statement mentions convex ones only. The formal statement about linear losses is part 3;
-- the example of Section 3, the decimals in the table, and the comparison with PEPit. The program `tests/check.py` computes them.
+- the example of Section 3, the decimals in the table, and the comparison with PEPit. The program `tests/check.py` computes the decimals and plays the game of Section 5, which for $n=2$ is the example of Section 3 in other coordinates. It compares the formula with the number printed by PEPit, but does not run PEPit. The version with $\varepsilon$ is computed by hand only.
 
 The formal statements count the rounds from $0$ to $n-1$. The file `theorem_mapping.md` lists the names.
 
@@ -170,7 +170,7 @@ The formal statements count the rounds from $0$ to $n-1$. The file `theorem_mapp
 
 ## 8. Limits
 
-- The worst case needs $n$ dimensions for $n$ rounds. For a fixed dimension and more rounds, the exact value is not determined here. By part 4 no game in a dimension below $n$ attains the bound.
+- The worst case needs $n$ dimensions for $n$ rounds. Let $M,D>0$ and $d<n$. By part 4 no game in $\mathbb R^d$ attains the bound, and such games do not come arbitrarily close to it either. By Step 2 the regret is at most $M\sum|x_t-c_t|$. This sum is a continuous function of the points $x_1,\dots,x_n,u$. After a shift that puts $u$ at $0$, the lists of points in $\mathbb R^d$ with mutual distances at most $D$ form a compact set, so the sum has a largest value there. By Steps 3 and 4 this value is at most $DV_n$, and equality would give $n+1$ corners of a regular simplex in $\mathbb R^d$, which is impossible. The exact value for a fixed dimension $d<n$ is not determined here.
 - The first point $x_1$ is arbitrary, as in the source. A rule that starts at the centre of $Q$, for example, may have a smaller worst case.
 - Distances and slopes are measured in the Euclidean norm.
 - The result says nothing about variants of the rule with a regularisation term.

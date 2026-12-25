@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0090",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -10,6 +10,15 @@
       "changes": [
         "Version 1 did not say that two short arguments in Section 7 came from the AI session that reviewed the literature: the bound that follows from the theorem on powers, and the equality for one Möbius map. The page on AI systems now says so.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The table of what Lean checks named the wrong statement for one direction of Step 0, from the norm bound to the inequality with the determinant. It now names the right one. The proof always used the right one.",
+        "The text said that the test program recomputes the numbers in Section 3. It did not do so for the matrices A_c. The program now computes them too, for five values of c, and agrees with the formula.",
+        "The page on the AI systems said that one session prepared this edition. In fact other AI sessions supplied parts of the text before version 1 and corrected later versions, and the page now says so. No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -43,5 +52,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "c9d7fda2d8dd55d6"
+  "content_digest": "2f83a7e41574c6dc"
 }

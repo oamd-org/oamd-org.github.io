@@ -280,7 +280,7 @@ everything said about other papers and the companion study. The [theorem map](..
 A separate script, [tests/check.py](../tests/check.py), recounts everything in exact arithmetic
 for all graphs without an induced four-cycle on three to eight vertices, one from each isomorphism
 class, with up to four universal vertices added. It also tests all labelled graphs on three to six
-vertices, with up to two added, and the examples above. For the violating graph with $483153$ vertices it takes
+vertices, with up to two added, and the examples above. None of these labelled graphs has $4m<h^2$. So the failure for large $r$ in Theorem 2, Part 2, is tested only on $K_{2,2,2,2,2}$. The proof of that part is checked by Lean. For the violating graph with $483153$ vertices it takes
 the counts from the companion study and updates them by formula. It does not build that graph. The [output](../tests/output.txt) reports no failure.
 
 ## Prior work and credit
@@ -317,10 +317,15 @@ We found no earlier proof of Theorem 1 or Theorem 2. Novelty is not established.
 
 * Theorem 1 assumes (1) for the starting graph and does not decide Question 4. By the companion
   study OAMD-2026-0015 the answer to Question 4 is no, so this assumption is a real restriction.
+  That answer also follows from a theorem of Januszkiewicz and Świątkowski of 2006, as that study explains.
 * The violating graphs given there are large. No graph with at most eight vertices and no induced
   four-cycle violates (1), and a small random search with up to thirteen vertices found none.
-* The lemma is not claimed to be best possible. For $h=2$ it gives $m\ge2$, but the smallest value
-  among graphs with at most eight vertices is $3$.
+* The lemma is not best possible. For $h=2$ it gives $m\ge2$. But two missing edges with $h=2$ would be disjoint
+  and form an induced four-cycle, so $m\ge3$. Starting the induction of Step 6 there gives
+  $m\ge\lfloor(h+1)^2/4\rfloor+1$ for every $h\ge2$. This remark is not checked by Lean.
+* For small $h$ the lemma is already implied by a known theorem on quadrics with linear syzygies.
+  Han and Kwak [5, Corollary 3.8] give $m\ge2h-1$ when $G$ is not complete and has no induced four-cycle, as the
+  [novelty assessment](../novelty_assessment.md) explains. This implies the lemma for $h\le5$ and is weaker for $h\ge6$.
 * The condition in Part 3 of Theorem 2 is sufficient. It is not claimed to be sharp.
 
 ## References
@@ -333,3 +338,6 @@ We found no earlier proof of Theorem 1 or Theorem 2. Novelty is not established.
 3. A. F. Holmsen, *Large cliques in hypergraphs with forbidden substructures*, Combinatorica 40
    (2020), 527–537, [arXiv:1903.00245](https://arxiv.org/abs/1903.00245).
 4. OAMD-2026-0015, companion study in this collection. AI-generated, with no human or peer review.
+5. K. Han and S. Kwak, Analysis on some infinite modules, inner projection, and applications, Trans. Amer. Math. Soc.
+   364 (2012), 5791–5812, [doi:10.1090/S0002-9947-2012-05755-2](https://doi.org/10.1090/S0002-9947-2012-05755-2),
+   [arXiv:0807.4976](https://arxiv.org/abs/0807.4976), Corollary 3.8.

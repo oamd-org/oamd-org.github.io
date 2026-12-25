@@ -36,5 +36,7 @@ asked, for an arbitrary number of constraints, is answered exactly only up to 15
 On 25 December 2026 we searched the web with several queries (title, method, authors, constants), the arXiv page of the source, and
 repositories and issues on GitHub (arXiv number, "Dikin", "analytic center", the name of the two-constraint problem, one of the authors). The only answer to
 the question that we found is Wang's. A separate literature session on the same day also searched Zenodo, GitHub code, hexagonmath.org, alphaXiv,
-isitsolved.com and evidencepress.org. It found Wang's preprint again and nothing on three or more constraints. OpenAlex and Semantic Scholar refused
-automated requests. We did not search Google Scholar, MathSciNet or zbMATH, and we did not contact any of the authors. The source was four days old at the time, so other answers may exist or appear.
+isitsolved.com and evidencepress.org. It found Wang's preprint again and nothing on three or more constraints. Later the same day two other AI sessions
+searched zbMATH Open and Crossref. One of them also searched DataCite and, by key words and authors' names, the arXiv list of December 2026 for optimisation (math.OC).
+They found no answer for three or more constraints. Semantic Scholar listed no paper that cites the source. OpenAlex refused
+automated requests. We did not search Google Scholar or MathSciNet, and we did not contact any of the authors. The source was four days old at the time, so other answers may exist or appear.

@@ -1,6 +1,6 @@
 # The median voter and an even number of candidates
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0065 · version 2 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0065 · version 3 · 2026-12-25
 
 Voters rank candidates by distance, but a voting rule sees only the rankings. How well can a lottery do for the median voter? A December 2026 preprint asked for the best guarantee with m candidates. For odd m ≥ 3 it is 4−3/m, by that preprint and an earlier study here. For even m ≥ 4 it is smaller, and at least an explicit L(m). It equals L(m) for four and six (29/9, 547/157) and, by computer search outside Lean, for eight and ten. Even m ≥ 12 stay open.
 
@@ -16,6 +16,15 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The PDF did not say that no human has reviewed the study. It now says so on the first page and at the end.
+- The subtitle of the PDF said that a lottery can do slightly better with an even number of candidates. For two candidates this is false. The subtitle now has the condition that there are at least four, and it names the number that is improved.
+- The page on the Lean proof said that the audit file restates the key lemma. The restatement left out a part that the proof needs: the candidate found has a path of three arrows to everybody who covers it. The main Lean file always had this part. The audit file now has it too.
+- Section 2 said that the computation for ten candidates has not been repeated. A reviewer has run it again, with the programs of this study only. The text now says so.
+- The page on the AI systems now says that one session prepared the first version only.
+- No theorem and no proof changed. In Lean only this one statement in the audit file changed.
+
 **Version 2, 2026-12-25**
 
 - Section 1 said that a few extreme voters cannot change the median distance much. That is wrong. One voter who moves far away can change it a lot. True is that it does not matter how far away the voters beyond the median are.
@@ -26,4 +35,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Section 11 and the page on earlier work now also name a bound of the same paper for rules that see only who wins each duel. It covers the numbers of candidates that are powers of 3. Section 9 has such a bound for other numbers.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v1/research/OAMD-2026-0065)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v2/research/OAMD-2026-0065), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0065-v1/research/OAMD-2026-0065)

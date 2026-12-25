@@ -13,8 +13,8 @@ def state(d, rank):
     m = rng.normal(size=(d, rank)) + 1j * rng.normal(size=(d, rank)); m = m @ m.conj().T; return m / np.trace(m).real
 
 def pure_fit(target, n, starts, steps=150):
-    """Least squares (Levenberg-Marquardt) for n unit vectors in C^n with given squared overlaps.
-    Returns the smallest sum of squared errors that was found."""
+    """Least squares (Levenberg-Marquardt) for n vectors in C^n with given squared overlaps and length 1.
+    Returns the smallest sum of squared errors (overlaps and squared lengths) that was found."""
     pairs = list(target); best = np.inf
     for _ in range(starts):
         x = rng.normal(size=(n, 2 * n)); x /= np.linalg.norm(x, axis=1)[:, None]; mu = 1e-2
@@ -39,7 +39,7 @@ def pure_fit(target, n, starts, steps=150):
     return best
 
 # 2. No pure states were found for the list of Theorem 1
-print("list of Theorem 1, best fit by pure states: sum of squared errors = %.2e" % pure_fit({k: float(v) for k, v in r.items()}, 5, 40))
+print("list of Theorem 1, best fit by vectors of length close to 1: sum of squared errors of overlaps and squared lengths = %.2e" % pure_fit({k: float(v) for k, v in r.items()}, 5, 40))
 
 # 3. Inequality (1) for random states a, b with orthogonal ranges
 worst = 9.

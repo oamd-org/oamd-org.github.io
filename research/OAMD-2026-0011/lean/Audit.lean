@@ -1,8 +1,11 @@
 import Main
 open Finset OAMD.Tangent
 
-/-! The statements below are written out from scratch. They use no definition of this study,
-except in the last section, where the short names are unfolded for comparison. -/
+/-! The statements below are written out from scratch. Four of them, before the last section, use
+names of this study: the exact constant with memory `m` uses `ErgodicChain`, `varOriginal` and
+`varCopy`, and the three special values use `memFactor`. The last section unfolds `factor`,
+`varOriginal`, `varCopy` and `memFactor`, and then repeats the headline theorems with the short
+names of Main.lean. -/
 
 /-- General processes. `A t` are the forecasts and `Z t` the innovations of a centered process,
 as vectors of a real semi-inner product space, for all integer times. The innovations are
@@ -156,8 +159,14 @@ example (n q : ℕ) (hn : 0 < n) (hq : 0 < q) :
     memFactor n (q * n) = 1 + Real.sqrt ((1 - 1 / (n : ℝ)) * ((q * n) / (q * n + 1))) :=
   memFactor_mul n q hn hq
 
-/-- The names used in the headline theorems, unfolded. -/
+/-- Four of the names used in the headline theorems, unfolded. -/
 example (n : ℕ) : factor n = 1 + Real.sqrt (1 - 1 / (n : ℝ)) := rfl
+example {S : Type*} [Fintype S] (p : S → ℝ) (P : S → S → ℝ) (f : S → ℝ) (n : ℕ) :
+    varOriginal p P f n =
+      ∑ ω : Fin (n + 1) → S, (p (ω 0) * ∏ i : Fin n, P (ω i.castSucc) (ω i.succ)) *
+        ((∑ i : Fin n, f (ω i.succ)) -
+          ∑ ω' : Fin (n + 1) → S, (p (ω' 0) * ∏ i : Fin n, P (ω' i.castSucc) (ω' i.succ)) *
+            ∑ i : Fin n, f (ω' i.succ)) ^ 2 := rfl
 example {S : Type*} [Fintype S] (p : S → ℝ) (P : S → S → ℝ) (f : S → ℝ) (n : ℕ) :
     varCopy p P f n =
       ∑ q : (Fin (n + 1) → S) × (Fin n → S),
@@ -167,6 +176,11 @@ example {S : Type*} [Fintype S] (p : S → ℝ) (P : S → S → ℝ) (f : S →
           ∑ q' : (Fin (n + 1) → S) × (Fin n → S),
             ((p (q'.1 0) * ∏ i : Fin n, P (q'.1 i.castSucc) (q'.1 i.succ)) *
               ∏ i : Fin n, P (q'.1 i.castSucc) (q'.2 i)) * ∑ i : Fin n, f (q'.2 i)) ^ 2 := rfl
+example (n m : ℕ) :
+    memFactor n m = 1 + Real.sqrt (1 - (1 +
+      (∑ r ∈ Icc 1 (n - 1), 1 / ((1 + (n + m - 1 - r) / n : ℕ) : ℝ)) /
+        (1 + ((1 + (n + m - 1 - n) / n : ℕ) : ℝ) *
+          ∑ r ∈ Icc 1 (n - 1), 1 / ((1 + (n + m - 1 - r) / n : ℕ) : ℝ))) / n) := rfl
 example (n : ℕ) (hn : 0 < n) : IsLUB (ratios n) (factor n) := sharp_factor n hn
 example (n : ℕ) (hn : 1 < n) : factor n ∉ ratios n := factor_not_attained n hn
 example (n m : ℕ) (hn : 1 < n) (hm : 0 < m) :

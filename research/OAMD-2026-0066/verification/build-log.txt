@@ -4,6 +4,7 @@ exit 0
 $ lean Audit.lean
 'audit_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'audit_lower_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'audit_three' depends on axioms: [propext, Classical.choice, Quot.sound]
 'audit_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0

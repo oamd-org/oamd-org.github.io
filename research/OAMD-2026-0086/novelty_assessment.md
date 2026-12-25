@@ -1,6 +1,6 @@
 # What is known and what may be new
 
-**Status.** Verified note. Conjectures 2.2, 8.1 and 12.1 (Part 1), 3.7 and 11.1 (Part 2) of the source were proved in 2012 by Kulenović and Mehuljić. We give another proof. The first version called three of them a candidate discovery. That was wrong. For the partial ranges in Conjectures 14.1, 16.1 and 19.1 we found no earlier proof. Novelty is not established.
+**Status.** Verified note. Conjectures 2.2, 8.1 and 12.1 (Part 1), 3.7 and 11.1 (Part 2) of the source were proved in 2012 by Kulenović and Mehuljić. We give another proof. The first version called three of them a candidate discovery. That was wrong. For the partial ranges in Conjectures 14.1, 16.1 and 19.1 we found no earlier proof, but they follow in about a dozen lines from two known theorems. Novelty is not established.
 
 ## The source
 
@@ -37,7 +37,7 @@ equations treated here. The equations, their numbers, the partial results and th
 
 - One common proof of five known theorems (Conjectures 2.2, 8.1, 12.1, 3.7 and 11.1).
 - The order condition on the coefficients, and the distance with the third entry |p(n−1) + p(n)|, which works for any two positive solutions.
-- The partial ranges for #25, #27 and #30.
+- The partial ranges for #25, #27 and #30. We found no earlier statement, but they also follow in about a dozen lines from Theorem 1.5 of Part 1 and the theorem of Janowski and Kulenović that the paper of 2012 quotes as its Theorem 1.6. The text shows how.
 
 The proof is short, and an expert would find each step routine. That raises the chance that somebody has done it before.
 

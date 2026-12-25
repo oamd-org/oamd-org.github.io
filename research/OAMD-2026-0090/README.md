@@ -1,6 +1,6 @@
 # The Kreiss constant of a 2×2 matrix and its largest transient growth
 
-**Verified note** · Control theory · OAMD-2026-0090 · version 2 · 2026-12-25
+**Verified note** · Control theory · OAMD-2026-0090 · version 3 · 2026-12-25
 
 A stable linear system can grow before it decays. The Kreiss constant estimates the peak without following the solutions. A monograph of November 2026 asks how large the ratio of peak to Kreiss constant can be for 2×2 matrices. The supremum is 2, and it is not attained. If the constant is at most K ≥ 1, the largest possible peak is K + √(K² − 1). Lean checks both statements. The analogous exact constant for powers was already public. A formula for the constant has a written proof only.
 
@@ -16,9 +16,15 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The table of what Lean checks named the wrong statement for one direction of Step 0, from the norm bound to the inequality with the determinant. It now names the right one. The proof always used the right one.
+- The text said that the test program recomputes the numbers in Section 3. It did not do so for the matrices A_c. The program now computes them too, for five values of c, and agrees with the formula.
+- The page on the AI systems said that one session prepared this edition. In fact other AI sessions supplied parts of the text before version 1 and corrected later versions, and the page now says so. No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - Version 1 did not say that two short arguments in Section 7 came from the AI session that reviewed the literature: the bound that follows from the theorem on powers, and the equality for one Möbius map. The page on AI systems now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0090-v1/research/OAMD-2026-0090)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0090-v2/research/OAMD-2026-0090), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0090-v1/research/OAMD-2026-0090)

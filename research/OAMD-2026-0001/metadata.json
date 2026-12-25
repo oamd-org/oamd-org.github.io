@@ -1,13 +1,26 @@
 {
   "id": "OAMD-2026-0001",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "The short summary and the one-line description left out two conditions. Each energy must be a quadratic form, and repeating a map must also halve the energy. If either condition is dropped, the bound is false, for example for ten maps in five dimensions. Both texts now state the two conditions, and so does the first paragraph of the paper. The theorems always stated them.",
+        "The summary and the introduction spoke of the growth per step. They now say that the bound is for the long run. A single step can keep the whole squared length, for example for ten maps in five dimensions.",
+        "The headline formula now says that it is for n > d. The remark that nothing is lost when there is room for perpendicular directions now says that it is for at least two maps.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "A growth bound for switched systems, attained by equiangular lines",
   "field": "Control theory",
-  "one_line": "An upper bound on switched-system growth when energies are bounded and only cyclic switches avoid a loss. Ten equiangular lines in five dimensions attain it.",
-  "summary": "A switched system applies one of n linear maps in d dimensions at each step, chosen by an adversary. Each map has an energy, between one and two times the squared length of the state. Every switch must at least halve the energy, except the switch to the next map in a cycle. We bound the growth per step of the squared length, under a condition on n and d. Equiangular lines that meet the Welch bound attain it: ten maps in five dimensions give exactly 9/10. The proof combines standard tools.",
+  "one_line": "An upper bound on switched-system growth when bounded quadratic energies halve at every step off a cycle. Ten equiangular lines in five dimensions attain it.",
+  "summary": "In a switched system, an adversary applies one of n linear maps in d dimensions at each step. Each map has a quadratic energy, between one and two times the squared length. Every step must at least halve the energy, repeated maps included, except steps to the next map in a cycle. Under a condition on n and d, we bound the squared length's long-run growth per step. Equiangular lines that meet the Welch bound attain it: ten maps in five dimensions give exactly 9/10. The proof combines standard tools.",
   "topics": [
     "switched-systems",
     "joint-spectral-radius",
@@ -37,5 +50,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "1a80a19c7185b42c"
+  "content_digest": "cce1015815e0dfb2"
 }

@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0048, version 3\hfill EXTREMAL COMBINATORICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0048, version 4\hfill EXTREMAL COMBINATORICS\qquad \thepage}
 \def\@listi{\leftmargin1.4em\topsep2pt\itemsep2pt\parsep0pt}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
@@ -56,8 +56,8 @@ The tetrahedron is the case $r=4$, $k=3$. Snellman's Theorem 1 ([1], p. 2) says 
 \Bigl(\frac{K(u)}{\binom rk}\Bigr)^{1/k}\le\Bigl(\frac{S(u)}{\binom r{k-1}}\Bigr)^{1/(k-1)},
 \qquad(1)
 \]
-``with equality when $u$ is constant''. If the weights are products, $u(B)=\prod_{i\in B}x_i$, this is
-Maclaurin's classical inequality between two consecutive elementary symmetric functions. In general
+``with equality when $u$ is constant''. If the weights are products, $u(B)=\prod_{i\in B}x_i$ with $x_i\ge0$, this is
+Maclaurin's classical inequality between two consecutive elementary symmetric functions of the numbers $x_i^{k-1}$. In general
 they are not products.
 
 On the equality cases in general the paper says this (Remark 7, p. 8, at the end of Section 2.3):
@@ -321,8 +321,9 @@ members of $F$. The paper credits this theorem to Frankl, F\"uredi and Kalai [5]
 \textbf{Theorem C.} \emph{Let $F$ be nonempty. Equality holds in (9) if and only if there are nonempty sets $X_i\subset V_i$ with $|X_1|=\dots=|X_r|$ such that $F$ consists of all
 rainbow $k$-sets contained in $X_1\cup\dots\cup X_r$. For $1\le l<k$ these are also the only nonempty families with equality in Theorem 15 of [1].}
 
-Example 16 of [1] shows that these families give equality. The paper also reports that in its computations equality in (9) occurred exactly when $|F|=\binom rkx^k$ for
-an integer $x$. Theorem C explains this.
+Example 16 of [1] shows that these families give equality. The paper also reports that in its computations equality in (9) occurred exactly at the sizes $|F|=\binom rkx^k$ with
+an integer $x$. Theorem C explains this. The size alone is not enough: for $r=k=2$ the four pairs $\{a,b_1\},\dots,\{a,b_4\}$ with $a\in V_1$ and
+$b_j\in V_2$ have $|F|=2^2$ and $|\partial F|=5$, and (9) reads $16<25$.
 
 \textbf{Proof.} Suppose that equality holds in (9). For a set $A$ of $k$ colours let $F_A$ be the family of members of $F$ with exactly the colours $A$. For a set $B$ of
 $k-1$ colours let $f_B$ be the number of sets in $\partial F$ with exactly the colours $B$. For $j\in A$ let $\pi_j$ remove the element of colour $j$. The proof of
@@ -363,14 +364,14 @@ The file \texttt{lean/Main.lean} proves inequality (1) (\texttt{maclaurin\_le}),
 states Theorems A and A$'$ again without the definitions of this study. It also states the strict form: on $[r]$ a weight that takes two different values stays strictly below the bound. The proof uses only
 Lean's three standard axioms.
 
-Inequality (1) is Snellman's, and the paper reports a Lean proof of it. Those files are public in the author's repository. We did not use them. We wrote our own, because the equality cases need every step of the induction.
+Inequality (1) is Snellman's, and the paper reports a Lean proof of it. Those files are public in the author's repository. We did not use them. We wrote our own, because the equality cases need every step of the induction. Only the definitions of the two sums, \texttt{cliqueSum} and \texttt{powerSum}, have the same names and the same form as in those files. Section 5.1 of [1] prints them.
 
 \textbf{Not checked in Lean:} Theorems B and C, the numbers in Section 3, the remark on the shorter route in Section 4, the stronger loss term in Section 10, the statement that (2) is an equality for $k=2$, and everything said about
 other papers.
 
 \topic{8. Computer checks}
 
-The program \texttt{tests/check.py} recomputes the table in Section 3 and the example in Section 5 with exact fractions. It tests (2) with floating-point numbers on random weights for seven pairs $(r,k)$ with $k\ge3$ and $r\le7$, and for $(5,2)$, where it is an equality. It
+The program \texttt{tests/check.py} recomputes the table in Section 3 and the example in Section 5 with exact fractions. Only the two bounds in the table are rounded floating-point numbers. It tests (2) with floating-point numbers on random weights for seven pairs $(r,k)$ with $k\ge3$ and $r\le7$, and for $(5,2)$, where it is an equality. It
 compares Theorem B with the results of a numerical search for extremal weights on random graphs with at most seven vertices and $l\le3$. It
 tests the first statement of Theorem C, on equality in (9), on every nonempty family for five small choices of $k$ and class sizes. It does not test the statement on the other levels. These are tests and not proofs. The output is in \texttt{tests/output.txt}.
 

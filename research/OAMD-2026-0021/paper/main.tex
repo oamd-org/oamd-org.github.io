@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0021, version 4\hfill OPTIMIZATION\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0021, version 5\hfill OPTIMIZATION\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\vskip0pt plus 4\baselineskip\penalty-250\vskip0pt plus-4\baselineskip\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
@@ -30,7 +30,7 @@
 \textbf{Summary.} Polyak's heavy-ball method with its classical parameters is very fast on quadratic
 functions, but it can fail on other strongly convex functions when the condition number $\kappa$
 is large. A 2026 preprint asks whether this already happens for functions of one real variable,
-started without momentum, for every $\kappa\ge9+4\sqrt5\approx17.94$. The answer is yes. We give one explicit formula for all these $\kappa$, end point included. The failing start is delicate: in our numerical tests, runs that start very close to it
+started without momentum, for every $\kappa\ge9+4\sqrt5\approx17.94$. The answer is yes, and this already follows from known cycles by a short argument (Section 8). We give one explicit formula for all these $\kappa$, end point included. The failing start is delicate: in our numerical tests, runs that start very close to it
 reach the minimiser. It was already known, as the preprint itself says, that the
 method started at rest converges on the whole class when $\kappa<9+4\sqrt5$. We include a short proof for one variable that allows any starting values.
 
@@ -135,7 +135,7 @@ x_{3k+1}=-5-41\left(\tfrac4{27}\right)^k,\quad
 x_{3k+2}=-\tfrac53\left(\tfrac4{27}\right)^k .
 \]
 So in exact arithmetic the run settles into the cycle $16\to-5\to0\to16$ and stays away from the minimiser. In ordinary floating-point
-arithmetic, rounding errors push it off the cycle after roughly 150 steps, and it then goes to the minimiser (see Section 9). This is the construction below
+arithmetic, rounding errors can grow, depending on the order of the operations. In our program (\texttt{tests/robustness.py}) the run is more than $1$ away from the cycle at step $174$, and it then goes to the minimiser. Section 9 says why the run is so delicate. This is the construction below
 with $q=2/3$, with all lengths multiplied by $9$. At $\kappa=25$ failure from rest was known [2]. The same formula works for
 every $\kappa\ge9+4\sqrt5$.
 
@@ -294,7 +294,7 @@ The proof assistant Lean 4, with its library Mathlib, checks:
 The formal sequence starts with $x_{-1}$ at index $0$, so every index is one higher than here.
 
 Written only: that a point with $f'(z)=0$ is the minimiser, which is standard for convex functions, the comparison of the formal class with the class $F(\mu,L)$ of Section 1, the
-worked example, the remarks on where the formula comes from, and all statements about earlier work. The Lean proof of Step 3 in Section 6 uses
+worked example, the remarks on where the formula comes from, the short arguments in Sections 8 and 9 (failure from rest from the known cycles, the eigenvalue $2q^3$, intervals of failing starts), and all statements about earlier work. The Lean proof of Step 3 in Section 6 uses
 squares instead of minors.
 
 A short program (\texttt{tests/check.py}, exact rational arithmetic) rebuilds $f'$ from the points of the run for $q=0.619,0.620,\dots,0.999$ and
@@ -305,7 +305,7 @@ the worked example and, at random rational points, the identity behind (5). A se
 
 The threshold $9+4\sqrt5$ and the three-point cycle at the threshold are due to Badithela and Seiler [3]. For every $\kappa\ge9+4\sqrt5$, a
 three-point cycle of a function of one variable, entered with a suitable initial momentum, follows by a short calculation from earlier results:
-[8, Theorem 4.1], or [4, Lemma 6] with period three. At Polyak's parameters their condition becomes $(q^2+q-1)(1+3q-q^2)\ge0$, the inequality we use for
+Proposition 1 of Seiler and Carrasco [9] of 2020 with period three, or [8, Theorem 4.1], or [4, Lemma 6] with period three. At Polyak's parameters their condition becomes $(q^2+q-1)(1+3q-q^2)\ge0$, the inequality we use for
 $s_2$ in Section 5. So neither the cycle nor this inequality is new. Even the bare answer to the question follows from the known cycles by a short argument, which we found nowhere in print. The method is a homeomorphism $T$ of the plane of pairs $(x_t,x_{t-1})$ that multiplies areas by $q^2$, and starts at rest are the points of the diagonal. For $\kappa>9+4\sqrt5$ the cycle can be made attracting [4, Section D.1]. Take the connected piece of its basin around a point of the cycle. It is mapped onto itself by $T^3$, so its area is infinite and it is unbounded. If $f'$ is first changed far away, with slopes still between $\mu$ and $L$, so that $T$ is there, up to a bounded error, a linear map with eigenvalues $qe^{\pm\mathrm i\omega}$ and $\omega/\pi$ irrational, then $T^{-1}$ turns distant points around the origin. So the piece has points on both sides of the diagonal and meets it. At $\kappa=9+4\sqrt5$ a similar argument with the complement of the basin of the minimiser shows that some run from rest does not converge. What the formula of Section 5 adds is an explicit run for every $\kappa$ in the range, and the approach to a three-point cycle at the end point too. A run
 from rest that fails in this way was given for $\kappa=25$ by Lessard, Recht and Packard [2]. Convergence below the threshold in every dimension, and failure
 from rest in three dimensions from the threshold on, are in [5, Theorem 2.2]. The question and the case $\kappa\ge100$ are due to Hernanz [4], whose
@@ -332,7 +332,7 @@ We found no earlier proof of part (a) for all $\kappa\ge9+4\sqrt5$. Novelty is n
   starts from rest fails [6]. For every $\kappa\ge100$ the same follows from the cycle in [4, Theorem D] by a short argument: make the slope of $f'$ equal to $\mu$ near the
   points of the cycle, a step that [4, Section D.1] describes for other cycles. That step also gives attracting three-point cycles for every
   $\kappa>9+4\sqrt5$, and if $f'$ is also changed far away as in Section 8, a whole interval of starts from rest reaches such a cycle, because its basin is open. The first version of this study left open whether a whole interval of starts from rest can fail for every $\kappa\ge9+4\sqrt5$. The later study OAMD-2026-0061 answers this, end point included: it can.
-\item The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. We do not know whether this can happen in one dimension. The later study OAMD-2026-0061 finds unbounded runs in one dimension for every $\kappa>73.01$.
+\item The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. The first version of this study left open whether this can happen in one dimension. The later study OAMD-2026-0061 shows that it can for every $\kappa>73.01$ and that every run is bounded for $\kappa\le9+4\sqrt5$. It leaves the question open for $9+4\sqrt5<\kappa\le73.004$.
 \item Only Polyak's parameters are treated. The other open questions in [4], such as the best rate of the method in one dimension over
   all constant parameters, are not touched.
 
@@ -361,4 +361,10 @@ PDF (\url{https://abadithela.github.io/pdf/PS_AB_ACC_2019.pdf}).
 
 [8] K. Fotopoulos, M. Helcig, K. Deck and J. Alsbach. \emph{Non-acceleration of the heavy-ball method in 1D.}
 \url{https://arxiv.org/abs/2610.25104}, 2026.
+
+[9] P. Seiler and J. Carrasco. \emph{Construction of periodic counterexamples to the discrete-time Kalman conjecture.} IEEE Control Systems Letters
+5(4) (2021), 1291--1296. \url{https://doi.org/10.1109/LCSYS.2020.3033443}, \url{https://arxiv.org/abs/2009.02468}, 2020. We used the arXiv version.
+
+\medskip
+AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 7 and nothing else.
 \end{document}

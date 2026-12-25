@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill VERIFIED NOTE}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0018, version 4\hfill GRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0018, version 5\hfill GRAPH THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -30,10 +30,10 @@ has a neighbour in it. How many edges can a bipartite graph with $n$ vertices ha
 of its dominating sets has the smallest possible size $\gamma$? In 2025 Koch and Narayan
 conjectured a formula for graphs without isolated vertices. Others refuted it in June 2026, and
 in December 2026 a formula for the exact maximum was posted with a written proof, which its
-author marks as awaiting independent review. For $n\ge5\gamma-4$ that maximum is
+author marks as awaiting independent review. For $\gamma\ge2$ and $n\ge5\gamma-4$ that maximum is
 $\lfloor(n-\gamma+1)^2/4\rfloor$. This note gives a short complete proof that this number is an
-upper bound for all $n$. The bound, and the fact that it is attained for $n\ge5\gamma-4$, are
-checked in Lean.
+upper bound for all $n$ and $\gamma$. The bound, and the fact that it is attained for $\gamma\ge2$
+and $n\ge5\gamma-4$, are checked in Lean.
 
 \topic{1. The question}
 
@@ -109,7 +109,8 @@ checked in Lean, [5] and [6]. The first uses a graph with $14$ vertices and $28$
 
 \quad$\bullet$ \emph{2 December 2026.} The repository FlareZ123/sniper [7] posted a formula for
 the exact maximum for all $\gamma\ge2$ and $n\ge3\gamma$, with a written proof. We quote it in
-Section 9. It implies the statements of Section 2 for graphs without isolated vertices. The file
+Section 9. It implies the statements of Section 2 for graphs without isolated vertices and
+$\gamma\ge2$. For $\gamma=1$ such a graph is a star, and Theorem 1 only says $n-1\le n^2/4$. The file
 calls itself a ``Complete analytic replacement-extremum candidate; independent review and
 external priority pending''. We read the statement but did not check the proof.
 Another file
@@ -117,7 +118,7 @@ there, of the same day, has a written proof that the conjecture fails for all $\
 $n>3\gamma$.
 
 \textbf{What this note contains.} It gives a complete proof of the upper bound in less than two
-pages, and a Lean proof of the upper bound and of the fact that it is attained for
+pages, and a Lean proof of the upper bound and of the fact that it is attained for $\gamma\ge2$ and
 $n\ge5\gamma-4$. The main case of the proof is the argument of [8] with uniqueness added. We
 found neither the treatment of the remaining case nor the Lean proof of the bound elsewhere.
 
@@ -142,7 +143,6 @@ larger than the conjectured bound, for both readings of $\Phi$. So the conjectur
 every $\gamma\ge4$. (b) For $\gamma=3$ and $n\ge11$ the conjectured bound is correct and is the
 exact maximum.
 
-\pagebreak[4]
 Some values:
 
 \begin{center}
@@ -434,8 +434,9 @@ every dominating set with at most $|D|$ elements is equal to $D$.
 claimed in Section 4 (\texttt{family}).
 
 \quad$\bullet$ Theorems 1 and 2 together: for $\gamma\ge2$ and $n\ge5\gamma-4$ the number
-$\lfloor(n-\gamma+1)^2/4\rfloor$ is the exact maximum among bipartite graphs without isolated
-vertices (\texttt{max\_edges}).
+$\lfloor(n-\gamma+1)^2/4\rfloor$ is the exact maximum among bipartite graphs with $n$ vertices,
+without isolated vertices, that have a unique minimum dominating set of size $\gamma$
+(\texttt{max\_edges}).
 
 \quad$\bullet$ Corollary 3 (a) for both readings of $\Phi$ (\texttt{conjecture\_false},
 \texttt{conjecture\_fails}) and Corollary 3 (b) (\texttt{conjecture\_three}).
@@ -473,7 +474,7 @@ refutations [5] and [6] followed in October and November 2026.
 
 \textbf{The exact maximum.} The formula in Section 9, with a written proof, is due to the
 repository FlareZ123/sniper [7], dated 2 December 2026. It covers Theorem 2, Corollary 3, and
-Theorem 1 for graphs without isolated vertices. A second written proof for $\gamma=3$ was posted
+Theorem 1 for $\gamma\ge2$ and graphs without isolated vertices. A second written proof for $\gamma=3$ was posted
 on 9 December 2026 as a comment in the discussion of [6], according to the literature check
 mentioned below.
 

@@ -14,7 +14,7 @@ standard, and an expert would find the case of two terms routine.
 
 ## 1. The question
 
-Suppose the weather is either good or bad, and each day it stays as it was with probability $3/4$.
+Suppose the weather is either good or bad, each equally likely at the start, and each day it stays as it was with probability $3/4$.
 Write $+1$ for a good day and $-1$ for a bad day, and add the numbers of two consecutive days. Now
 make a second, artificial record. For each day look at the true weather of the day before and draw
 a fresh value with the same probabilities. The artificial values are never used to continue the
@@ -64,8 +64,8 @@ The denominator is positive on $[0,1]$, since $V_n(x)\ge n$ there. We write $\ba
 - (a) For every stationary reversible chain and every square-integrable $f$ we have
   $\operatorname{Var}X\le C_n\operatorname{Var}Y$.
 - (b) The maximum $C_n$ is taken at exactly one point $x_n$ of $[0,1]$, and $0<x_n<1$.
-- (c) Equality holds in (a) exactly when $\bar f=g+h$ with $Pg=x_ng$ and $Ph=-h$, where $h=0$ if $n$ is
-  odd. The two-state chain that changes its state with probability $(1-x_n)/2$ in each step, with
+- (c) Equality holds in (a) exactly when $\bar f=g+h$ with $Pg=x_ng$ and $Ph=-h$ at $\pi$-almost every state (for a finite chain: at all states of positive mass), where $h=0$ if $n$ is
+  odd. The stationary two-state chain that changes its state with probability $(1-x_n)/2$ in each step, with
   $f=\pm1$, is an example with $\operatorname{Var}Y>0$. So $C_n$ is the best factor, and it is reached.
 - (d) $C_2=4/3$, with $x_2=1/2$. The numbers $C_n$ increase strictly with $n$, they satisfy
   $C_n<1+\sqrt{1-1/n}$, and $C_n=2-\frac4{3n}+O(n^{-2})$.
@@ -104,7 +104,7 @@ reversible can exceed it. An example in [3] has ratio $3/2$.
 
 ## 4. Two terms in a few lines
 
-For $n=2$ no spectral theory is needed. Replace $f$ by $\bar f$, which changes neither variance, and
+For $n=2$ and a stationary reversible chain no spectral theory is needed. Replace $f$ by $\bar f$, which changes neither variance, and
 put $g=f-2Pf$. Then
 $$
 \tfrac43\operatorname{Var}Y-\operatorname{Var}X=\tfrac13\,E\big[(g(S_0)+g(S_1))^2\big]\ge0 .
@@ -187,7 +187,7 @@ $G(0)=G(1)=1$ and $G<1$ between, so $0<x_n<1$. Since $C_n=1/G(x_n)$, this proves
 **Step 6. Equality.** Equality in (a) means $\int(C_nD_n-V_n)\,d\mu=0$. The integrand is continuous and nonnegative on
 $[-1,1]$, so equality holds exactly when $\mu$ is concentrated on its zeros. By (b) the only zero in $[0,1]$ is $x_n$. For $-1\le x<0$ we have
 $C_nD_n-V_n\ge(C_n-1)D_n$, which is zero only where $D_n(x)=0$, that is, at $x=-1$ for even $n$. There $V_n$ is zero as well. So
-the zeros are $x_n$, and in addition $-1$ if $n$ is even. That $\mu$ is concentrated on them means that $f=g+h$ with $Pg=x_ng$ and $Ph=-h$, where $h=0$ if $n$ is odd.
+the zeros are $x_n$, and in addition $-1$ if $n$ is even. That $\mu$ is concentrated on them means that $f=g+h$ with $Pg=x_ng$ and $Ph=-h$ at $\pi$-almost every state, where $h=0$ if $n$ is odd.
 
 Conversely, let $f=g+h$ be of this form. Eigenfunctions of a self-adjoint operator for different eigenvalues are orthogonal, so $\mu$ has mass
 $\langle g,g\rangle$ at $x_n$ and mass $\langle h,h\rangle$ at $-1$. The second part contributes nothing to either variance, because it occurs only for even $n$, where
@@ -287,7 +287,7 @@ uniqueness and the expansion. A later internal review of [3], on 25 December 202
 ## 10. References
 
 [1] N. Bou-Rabee and V. H. de la Peña. *Decoupling for Markov chains.*
-[arXiv:2512.19351v1](https://arxiv.org/abs/2512.19351v1), 2025. Theorem 3.1, Remark 3.2 and Proposition 6.1.
+[arXiv:2512.19351v1](https://arxiv.org/abs/2512.19351v1), 2025. Theorem 3.1, Remark 3.2, Section 5 with Proposition 5.1, and Proposition 6.1.
 
 [2] V. H. de la Peña, H. Yao, D. Alemayehu and V. K. de la Peña. *Sharp decoupling inequalities
 for the variances and second moments of sums of dependent random variables.* Electronic
@@ -296,4 +296,4 @@ Communications in Probability 31 (2026), 1–11,
 [arXiv:2512.19063v2](https://arxiv.org/abs/2512.19063v2), Theorem 3.3.
 
 [3] OAMD-2026-0011. *The sharp variance factor for tangent copies of a stationary process.* AI-generated, 2026, not peer
-reviewed. Theorem 1, Section 3 and Section 11.
+reviewed. Theorems 1 and 2, Section 3 and Section 11.

@@ -26,7 +26,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | It is DS (Section 5) | [DSGraph.K_sq](lean/Main.lean#L393) (line 393), [DSGraph.key](lean/Main.lean#L254) (line 254), [DSGraph.iso_of_key](lean/Main.lean#L327) (line 327), [DSGraph.K_graphDS](lean/Main.lean#L409) (line 409) |
 | The matrices Q, W and B = WNWᵀ for Q = (2/m)J − I (Section 5) | [DSGraph.Q](lean/Main.lean#L75) (line 75), [DSGraph.T](lean/Main.lean#L78) (line 78), [DSGraph.W](lean/Main.lean#L105) (line 105), [DSGraph.W_sq](lean/Main.lean#L120) (line 120), [DSGraph.N](lean/Main.lean#L130) (line 130), [DSGraph.B](lean/Main.lean#L134) (line 134), [DSGraph.B_apply](lean/Main.lean#L141) (line 141) |
 | B is symmetric doubly stochastic and similar to N, and N is not DS in Δₙˢ | [DSGraph.B_SDS](lean/Main.lean#L180) (line 180), [DSGraph.N_similar_B](lean/Main.lean#L214) (line 214), [DSGraph.N_not_MatrixDS](lean/Main.lean#L216) (line 216) |
-| **Theorem 2 without its last sentence** | [DSGraph.question_one_negative](lean/Main.lean#L487) (line 487), [Audit.question_one](lean/Audit.lean#L81) (line 81) |
+| **Theorem 2 without its last sentence**. The statement in `Main.lean` is about this graph, `K m r`. The one in `Audit.lean` says only that there is a graph with these properties | [DSGraph.question_one_negative](lean/Main.lean#L487) (line 487), [Audit.question_one](lean/Audit.lean#L81) (line 81) |
 
 ## How to read the formal statements
 

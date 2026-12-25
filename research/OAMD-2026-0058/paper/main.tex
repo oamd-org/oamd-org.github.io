@@ -3,7 +3,7 @@
 \linespread{0.98}
 \pdfinfoomitdate=1
 \pdftrailerid{}
-\pdfinfo{/Title (Further cases of the Hao-Wang-Zhang conjecture, from n = 60 on) /Author (OAMD - AI-generated mathematics)}
+\pdfinfo{/Title (Further cases of the Hao-Wang-Zhang conjecture, such as n = 60) /Author (OAMD - AI-generated mathematics)}
 \setlength{\textwidth}{158mm}
 \setlength{\textheight}{237mm}
 \setlength{\oddsidemargin}{0mm}
@@ -15,7 +15,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0058, version 2\hfill FORMAL MATHEMATICS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0058, version 3\hfill FORMAL MATHEMATICS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\Z}{\mathbf Z}
@@ -23,7 +23,7 @@
 \newcommand{\Ind}{\operatorname{Ind}}
 
 \begin{document}
-{\LARGE\bfseries Further cases of the Hao--Wang--Zhang conjecture, from $n=60$ on\par}
+{\LARGE\bfseries Further cases of the Hao--Wang--Zhang conjecture, such as $n=60$\par}
 {\large\itshape A Davenport bound for Erd\H{o}s--Burgess constants of finite commutative rings\par}
 \medskip\hrule\medskip
 \textbf{Summary.} The Erd\H{o}s--Burgess constant $I(R)$ of a finite ring is the least $\ell$ such that
@@ -31,7 +31,7 @@ every sequence of $\ell$ elements has a nonempty subsequence whose product is id
 and Zhang [1] conjectured that $I(\Z/n)=D((\Z/n)^\times)+\Omega(n)-\omega(n)$, where $D$ is the Davenport
 constant. This was known when $n$ is squarefree, has at most two distinct prime factors, or is twice an odd number of these kinds [1,2]. We show
 that for every finite commutative ring $I(R)\le D\big(U(R)\oplus\bigoplus_M C_{\Ind M}\big)$. With
-Olson's theorem this proves the conjecture for $n=60,240,340,\dots$; with classical Davenport values it
+Olson's theorem this proves the conjecture for $n=60,204,240,340,\dots$; with classical Davenport values it
 also gives $n=4qr$ for distinct odd primes $q,r$ with $\gcd(q-1,r-1)=2$, which includes $n=12q$ for every prime $q\ge5$. The upper bound and Wang's lower
 bound [3] are checked in Lean~4, stated for sequences of a given length rather than with $I$ and $D$ as numbers. Olson's theorem and the Davenport values are cited, not checked in Lean, so the cases of the conjecture are proved on paper only.
 
@@ -65,8 +65,8 @@ $I(R)=D(U(R))+\sum_i(k_i-1)$.
 $I(R)=D(U(R))+\sum_i(k_i-1)$.
 
 \textbf{Corollary D.} The conjecture of [1] holds for:
-(1) $n=2^am$ with $a\in\{0,1,2,4,8,\dots\}$ and $m$ a product of distinct Fermat primes. This is new
-exactly when $a\ge2$ and $m$ has at least two prime factors; the smallest new case is $n=60$.
+(1) $n=2^am$ with $a\in\{0,1,2,4,8,\dots\}$ and $m$ a product of distinct Fermat primes. The earlier results quoted
+in Section 1 cover this except when $a\ge2$ and $m$ has at least two prime factors; the smallest case that they do not cover is $n=60$.
 (2) $n=4qr$ for distinct odd primes $q,r$ with $\gcd(q-1,r-1)=2$, including $n=12q$ for every prime
 $q\ge5$. The smallest case is $n=60$, which is also in (1); the smallest case not in (1) is $n=84$.
 (3) $n=q^2rs$ and $2q^2rs$ for distinct odd primes such that $q(q-1)$, $r-1$, $s-1$ have pairwise
@@ -129,7 +129,7 @@ with $\Ind$ defined as in [3]. It also proves Wang's lower-bound construction
 (\texttt{EBLift.exists\_free\_seq}) and Corollary B (\texttt{EBLift.corollaryB}), and Theorem A for
 $\Z/n$ in product form (\texttt{EBLift.zmod\_hasIdemSub}). The statements speak of sequences of a
 given length rather than of the numbers $I$ and $D$. Lean does not use (F1). Its unit part of $x$ is
-$xe+1-e$, where $e$ is an idempotent power of $x$, and it shows that an element of every
+$xe+1-e$, where $e=x^N$ with $N\ge1$ is idempotent, and it shows that an element of every
 $M^{\Ind M}$ is $0$. Lean does not check Olson's theorem, the values from [5] and [8], the structure of
 $U(\Z/n)$, the identity $\sum_M(\Ind M-1)=\Omega(n)-\omega(n)$, the example for $n=60$, the counts of new $n$, or the computer values. So Corollaries C and D are proved on paper only: they apply the Lean-checked results to these unchecked inputs.\par}
 
@@ -139,7 +139,7 @@ sources quoted in [5]; we did not open [4] and [6]. The unit part is already in 
 [2, Lemma 2.3]. Wang [9, Theorem 3.6, Corollary 3.9] has a similar bound, with equality for a similar reason, for
 products of cyclic semigroups, and [10, Conjecture 3.8] is a weighted conjecture that contains the one of [1].
 What we add is the counter and the upper bound of Theorem A. We found
-it in none of the papers we read [1--3,7,9,10], nor in web, GitHub or Zenodo searches. An expert would find the
+it in none of the papers we read [1--3,7,9--11], nor in web, GitHub or Zenodo searches. An expert would find the
 idea short. The method gives equality only when the Davenport constant of $\tilde G$ is additive. For
 $n=8$, for instance, $\tilde G\cong C_2\oplus C_6$ and Theorem A gives only $I\le7$, while
 $I(\Z/8)=5$. The general conjecture, including the full case of three distinct primes, remains open.

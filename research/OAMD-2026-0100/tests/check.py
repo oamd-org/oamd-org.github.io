@@ -79,6 +79,8 @@ if __name__ == "__main__":
         # formula (3) agrees with the densities, and the X_i have no valley
         X = [h**3 + 3*g*h - 6*g - 4*h, h**3 + 3*g*h - F(24*g, 5) - F(12*h, 5),
              h**3 + h*h + 4*g*h - 4*g - F(4*h, 3), h**3 + 2*h*h + 8*g*h - 4*g]
+        d = [X[i + 1] - X[i] for i in range(3)]
+        assert all(d[j] < 0 for i in range(3) if d[i] <= 0 for j in range(i + 1, 3))
         c = [h**3*(X[0] - 12*b), 5*h*h*(X[1] - 12*b), 6*h*(X[2] - 12*b), 2*(X[3] - 12*b), 4*g]
         for r in (0, 1, 2, last):
             N, T = n + r, w + r; k = F(T, N)

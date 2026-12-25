@@ -7,7 +7,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | The condition Kr(A) ≤ K (Section 1), with invertibility of z − A | [OAMD.KreissTwo.KreissBounded](lean/Main.lean#L813) (line 813) |
 | Kr(A) and M(A) as least upper bounds (Section 1) | [OAMD.KreissTwo.IsKr](lean/Main.lean#L1052) (line 1052), [OAMD.KreissTwo.IsM](lean/Main.lean#L1054) (line 1054) |
 | Stable matrices (Section 1) | [OAMD.KreissTwo.Stable](lean/Main.lean#L992) (line 992) |
-| Step 0, from the norm bound to the determinant inequality and back | [OAMD.KreissTwo.lower_of_det](lean/Main.lean#L317) (line 317), [OAMD.KreissTwo.upper_of_det](lean/Main.lean#L333) (line 333) |
+| Step 0, from the norm bound to the determinant inequality | [OAMD.KreissTwo.det_of_lower](lean/Main.lean#L298) (line 298) |
+| Step 0, from the determinant inequality to the norm bound | [OAMD.KreissTwo.lower_of_det](lean/Main.lean#L317) (line 317), [OAMD.KreissTwo.upper_of_det](lean/Main.lean#L333) (line 333) |
 | Steps 1 and 2, the point z at which equality holds | [OAMD.KreissTwo.best_point](lean/Main.lean#L94) (line 94) |
 | Steps 1 and 2, the bound for c from the resolvent at that point | [OAMD.KreissTwo.c2_bound](lean/Main.lean#L563) (line 563) |
 | Step 3, inequality (3) for the exponential | [OAMD.KreissTwo.sp_exp](lean/Main.lean#L260) (line 260) |

@@ -4,4 +4,5 @@ random search: 185994 frames tested, none below the value; smallest gap 0.0000
 n=5, L=2: best order 0.523607, order by angle 0.723607
 unequal power reaches 1/k for 2 <= k, L <= 7; the equal-power value is larger each time
 ring lattices N <= 60: index 1 is minimal; N=8, m=3 gives 6.000000 at index 1 and 6.000000 at index 3
+n=5, L=3: errors 0.7000 0.7000 0.7000 for bursts inside the list, 0.8449 for cyclic bursts, best cyclic value 0.7236
 all checks passed

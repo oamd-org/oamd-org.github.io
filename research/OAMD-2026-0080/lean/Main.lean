@@ -475,7 +475,7 @@ lemma regularMean_qam {f : ℝ → ℝ} (hI : I.OrdConnected) (hf : ContinuousOn
     push_cast
     rw [mul_comm (n : ℝ), mul_div_mul_left _ _ hm']
 
-/-- Theorem 2 of the source: the property on `(0,ε)` gives the weak Hardy property on `I`. -/
+/-- Theorem 3.1 of the source (Theorem 2 of the preprint): the property on `(0,ε)` gives the weak Hardy property on `I`. -/
 lemma isWeakHardyOn_of_isHardyOn {f : ℝ → ℝ} (hI : I.OrdConnected) (hpos : ∀ x ∈ I, 0 < x)
     (hinf : ∀ δ > 0, ∃ x ∈ I, x < δ) (hf : ContinuousOn f I) (hm : StrictMonoOn f I) {ε : ℝ}
     (hε : ε ∈ I) (h : IsHardyOn (Set.Ioo 0 ε) (qam f I)) : IsWeakHardyOn I (qam f I) := by

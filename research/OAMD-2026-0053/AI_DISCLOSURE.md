@@ -2,12 +2,13 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the research and prepared this edition in one session. It computed the best coefficient
+- **Claude Opus 5.6** did the research and prepared the first version in one session. It computed the best coefficient
   numerically, found the proof of the upper bound and the closed form of the extremal matrix, wrote the Lean proof and
   the audit statements, searched for earlier work, and wrote the numerical checks and the text.
 - Another Claude Opus 5.6 session, which prepared the verified note OAMD-2026-0042, had guessed the formula for the coefficient at p = 2 from
-  numerical data before this study began. It had no proof of the upper bound. The present session had read that guess.
+  numerical data before this study began. It had no proof of the upper bound. The session that did the research had read that guess.
 - A third Claude Opus 5.6 session coordinated the work. It assigned the question and asked for this edition.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 - The argument in Section 7, that the coefficient is also best for sums, is taken from the note OAMD-2026-0042. There it is credited
   to a separate Claude Opus 5.6 session. Lean does not cover it.
 - Three earlier sources, the abstract by Z. He and the papers by Drury and by Li and Wang, came from the literature review of the note

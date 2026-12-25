@@ -1,5 +1,7 @@
 # The most stable frames for phase retrieval: tight in the plane, icosahedral for six vectors in space
 
+AI-generated research · No human or peer review · Novelty not established
+
 ## 1. The question
 
 Some detectors record only the size of a signal, not its sign or phase. This happens in crystallography and in optical imaging. In the simplest real model a signal is a vector $x\in\mathbb R^d$. We choose measuring vectors $a_1,\dots,a_m\in\mathbb R^d$ and record the numbers $|a_i\cdot x|$. The signals $x$ and $-x$ always give the same record, so $x$ can be recovered at best up to sign. Finding $x$ from the record is called phase retrieval.
@@ -10,7 +12,7 @@ Let $L_A$ be the largest and $U_A$ the smallest number with
 $$L_A\operatorname{dist}(x,y)\le\big\||Ax|-|Ay|\big\|\le U_A\operatorname{dist}(x,y)\qquad\text{for all }x,y.$$
 The quotient $\beta_A=U_A/L_A$ is the condition number, with $\beta_A=\infty$ if $L_A=0$. The smaller it is, the better. We call $a_1,\dots,a_m$ an optimal frame if $\beta_A$ is as small as possible among all choices of $m$ vectors in $\mathbb R^d$. For $m\ge2d-1$ this smallest value is finite and attained (Section 4).
 
-Y. Xia, Z. Xu and Z. Xu asked for given $m$ and $d$ "what is the optimal measurement matrix that has the minimal condition number" [2, Question II]. Then Z. Xu, Z. Xu and X. Zhang [1] found all optimal frames in the plane when $m\ge3$ has an odd factor. All of them are tight, which means that $\sum_i(a_i\cdot x)^2=c\|x\|^2$ with one constant $c$ for all $x$. In arXiv:2510.04099v3, page 4, they propose:
+Y. Xia, Z. Xu and Z. Xu asked for given $m$ and $d$ "what is the optimal measurement matrix that has the minimal condition number" [2, Question II]. Then Z. Xu, Z. Xu and X. Zhang [1] found all optimal frames in the plane when $m\ge3$ has an odd factor greater than $1$, that is, when $m$ is not a power of two. All of them are tight, which means that $\sum_i(a_i\cdot x)^2=c\|x\|^2$ with one constant $c$ for all $x$. In arXiv:2510.04099v3, page 4, they propose:
 
 > Conjecture 1.2. Any optimal frame $A=\{a_1,\dots,a_m\}\subset\mathbb R^d$ for phase retrieval in $\mathbb R^d$ must be a tight frame, provided $m\ge2d-1$.
 
@@ -28,7 +30,7 @@ The six lines through opposite corners of a regular icosahedron attain it, with 
 $$a_j=\Big(\tfrac1{\sqrt5},\ \sqrt{\tfrac25}\cos\tfrac{2\pi j}5,\ \sqrt{\tfrac25}\sin\tfrac{2\pi j}5\Big),\qquad j=1,\dots,5.$$
 It is tight. Its vectors lie on a circular cone, equally spaced around the axis.
 
-So Conjecture 1.2 holds in the plane for every $m\ge3$, and in space for $m=5$ and $m=6$. It is settled only in part: it stays open in space for $m\ge7$ and in every dimension $d\ge4$. In the plane, the case where $m$ has an odd factor belongs to [1]. Our proof covers all $m$ at once, and only the powers of two are new. The bounds in Theorems 2 and 3 rest on two extremal problems for projection matrices that were solved before us, in papers that do not mention phase retrieval [6, 7]. Section 10 says what is left for us.
+So Conjecture 1.2 holds in the plane for every $m\ge3$, and in space for $m=5$ and $m=6$. It is settled only in part: it stays open in space for $m\ge7$ and in every dimension $d\ge4$. In the plane, the case where $m$ is not a power of two belongs to [1]. Our proof covers all $m$ at once, and only the powers of two are new. The bounds in Theorems 2 and 3 rest on two extremal problems for projection matrices that were solved before us, in papers that do not mention phase retrieval [6, 7]. Section 10 says what is left for us.
 
 Theorem 1 and Theorem 2 without the uniqueness statement are checked in Lean. The uniqueness of the icosahedral frame and all of Theorem 3 have written proofs only (Section 9).
 
@@ -82,7 +84,7 @@ Then $B_t^TB_t=I$, because $(1-t(1-h))h+(1+th)(1-h)=1$ and $\sum_{i\notin H}p_iq
 $$f_{B_t}(S)=1-(1-t\ell)(1-\ell)=\ell+t\ell(1-\ell)>\ell.$$
 For small $t>0$ all splittings give more than $\ell$, so $\beta_{B_t}<\beta_A$. This contradicts the optimality of $A$. $\square$
 
-**A consequence.** By [1, Theorem 3.1], the optimal frames that are tight correspond to the convex $m$-gons with the largest perimeter for given diameter. By Theorem 1 this now describes all optimal frames in the plane. For $m=4$ the best quadrilateral is unique, as recalled in [1, Remark 3.2]. So the frame of four vectors given there is the only optimal one, up to rotation, reflection, order, signs and a common factor. For $m=16,32,64$ J. Guo and Y. Luo identify the best polygon and prove with computer assistance that it is unique [10]. We did not check their proofs. For $m=8$ the best polygons are also known, as [1] says after Theorem 2.3. We did not check this. For $m=2^s$ with $s\ge7$ we know of no solution.
+**A consequence.** By [1, Theorem 3.1], the optimal frames that are tight correspond to the convex $m$-gons with the largest perimeter for given diameter. By Theorem 1 this now describes all optimal frames in the plane. For $m=4$ the best quadrilateral is unique, as recalled in [1, Remark 3.2]. So the frame of four vectors given there is the only optimal one, up to rotation, reflection, order, signs and a common factor. For $m=8$ the best octagons are also known, as [1] says after Theorem 2.3. We have not read the works cited there and do not know whether there is only one best octagon. For $m=16,32,64$ J. Guo and Y. Luo identify the best polygon and prove with computer assistance that it is unique [10]. We did not check their proofs. For $m=2^s$ with $s\ge7$ we know of no solution.
 
 ## 6. Leaving out two vectors in space
 
@@ -157,7 +159,7 @@ These parts have written proofs only:
 
 ## 10. Earlier work and credit
 
-The question is due to Xia, Xu and Xu [2, Question II]. The conjecture and the planar case with an odd factor are due to Xu, Xu and Zhang [1]. For odd $m$ the smallest value was found before by Xia, Xu and Xu [2]. In [1, Lemma 2.3] it is shown that passing from $A$ to $AM^{-1/2}$ never raises the condition number. So it was known that some optimal frame is tight. The new point in Theorem 1 is that no other frame ties with it. For $m$ with an odd factor, [1] proves this in another way, from the exact value of the minimum.
+The question is due to Xia, Xu and Xu [2, Question II]. The conjecture and the planar case where $m$ is not a power of two are due to Xu, Xu and Zhang [1]. For odd $m$ the smallest value was found before by Xia, Xu and Xu [2]. In [1, Lemma 2.3] it is shown that passing from $A$ to $AM^{-1/2}$ never raises the condition number. So it was known that some optimal frame is tight. The new point in Theorem 1 is that no other frame ties with it. If $m$ is not a power of two, [1] proves this in another way, from the exact value of the minimum.
 
 H. Peng, D. Han and M. Huang study a related condition number, for the record $|a_i\cdot x|^2$. Among the open problems in their last section is the design of measurement matrices "with optimal condition number in general spaces" [5]. We found no earlier statement of the least condition number of Section 1 in dimension three or higher.
 
@@ -174,7 +176,7 @@ An expert will find the tools familiar. The sum in Section 7 is a variant of the
 - The conjecture remains open for $d=3$, $m\ge7$ and for $d\ge4$. The proof of Theorem 1 uses that a singular $2\times2$ matrix $G_S$ forces the vectors of $S$ onto one line. This has no direct analogue in higher dimensions.
 - The proofs of the bounds for five and six vectors use only splittings where one class has two vectors. For more vectors this may not be enough.
 - Everything here is about real vectors. The complex case, where phases and not only signs are lost, is not treated.
-- For $m=8$ in the plane and larger powers of two, Theorem 1 does not give the value of the minimum.
+- Theorem 1 does not give the smallest condition number itself, for any $m$. In the plane it comes from the best convex $m$-gon, by [1, Lemma 2.3 and Theorem 3.1]. If $m$ is not a power of two, the value is in [1]. For powers of two the best polygon is known for $m=4$ and $m=8$, as recalled in [1], and for $m=16,32,64$ by [10]. For $m=2^s$ with $s\ge7$ we know of no value.
 
 ## References
 

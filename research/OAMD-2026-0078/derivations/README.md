@@ -93,7 +93,7 @@ A plane that is not uniformly non-square contains unit vectors $x,y$ with $\|x+y
 therefore the parallelogram with vertices $\pm x,\pm y$. So $c_B=\frac12$ forces a parallelogram. The converse is Example 4.1 of [1].
 
 **What this note adds.** Theorem 1. For $r=1$ it gives (J2) for vectors of equal length, which is the bound $2(\sqrt2-1)$ of Ji and Wu [4] for their constant $D(X)$. For $r\to0$ it approaches (J1). It gives the exact bound for every
-length $r$. Dividing by $r$ gives back both statements: $\varphi(r)/r>\frac12$ for all $r>0$, and $\varphi(r)/r\ge2\sqrt2-2$ for $r\ge1$. We also give direct proofs that use nothing but the triangle inequality, a supporting functional and compactness.
+length $r$. Dividing by $r$ gives back both statements: $\varphi(r)/r>\frac12$ for all $r>0$, and $\varphi(r)/r\ge2\sqrt2-2$ for $r\ge1$. We also give direct proofs that use only the triangle inequality, a supporting functional, the intermediate value theorem and compactness.
 
 ## 4. An example
 
@@ -202,7 +202,7 @@ In these variables, for $a\ge b$, inequality (b) of Section 5 reads $\|au-bv\|\g
 Lean checks Theorem 1 with its equality case, Theorem 2 with the definition of $c_B$ as an iterated infimum, the facts that $P_I(x)$ is never empty and that each single value $s(w,x)$ is larger than $\frac12$, the inequality $\varphi(r)>\frac r2$, and both bounds of Corollary 3. In Lean, "the unit circle is a parallelogram" is
 stated as: there is a linear isometry onto $\mathbb R^2$ with the maximum norm.
 
-The following is only written: the derivation from the literature in Section 3 and the comparison of Theorem 1 with the inequalities of James and of Ji and Wu there, the numbers in the example of Section 4, the translation of "parallelogram" into that isometry, the comparison with the Dunkl–Williams inequality, the claim that Corollary 3 is best possible, the hexagonal norm under Limits, and everything about credit.
+The following is only written: the derivation from the literature in Section 3 and the comparison of Theorem 1 with the inequalities of James and of Ji and Wu there, the numbers in the example of Section 4, the translation of "parallelogram" into that isometry, the comparison with the Dunkl–Williams inequality, the claim that the second bound of Corollary 3 is best possible, the hexagonal norm under Limits, and everything about credit.
 A numerical test in `tests/` checks the bounds on random polygonal norms, and the equality cases.
 
 **Limits.**

@@ -40,7 +40,10 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - Theorem 3, that is everything about the limit of m²α(m) and the second family of instances (Section 6).
 - That the condition in Section 5, Step 1 fails at m = 16 and 17, and the 0.13 percent in Section 6. These are floating-point computations in `tests/check.py`.
-- The remark that the value is the same in every fixed dimension n ≥ 2, and that the method is exact for n = 1.
+- The remark that, for 2 ≤ m ≤ 15, the value is the same in every fixed dimension n ≥ 2, that the limit in Theorem 3 also
+  holds in every fixed dimension n ≥ 2, and that the method is exact for n = 1.
+- The second, shorter proof of the line lemma in Section 4, Step 2, and the numbers W in Section 5, Step 1. Lean has the first
+  proof and slightly different numbers. `tests/check.py` checks the numbers W in exact arithmetic.
 - The uniqueness of the trust-region solution in Section 5.
 - The worked example. The program `tests/check.py` checks it in exact arithmetic.
 - The rounded values in Section 2, and the agreement with Wang's constant. The program computes them.

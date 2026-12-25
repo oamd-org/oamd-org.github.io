@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0099",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,14 @@
       "date": "2026-12-25",
       "changes": [
         "The earlier lower bound 24/23 was dated 2025. It already stands in the abstract of a conference paper by Fang and Liu of 2024, which the study did not name. The year is corrected and the paper is credited.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The program behind the number 1.1115 in Section 8 treats two agents who want the same facility as interchangeable. The explanation at its top did not say why this is allowed. It now does: one may average the rule over the exchange of such agents. The program, its result and the number are unchanged.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -43,5 +51,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "dd915b3b23b67e0f"
+  "content_digest": "5898836de2538b0f"
 }

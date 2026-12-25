@@ -55,8 +55,8 @@ only version 1. We read Sections 1 and 2 in part and Section 5 up to Remark 5.2.
 - The 2×2 matrix that needs this coefficient.
 - The reduction to size two through the inequality ½(T⊗T* + T*⊗T) ≤ |T|₂⊗|T|₂, and the sharp inequality in size two.
 - As a consequence, the same number is best in the operator norm triangle inequality, if the inequality must hold for all
-  finite sums of matrices of one angle, of every number and every size. For a fixed number of matrices the best constant is
-  open. This part is a written proof only.
+  finite sums of matrices of one angle, of every number and every size. The proof covers every fixed
+  number of matrices that is large enough for the angle. For a single matrix we do not know the best constant. This part is a written proof only.
 
 The inequality ½(T⊗T* + T*⊗T) ≤ |T|₂⊗|T|₂ follows quickly from the known extremal property of the geometric mean. We do not
 claim it as new.
@@ -64,7 +64,7 @@ claim it as new.
 ## What stays open
 
 - The best coefficient for every order other than 1 and 2.
-- The best constant for sums of a fixed number of matrices, for instance one.
+- The best constant in inequality (3) of the source for a single matrix.
 
 ## The search and its limits
 

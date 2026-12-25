@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0007"><title id="t0007">Left: four vertices all joined to each other and a fifth joined to two of them; the four triangles of the group carry weight nine quarters, the fifth triangle weight two. Right: on a common scale the spectral radius 3.323, the local bound 3.358 and the bound from the triangle count alone 3.504.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0007"><title id="t0007">Left: four vertices all joined to each other and a fifth joined to two of them; the four triangles of the group carry weight nine quarters, the fifth triangle weight two. Right: on a common scale the spectral radius 3.323, the local bound 3.358 and the bound without weights 3.504.</title>
 <path d="M270.8 88L270.8 344L40.4 216Z" fill="#257de0" fill-opacity="0.17"/>
 <path d="M270.8 88L270.8 344L194 216Z" fill="#257de0" fill-opacity="0.17"/>
 <path d="M270.8 88L270.8 344L411.6 216Z" fill="#f47230" fill-opacity="0.3"/>

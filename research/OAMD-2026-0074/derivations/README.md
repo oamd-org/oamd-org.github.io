@@ -252,7 +252,7 @@ Let $D(a,b)$ be the double star with $a$ leaves at one centre and $b$ at the oth
 
 **Proposition 3.** $S(D(a,b))=\frac1n$ if $a+b$ is odd, $S(D(a,b))=\frac1{n-1}$ if $a$ and $b$ are odd, and $S(D(a,b))=B(a+1,b+1)$ if $a$ and $b$ are even.
 
-*Proof.* Use induction on $n$ and (2) for unordered pairs of edges. Two leaf edges at the same centre have the middle $D(a-2,b)$ or $D(a,b-2)$, two leaf edges at different centres $D(a-1,b-1)$. A leaf edge and the central edge leave a star with $a$ or with $b$ vertices. By the formula for stars, the $a$ pairs of the last kind on
+*Proof.* If $a=0$ or $b=0$, the tree is a star, $B(a+1,b+1)=0$, and the claim is the formula for stars. Let $a,b\ge1$. Use induction on $n$ and (2) for unordered pairs of edges. Terms with the coefficient $\binom12=0$ are left out. Two leaf edges at the same centre have the middle $D(a-2,b)$ or $D(a,b-2)$, two leaf edges at different centres $D(a-1,b-1)$. A leaf edge and the central edge leave a star with $a$ or with $b$ vertices. By the formula for stars, the $a$ pairs of the last kind on
 the first side give $1$ in total if $a$ is odd and $0$ if $a$ is even, and similarly for $b$. So
 $$
 \binom n2S(D(a,b))=\binom a2S(D(a-2,b))+\binom b2S(D(a,b-2))+ab\,S(D(a-1,b-1))+[a\text{ odd}]+[b\text{ odd}].
@@ -273,7 +273,7 @@ The Lean files prove, for every finite tree and both players guessing at random:
 
 The three parts of Theorem 2 are the steps of the induction there, for an abstract list of properties of sides. The file proves this list for trees. The proof in Lean is the one of Sections 3 to 6.
 
-Lean does not check: the upper half of Conjecture 5.3, which is Stone's result; Section 7; the values for $n=3$ and $n=5$; and all statements about the work of others. The file `theorem_mapping.md` gives the exact names.
+Lean does not check: the upper half of Conjecture 5.3, which is Stone's result; Section 7; the values of the double star and the path with $n=5$; and all statements about the work of others. The file `theorem_mapping.md` gives the exact names.
 
 The program `tests/check.py` computes $P(T)$ exactly for all trees with at most $12$ vertices. It confirms Theorem 2 and recursion (2) for them, and Proposition 3 for $n\le24$. This is a check and not part of the proof.
 

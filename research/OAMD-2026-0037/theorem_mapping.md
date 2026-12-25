@@ -44,6 +44,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - Theorem 3 and all of Section 8: the largest size q and the families of that size for n = 2, and the counts for q = 3. They are written proofs. `tests/check.py` confirms them for q = 2, 3, 5, 7.
+- Lemma 2 for a general matrix, and the remark after it that rescaling keeps families and their size. The case that Step 1 uses, a central element times a nontrivial element of a Sylow p-subgroup, is
+  proved inside `hasTwist_of_central`.
 - The number 21 of largest families through 1 in Step 8. `tests/check.py` confirms it.
 - The entries "up to scalars" for n = 2 in the table of Section 3.
 - The two examples in Section 4 as separate statements. The same program checks the first one and the 64 matrices of the second.

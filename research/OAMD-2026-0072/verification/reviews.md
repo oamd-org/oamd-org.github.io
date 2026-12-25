@@ -1,8 +1,12 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it.
-The review of the mathematics ran on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed.
+The review of the mathematics ran mostly on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
+`revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
+re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
@@ -10,7 +14,7 @@ This session re-derived all proofs, compiled the Lean files in a copy and tested
 
 ## Earlier work
 
-This session found that half of the main theorem was not new: one case follows from a paper of Pavlović of 1988, another by standard steps. It also named a paper of December 2026 that we had missed. The text now credits both and is called a note. The other two cases are new as far as we found. Two older works could not be read.
+This session found that half of the main theorem was not new: one case follows from a paper of Pavlović of 1988, another by standard steps. It also named a paper of December 2026 that we had missed. The text now credits both and is called a note. Two older works could not be read. A later reading found that the other two cases are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). This session had not named it. It checked the new credit in version 3.
 
 ## Independent re-derivation
 

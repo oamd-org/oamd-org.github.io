@@ -5,7 +5,7 @@ Each row gives a claim of the paper and the Lean declarations that state or prov
 | Claim in the paper | Proof file | Audit file |
 |---|---|---|
 | Theorem 1, the bounds 0 ≤ det T_q(f) ≤ 1 for both classes and every q | [OAMD.Toeplitz.bounds](lean/Main.lean#L748) (line 748) | [audit_bounds](lean/Audit.lean#L9) (line 9) |
-| Theorem 1 as a whole: the bounds, and every number in [0,1] is attained for q ≥ 2 | [OAMD.Toeplitz.conjecture](lean/Main.lean#L905) (line 905) | [audit_attained](lean/Audit.lean#L20) (line 20) |
+| Theorem 1 as a whole: the bounds, and every number in [0,1] is attained for q ≥ 2 | [OAMD.Toeplitz.conjecture](lean/Main.lean#L905) (line 905) | [audit_bounds](lean/Audit.lean#L9) (line 9) and [audit_attained](lean/Audit.lean#L20) (line 20) |
 | Theorem 3 (b): the determinant is 1 exactly when a₂ = … = a_q = 0 | [OAMD.Toeplitz.upper_iff](lean/Main.lean#L754) (line 754) | [audit_upper](lean/Audit.lean#L33) (line 33) |
 | Section 4, Step 5, last sentence: the bounds need only Re f(z)/z ≥ 1/2 | [OAMD.Toeplitz.bounds_of_re](lean/Main.lean#L740) (line 740) |  |
 | Definition of the two classes (Section 1) | [OAMD.Toeplitz.StarlikeHalf](lean/Main.lean#L335) (line 335), [OAMD.Toeplitz.ConvexFn](lean/Main.lean#L340) (line 340) | written out in each statement |

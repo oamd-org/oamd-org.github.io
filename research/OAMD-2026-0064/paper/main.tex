@@ -19,7 +19,7 @@
 \makeatletter
 \def\@listi{\leftmargin\leftmargini\parsep 0pt\topsep 1pt\itemsep 1pt}\let\@listI\@listi
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0064, version 2\hfill PROBABILITY THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0064, version 3\hfill PROBABILITY THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip\vskip 0pt plus 12mm\penalty-200\vskip 0pt plus -12mm{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak[4]}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -40,7 +40,7 @@ standard, and an expert would find the case of two terms routine.
 
 \topic{1. The question}
 
-Suppose the weather is either good or bad, and each day it stays as it was with probability $3/4$.
+Suppose the weather is either good or bad, each equally likely at the start, and each day it stays as it was with probability $3/4$.
 Write $+1$ for a good day and $-1$ for a bad day, and add the numbers of two consecutive days. Now
 make a second, artificial record. For each day look at the true weather of the day before and draw
 a fresh value with the same probabilities. The artificial values are never used to continue the
@@ -91,8 +91,8 @@ The denominator is positive on $[0,1]$, since $V_n(x)\ge n$ there. We write $\ba
 \item (a) For every stationary reversible chain and every square-integrable $f$ we have
 $\operatorname{Var}X\le C_n\operatorname{Var}Y$.
 \item (b) The maximum $C_n$ is taken at exactly one point $x_n$ of $[0,1]$, and $0<x_n<1$.
-\item (c) Equality holds in (a) exactly when $\bar f=g+h$ with $Pg=x_ng$ and $Ph=-h$, where $h=0$ if $n$ is
-odd. The two-state chain that changes its state with probability $(1-x_n)/2$ in each step, with
+\item (c) Equality holds in (a) exactly when $\bar f=g+h$ with $Pg=x_ng$ and $Ph=-h$ at $\pi$-almost every state (for a finite chain: at all states of positive mass), where $h=0$ if $n$ is
+odd. The stationary two-state chain that changes its state with probability $(1-x_n)/2$ in each step, with
 $f=\pm1$, is an example with $\operatorname{Var}Y>0$. So $C_n$ is the best factor, and it is reached.
 \item (d) $C_2=4/3$, with $x_2=1/2$. The numbers $C_n$ increase strictly with $n$, they satisfy
 $C_n<1+\sqrt{1-1/n}$, and $C_n=2-\frac4{3n}+O(n^{-2})$.
@@ -133,7 +133,7 @@ reversible can exceed it. An example in [3] has ratio $3/2$.
 
 \topic{4. Two terms in a few lines}
 
-For $n=2$ no spectral theory is needed. Replace $f$ by $\bar f$, which changes neither variance, and
+For $n=2$ and a stationary reversible chain no spectral theory is needed. Replace $f$ by $\bar f$, which changes neither variance, and
 put $g=f-2Pf$. Then
 \[
 \tfrac43\operatorname{Var}Y-\operatorname{Var}X=\tfrac13\,E\big[(g(S_0)+g(S_1))^2\big]\ge0 .
@@ -216,7 +216,7 @@ $G(0)=G(1)=1$ and $G<1$ between, so $0<x_n<1$. Since $C_n=1/G(x_n)$, this proves
 \textbf{Step 6. Equality.} Equality in (a) means $\int(C_nD_n-V_n)\,d\mu=0$. The integrand is continuous and nonnegative on
 $[-1,1]$, so equality holds exactly when $\mu$ is concentrated on its zeros. By (b) the only zero in $[0,1]$ is $x_n$. For $-1\le x<0$ we have
 $C_nD_n-V_n\ge(C_n-1)D_n$, which is zero only where $D_n(x)=0$, that is, at $x=-1$ for even $n$. There $V_n$ is zero as well. So
-the zeros are $x_n$, and in addition $-1$ if $n$ is even. That $\mu$ is concentrated on them means that $f=g+h$ with $Pg=x_ng$ and $Ph=-h$, where $h=0$ if $n$ is odd.
+the zeros are $x_n$, and in addition $-1$ if $n$ is even. That $\mu$ is concentrated on them means that $f=g+h$ with $Pg=x_ng$ and $Ph=-h$ at $\pi$-almost every state, where $h=0$ if $n$ is odd.
 
 Conversely, let $f=g+h$ be of this form. Eigenfunctions of a self-adjoint operator for different eigenvalues are orthogonal, so $\mu$ has mass
 $\langle g,g\rangle$ at $x_n$ and mass $\langle h,h\rangle$ at $-1$. The second part contributes nothing to either variance, because it occurs only for even $n$, where
@@ -322,7 +322,7 @@ positive root of $3+3x-9x^2-14x^3-8x^4-2x^5$.
 \topic{References}
 
 [1] N. Bou-Rabee and V. H. de la Pe\~na. \emph{Decoupling for Markov chains.}
-arXiv:2512.19351v1, 2025. Theorem 3.1, Remark 3.2 and Proposition 6.1.
+arXiv:2512.19351v1, 2025. Theorem 3.1, Remark 3.2, Section 5 with Proposition 5.1, and Proposition 6.1.
 
 [2] V. H. de la Pe\~na, H. Yao, D. Alemayehu and V. K. de la Pe\~na. \emph{Sharp decoupling inequalities
 for the variances and second moments of sums of dependent random variables.} Electronic
@@ -331,7 +331,7 @@ doi:10.1214/26-ECP798. We used the preprint
 arXiv:2512.19063v2, Theorem 3.3.
 
 [3] OAMD-2026-0011. \emph{The sharp variance factor for tangent copies of a stationary process.} AI-generated, 2026, not peer
-reviewed. Theorem 1, Section 3 and Section 11.
+reviewed. Theorems 1 and 2, Section 3 and Section 11.
 
 \smallskip\hrule\smallskip
 {\small AI-generated research. No human or peer review. Novelty not established.\par}

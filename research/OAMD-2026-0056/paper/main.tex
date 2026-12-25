@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0056, version 2\hfill MATRIX INEQUALITIES\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0056, version 3\hfill MATRIX INEQUALITIES\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -112,7 +112,7 @@ Both maxima are attained with $\Phi$ the identity map. A $2\times2$ matrix $A$ w
 \]
 (b) The bounds (3.9) and (3.10) hold for all these data exactly when $M+m\le4\sqrt{Mm}$, that is, $M/m\le7+4\sqrt3=13.928\ldots$
 
-\textit{Why the corollary follows.} The two expressions in each theorem differ by a square:
+\textit{Why the corollary follows.} The two expressions in each theorem differ by a square times a positive factor:
 \[
 \frac{q^2}{2q+1}-\left(1-\frac1{q^2}\right)=\frac{(q^2-q-1)^2}{q^2(2q+1)},\qquad
 \frac{q+1}4-\left(1-\frac1{q^2}\right)=\frac{(q-2)^2(q+1)}{4q^2}.
@@ -302,7 +302,7 @@ The Lean 4 proof covers the following for complex matrices of all finite sizes.
 
 The Lean proof of the upper bounds follows Steps 0 to 3 but replaces the eigenvector basis by identities between products of matrices.
 
-The following is written only: the case of operators on Hilbert spaces, the remark on maps that are not unital, the statement that a $2\times2$ matrix $A$ is enough up to the threshold, the norm and the eigenvalues of $\Gamma$ in Section 3, the case of partial isometries in Section 9, the interpretation through predictions, the translation of the thresholds into $M/m$, the statement for $\frac12|\Gamma+\Gamma^*|$, which follows from the two-sided bound because
+The following is written only: the case of operators on Hilbert spaces, the remark on maps that are not unital, the statement that a $2\times2$ matrix $A$ is enough up to the threshold, the norm and the eigenvalues of $\Gamma$ in Section 3, the case of partial isometries and the remark on prescribed sizes in Section 9, the interpretation through predictions, the translation of the thresholds into $M/m$, the statement for $\frac12|\Gamma+\Gamma^*|$, which follows from the two-sided bound because
 $-c\le T\le c$ means $|T|\le c$ for a Hermitian matrix $T$, the table, and the remark on large $M/m$. The program \texttt{tests/check.py} recomputes the examples and searches random matrices for larger values. It found none.
 
 \topic{8. Prior work and credit}
@@ -310,8 +310,9 @@ $-c\le T\le c$ means $|T|\le c$ for a Hermitian matrix $T$, the table, and the r
 \begin{itemize}\setlength{\itemsep}{2pt}
 \item The conjecture, and the inequalities (3.9) and (3.10), are due to Lin [1]. The operator inequality before it is due to Bhatia and Davis [2] and, as [1] and [4] report, independently to S.-G. Wang and W.-C. Ip (Linear Algebra and its Applications 296 (1999), 171--181).
 \item The refutation of Conjecture 3.4, and the remark that (3.9) and (3.10) fail in the same example, are due to the trureturing project [7]. We knew it before we began, and it led us to ask for the exact constant. The page also notes that
-  $\|\Gamma\|$ is at most Lin's constant times the square root of the condition number of $\Phi(X^*AX)$. For isometries this gives the factor $\sqrt{M/m}\ge q$, so the bound of Gumus is stronger.
-\item Weaker constants for isometries were proved by Fu and He, by Gumus [3], and by Fu and Yang [4], and bounds for $\frac12|\Gamma+\Gamma^*|$ by Zhang [5]. Liao and Wu [6] treat powers. The strongest bound for $\|\Gamma\|$ among those we know
+  $\|\Gamma\|$ is at most Lin's constant times the square root of the condition number of $\Phi(X^*AX)$. For isometries this condition number is at most $M/m$. So, as a bound in terms of $M/m$ alone,
+  it gives Lin's constant times $\sqrt{M/m}\ge q$, which is weaker than the bound of Gumus. For data in which the condition number is below $q^2$ it is the smaller of the two.
+\item Weaker constants for isometries were published by Fu and He, by Gumus [3], and by Fu and Yang [4] (according to its review in zbMATH, [3] also points out a gap in the paper of Fu and He), and bounds for $\frac12|\Gamma+\Gamma^*|$ by Zhang [5]. Liao and Wu [6] treat powers. The strongest bound for $\|\Gamma\|$ in terms of $M/m$ alone among those we know
   is that of Gumus. It is also the case $p=1$ of inequality (2.14) of Zhang [5]. Moradi and Omidvar [8] improve it under an extra assumption on $A$. We know the bound of Gumus through [6, (3.2)], where it is quoted, and the result of Fu and He through [4]. We have not seen these two papers.
 \item Steps 0 and 1 are close to the usual proofs of operator Kantorovich and Wielandt inequalities, and an expert would find them routine. Step 1 also gives back the inequality of Bhatia and Davis for isometries, because $f(p)/p=1-\frac1{p(2q-p)}\le1-\frac1{q^2}$.
 \item What we add is Step 2 with the right choice of $\rho$, the extremal matrices, and hence the exact constants with their two thresholds, and Theorem 3.
@@ -323,7 +324,7 @@ We found no earlier source for these constants. Novelty is not established.
 
 \begin{itemize}\setlength{\itemsep}{2pt}
 \item Theorems 1 and 2 concern isometries and unital maps. The proof also works for partial isometries with $\Phi(X^*X)=\Phi(Y^*Y)=1$.
-\item The constants are the best ones for every prescribed $n\ge2$ and $k\ge2$. To see this, add uncoupled coordinates with diagonal entry $\sqrt{Mm}$ to the examples of Section 5. For $k\le n$ let $\Phi(Z)$ be the upper left $k\times k$ corner of $Z$. For $k>n$ let $\Phi(Z)$ have the two diagonal blocks $Z$ and $z_{11}1$, where $z_{11}$ is the first entry of $Z$. If $n=1$ or $k=1$, then $\Gamma$ is a number times the identity, and Lin's bound always holds. This remark is not part of the Lean proof.
+\item The constants are the best ones for every prescribed $n\ge2$ and $k\ge2$. To see this, add uncoupled coordinates with diagonal entry $\sqrt{Mm}$ to the examples of Section 5. For $k\le n$ let $\Phi(Z)$ be the upper left $k\times k$ corner of $Z$. For $k>n$ let $\Phi(Z)$ have the two diagonal blocks $Z$ and $z_{11}1$, where $z_{11}$ is the first entry of $Z$. If $n=1$ or $k=1$, then $\Gamma$ is a multiple of the identity, and Lin's bound always holds. This remark is not part of the Lean proof.
 \item Zhang [5] and Liao and Wu [6] also consider powers of the two factors of $\Gamma$. We did not look for the best constants there.
 \item The proof is short. The point of the study is the exact answer, not a new method.
 \end{itemize}

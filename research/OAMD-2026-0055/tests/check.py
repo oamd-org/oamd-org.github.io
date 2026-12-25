@@ -75,3 +75,10 @@ for _ in range(6000):
     lie = [(F(random.randint(0, 6), 6),) + random.choice([(1, 0), (0, 1), (1, 1)])] + ag[1:]
     gain += expected_utility(ag[0], lie) > expected_utility(ag[0], ag)
 print("   profitable misreports found:", gain)
+
+print("6. The two examples of Section 2: expected welfare of the random pair (agent, approved facility) and of the proportional rule")
+def random_pair(agents):
+    pairs = [(x, j) for x, one, two in agents for j, a in ((0, one), (1, two)) if a]
+    return F(1, len(pairs)) * sum(sum(1 - abs(a[0] - x) for a in agents if a[1 + j]) for x, j in pairs)
+for ag in ([(F(0), 1, 1), (F(0), 1, 1), (F(1), 0, 1)], [(F(0), 1, 0), (F(0), 1, 1)]):
+    print(f"   {random_pair(ag)} and {evaluate(ag, proportional(ag))[1]}")

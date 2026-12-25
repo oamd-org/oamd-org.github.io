@@ -1,8 +1,8 @@
 # Weak Hardy quasi-arithmetic means are Hardy means near zero
 
-**Candidate discovery** · Real analysis · OAMD-2026-0080 · version 3 · 2026-12-25
+**Candidate discovery** · Real analysis · OAMD-2026-0080 · version 4 · 2026-12-25
 
-Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two properties differ. Pasteczka conjectured in 2018 that such a mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known. We prove the other, for all symmetric, monotone, repetition-invariant means.
+Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known, and for some generating functions the other followed from known results. We prove it for all symmetric, monotone, repetition-invariant means.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0080/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -15,6 +15,15 @@ Motivated by: [Paweł Pasteczka, Weakening of the Hardy property for means, Bull
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The summary said that one direction was known and that we prove the other. It did not say that for some generating functions the other direction also followed from known results. The summary and Section 1 now say so. The credit itself was already in Section 8.
+- The section on limits said that the example in Section 3 shows that more is not true in general. This was false. The proof gives the Hardy property below every bound in the interval, not only below some bound. The section now says this and gives the argument. Lean did not check this remark. The example shows only that the property can fail on the whole interval.
+- The same section said that the proof gives no value for the bound. For quasi-arithmetic means every bound in the interval works, by a result of Pasteczka that the text already quoted. The sentence now says so.
+- Section 3 described the second operation of the proof wrongly. It keeps every L-th term and leaves out all others.
+- Section 8 now says more exactly what we add to a known inequality, and that the derivation of the known special case needs a short argument that we leave out.
+- One comment in the Lean file gave the wrong number of a theorem of the source. No theorem and no proof changed.
 
 **Version 3, 2026-12-25**
 
@@ -29,4 +38,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two sentences are now clearer: what the source asks in its Remark 3.7, and for which means the equivalence is routine.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v2/research/OAMD-2026-0080), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v1/research/OAMD-2026-0080)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v3/research/OAMD-2026-0080), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v2/research/OAMD-2026-0080), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0080-v1/research/OAMD-2026-0080)

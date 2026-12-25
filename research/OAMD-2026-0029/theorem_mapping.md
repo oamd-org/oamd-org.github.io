@@ -45,6 +45,6 @@ first contact also goes back to that study and is extended here to α = −2 and
 - The size of the gap in Theorem 2, that is, the lower bound for the difference of the two sides.
 - That a₂/2 and a₃/2 − a₂²/4 are the logarithmic coefficients of f.
 - The formulas for J in the worked examples and the numerical values there.
-- The lower and upper bound for the open window after Theorem 4.
+- The lower and upper bound for the open window after Theorem 4, and the maximum 1/|1+2α| given there for some complex λ. In Lean, λ is real in Theorem 4 (d).
 - That the formal definitions and the inequalities match the wording of the cited papers. AI systems compared them with the source. No human has.
 - Any statement about earlier literature.

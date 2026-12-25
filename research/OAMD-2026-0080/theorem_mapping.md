@@ -42,7 +42,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That the formal definitions match the wording of the source. AI systems compared them. No human has.
-- The direct argument at the end of Section 6, the two examples in Section 3, Carleman's inequality, the remark that uses Mulholland's theorem in Section 8, and the two examples of means in Section 9. The program
+- The direct argument at the end of Section 6, the two examples in Section 3, Carleman's inequality, the remark that uses Mulholland's theorem in Section 8, the two examples of means in Section 9, and the remark there that every ε in I works. The program
   `tests/check.py` recomputes the numbers of Section 3 and tests Steps 2 to 4 on 600 random lists.
 - That a Hardy mean exists. This is classical, for example Carleman's inequality for the geometric mean.
 - The statements about what was known, the credit, novelty, and the text itself.

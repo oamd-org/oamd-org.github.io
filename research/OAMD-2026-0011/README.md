@@ -1,6 +1,6 @@
 # The sharp variance factor for tangent copies of a stationary process
 
-**Verified note** · Probability theory · OAMD-2026-0011 · version 4 · 2026-12-25
+**Verified note** · Probability theory · OAMD-2026-0011 · version 5 · 2026-12-25
 
 Replace each of n consecutive terms of a stationary process by a fresh draw from its conditional distribution given the whole past. How much smaller can the variance of the sum become? A recent theorem gives the factor 2 for all dependent sequences. For stationary processes the best factor is 1+√(1−1/n), already over finite Markov chains, and for n>1 equality needs both variances to be zero. We also treat finite linear memory. The constants follow from known results on prediction and polynomials. We found no earlier link to tangent copies.
 
@@ -15,6 +15,14 @@ Motivated by: [De la Peña, Yao, Alemayehu and de la Peña, Electronic Communica
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-25**
+
+- The subtitle of the PDF said that the factor two is never needed at a fixed length. This is false without the condition that the whole past is known, as the first example in Section 1 shows. The subtitle now has the condition. Section 3 said that no process reaches the limit. This too is true only under our assumptions, and the text now says so.
+- Section 1 now has a second warning example. A stationary Markov chain with two states can come as close to the factor two as one likes, if the first copy is drawn without use of the state at time 0. Section 2 now says which information we use for Markov chains.
+- The first comment in the Lean file Audit.lean said that only the last section uses definitions of this study. Four statements before it use them too. The comment and the page on Lean now say which, and the end of the file writes out two more of these definitions. No Lean theorem and no Lean proof changed.
+- Section 11 said that a smaller factor may hold for reversible chains. Our later study OAMD-2026-0064 shows that one does. The text now says this.
+- No theorem and no proof changed.
 
 **Version 4, 2026-12-25**
 
@@ -33,4 +41,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The page on earlier work said that we had read only the abstract of a preprint of December 2026 on decoupling. We have since read its first pages and searched its full text, and the page says what we found.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v3/research/OAMD-2026-0011), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v2/research/OAMD-2026-0011), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v1/research/OAMD-2026-0011)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v4/research/OAMD-2026-0011), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v3/research/OAMD-2026-0011), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v2/research/OAMD-2026-0011), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0011-v1/research/OAMD-2026-0011)

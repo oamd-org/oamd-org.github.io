@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0069, version 2\hfill MATRIX INEQUALITIES\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0069, version 3\hfill MATRIX INEQUALITIES\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -66,7 +66,7 @@ where $\pi$ is a uniformly random order of the coordinates and $p(\pi_{\ge j})$ 
 \log\mathcal R(a)=\max_p\Bigl\{\Lambda(p)+\sum_j p_j\log a_j\Bigr\},
 \]
 
-the maximum over all probability vectors $p$ that vanish where $a$ vanishes. The source shows that $\mathcal R$ is a row factor (Proposition 1.1 there, described as implicit in work of Anari and Rezaei [2]).
+the maximum over all probability vectors $p$ that vanish where $a$ vanishes. For the zero vector put $\mathcal R(0)=0$. The source shows that $\mathcal R$ is a row factor (Proposition 1.1 there, stated for nonzero rows and described as implicit in work of Anari and Rezaei [2]).
 
 We say that $\mathcal R$ is \textbf{minimal at} $a$ if $\mathcal N(a)\ge\mathcal R(a)$ for every row factor $\mathcal N$. This is what $J_k$ shows at uniform vectors: if $a$ has $k$ entries, all equal to $1$, then $\mathcal N(a)^k\ge\mathrm{per}\,J_k=k!=\mathcal R(a)^k$.
 
@@ -297,7 +297,7 @@ We found no earlier answer to the question. The source appeared one day before t
 \topic{9. Limits}
 
 \begin{itemize}\setlength{\itemsep}{0pt}
-\item "Minimal at $a$" is meant for one vector at a time. Our row factors are smaller than $\mathcal R$ at $a$ and its rearrangements, but larger at many other vectors. We do not know whether some row factor is at most $\mathcal R$ everywhere and smaller somewhere.
+\item ``Minimal at $a$'' is meant for one vector at a time. Our row factors are smaller than $\mathcal R$ at $a$ and its rearrangements, but larger at many other vectors. We do not know whether some row factor is at most $\mathcal R$ everywhere and smaller somewhere.
 \item Theorem 1 covers $0<t\le\frac1{20}$. The paragraph after Step 5 in Section 4 extends this to $t\le\frac19$, with a smaller value. Numerically, the formula in Theorem 1 is no longer below $\mathcal R(1,t,t)$ at $t=\frac1{10}$, and the smaller value is no longer below it at $t=\frac{13}{100}$, where only Theorem 3 applies.
 \item We do not know the exact smallest value $\mathcal N^*(a)$ for any vector that has at least three nonzero entries, not all equal.
 \item The gain is small. For small $t$ the logarithm falls by about $0.26\,t^2$ per row at best.
@@ -310,7 +310,7 @@ We found no earlier answer to the question. The source appeared one day before t
 \item N. Anari and A. Rezaei, \emph{A tight analysis of Bethe approximation for permanent}, SIAM Journal on Computing 54 (2025), FOCS19-81--FOCS19-101; arXiv:1811.02933.
 \item J. Radhakrishnan, \emph{An entropy proof of Bregman's theorem}, Journal of Combinatorial Theory, Series A 77 (1997), 161--164; doi:10.1006/\allowbreak jcta.1996.2727.
 \item L. M. Br\`egman, \emph{Some properties of nonnegative matrices and their permanents}, Soviet Mathematics Doklady 14 (1973), 945--949.
-\item K. Henry, \emph{Sharp Fano-Radhakrishnan Permutation Entropy and Nonlinear Birkhoff Tropical-Permanent Power Laws}, Zenodo, 22 December 2026; doi:10.5281/\allowbreak zenodo.25527970. Read for this edition: abstract, introduction, Theorems 3.1 and 5.1, Section 8.
+\item K. Henry, \emph{Sharp Fano-Radhakrishnan Permutation Entropy and Nonlinear Birk\-hoff Tropical-Permanent Power Laws}, Zenodo, 22 December 2026; doi:10.5281/\allowbreak zenodo.25527970. Read for this edition: abstract, introduction, Theorems 3.1 and 5.1, Section 8.
 \item S. Garoufalidis, T. T. Q. L\^e, D. Zeilberger, \emph{The quantum MacMahon Master Theorem}, Proceedings of the National Academy of Sciences 103 (2006), 13928--13931; doi:10.1073/\allowbreak pnas.0606003103, arXiv:math/0303319. It states MacMahon's theorem as equation (1), which is where we read it. We have not opened MacMahon's own book.
 \end{enumerate}
 \end{document}

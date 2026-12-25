@@ -12,12 +12,12 @@ positive real part and value 1 at the origin.
 - **The case p = 1 of Theorem A** is Theorem 1 of [OAMD-2026-0029](https://oamd-org.github.io/research/OAMD-2026-0029/).
 - **The case α ≥ 0** is known for p = 1. For general p it needs only the remark that the solution keeps the gap. We claim nothing new there.
 - **The case α ≤ −2/p** follows in a few lines from the lemma of Jack, Miller and Mocanu and the Schwarz lemma. For p = 1 this is a consequence of the theorem of Marx and Strohhäcker. The paper gives the argument.
-- **The main lemma** (Lemma 2) is a case of Lemma 2.4 of [Ali, Nagpal and Ravichandran (2011)](https://arxiv.org/abs/1208.0150), who improve the lemma of Jack, Miller and Mocanu for functions with a prescribed first coefficient.
+- **The main lemma** (Lemma 2) is a case of Lemmas 2.1 and 2.4 of [Ali, Nagpal and Ravichandran (2011)](https://arxiv.org/abs/1208.0150), who improve the lemma of Jack, Miller and Mocanu for functions with a prescribed first coefficient.
 - **The method.** [Sharma and Ravichandran (2016)](https://doi.org/10.7153/jca-08-10) apply this lemma to the same linear equation for positive α. The condition |F_p| < ϱ of Theorem B (b) occurs in another form in a theorem of
   [Alavi, Shams and Aghalary (2024)](https://doi.org/10.24193/subbmath.2024.2.05) on given functions f. That theorem does not show that f exists.
 - **The value α = −1.** That exactly the expressions with F_1 = 0 occur can also be seen directly from a classical fact on meromorphic convex functions. The paper gives the argument.
 - **The substitution of z^p for z** is Theorem 1 of [Coonce and Miller (1974)](https://doi.org/10.1090/S0002-9939-1974-0344440-2). For functions of z^p, Theorem A follows from the case p = 1.
-- **The functions z(1−z^p)^(−2/p)** and their range −2/p ≤ α ≤ 0 are in Kazantsev's paper, p. 1368. The maximum of the first coefficient for p = 2 (Theorem B (a)) follows at once from Proposition 1 and a formula in that paper.
+- **The functions z(1−z^p)^(−2/p)** and their range −2/p ≤ α ≤ 0 are in Kazantsev's paper, p. 1368. On p. 1367 it proves that (1+z²)/(1−z²) does not occur for −1 < α < 0. This is Theorem B (c) for p = 1, and for p = 2 it is the step from (ii) to (i) in Theorem A. The maximum of the first coefficient for p = 2 (Theorem B (a)) follows at once from Proposition 1 and a formula in that paper.
 - **Starlikeness** of alpha-convex functions for every real α is due to [Miller, Mocanu and Reade (1973)](https://doi.org/10.1090/S0002-9939-1973-0313490-3).
 
 ## What this note adds
@@ -27,7 +27,7 @@ positive real part and value 1 at the origin.
 3. For α = −1 the full answer to Kazantsev's first question, as a consequence of 1 and 2.
 4. A Lean proof of 1 and 2.
 
-We found no earlier statement of 1 for α < 0, of 2 or of 3, apart from the maximum in 2 for p = 2, which follows at once from Kazantsev's paper. An expert would find the proofs routine once the question is asked.
+We found no earlier statement of 1 for α < 0, of 2 or of 3, apart from the following. For p = 2, Kazantsev's paper proves that not every expression occurs when −1 < α < 0, and the maximum in 2 follows at once from that paper. For every p, the maximum in 2 is contained in our study [OAMD-2026-0027](https://oamd-org.github.io/research/OAMD-2026-0027/) for functions f = z + a z^(p+1) + ⋯ with the same gap. There a takes exactly the values with |a| ≤ 2/p when −2/p ≤ α ≤ 0, and F_p = p(1+pα)a. So for −2/p < α < 0 these functions do not give every expression, which is a part of 1. An expert would find the proofs routine once the question is asked.
 
 ## Limits of the search
 

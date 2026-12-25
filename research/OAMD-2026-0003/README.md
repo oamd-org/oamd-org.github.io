@@ -1,6 +1,6 @@
 # Sharp orders for disconnected saturated hypergraphs
 
-**Candidate discovery** · Graph theory and combinatorics · OAMD-2026-0003 · version 2 · 2026-12-25
+**Candidate discovery** · Graph theory and combinatorics · OAMD-2026-0003 · version 3 · 2026-12-25
 
 A host hypergraph is saturated if it avoids a forbidden pattern but adding any missing edge creates one. Can a saturated host with at least one edge fall into separate pieces? For connected patterns with no degree-one vertices and edges of size r ≥ 4, we find exactly how many vertices the pattern needs before this can happen. At each such size we also find the largest finite value of the minimum host size. The answer changes at powers of two.
 
@@ -16,10 +16,17 @@ AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- We added a missing credit. The tree in the proof is a case of a general theorem of Cunningham, Cheng, and Fleiner and Jordán on the minimum cuts of a hypergraph. That theorem gives neither the smallest order nor the largest minimum.
+- The conditions on the forbidden hypergraph stood before the theorem but not in it. The theorem now says itself that the hypergraph is connected and has no vertex of degree one, and that edges have at least four vertices. The headline formula says so too.
+- The page on Lean said that the separate statement file checks three numerical pairs. It does more: it also states the threshold and the upper bound in general.
+- No proof and no Lean file changed, and the theorem claims the same as before.
+
 **Version 2, 2026-12-25**
 
 - We added a missing reference. For ordinary graphs, the crossing argument used in one half of our split test is older than the source we credited: Zsolt Tuza published it in 1989.
 - The one-line description left out two conditions of the theorem: all edges have the same size, which is at least four, and the host has at least one edge.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0003-v1/research/OAMD-2026-0003)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0003-v2/research/OAMD-2026-0003), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0003-v1/research/OAMD-2026-0003)

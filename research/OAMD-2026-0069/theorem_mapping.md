@@ -26,7 +26,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - A vector of length n is a function `Fin n → ℝ`, and a matrix is a function `Fin n → Fin n → ℝ` whose first argument is the row. `![1, t, t]` is the vector (1,t,t).
 - A row factor is a function `N` that takes a length n and a vector of this length. `IsRowFactor N` asks for four properties. `N` is nonnegative on nonnegative vectors. It does not change when the coordinates are permuted, or when a coordinate 0 is added at the end. The permanent of every nonnegative square matrix is at most the product of the values of `N` at the rows. Symmetry and the rule about zeros are required for all real vectors. This only makes Theorem 1 stronger. In Theorem 2 it is a slightly stronger hypothesis than in the text, but a function given on nonnegative vectors can be continued by 0, so nothing is lost.
-- In `Lam`, `π j` is the position of coordinate j in the order π. The inner sum runs over all k with position at least that of j. A term with p_j = 0 is 0, because Lean sets x/0 = 0.
+- In `Lam`, `π j` is the position of coordinate j in the order π. The inner sum runs over all k with position at least that of j. A term with p_j = 0 is 0, because its factor p_j is 0.
 - `RR a` is the exponential of the supremum of `values a`. The set is bounded above (`values_bddAbove`). For the vectors of Theorems 1 and 2 it is not empty; the proofs exhibit an element.
 - `lean/Audit.lean` states Theorem 1 (`audit_not_minimal`), Theorem 2 (`audit_minimal_two`) and the bound for the matrices (`audit_per_le`) again, without the definitions of `Main.lean`.
 

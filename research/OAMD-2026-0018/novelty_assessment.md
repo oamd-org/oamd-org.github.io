@@ -27,10 +27,11 @@ written. Its possible use is a short complete proof of the upper bound and a che
   [a second file](https://github.com/FlareZ123/sniper/blob/ef48f329d47a7fa610edb48a899a685f251c30d0/problems/unique-min-domination-edge-extremum/im-results/bipartite-counterexample-agent37.md)
   of FlareZ123/sniper, dated 2 December 2026.
 - **The example with 14 vertices.** It is the same graph as in the writeup of June 2026.
-- **The exact maximum ⌊(n−γ+1)²/4⌋ for n ≥ 5γ−4, and the case γ = 3.** Known since 2 December 2026, with a
-  proof that awaits review. The formula given there covers all n ≥ 3γ, including the range 3γ ≤ n < 5γ−4
-  that this note does not treat. If that formula is right, the bound of this note is attained, for graphs
-  without isolated vertices, exactly when n ≥ 5γ−4. We compared the two formulas numerically.
+- **The exact maximum ⌊(n−γ+1)²/4⌋ for γ ≥ 2 and n ≥ 5γ−4, and the case γ = 3.** Known since 2 December 2026,
+  with a proof that awaits review. The formula given there covers all γ ≥ 2 and n ≥ 3γ, including the range
+  3γ ≤ n < 5γ−4 that this note does not treat. If that formula is right, the bound of this note is attained,
+  for γ ≥ 2 and graphs without isolated vertices, exactly when n ≥ 5γ−4. We compared the two formulas
+  numerically.
 - **The graphs that attain the bound.** Known, up to a small variation, from the writeup of June and the
   repository of December 2026. Without two of their vertices, some of them are already in the paper of 2013.
 - **The general bipartite bound without uniqueness.** Known since 2002. Uniqueness lowers it from

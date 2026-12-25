@@ -51,11 +51,11 @@
 <td><a href="lean.html#L3786">OAMD.Profile.Saves</a> (line 3786), <a href="lean.html#L2861">OAMD.Profile.reach</a> (line 2861)</td>
 </tr>
 <tr>
-<td>Part (a): orders that occur, largest finite least host order, bound for all patterns</td>
+<td>Part (a): orders that occur, largest finite m(H), bound for all connected patterns with degrees at least D</td>
 <td><a href="lean.html#L3853">OAMD.Profile.degree_threshold</a> (line 3853)</td>
 </tr>
 <tr>
-<td>The case 3 ≤ D ≤ r</td>
+<td>The case r ≥ 4 and 3 ≤ D ≤ r of part (a)</td>
 <td><a href="lean.html#L3890">OAMD.Profile.middle_degrees</a> (line 3890)</td>
 </tr>
 <tr>
@@ -63,7 +63,7 @@
 <td><a href="lean.html#L3907">OAMD.Profile.uniformity_three</a> (line 3907)</td>
 </tr>
 <tr>
-<td>Part (d): m(H) = h with a vertex of degree one</td>
+<td>Part (d): m(H) = h for a connected pattern with a vertex of degree one and h &gt; r ≥ 2</td>
 <td><a href="lean.html#L3821">OAMD.Profile.leaf_exact</a> (line 3821)</td>
 </tr>
 <tr>
@@ -149,7 +149,8 @@ vertices are allowed. A host of order m has the vertices 0 to m−1.</li>
 <li>The theorems take any number s with C(s−2, r−1) &lt; D ≤ C(s−1, r−1), and any d with 2^(d−1) ≤ r &lt; 2^d. The hypotheses
 give s ≥ r+1. They use subtraction that stops at zero, which plays no role here because s ≥ 2.</li>
 <li><code>lean/Audit.<wbr>lean</code> defines a pattern and a host of order exactly m in basic terms, without the definitions of this study. It
-restates parts (a) and (b) and the formula in (d) with them, with M(r) written out, and derives them from the declarations above. It also checks that a
+restates parts (a) and (b) and the formula in (d) with them, with M(r) written out, and derives them from the declarations above. The largest finite m(H)
+is restated there for r ≥ 4 only. For r = 3 it is proved in <code>lean/Main.<wbr>lean</code>. The audit file also checks that a
 number s exists for all r ≥ 2 and D ≥ 1, and the least orders 17, 21, 109 and 115 for (r, D) = (4, 5), (4, 11),
 (16, 15505) and (16, 54265).</li>
 <li>For the lower bound Lean uses a smallest set of separating edges that provides all types. The text uses all separating edges.

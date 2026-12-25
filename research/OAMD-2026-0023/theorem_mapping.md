@@ -38,7 +38,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
 - Theorem 2 for real $\alpha$ that are not of the form $1/n$.
-- In Section 3: the true value 2 for $n=1$, the argument for $n=2,3$ from the Fekete–Szegő inequality, the function built from
+- In Section 3: the true value 2 for $n=1$, the argument for $n=2,3$ from the Fekete–Szegő inequality, the bound for the values at the origin when $n\ge4$, the function built from
   $z/(1-z^2)$, and the remark on the formula printed in the source.
 - That $\gamma=1$ gives the $\alpha$-Koebe function, and anything about the norm of that function.
 - Section 7: the lower bound $V(c)$, its derivative, the exact values for $c=1/2$, the numerical table, and the upper bound $6-4\alpha$.

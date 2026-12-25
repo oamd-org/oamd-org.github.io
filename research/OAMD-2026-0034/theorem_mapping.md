@@ -26,7 +26,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - Complex ℓₚ² is Mathlib's `PiLp p (fun _ : Fin 2 => ℂ)`. Here `p` is an extended real number, and the hypotheses say 2 ≤ p < ∞ or 1 ≤ p ≤ 2.
   `lean/Audit.lean` confirms that the norm is (|x₁|ᵖ + |x₂|ᵖ)^(1/p).
-- The average is an integral over t from 0 to 2π divided by 2π. The definitions make sense for every complex normed space.
+- The average is an integral over t from 0 to 2π divided by 2π. The definitions make sense for every complex normed space. For the zero space the set of quotients is empty and Lean gives both constants the value 0.
 - The set of quotients contains only pairs (x, y) ≠ (0, 0), as in the source. The denominator is then positive.
 - `IsGreatest` says that the number belongs to the set of quotients and that no quotient is larger. `IsLeast` is the same with "smaller". So the
   supremum and infimum are attained, and the default value that Lean gives to the supremum of an unbounded set plays no role.

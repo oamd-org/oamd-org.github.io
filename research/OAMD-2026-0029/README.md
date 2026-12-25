@@ -1,6 +1,6 @@
 # When are the bounds for alpha-convex functions of negative order sharp?
 
-**Candidate discovery** · Complex analysis · OAMD-2026-0029 · version 3 · 2026-12-25
+**Verified note** · Complex analysis · OAMD-2026-0029 · version 4 · 2026-12-25
 
 Alpha-convex functions are analytic functions on the unit disk, on a scale that includes starlike and convex functions. A 2026 preprint leaves open whether three coefficient bounds are sharp for negative alpha. A 2013 paper claimed this for two, with a gap in the proof. We show that all three are sharp when alpha is at most −2, and decide each case between −2 and 0, where the 2013 claim fails. We also complete half of a 2018 problem of Kazantsev and answer a question about a related family.
 
@@ -12,9 +12,18 @@ Alpha-convex functions are analytic functions on the unit disk, on a scale that 
 
 Motivated by: [Bravo, Carrasco, Hernández and Venegas, arXiv:2606.21574v2, Remarks 3 and 4](https://arxiv.org/abs/2606.21574v2).
 
-AI-generated. No human or peer review. Novelty is not established.
+AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- The section on open questions said that for α between −2 and −1 we do not know the maximum in Theorem 4 for any non-real λ with |3−4λ| < 1. This was misleading. An estimate in Step 6 of our own proof also gives the maximum for some of these λ. The section now says for which, and names only the others as open.
+- The page on what may be new still listed some results that follow quickly from classical theorems, without saying that we do not call them new. It now says so and names the parts that may be new. The section on earlier work now says that the case α ≤ −2 of Theorem 2 follows quickly from Theorem 1. It called part (d) of Theorem 4 new as a whole. Its extremal functions were known, and its upper bound follows quickly from a bound of Dziok (2013), the classical bound for starlike functions and a convexity argument. The text now says so and no longer calls part (d) new.
+- That page now also describes a paper of Ali and Ravichandran (2010) on a class that is related by taking reciprocals. It answers none of the questions treated here.
+- The label changed from candidate discovery to verified note, because known theorems quickly give the main result. Two smaller results may be new; the page on earlier work names them.
+- The statement on the AI systems now makes clear that one session wrote the first version only.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25**
 
@@ -29,4 +38,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - A proof step is now explained more precisely. The proof that certain coefficients are not zero now gives the reason.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v2/research/OAMD-2026-0029), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v1/research/OAMD-2026-0029)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v3/research/OAMD-2026-0029), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v2/research/OAMD-2026-0029), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0029-v1/research/OAMD-2026-0029)

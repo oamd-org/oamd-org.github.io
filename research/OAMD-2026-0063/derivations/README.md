@@ -50,13 +50,14 @@ $$
 **Corollary 2.** The exponent $\frac34$ is admissible. So the supremum of the admissible exponents lies between
 $\frac34$ and $\frac45$. Before, the lower end was $\frac12$.
 
-**Corollary 3.** Suppose that $E\ge1$ and that an edge lies in $t$ triangles on average, that is, $t=3T/E$. Then
-$G$ has a clique with at least $t^{4/3}/(81\,n^{1/3})$ vertices.
+**Corollary 3.** Let $G$ be a $C_4$-free graph with $n$ vertices, $E\ge1$ edges and $T$ triangles, so that an edge lies in $t=3T/E$ triangles on
+average. Then $G$ has a clique with at least $t^{4/3}/(81\,n^{1/3})$ vertices.
 
-**What is new here and what is not.** This is a note, and we claim no discovery. All ingredients are known. For
-graphs of bounded clique number, Theorem 1 follows in a few lines from a theorem of Fox, Roughgarden, Seshadhri,
-Wei and Wein [4, Theorem D.1 and the remarks after it], as Section 6 explains. What this note adds is one bound for all clique numbers at once, with an
-explicit constant, and a proof that Lean has checked.
+**What is new here and what is not.** This is a note, and we claim no discovery. Theorem 1, even with a
+constant below $3$ in place of $9$, follows in a few lines from a theorem of Gyárfás, Hubenko and Solymosi [2, Theorem 1] of 2002.
+For graphs of bounded clique number it also follows from a theorem of Fox, Roughgarden, Seshadhri, Wei and Wein
+[4, Theorem D.1 and the remarks after it]. Section 6 explains both. We found no place where the bound is stated. What this note adds is the
+statement, with an explicit constant, and a proof that Lean has checked.
 
 **When the bound says something.** An edge lies in at most $n-2$ triangles, so $\tau\le\varepsilon$ always holds.
 Theorem 1 is better than this only if $27\kappa^{3/4}<1$, which means $\kappa<\frac1{81}$. OAMD-2026-0015 has the bound
@@ -78,7 +79,7 @@ pair $(y,z)$:
 - $y$ and $z$ adjacent: each triangle is counted six times, together $6T=120$.
 - $y$ and $z$ different and not adjacent: $60$ ordered pairs with two common neighbours each, together $120$.
 
-Indeed $60+120+120=300$. In a $C_4$-free graph the last number is never large, because common neighbours of two
+Indeed $60+120+120=300$. In a $C_4$-free graph each of these pairs has at most $\omega$ common neighbours, because common neighbours of two
 non-adjacent vertices form a clique. This is where small cliques enter.
 
 The icosahedron is far too small for Theorem 1 to be useful: it allows more than a thousand triangles. A large
@@ -232,9 +233,15 @@ the best bound we know is the $O(n^{7/4})$ of Fox and coauthors [4, Theorem D.1 
   the constant $1$. With that constant in Steps 3 and 4 and the threshold $\frac94\sqrt{\omega n}$, the same proof gives $T\le5\,\omega^{3/4}n^{1/4}E$. We
   use the weaker Lemma 1 so that the whole proof is short and is checked in Lean.
 - **Steps 2 and 3.** Fox and coauthors [4, Theorem D.1 and the remarks after it] consider graphs in which any two non-adjacent vertices have fewer than $c$ common neighbours and
-  which have no clique with $k$ vertices. For fixed $c$ and $k$ they prove $E=O(n^{3/2})$ and $T=O(n\sqrt E)$, hence $T=O(n^{7/4})$. (The second bound is part 2 of the theorem, which is printed for cliques with $j>2$ vertices. The proof and the remarks after it
+  which have no clique with $k$ vertices. For fixed $c$ and $k$ they prove $E=O(n^{3/2})$ and $T=O(n\sqrt E)$, hence $T=O(n^{7/4})$. (The second bound is part 2 of the theorem, which bounds the number of cliques with $j+1$ vertices in terms of the number with $j$ vertices and is printed for $j>2$. The proof and the remarks after it
   include $j=2$, the case of triangles.) Their proof counts the
   non-adjacent pairs inside neighbourhoods. Steps 2 and 3 are the same idea, with the dependence on $\omega$ written out.
+- **All clique numbers.** Theorem 1 follows from [2, Theorem 1] alone, with a smaller constant. Remove the vertices of $G$ one at a time, always one of least
+  degree in the graph that is left, and let $d^+(v)$ be the number of neighbours that $v$ still has when it is removed. Just before $v$ is removed, the graph that is
+  left is $C_4$-free, has at most $n$ vertices and average degree at least $d^+(v)$, so the theorem gives $d^+(v)\le\sqrt{10\,\omega n}$. Applied to the graph formed by
+  these $d^+(v)$ neighbours, it gives at most $\frac12\sqrt{10\,\omega}\,d^+(v)^{3/2}$ edges between them. Every triangle is counted once in this way, at the first of its
+  vertices that is removed, and the numbers $d^+(v)$ add up to $E$. So $T\le\frac12\sqrt{10\,\omega}\,(10\,\omega n)^{1/4}E<2.82\,\omega^{3/4}n^{1/4}E$. In the same
+  way Holmsen's theorem gives the constant $\sqrt2$, and Lemma 1 gives $\frac32\sqrt3<2.6$ without Steps 2 to 4.
 - **Bounded clique number.** A $C_4$-free graph with clique number at most $r$ satisfies their hypotheses with $c=r$ and $k=r+1$: two
   non-adjacent vertices $x,y$ have at most $r-1$ common neighbours, because these together with $x$ form a clique. If we take their
   two bounds in place of Lemmas 1 and 3, Step 4 gives $T=O(n^{1/4}E)$ for each fixed $r$. So in this case Theorem 1 is a short consequence of their
@@ -243,11 +250,11 @@ the best bound we know is the $O(n^{7/4})$ of Fox and coauthors [4, Theorem D.1 
 
 Better constants are possible. A separate AI session, which checked Theorem 1 without seeing our proof, found a shorter self-contained argument with
 $2^{3/4}<1.69$ in place of $9$. Another one, which re-examined OAMD-2026-0015, found an argument with $\sqrt2$ in place of $9$ for $\kappa\le2^{-18}$, using
-Holmsen's theorem. Both exist in writing only. They are not checked by Lean and we do not give them here. We keep the constant $9$, because the proof above and the Lean
+Holmsen's theorem. The remark on all clique numbers above shows that this restriction on $\kappa$ is not needed. Both arguments exist in writing only. They are not checked by Lean and we do not give them here. We keep the constant $9$, because the proof above and the Lean
 proof are written for it.
 
 The short derivation of $\frac34$ was found by an AI session that re-checked OAMD-2026-0015 after its publication. We found no earlier place that states
-Theorem 1. Since an expert could derive it from [3] and [4] in about a page, we present it as a note.
+Theorem 1. Since it follows from [2] in a few lines, we present it as a note.
 
 ## 7. What Lean checks
 

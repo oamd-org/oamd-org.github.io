@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0058",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,14 +12,31 @@
         "The page on earlier work said that no other paper has a case of the conjecture with three distinct primes. That was wrong: the case of squarefree n was known, for example n = 105. It also named the wrong authors for one paper. Both are corrected.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The title said \"from n = 60 on\". This could be read as if the conjecture were proved for every n from 60 on. This note proves it only for the values described in Corollary D, and other cases were known before. The first value that stays open is 120. The title now says \"such as n = 60\".",
+        "Corollary D, item 1, called a case new exactly under a certain condition. That was too strong, because novelty is not established. The text now says which cases the earlier results quoted in Section 1 do not cover.",
+        "Corollary D, item 3, in the README said that the smallest cases are 495 and 990. That was false: 525 and 735 lie between them. These two are the smallest cases of the two forms, and the text now says so.",
+        "The short summary now says that the ring is finite and commutative, as in all theorems.",
+        "The summary in the PDF left out 204 in its list of the first cases.",
+        "Step 6 of the README said that known cases have at most two prime factors. It now says at most two distinct prime factors.",
+        "Section 5 of the PDF did not say that the exponent of the idempotent power must be at least 1. It says so now.",
+        "Section 5 of the README said that the Lean file has no axioms. It adds none of its own, but it uses standard axioms of Lean, among them the axiom of choice.",
+        "One row of the table of Lean statements spoke of a finite group. It now says finite abelian group, as the Lean statement does.",
+        "The statement on the AI systems said that one session researched and wrote the edition. This is true only of the first version, and the statement now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
-  "title": "Further cases of the Hao–Wang–Zhang conjecture, from n = 60 on: a Davenport bound for Erdős–Burgess constants",
+  "title": "Further cases of the Hao–Wang–Zhang conjecture, such as n = 60: a Davenport bound for Erdős–Burgess constants",
   "field": "Combinatorial number theory and finite rings",
   "one_line": "Bounding Erdős–Burgess constants of finite commutative rings by Davenport constants proves the Hao–Wang–Zhang conjecture for n = 60, 84 and 12q, q ≥ 5 prime.",
-  "summary": "The Erdős–Burgess constant of a ring is the least length at which every sequence has a nonempty subproduct that is idempotent. Hao, Wang and Zhang conjectured its value modulo n; it was known for squarefree n, for at most two distinct primes, and for twice an odd n of these kinds. We bound it, for every finite commutative ring, by the Davenport constant of a larger group. Known Davenport constants then prove the conjecture for n = 60, 240, 340 and others, including 12q for primes q ≥ 5.",
+  "summary": "The Erdős–Burgess constant of a finite commutative ring is the least length at which every sequence has a nonempty subproduct that is idempotent. Hao, Wang and Zhang conjectured its value modulo n; it was known for squarefree n, for at most two distinct primes, and for twice an odd n of these kinds. We bound it, for every such ring, by the Davenport constant of a larger group. Known Davenport constants then prove the conjecture for n = 60, 240, 340 and others, including 12q for primes q ≥ 5.",
   "topics": [
     "erdos-burgess-constant",
     "davenport-constant",
@@ -47,5 +64,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "02657592022d9d66"
+  "content_digest": "e519107dfe0d6a27"
 }

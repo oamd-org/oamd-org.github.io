@@ -38,8 +38,9 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - `optimal_odd` says that `4 - 3/(2k+1)` is the least element of the set of all achievable `D`, so it contains both the upper and the lower bound.
 - In `lower_even` the candidates are the numbers 0 to 2k and one more element.
 - In `S`, `Cov b a` means that `b` covers `a`. `Unc a` means that nobody covers `a`.
-- `lean/Audit.lean` restates the four parts of the theorem, the key lemma and the existence of median costs in basic terms, without the definitions of this study, and derives them from the
-  declarations above.
+- `lean/Audit.lean` restates the bounds in the four parts of the theorem, the key lemma and the existence of median costs in basic terms, without the definitions of this study, and derives them from the
+  declarations above. For Part 2 it says that no factor below 4 − 3/m works for all rankings. The theorem says more: the same rankings by m voters are bad for every lottery.
+  This is proved in `median_distortion_ge`, and `lean/Audit.lean` does not restate it.
 
 ## What Lean does not check
 

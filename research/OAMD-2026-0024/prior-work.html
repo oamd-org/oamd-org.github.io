@@ -25,8 +25,8 @@
 </div></header>
 <p class="notice"><span class="wrap"><span class="long">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in more than half of the studies only in part. No human or peer review. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
 <main id="main" class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0024</a><span>Earlier work</span></nav><p class="part-of"><a href="index.html">How few squares can fill a grid?</a></p><h1>Earlier work</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html" aria-current="page">Earlier work</a></nav><p class="intro">What was known before, what may be new, and how far our search went.</p><article class="paper"><p><strong>Status.</strong> Candidate discovery, for k ≥ 2 and grids with at least four rows and four columns. For these we found no earlier proof of the corrected conjecture. For smaller grids it was known, the main part by J. Budnitz (see below). For k = 1 it was known for all grids. Novelty is not established. Part of the lower bound follows
-quickly from known results, as described below.</p>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0024</a><span>Earlier work</span></nav><p class="part-of"><a href="index.html">How few squares can fill a grid?</a></p><h1>Earlier work</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html" aria-current="page">Earlier work</a></nav><p class="intro">What was known before, what may be new, and how far our search went.</p><article class="paper"><p><strong>Status.</strong> Candidate discovery, for grids with b ≥ 4 rows and ℓ ≥ b columns and the b−3 largest values of k, that is ℓ−b+3 ≤ k &lt; ℓ. For these we found no earlier proof of the corrected conjecture and no known theorem that gives it.
+For 2 ≤ k ≤ ℓ−b+2 the formula follows from known theorems (first known route below), although we found no place that says so. For b ≤ 3 it was known, the main part by J. Budnitz (see below). For k = 1 it was known for all grids. Novelty is not established.</p>
 <h2 id="the-source">The source<a class="anchor" href="#the-source" aria-label="Link to this section">#</a></h2>
 <p>A. Abiad, M. Flagg, S. Ghasemi Nezhad and S. Zeijlemaker, <a href="https://arxiv.org/abs/2610.03892v1">arXiv:2610.03892v1</a> (2 October 2026), the only version
 listed on 25 December 2026. An <a href="https://doi.org/10.2139/ssrn.7380668">SSRN record</a> of the same paper was created on 31 August 2026. We could not open its text.</p>
@@ -71,19 +71,18 @@ version for b ≤ ℓ is unresolved.</li>
 <a href="https://github.com/the-omega-institute/trureturing/pull/24526">24526</a> for legs of different lengths). We do not claim it.</li>
 <li>J. Budnitz, <a href="https://github.com/budnitzjacob-design/portfolio/blob/9f62eb1b2aa5463ab7ff6d77951b7e204c237a90/manuscripts/grid-gram.pdf">Maximum nullity of powers of narrow grids</a>, a manuscript of 14 December 2026 on GitHub,
 proves the corrected formula and the largest kernel dimension for two rows (Theorem 2) and for three rows with k ≥ 2 (Theorem 3). The matrices there are different from ours. Theorem 1 there shows that the printed
-conjecture fails whenever b &gt; ℓ ≥ k+1. This was ten days before our first version. We learned of it after publishing version 3.</li>
+conjecture fails whenever b &gt; ℓ ≥ k+1. This was before our first version. We learned of it after publishing version 3.</li>
 <li><strong>The polynomial method.</strong> Section 4 of the source applies a polynomial of degree k to a matrix of the base graph in order to bound Z of the k-th power (Theorem 20).</li>
 <li><strong>First known route to a part of the lower bound.</strong> Z is at least the pathwidth (<a href="https://arxiv.org/abs/2508.18104">arXiv:2508.18104</a>, Lemma 4.20 and the text before it, credited
 there to Aazami and to Barioli et al.). The pathwidth is bounded below by the vertex-isoperimetric function, which is known for grids
-(<a href="https://arxiv.org/abs/1101.0964">arXiv:1101.0964</a>, Theorems 2.2 and 2.5, the latter credited to Moghadam and to Bollobás and Leader). We computed the resulting bound for
-2 ≤ b ≤ 14, b ≤ ℓ ≤ 33, k &lt; ℓ. It equals bk exactly when b ≤ 3 or k ≤ ℓ−b+2.</li>
+(<a href="https://arxiv.org/abs/1101.0964">arXiv:1101.0964</a>, Theorems 2.2 and 2.5, the latter credited to Moghadam and to Bollobás and Leader). For b ≤ ℓ and
+k &lt; ℓ the resulting bound equals bk exactly when k ≤ ℓ−b+2. Section 10 of the paper gives the short argument. So this part of Theorem 1 is a consequence of known theorems.</li>
 <li><strong>Second known route.</strong> Theorem 20 and Remark 21 of the source, applied to a weighted grid, appear to give the bound for k ≤ ℓ−b+1. This was checked for b ≤ 5 and ℓ ≤ 7 and is not proved.</li>
 </ul>
 <p>We found no place that states either consequence for grid powers.</p>
 <h2 id="the-candidate-contribution">The candidate contribution<a class="anchor" href="#the-candidate-contribution" aria-label="Link to this section">#</a></h2>
 <ul>
-<li>A proof of the corrected Conjecture 12, Z = bk for all b ≤ ℓ and 1 ≤ k &lt; ℓ. New here are only the cases with b ≥ 4 and k ≥ 2. The cases that neither known route reaches are those with b ≥ 4 and k ≥ ℓ−b+3
-(as far as computed). The smallest is b = ℓ = 4, k = 3.</li>
+<li>A proof of the corrected Conjecture 12, Z = bk for all b ≤ ℓ and 1 ≤ k &lt; ℓ. Of these, the cases with b ≤ 3 or k = 1 were known, and the cases with k ≤ ℓ−b+2 follow from known theorems. The cases that do not follow from known theorems, as far as we found, are those with b ≥ 4 and k ≥ ℓ−b+3. The smallest is b = ℓ = 4, k = 3.</li>
 <li>The value of Z for the larger powers, max(b, ℓ) − 1 ≤ k ≤ b + ℓ − 2. The source does not ask for it. The first route gives part of these cases too.</li>
 <li>The matching largest kernel dimension and smallest rank of real symmetric matrices (written proof only). For b = 1 and k ≤ ℓ − 2 this is Proposition 7 of the source. For b = 1 and k = ℓ − 1 the power is a complete graph and the case is immediate. For k ≤ ℓ − 1 with b = 2, or with b = 3 and k ≥ 2, it is due to Budnitz.</li>
 </ul>
@@ -93,7 +92,7 @@ there to Aazami and to Barioli et al.). The pathwidth is bounded below by the ve
 of grids. Among the 29 arXiv papers since 15 September 2026 with “zero forcing” in the abstract we searched the full texts of 15. None cites the source or mentions
 grid powers. Semantic Scholar and Crossref listed no citation of the source. We did not use MathSciNet or Google Scholar, and zbMATH gave no usable answer. We have not
 contacted the authors. Unindexed work and results in other terminology may have been missed. This search did miss the manuscript of J. Budnitz. A later search of public GitHub collections found it.</p>
-</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0024%2C%20version%204%3A%20">Tell us on GitHub</a>.</p>
+</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0024%2C%20version%205%3A%20">Tell us on GitHub</a>.</p>
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>

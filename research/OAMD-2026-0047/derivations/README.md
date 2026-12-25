@@ -7,7 +7,7 @@ to the drawn vertices tell all vertices apart. Geneson, Lu and Worley asked whic
 $n$ minimise and maximise the variance of the number of draws. We answer the first half for all
 $n\ge4$. For $n=4,6,8,10$ the path is the only minimiser. For every other $n\ge4$ the cycle is the
 only minimiser. The same holds when edges have to be told apart instead of vertices. The mixed version, in which
-vertices and edges must all be told apart, stays open. The proof is a short combination of known facts. For even $n$ in the vertex version, the main step says that many pairs of vertices do not tell all vertices apart. For $n\ge6$ it follows from a counting argument that Garijo, González and Márquez published in 2013. Much of the
+vertices and edges must all be told apart, stays open. The proof is a short combination of known facts. For even $n$ in the vertex version, the main step says that many pairs of vertices do not tell all vertices apart. For $n\ge6$ enough such pairs come from a short count based on a covering argument that Garijo, González and Márquez published in 2013. Much of the
 second half, the maximum, was already answered in public by Blake Stone.
 
 ## 1. The question
@@ -69,7 +69,7 @@ call a pair of different vertices **bad** if it does not resolve $G$.
 **Theorem 3 (many bad pairs).** A connected graph with $n$ vertices and a vertex of degree at least
 three has at least $n-3$ bad pairs.
 
-For $n\ge11$ this is not new in substance. A counting argument from the proof of [3, Proposition 3.5] gives it in a few lines. For large $n$ it gives much more, at least $(n+2)(n-4)/12$ bad pairs. That argument also suffices for Theorem 1 when $n\ge6$ is even (Section 6). Our own proof, in Sections 7 and 8, is needed only for the bound $n-3$ when $n\le10$.
+For $n\ge11$ this is not new in substance. A covering from the proof of [3, Proposition 3.5], followed by a short count, gives it in a few lines (Section 6). It gives at least $(n+2)(n-4)/12$ bad pairs, which is much more for large $n$. For $n=11$ this is $7.58$, and since the number of bad pairs is an integer it is at least $8=n-3$. That argument also suffices for Theorem 1 when $n\ge6$ is even (Section 6). Our own proof, in Sections 7 and 8, is needed only for the bound $n-3$ when $n\le10$.
 
 ## 3. A worked example
 
@@ -311,7 +311,7 @@ $$
 $$
 This is larger than $n/(n-1)^2$ and larger than $2n/(n-2)^2$. For $n=4,6,8,10$ the second number is larger than the value of the path. So the minimisers are the same as in Theorem 1. $\square$
 
-In the edge version, a vertex of degree three spoils many more pairs, and this is why the proof is so much shorter.
+In the edge version every pair that contains a vertex of degree three or more is bad, and this is why the proof is so much shorter.
 
 ## 10. The maximum: known results and a formal check
 
@@ -352,10 +352,10 @@ $$
 E(M)=\sum_{t\ge0}P(M>t),\qquad E(M^2)=\sum_{t\ge0}(2t+1)\,P(M>t),
 $$
 and Lean also proves that they converge. That this agrees with the usual definition of the variance is a standard fact, and it is not part of the formal proof.
-Lemma 4 appears in Lean as a computation with these series, not with the random times $T_k$. The second Lean file, the audit, states the results again
+Lemma 4 appears in Lean as a computation with these series, not with the random times $T_k$. The second Lean file, the audit, states Theorems 1, 2 and 3 and a consequence of Proposition 6 again
 without the definitions of the first file.
 
-**Not checked by Lean:** the orders $n\le3$, the intermediate steps of the worked example and the table in Section 3, the statements about large $n$ and about the star in Section 10, all results of
+**Not checked by Lean:** the orders $n\le3$, the shorter proof for even $n\ge6$ in Section 6 and its bound $(n+2)(n-4)/12$, the bound $n/(n-1)^2+2n/(n-2)^2$ in Section 9 (Lean proves the weaker bound that Theorem 2 needs), the intermediate steps of the worked example and the table in Section 3, the statements about large $n$ and about the star in Section 10, all results of
 exhaustive computation and simulation, and the credit to others. A small program that comes with this study confirms the table and tests the bounds on small and random graphs. A second program did the exhaustive
 computations for $4\le n\le9$.
 

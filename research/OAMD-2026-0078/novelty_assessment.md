@@ -17,7 +17,7 @@ We found no text that connects these results with the open problem.
 
 - The connection, and a direct proof of both parts, checked by Lean.
 - Theorem 1, the exact bound $\varphi(r)$ for every length $r=\|z\|$. We found it neither as a result nor as a question. It is elementary. An expert may find it routine or know it.
-- Corollary 3, a sharper form of the Dunkl–Williams inequality. It is the same bound in other variables. One of the two inequalities behind it is Maligranda's refinement of the Dunkl–Williams inequality (2006), which we know through [arXiv:1108.1470](https://arxiv.org/abs/1108.1470).
+- Corollary 3, whose second bound is a sharper form of the Dunkl–Williams inequality. It is the same bound in other variables. One of the two inequalities behind it is Maligranda's refinement of the Dunkl–Williams inequality (2006), which we know through [arXiv:1108.1470](https://arxiv.org/abs/1108.1470).
 
 ## The search and its limits
 

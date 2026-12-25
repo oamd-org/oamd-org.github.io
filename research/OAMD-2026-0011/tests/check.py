@@ -3,7 +3,7 @@
 Part 1 compares four descriptions of the finite-memory constant.
 Part 2 enumerates all paths and all copies of the sliding-sign chain with the optimal filter.
 Part 3 enumerates paths and copies of random three-state chains and tests the bound.
-Part 4 shows that the bound fails for a filtration that starts at time 1.
+Parts 4 and 5 show that the bound fails for a filtration that starts at time 1.
 """
 import random
 from fractions import Fraction as F
@@ -169,3 +169,14 @@ vx = sum(F(1, 2) * (z + z) ** 2 for z in (1, -1))
 vy = sum(F(1, 4) * (fresh + z) ** 2 for z in (1, -1) for fresh in (1, -1))
 assert (vx, vy) == (4, 2)
 print("   Var X =", vx, " Var Y =", vy, " ratio =", vx / vy, "> 1 + sqrt(1/2)")
+
+print("5. A chain on {1, -1} that changes its sign with probability d in each step, two terms")
+for d in (F(1, 10), F(1, 100)):
+    law, step, f, a = [F(1, 2)] * 2, [[1 - d, d], [d, 1 - d]], [F(1), F(-1)], 1 - 2 * d
+    vx, known = variances(law, step, f, 2)
+    # the same with Y1 drawn from the stationary law, and Y2 from the row of the state at time 1
+    vy = sum(law[y] * law[s] * step[s][z] * (f[y] + f[z]) ** 2 for y, s, z in product((0, 1), repeat=3))
+    assert (vx, vy) == (4 - 4 * d, 2) and vx / known == 1 / (1 - a + a * a)
+    assert (vx / vy - 1) ** 2 > F(1, 2) > (vx / known - 1) ** 2
+    print(f"   d = {d}: ratio {float(vx / vy):.4f} if the state at time 0 is ignored, "
+          f"{float(vx / known):.4f} if it is used")

@@ -9,7 +9,7 @@ def AuditS0 (τ : ℝ → ℝ) : Prop :=
   τ 0 = 0 ∧ (∀ s t, 0 ≤ s → s ≤ t → τ s ≤ τ t) ∧ ConvexOn ℝ {t | 0 ≤ t} τ ∧
     ∃ τ' : ℝ → ℝ, (∀ t, 0 ≤ t → HasDerivWithinAt τ (τ' t) {t | 0 ≤ t} t) ∧ ConcaveOn ℝ {t | 0 ≤ t} τ'
 
-/-- The set `A` of the paper: the six distances of four distinct points of a metric space that satisfies (5).
+/-- The set over which the four suprema run: the six distances of four distinct points of a metric space that satisfy (Q).
 Order: `d(y,q), d(y,p), d(z,q), d(z,p), d(q,p), d(y,z)`. -/
 def AuditA : Set (Fin 6 → ℝ) :=
   {x | (∀ i, 0 < x i) ∧ ∃ (Q : Type) (_ : MetricSpace Q) (y z q p : Q),
@@ -74,7 +74,7 @@ theorem audit_quadruple_constants :
     refine exists_congr fun τ => and_congr audit_s0 (and_congr Iff.rfl ?_)
     exact Set.ext_iff.mp (audit_set fun x => (τ (x 0) - τ (x 1) - τ (x 2) + τ (x 3)) / (τ (x 4) + τ (x 5))) r
 
-/-- The quadruple inequality (5) passes from `d` to `d^a` for `0 < a ≤ 1`, for each labelled quadruple. -/
+/-- The quadruple inequality (Q) passes from `d` to `d^a` for `0 < a ≤ 1`, for each labelled quadruple. -/
 theorem audit_power_metric {Q : Type*} [MetricSpace Q] (y z q p : Q)
     (h : dist y q ^ 2 - dist y p ^ 2 - dist z q ^ 2 + dist z p ^ 2 ≤ 2 * dist q p * dist y z) (a : ℝ) (h0 : 0 < a)
     (h1 : a ≤ 1) :

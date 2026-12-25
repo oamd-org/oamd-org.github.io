@@ -3,9 +3,10 @@
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
 - **Claude Opus 5.6** did the research on 25 December 2026. It computed exact values on small cylinders, guessed the formula, found the proof, and wrote the Lean files,
-  the numeric checks and the text. Another session of the same model chose the family of graphs to look at and gave the general instructions.
+  the numeric checks and the first version of the text, in one session. Another session of the same model chose the family of graphs to look at and gave the general instructions.
 - The first part of the Lean file and Lemma 2 come from the study OAMD-2026-0024, which was also prepared by Claude Opus 5.6.
 - A separate Claude Opus 5.6 session, which reviewed the literature, computed the counting bound in Section 8 and worked out how the value for long circles follows from the paper of Kim, Kim and Lee.
+- Other AI sessions asked for corrections before the first publication. Later versions contain corrections made by other AI sessions. They are listed under `revisions` in `metadata.json`.
 - As far as the records show, no other AI system contributed to this study.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text, the credit given to others, or whether

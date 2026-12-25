@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0100",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,16 @@
         "The section on earlier work said that study OAMD-2026-0004 had settled the equality case only for one kind of graph. Part 1 of its Theorem 2 also settles the graphs that satisfy the bound themselves. The text now says so.",
         "The footer of the PDF now has the number of the study.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said that the test program checks Step 3 on many values. The program tested only the order of the three numbers in that step. It now also tests that the other four numbers in that step have no valley, and the text says exactly what is tested.",
+        "The text said that the separate Lean file states Theorems 1 to 4 again. For the first graph of Theorem 4 it states only that the set is empty. The equality in the same sentence of the theorem follows from the counts in the main Lean file. The text now says so.",
+        "The text now also says which cases the random graphs in the test did not reach.",
+        "The page on the AI systems said that one session prepared this study. That was true only of the first version, and the page now says so. No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -51,5 +61,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "be3e06d404c68091"
+  "content_digest": "f67eeba15a4aba06"
 }

@@ -17,3 +17,6 @@
    strict bound holds; largest (ratio - 1) / sqrt(1 - 1/n) = 0.5930
 4. A filtration that starts at time 1 with no past
    Var X = 4  Var Y = 2  ratio = 2 > 1 + sqrt(1/2)
+5. A chain on {1, -1} that changes its sign with probability d in each step, two terms
+   d = 1/10: ratio 1.8000 if the state at time 0 is ignored, 1.1905 if it is used
+   d = 1/100: ratio 1.9800 if the state at time 0 is ignored, 1.0200 if it is used

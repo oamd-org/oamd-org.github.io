@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0043",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -21,14 +21,27 @@
         "The section on Lean now says that the optimum for d = 2 is checked in the files of an earlier study and not here.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The one-line result, the summary and Section 1 did not say that bursts are cyclic: a burst may run past the last reading and continue with the first. Section 2, all proofs and the Lean statements count readings in this way. Without this condition the claim that equal strengths always give a worst error above 1/k is false. All these places now have the condition.",
+        "Section 2 has a new example that shows this. It has seven readings in the plane and bursts of three. Every burst that stays inside the list has error exactly 1/2, which is 1/k for this case. A numerical check of the example is new too.",
+        "The size of the extra damage for b = 1 holds for fixed d and k when the bursts get longer and longer. The headline formula and Section 1 left this out, and the summary said only that bursts are long. Now all three say it.",
+        "The text on earlier work now says that the bursts in Kalra's paper do not run past the end of the list, while Singh counts positions cyclically, as this note does.",
+        "The proof of Theorems 1 and 2 used in Step 2 that a certain number is not negative, but gave the reason only in Step 3. The reason now stands in Step 2. The proof of Theorem 4 now says why a constant stays bounded.",
+        "The table of Lean statements left out conditions of Theorem 3, namely that d is at least 2 and r at most n/2, and in the case of one extra reading that d, k and L are at least 2. It now has them.",
+        "No theorem and no Lean file changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
   "title": "The price of equal strength under burst erasures",
   "field": "Signal processing",
-  "one_line": "For equal-norm Parseval frames of kL+b vectors in dimension d, 1 ≤ b < min(k,d), losing L consecutive readings costs worst-case error above 1/k.",
-  "summary": "A sensor sends kL+b readings of a d-dimensional signal, and a burst replaces L in a row by zeros. If strengths may differ and b < d ≤ L, a good Parseval frame keeps the worst error at 1/k. We prove that with equal strengths it always exceeds 1/k when 1 ≤ b < min(k,d). Lean checks this with an explicit gap. For b = 1 and long bursts, a written proof finds the smallest possible excess to leading order, which shrinks like 1/n³. The question is our own.",
+  "one_line": "For equal-norm Parseval frames of kL+b vectors in dimension d, 1 ≤ b < min(k,d), losing L cyclically consecutive readings costs worst-case error above 1/k.",
+  "summary": "A sensor sends kL+b readings of a d-dimensional signal. A burst replaces L in a row by zeros, where the first reading counts as following the last. If strengths may differ and b < d ≤ L, a good Parseval frame keeps the worst error at 1/k. With equal strengths it always exceeds 1/k when 1 ≤ b < min(k,d). Lean checks this with an explicit gap. For b = 1, fixed d and k, and L → ∞, a written proof finds the smallest possible excess to leading order.",
   "topics": [
     "frames",
     "burst-erasures",
@@ -56,5 +69,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "6b175cddf73034c9"
+  "content_digest": "aec4508204363408"
 }

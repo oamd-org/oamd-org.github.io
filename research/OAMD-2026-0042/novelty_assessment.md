@@ -47,7 +47,8 @@ only version 1. We read the paper.
   p = 1 in the block condition of Lemma 5.1 of the source, for every angle between 0 and 90 degrees.
 - A short direct proof of the upper bound, checked in Lean.
 - The same number is best in the triangle inequality (3) for sums, Theorem 5.1 of the source, and in the operator norm
-  bound, for p = 1 and equal angles. For some other norms, such as the trace norm, a smaller coefficient is enough. This
+  bound, for p = 1 and equal angles, if one coefficient has to work for sums of every number of matrices of every size. For
+  some other norms, such as the trace norm, a smaller coefficient is enough. This
   part is a written proof only.
 - For orders 1 ≤ p ≤ 2 the same number is also smaller than the earlier public value.
 
@@ -56,7 +57,7 @@ The proofs are short and use standard tools.
 ## What this note does not settle
 
 - The best coefficient for every p > 1.
-- The best constant in inequality (3) of the source for a fixed number of matrices, for instance one, also for p = 1.
+- The best constant in inequality (3) of the source for fewer matrices than Step 7 uses, for instance one, also for p = 1.
 
 ## The search and its limits
 

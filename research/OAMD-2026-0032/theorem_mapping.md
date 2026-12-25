@@ -8,7 +8,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | Set form (UF) of universal freeness, and its agreement with the arrangement form (Section 1) | [UnivFree.UF](lean/Main.lean#L34) (line 34), [UnivFree.universallyFree_iff](lean/Main.lean#L403) (line 403) |
 | Condition (T) (Section 2.2) | [UnivFree.Ultra](lean/Main.lean#L39) (line 39) |
 | Lemma 1 (distributivity) | [UnivFree.lcm_gcd_distrib](lean/Main.lean#L45) (line 45), [UnivFree.lcm_finset_gcd](lean/Main.lean#L66) (line 66) |
-| Lemma 2 (chains) | [UnivFree.chain](lean/Main.lean#L155) (line 155) |
+| Lemma 2 (chains), the direction from (T) to divisibility | [UnivFree.chain](lean/Main.lean#L155) (line 155) |
 | Theorem 1, (UF) implies (T) | [UnivFree.ultra_of_uf](lean/Main.lean#L127) (line 127) |
 | Theorem 1, (T) implies (UF) | [UnivFree.uf_of_ultra](lean/Main.lean#L163) (line 163) |
 | Theorem 1 for the arrangement definition | [UnivFree.universallyFree_iff_triples](lean/Main.lean#L418) (line 418) |
@@ -18,8 +18,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | Fibre graph and its edges (Section 4.4) | [UnivFree.FibreAdj](lean/Main.lean#L446) (line 446) |
 | Universal Markov basis in the fibre-graph form of Lemma 3 | [UnivFree.Markov](lean/Main.lean#L452) (line 452) |
 | Lemma 4 (pieces of degree N) | [UnivFree.arith](lean/Main.lean#L582) (line 582), [UnivFree.iterate_piece](lean/Main.lean#L622) (line 622), [UnivFree.claimY](lean/Main.lean#L660) (line 660) |
-| Lemma 5(1) and the projection argument for Case 1 | [UnivFree.proj](lean/Main.lean#L731) (line 731), [UnivFree.inside](lean/Main.lean#L741) (line 741), [UnivFree.graver_markov_aux](lean/Main.lean#L900) (line 900) |
-| Lemma 5(2) and Case 2 of the inclusion Gr_A ⊆ M_A | [UnivFree.cross_case](lean/Main.lean#L814) (line 814) |
+| Lemma 5(1) (a step inside the proof, not a separate Lean statement) and the projection argument for Case 1 | [UnivFree.proj](lean/Main.lean#L731) (line 731), [UnivFree.inside](lean/Main.lean#L741) (line 741), [UnivFree.graver_markov_aux](lean/Main.lean#L900) (line 900) |
+| Lemma 5(2) (a step inside the proof, not a separate Lean statement) and Case 2 of the inclusion Gr_A ⊆ M_A | [UnivFree.cross_case](lean/Main.lean#L814) (line 814) |
 | Gr_A ⊆ M_A for universally free A (Theorem A) | [UnivFree.graver_markov_aux](lean/Main.lean#L900) (line 900) |
 | M_A ⊆ Gr_A for every A (Section 4.6) | [UnivFree.markov_graver](lean/Main.lean#L971) (line 971) |
 | Theorem A, Gr_A = M_A, fibre-graph form | [UnivFree.graver_iff_markov](lean/Main.lean#L1057) (line 1057) |
@@ -30,6 +30,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## What Lean does not check
 
+- The converse direction of Lemma 2, from divisibility at every centre to (T). No later proof uses it.
 - Lemma 3: that the fibre-graph condition `Markov` describes the universal Markov basis, the union of all minimal binomial generating sets of the toric ideal. The Lean theorem `graver_iff_markov` is about the fibre-graph form.
 - Lemma 5(3), the description of the Graver basis as Gr_B ∪ Gr_C ∪ {cross binomials of degree lcm A}, and the count 170 in Section 3.
 - The statement on initial ideals and the equality U_A = C_A in Theorem A.

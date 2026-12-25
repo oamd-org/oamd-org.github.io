@@ -1,6 +1,6 @@
 # The random-order bound for permanents is not the best row-by-row bound
 
-**Verified note** · Matrix inequalities · OAMD-2026-0069 · version 2 · 2026-12-25
+**Verified note** · Matrix inequalities · OAMD-2026-0069 · version 3 · 2026-12-25
 
 The permanent of a nonnegative matrix is hard to compute, so one bounds it by a product of one number per row. In December 2026 T. Nguyen asked whether the numbers from a random-order entropy argument are the smallest possible. No: for rows (1,t,t) with 0 < t ≤ 1/20 an explicit rule gives less. This part follows quickly from a theorem of MacMahon. A written proof, not checked by Lean, covers all rows: only rows with at most two nonzero entries, or equal nonzero entries, allow no improvement.
 
@@ -16,6 +16,14 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- Section 2 called the random-order bound R a row factor, but gave it no value at a row of zeros. The value there is now set to 0. No proof uses this case.
+- The page on the Lean proof gave a wrong reason why a term with p_j = 0 in the formula for Lambda is 0. The reason is the factor p_j itself, not the rule of Lean for division by zero.
+- The text version of the paper now says at the top that it is AI-generated and that no human has reviewed it. The PDF already said so. Two printing errors in the PDF are repaired.
+- The page on the AI systems said that one session prepared this edition. That is true for the first version only, and the page now says so.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - A later check found that the bound for permanents behind Theorem 1 follows in a few lines from a classical theorem, MacMahon's Master Theorem, and that this gives a slightly smaller value on a longer range of t. Section 4 now says this and gives the argument. The study is now a note and no longer a candidate discovery. What may be new is Theorem 3, which Lean does not check.
@@ -24,4 +32,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The record of the search now names the later searches.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v1/research/OAMD-2026-0069)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v2/research/OAMD-2026-0069), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0069-v1/research/OAMD-2026-0069)

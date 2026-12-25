@@ -24,3 +24,4 @@ m=100: lower 0.00017207421, upper 0.0001720819, relative gap 4.47e-05
 m=1000: lower 1.733183e-06, upper 1.7331838e-06, relative gap 4.88e-07
 largest relative gap for 16 <= m <= 60: 1.233e-03 at m=20
 kappa = 1.7345718448225926 at w = 0.3237608332074675
+W = 0.2 for m = 2, 0.3 for m = 3 to 14, 0.2955 for m = 15: exact check passed

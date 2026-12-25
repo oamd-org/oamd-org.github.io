@@ -2,7 +2,7 @@
 
 *For t ≥ 3 the bound 1 can be replaced by 1/2, and six permutations reach 1/2 for t = 3*
 
-**Summary.** In 1965 Bollobás proved an inequality for pairs of finite sets that is now a standard tool. J. O'Neill and J. Verstraëte generalised it in 2021 from pairs to tuples, with a parameter $t$. The case $t=2$ contains the old inequality, and there the bound 1 is reached. The authors had no example that reaches it for any $t>2$, and asked whether their inequality is tight in general. It is not. For every $t\ge3$ the sum is at most $1/2$, and it tends to 0 when the number of indices grows. The value $1/2$ is reached for $t=3$, by the six permutations of $1,2,3$. The bound and this example are checked in Lean. That no other example reaches $1/2$ has a written proof only.
+**Summary.** In 1965 Bollobás proved an inequality for pairs of finite sets that is now a standard tool. J. O'Neill and J. Verstraëte generalised it in 2021 from pairs to tuples, with a parameter $t$. The case $t=2$ contains the old inequality, and there the bound 1 is reached. The authors had no example that reaches it for any $t>2$, and asked whether their inequality is tight in general. It is not. For every $t\ge3$ the sum is at most $1/2$, and it tends to 0 when the number of indices grows. The value $1/2$ is reached for $t=3$, by the six permutations of $1,2,3$. The bound and this example are checked in Lean. That no other example with $t\ge3$ reaches $1/2$ has a written proof only.
 
 ## 1. The question
 
@@ -40,11 +40,11 @@ And in the concluding remarks (Section 4, p. 11):
 
 $$\Sigma\le\frac{m}{(m-1)^2+2}\le\frac12.\qquad(2)$$
 
-So (1) is not tight for any $t\ge3$, not even approximately, and $\Sigma$ tends to 0 when $m$ grows. For $m\ge4$ the sum is less than $1/2$; since $m\ge t$, this includes every case with $t\ge4$.
+So (1) is not tight for any $t\ge3$, not even approximately, and $\Sigma$ tends to 0 when $m$ grows. For $t\ge3$ and $m\ge4$ the sum is less than $1/2$; since $m\ge t$, this includes every case with $t\ge4$.
 
 **Theorem B.** Let $k$, $t$, $m$, $\varphi$ and the sets be as in Theorem A, so $t\ge3$. The sum is equal to $1/2$ exactly when $k=t=m=3$ and the sets come from the six permutations as in the small case above. In detail: there are six different points $x_{abc}$, one for each order $(a,b,c)$ of $1,2,3$, such that $A_{1,a}(\varphi)$, $A_{2,b}(\varphi)$ and $A_{3,c}(\varphi)$ consist of the points with $a$ in first, $b$ in second and $c$ in third place.
 
-So $1/2$ is the best constant in the first open case $t=k=3$. That (1) is never an equality for $t\ge3$ is the easy part of the answer: it follows in a few lines from the proof in the source, as the end of Section 4 shows. The contribution of this study is the bound (2), its decay in $m$, and the exact constant $1/2$ for $t=k=3$. Lean checks Theorem A, that the six permutations give exactly $1/2$, and that the value $1/2$ forces $t=m=3$. That $k=3$ and that there is no other example has only the written proof in Section 5.
+So $1/2$ is the best constant in the first open case $t=k=3$. That (1) is never an equality for $t\ge3$ is the easy part of the answer: it follows in a few lines from the proof in the source, as the end of Section 4 shows. The contribution of this study is the bound (2), its decay in $m$, and the exact constant $1/2$ for $t=k=3$. Lean checks Theorem A, that the six permutations give exactly $1/2$, and that for $t\ge3$ the value $1/2$ forces $t=m=3$. That $k=3$ in this case, and that no other example with $t\ge3$ has this value, has only the written proof in Section 5.
 
 ## 3. Example
 
@@ -113,17 +113,17 @@ Let $\Sigma=1/2$. By (2), $m=3$, and so $t=3$. As in Step 0 we first look at the
 
 The file `lean/Main.lean` proves the following in Lean 4 with Mathlib:
 
-- the first inequality in (2) for all $k\ge t\ge3$, all $m\ge t$ and all surjective $\varphi$ (`tupleSum_le`), the bound $1/2$ (`tupleSum_le_half`), and $\Sigma<1/2$ for $m\ge4$ (`tupleSum_lt_half`);
+- for all $k\ge t\ge3$, all $m\ge t$ and all surjective $\varphi$: the first inequality in (2) (`tupleSum_le`), the bound $1/2$ (`tupleSum_le_half`), and $\Sigma<1/2$ if also $m\ge4$ (`tupleSum_lt_half`);
 - that for $t\ge3$ the value $\Sigma=1/2$ implies $t=m=3$ (`eq_half_only`);
 - that the six permutations form a Bollobás $(3,3)$-tuple with $\Sigma=1/2$ (`perms_tuple`, `perms_sum`).
 
 The LYM inequality and Sperner's bound are proved in the same file. `lean/Audit.lean` states the bound, the comparison of the bound with $1/2$, and the example again with notions of Mathlib only.
 
-**Written proof only, not checked in Lean:** the rest of Theorem B. This means that $k=3$ when $\Sigma=1/2$, and that the six permutations are the only example with this value. The short argument at the end of Section 4 is not in Lean either; its conclusion $\Sigma<1$ also follows from Theorem A. The numbers in Section 3 for the seventh card and for one point per sequence come from the program `tests/check.py`, which uses exact fractions. The program also counts the 360 orderings at the end of Section 4, and it compares the sum with (2) for several hundred random examples. These are tests and not proofs.
+**Written proof only, not checked in Lean:** the rest of Theorem B. This means that for $t\ge3$ the value $\Sigma=1/2$ forces $k=3$, and that the six permutations are the only example with $t\ge3$ and this value. The short argument at the end of Section 4 is not in Lean either; its conclusion $\Sigma<1$ also follows from Theorem A. The numbers in Section 3 for the seventh card and for one point per sequence come from the program `tests/check.py`, which uses exact fractions. The program also counts the 360 orderings at the end of Section 4, and it compares the sum with (2) for several hundred random examples. These are tests and not proofs.
 
 ## 7. Prior work and credit
 
-- **O'Neill and Verstraëte [1]** introduced Bollobás $(k,t)$-tuples, proved (1), showed that it is tight for $t=2$, and asked the question. The reduction to $k=t$ in Step 0 is theirs. They prove (1) by counting permutations of the ground set, and that equality fails for $t\ge3$ follows easily from this proof (end of Section 4). The remark on open cases is the same in the arXiv version 2 and in the journal.
+- **O'Neill and Verstraëte [1]** introduced Bollobás $(k,t)$-tuples, proved (1), showed that it is tight for $t=2$, and asked the question. The reduction to $k=t$ in Step 0 is theirs. They prove (1) by counting permutations of the ground set, and that equality fails for $t\ge3$ follows easily from this proof (end of Section 4). The remark on open cases is the same in the arXiv version 2 and in the journal. The question is older: the first arXiv version, of 3 December 2018, already has the inequality (Theorem 4) and this remark (p. 15). On the last page of slides of 12 March 2019 O'Neill lists as an open problem "Show that the Bollobás type Inequality is tight in any case where $t\ge3$."
 - **Bollobás [2]** proved the case $k=t=2$. For $t\ge3$ one can read off from (i) and (ii) that the sets $P$ and $R$ for the different indices $a$ satisfy the hypothesis of that inequality.
 - **Lubell [4], Meshalkin [5], Yamamoto [6]** and **Sperner [8]** found the classical results on antichains, the LYM inequality and Sperner's theorem, that do most of the work here.
 - **Yue [3], [7]** studies other inequalities of this kind. The second paper refutes a conjecture of Hegedüs and Frankl on a different notion of tuples. In these two papers we found no statement on whether (1) is tight for $t\ge3$.
@@ -134,7 +134,7 @@ We found no earlier answer to the question. Novelty is not established. The sear
 
 The proof is short and uses only classical tools. An expert would probably call it routine once the question is taken up.
 
-The bound $m/((m-1)^2+2)$ is reached only for $t=m=3$: for $m\ge4$ the number $s$ in Step 3 is at least 3, and then (5) is strict. This has a written proof only. For $k=t=m$ the maximum is the sum for the $t!$ permutations of $1,\dots,t$, which is $1/1401400$ for $t=4$. Indeed, each of the $t$ sets $S_j(x)$ of a full point then has exactly one element, every permutation must occur, and further points only make blocks larger. This has a written proof only, too. For $m>t$ we do not know the true maximum. For $t=3$ and $k\ge4$ the sum is always less than $1/2$; for $m=3$ this rests on the written part of Theorem B, not on Lean. We do not know the best constant there. We also do not give new bounds for the covering numbers of hypergraphs that the paper studies.
+Let $t\ge3$, as in Theorems A and B. The bound $m/((m-1)^2+2)$ is reached only for $t=m=3$: for $m\ge4$ the number $s$ in Step 3 is at least 3, and then (5) is strict. This has a written proof only. For $k=t=m$ the maximum is the sum for the $t!$ permutations of $1,\dots,t$, which is $1/1401400$ for $t=4$. Indeed, each of the $t$ sets $S_j(x)$ of a full point then has exactly one element, every permutation must occur, and further points only make blocks larger. This has a written proof only, too. For $m>t$ we do not know the true maximum. For $t=3$ and $k\ge4$ the sum is always less than $1/2$; for $m=3$ this rests on the written part of Theorem B, not on Lean. We do not know the best constant there. We also do not give new bounds for the covering numbers of hypergraphs that the paper studies.
 
 We used version 2 of [1] on arXiv, dated 7 June 2020 there, and the journal version.
 

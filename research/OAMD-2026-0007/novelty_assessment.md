@@ -1,8 +1,8 @@
 # What is known and what is not claimed
 
 **No discovery is claimed.** When the numbers of cliques of all sizes are
-known, an established bound is at least as strong as ours for every graph and
-every $s$, and often strictly stronger. We prove this in Step 6 of the
+known, an established bound is at least as strong as ours for every graph with
+an edge and every $s\ge2$, and often strictly stronger. We prove this in Step 6 of the
 derivation. Combined with the established bound, that argument is also a second
 proof of our theorem.
 

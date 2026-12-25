@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0024, version 4\hfill GRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0024, version 5\hfill GRAPH THEORY\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\medskip\pagebreak[2]{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
@@ -33,7 +33,7 @@ neighbour, that neighbour turns black. The zero forcing number is the smallest n
 vertices that turns the whole graph black. In October 2026 Abiad, Flagg, Ghasemi Nezhad and
 Zeijlemaker asked for this number when the graph is a power of a rectangular grid, and conjectured a
 simple formula. As printed, it fails for grids with more rows than columns. Others recorded the smallest such case
-within two weeks. We prove the corrected conjecture: the formula holds for all remaining grids. For grids with at most three rows it was known before, the main part by J. Budnitz [7] in December 2026. We also find
+within two weeks. We prove the corrected conjecture: the formula holds for all remaining grids. For grids with at most three rows it was known before, the main part by J. Budnitz [7] in December 2026. For $b\ge4$ rows and $\ell\ge b$ columns it follows from known theorems for all but the $b-3$ largest exponents $k<\ell$ (Section 10). We also find
 the number for all larger powers.
 
 
@@ -369,19 +369,19 @@ statement about star-shaped trees, was proved by trureturing [4]. We do not trea
 \item Applying a polynomial of degree $k$ to a matrix of the original graph, so as to obtain a matrix for the $k$-th power, is the method of Section 4 of [1]. The source credits the
 idea to earlier work on independent sets in graph powers.
 \end{itemize}
-\textbf{What we add} is the lower bound for $k\ge2$ and all grids with at least four rows and four columns. Part of it follows quickly from known results, although we found no place that says so.
+\textbf{What we add} is the lower bound for grids with $b\ge4$ rows, $\ell\ge b$ columns and $\ell-b+3\le k<\ell$. These are the $b-3$ largest values of $k$. For smaller $k\ge2$ the bound follows from known theorems, as the first item shows, although we found no place that says so.
 
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item The zero forcing number is at least the pathwidth [6, Lemma 4.20 and the text before it, credited there to Aazami and to Barioli et al.]. The pathwidth is at least the smallest number of outside neighbours of a set of $m$ vertices, for
 each $m$ [5, Theorem 2.2]. In a grid the sets with fewest neighbours are known and nested [5, Theorem 2.5, credited there to Moghadam and to Bollob\'as and
-Leader]. Together these facts give a lower bound for $Z$ of each power. We computed it for $2\le b\le14$, $b\le\ell\le33$ and $k<\ell$. It equals $bk$ exactly when $b\le3$ or $k\le\ell-b+2$.
+Leader]. Applying this $k$ times shows that the same sets have the fewest outside neighbours in the $k$-th power. Together these facts give a lower bound for $Z$ of each power. For $b\le\ell$ and $k<\ell$ it equals $bk$ exactly when $k\le\ell-b+2$. So this part of Theorem 1 is a consequence of known theorems. To see it for $b\ge2$ and $k\le\ell-b+1$, take all vertices $(r,t)$ with $r+t\le b-2$. This is one of the nested sets, and its outside neighbours in the power are the $bk$ vertices with $b-1\le r+t\le b-2+k$. For $b\ge3$ and $k=\ell-b+2$ take the vertices with $r+t\le b-3$ and the vertex $(b-2,0)$. For larger $k$ a similar count over all nested sets gives less than $bk$. The pathwidth is then smaller than $bk$ too [5, Corollary 2.4], so no argument through the pathwidth can work. We also computed the bound for $2\le b\le14$, $b\le\ell\le33$ and $k<\ell$.
 \item Theorem 20 and Remark 21 of [1], applied to a grid with weights, appear to give the bound for $k\le\ell-b+1$. We have no general proof of this. It was checked for $b\le5$ and $\ell\le7$.
 \end{itemize}
-For $b\ge4$ neither route reaches the largest values of $k$, those with $\ell-b+3\le k<\ell$, as far as we computed. The first missing case is $b=\ell=4$ and $k=3$, where the first route gives $11$ and the truth is $12$.
+For $b\ge4$ the first route does not reach the largest values of $k$, those with $\ell-b+3\le k<\ell$, and we know no proof by the second route for them. The first missing case is $b=\ell=4$ and $k=3$, where the first route gives $11$ and the truth is $12$.
 
-We found no earlier proof of the corrected conjecture for $k\ge2$ and grids with at least four rows and four columns. Novelty is not established.
+We found no earlier proof of the corrected conjecture for $b\ge4$ and $\ell-b+3\le k<\ell$. Novelty is not established.
 
-\textbf{What a specialist would find routine.} The upper bounds, Lemma 1, and the lower bound in the ranges just named. The part that may be new is the matrix for the remaining cases: the
+\textbf{What a specialist would find routine.} The upper bounds, Lemma 1, and the lower bound for $b\le\ell$ and $k\le\ell-b+2$. The part that may be new is the matrix for the remaining cases: the
 use of moment functionals that vanish beyond a given degree, and the two choices of $F$.
 
 

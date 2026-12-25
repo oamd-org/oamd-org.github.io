@@ -1,7 +1,11 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus 5.6, the same model
 that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
+`revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
+re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
@@ -9,7 +13,7 @@ This session first proved all claims itself, then checked every proof in the tex
 
 ## Earlier work
 
-This session found no earlier statement of the exact range, but two papers that are closer than those cited before: one from 2016 uses the same method for positive parameters, and one from 2024 contains the same bound in another form. Both are now credited. It also noticed that the study settles the case α = −1 completely, which the text now says. Two papers from 1978 and 1979 could not be read. The study is a note.
+This session found no earlier statement of the exact range, but two papers that are closer than those cited before: one from 2016 uses the same method for positive parameters, and one from 2024 contains the same bound in another form. Both are now credited. It also noticed that the study settles the case α = −1 completely, which the text now says. Two papers from 1978 and 1979 could not be read. The study is a note. For version 3 it confirmed a missing credit to a paper of Kazantsev (2018) and asked for one to our own study OAMD-2026-0027. It had missed both before.
 
 ## Independent re-derivation
 

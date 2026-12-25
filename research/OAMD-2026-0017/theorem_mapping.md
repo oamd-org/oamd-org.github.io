@@ -6,7 +6,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 |---|---|
 | The farthest distance M(r), the set of quotients and the constant (Section 1) | [OAMD.CircularDW.circMax](lean/Main.lean#L22) (line 22), [OAMD.CircularDW.quotients](lean/Main.lean#L27) (line 27), [OAMD.CircularDW.DWC](lean/Main.lean#L33) (line 33) |
 | The supremum over rotations is a maximum | [OAMD.CircularDW.circMax_attained](lean/Main.lean#L432) (line 432) |
-| In every complex normed space the quotients are at most 4, so the supremum makes sense | [OAMD.CircularDW.quotients_bdd](lean/Main.lean#L648) (line 648) |
+| In every complex normed space the quotients are bounded above, so the supremum makes sense (the proof uses the bound 4) | [OAMD.CircularDW.quotients_bdd](lean/Main.lean#L648) (line 648) |
 | Complex ℓ₁ⁿ and its norm | [OAMD.CircularDW.L1](lean/Main.lean#L37) (line 37), [OAMD.CircularDW.norm_L1_two](lean/Main.lean#L400) (line 400), [OAMD.CircularDW.norm_L1_three](lean/Main.lean#L537) (line 537) |
 | The number d and the equation 2d² + d − 2 = 0 | [OAMD.CircularDW.d](lean/Main.lean#L111) (line 111), [OAMD.CircularDW.d_eq](lean/Main.lean#L113) (line 113) |
 | Lower bound, with the pair that attains it (Section 4) | [OAMD.CircularDW.val_mem](lean/Main.lean#L457) (line 457) |

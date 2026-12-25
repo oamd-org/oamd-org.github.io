@@ -84,6 +84,7 @@ def claim_y(C, N):
     return True
 
 random.seed(2026)
+sets, circuit_sets = set(), set()  # the samples contain repetitions; these count the different sets
 pool = [d for d in range(2, 421) if all(p in (2, 3, 5, 7) for p in range(2, d + 1)
         if d % p == 0 and all(p % q for q in range(2, p)))]
 stats = {True: 0, False: 0}
@@ -93,15 +94,15 @@ while tested < 600:
     A = sorted(random.sample(pool, n)); g = gcd(A); A = [a // g for a in A]
     if len(set(A)) < n or not minimal(A):
         continue
-    tested += 1
+    tested += 1; sets.add(tuple(A))
     uf = universally_free(A)
     vals = [uf, triple(A), gluing(A)]
     if n <= 4 and lcm(*A) <= 3000:
-        vals.append(circuits_in_markov(A)); markov_tested += 1
+        vals.append(circuits_in_markov(A)); markov_tested += 1; circuit_sets.add(tuple(A))
     assert len(set(vals)) == 1, (A, vals)
     stats[uf] += 1
-print("random sample: %d minimal sets (n = 3..5), %d universally free, %d not; all conditions agree"
-      " (circuit test run on %d of them)" % (tested, stats[True], stats[False], markov_tested))
+print("random sample: %d runs on minimal sets (n = 3..5), %d universally free, %d not; all conditions agree"
+      " (circuit test in %d of the runs)" % (tested, stats[True], stats[False], markov_tested))
 
 # Second sample, in the unique form a_i = f_i * prod_{j != i} d_j, which gives many universally free sets.
 primes = [2, 3, 5, 7, 11, 13]
@@ -116,15 +117,16 @@ while tested < 300:
     A = sorted(f[i] * math.prod(d[j] for j in range(n) if j != i) for i in range(n))
     if len(set(A)) < n or not minimal(A):
         continue
-    tested += 1
+    tested += 1; sets.add(tuple(A))
     uf = universally_free(A)
     vals = [uf, triple(A), gluing(A)]
     if lcm(*A) <= 3000:
-        vals.append(circuits_in_markov(A)); markov_tested += 1
+        vals.append(circuits_in_markov(A)); markov_tested += 1; circuit_sets.add(tuple(A))
     assert len(set(vals)) == 1, (A, vals)
     stats[uf] += 1
-print("unique-form sample: %d minimal sets (n = 3, 4), %d universally free, %d not; all conditions agree"
-      " (circuit test run on %d of them)" % (tested, stats[True], stats[False], markov_tested))
+print("unique-form sample: %d runs on minimal sets (n = 3, 4), %d universally free, %d not; all conditions agree"
+      " (circuit test in %d of the runs)" % (tested, stats[True], stats[False], markov_tested))
+print("both samples together: %d different sets, %d of them with the circuit test" % (len(sets), len(circuit_sets)))
 
 # Embedding dimension four: condition (a) [c_i = gcd(A minus a_i)] together with "every pairwise lcm is a
 # Betti degree" (the half of (d) that the proof uses) should force universal freeness.
@@ -140,6 +142,7 @@ def lcms_are_betti(A):
     return all(len(components(factorizations(lcm(x, y), A))) >= 2 for x, y in itertools.combinations(A, 2))
 
 hits = [0, 0]
+hit_sets = set()
 tested = 0
 while tested < 400:
     d = random.sample(primes, 4)
@@ -153,12 +156,13 @@ while tested < 400:
     if cond_a(A):
         hits[0] += 1
         if lcms_are_betti(A):
-            hits[1] += 1
+            hits[1] += 1; hit_sets.add(tuple(A))
             assert universally_free(A), A
-print("n = 4: %d sets tested, %d satisfy (a), %d of these have every pairwise lcm a Betti degree; all those are "
-      "universally free" % (tested, hits[0], hits[1]))
+print("n = 4: %d runs, %d satisfy (a), %d of these (%d different sets) have every pairwise lcm a Betti degree; all "
+      "those are universally free" % (tested, hits[0], hits[1], len(hit_sets)))
 
 ok = 0
+by_size = {2: 0, 3: 0, 4: 0}
 while ok < 150:
     n = random.choice([2, 3, 3, 4])
     C = sorted(random.sample(pool, n)); g = gcd(C); C = [c // g for c in C]
@@ -168,8 +172,9 @@ while ok < 150:
     if math.prod(N // c for c in C) > 60000:
         continue
     assert claim_y(C, N), (C, N)
-    ok += 1
-print("Lemma 4: holds on %d random universally free sets" % ok)
+    ok += 1; by_size[n] += 1
+print("Lemma 4: holds in %d random runs on universally free sets (%d with two elements, %d with three, %d with four)"
+      % (ok, by_size[2], by_size[3], by_size[4]))
 
 A = [390, 546, 770, 1155]
 F = factorizations(30030, A)

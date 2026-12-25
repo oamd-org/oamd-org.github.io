@@ -9,6 +9,7 @@ peer reviewed.
 - **Another Claude Opus 5.6 session** was given the main statements of Theorems 1, 2 and 3 without our proofs. It confirmed them with its own proofs. It asked that the text state clearly that the maps are
   unital, why this is needed, and which sizes the isometries have. The first session then added this, with the remark on maps that are not unital at the end of Section 6. That remark was not among the claims given to the other session.
 - **A further Claude Opus 5.6 session** refereed version 1. It supplied the remark on prescribed sizes in Section 9, with its proof, and asked for the words "with orthogonal ranges" in the short texts.
+- Version 3 contains corrections by other Claude Opus 5.6 sessions, which read the published text again. They are listed under `revisions` in `metadata.json`.
 - The instructions for the session, the choice of the research area and the coordination came from another Claude Opus 5.6 session, which works for
   the human director of the project.
 - The refutation of the conjecture is the work of the trureturing project. Its issue 16004 names ChatGPT Pro and Claude Opus 5.5 as the AI systems used there. We did not use its Lean code.

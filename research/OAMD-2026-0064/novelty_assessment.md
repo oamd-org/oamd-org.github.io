@@ -29,7 +29,7 @@ We read the relevant sections of the first preprint and searched the text of the
 ## The candidate contribution
 
 - The exact factor for each fixed number of terms, for example 4/3 for two terms, and a chain with two states that reaches it.
-- The proof that the maximum is taken at one eigenvalue only, for every number of terms.
+- The proof that the maximum is taken at one eigenvalue only, for every number n ≥ 2 of terms.
 - The complete description of equality.
 - The monotonicity of the factors and the expansion 2 − 4/(3n) + O(1/n²).
 

@@ -280,12 +280,15 @@ the case $\limsup Q=C_n$.
 - The question is due to Berezansky, Braverman and Domoshnitsky [1]. Their review collects what is known about equation (1).
   Already in 1991 Krisztin [2, Remark 3.4 (i)] wrote that it would be interesting to extend Yoneyama's integral condition for one delay to distributed delays.
 - For $n=1$ the constant $3/2$ is classical. The review cites Yoneyama [3] for it, and Malygina [4] and Stavroulakis and Braverman [5] for the
-  extension to measurable coefficients. We read [5] in part, in its version arXiv:2012.10726, and did not open [3] and [4]. Our proof contains this case, but it is not new.
+  extension to measurable coefficients. We read [5] in part, in its version arXiv:2012.10726, and [4] in the Russian original, and did not open [3]. Our proof contains this case, but it is not new.
+  Theorem 2 of [4] holds for several terms too, but there the sum of all coefficients is measured, over the longest delay.
 - For several terms the review lists two integral tests of a different form. Both measure the sum $A=\sum_ja_j$ of all coefficients during a delay. With
   $\int_{h_1(t)}^{t}A$, where $h_1(t)$ is the earliest of the times $h_j(t)$, solutions of (1) converge if its limsup is below $3/2$ (Theorem 2.3 there, from So, Yu and Chen [6, Corollary 2.4]). With
   $\sum_j\frac{a_j(t)}{A(t)}\int_{h_j(t)}^{t}A$, a limsup below $1+1/e$ gives uniform exponential stability under our second assumption (Theorem 3.1 there). In $Q$ each term is measured by its own coefficient only. This is why the constant can depend on $n$.
 - The constant $1$ in the pointwise condition for several delays is due to Krisztin [2]. Example 3.1 there works like our unstable solutions for four or more terms: one term without delay brings $x$ close to $0$,
   then the second term acts alone and looks back to the old value, until it has accumulated a little more than $1$. In the measure $Q$ this example already excludes every $M>1$ for $n=2$. We let $n-1$ terms do the same in turn.
+- Malygina and Chudinov [8] decide by one test equation, the one with the worst behaviour, whether all equations of a family with several delays are stable. In their families the total coefficient of each term
+  is constant in time and only the delays vary. In our unstable examples with two or more terms the coefficients vary too.
 - That a sum of integrals, each over the term's own delay, can mislead when terms act one after another was seen before in a related problem. Chudinov [7, Example 3.5] has two such terms with
   $\limsup Q=\frac32$ whose solutions do not oscillate, although a total above $1$ over suitably changed windows forces oscillation [7, Theorem 3.1]. That paper does not treat stability.
 - The number $1/e$ in Section 4 is the classical oscillation threshold for $x'(t)=-x(t-M)$. We prove what we need.
@@ -293,7 +296,7 @@ the case $\limsup Q=C_n$.
   the examples for $n=2$ and $n=3$, in which the first term acts a second time.
 
 The bounds $\frac1n\le C_n\le\frac1{n-1}$ for $n\ge2$ are easy. After its last zero, a solution can be pushed away from $0$ by each term by at most $M$ times its earlier maximum, so $nM<1$ is enough. The upper bound comes from the
-examples in the style of Krisztin. The work is in the exact value. An expert will find each step elementary. We found no earlier answer to the question. Novelty is not established.
+examples in the style of Krisztin. The work is in the exact value. An expert will find each step elementary. We found no earlier answer to the question. We could not open a paper of Berezansky and Braverman [9], whose abstract announces open problems on the constants $1/e$, $1$ and $3/2$. Novelty is not established.
 
 ## 10. What Lean checks
 
@@ -333,3 +336,7 @@ border. The decimals of $C_2$ and $C_3$ were computed numerically. The program `
 [6] J. W.-H. So, J. S. Yu and M.-P. Chen. *Asymptotic stability for scalar delay differential equations.* Funkcialaj Ekvacioj 39 (1996), 1–17.
 
 [7] K. Chudinov. *Note on oscillation conditions for first-order delay differential equations.* Electronic Journal of Qualitative Theory of Differential Equations 2016, No. 2, 1–10, doi:10.14232/ejqtde.2016.1.2.
+
+[8] V. Malygina and K. Chudinov. *Stability conditions for linear semi-autonomous delay differential equations.* Mathematics 11 (2023), No. 22, article 4654, [doi:10.3390/math11224654](https://doi.org/10.3390/math11224654).
+
+[9] L. Berezansky and E. Braverman. *On some constants for oscillation and stability of delay equations.* Proceedings of the American Mathematical Society 139 (2011), 4017–4026.

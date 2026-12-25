@@ -26,7 +26,8 @@ This example has a separating edge, so it also contradicts one direction
 of a published conjecture on tight saturated hypergraphs. The companion
 study OAMD-2026-0010 treats that conjecture.
 
-**Theorem.** Fix the order $h>r$ of $H$. Put $s=r+1$, choose the
+**Theorem.** Fix the order $h>r$ of $H$, where $r\ge4$ and $H$ is a connected simple
+$r$-uniform hypergraph without degree-one vertices. Put $s=r+1$, choose the
 unique $d$ with $2^{d-1}\le r<2^d$, and write $p=2^{d-2}$. Such a $d$ exists uniquely since powers of two increase strictly without bound. Define
 $$
 T=ds-\delta,\qquad
@@ -209,7 +210,10 @@ The motivating question concerns tightness in Cooper, Desai and Sahay,
 Electronic Journal of Linear Algebra 40 (2024), Conjecture 1.36.
 The split test refines the crossing count and the embedding in that work, as noted above. For ordinary graphs the crossing argument is older: Tuza (1989, Proposition 2(b)) used it to show that a connected graph without a bridge has only connected saturated hosts. For cut edges see Bahmanian and Šajna, Theorem 3.24. For compatible
 partitions see Herrmann and Moulton, Section 3, and Huber et al.,
-Theorem 4.2. Park (Proposition 2.8) gives the minimum length
+Theorem 4.2. The tree is also a case of a more general theorem of Cunningham, Cheng, and Fleiner and Jordán.
+It describes all minimum cuts of a hypergraph by a tree-like hypergraph, and our splits are minimum cuts.
+We know it through Chekuri and Xu (Section 4.6). It counts neither types nor sizes, so it gives neither
+the threshold nor the maximum. Park (Proposition 2.8) gives the minimum length
 of a complete partition of $r$. For $h\ge ds$ the weights on our single
 joining edge are exactly the parts produced by O'Shea (Algorithm 2.8,
 arXiv version), up to order.
@@ -220,8 +224,7 @@ The accompanying Lean module verifies the threshold, attainment and
 universal bound. A host budget means an order at most that budget.
 No assertion is made that every larger exact order is possible.
 The tree argument is in prose. Lean uses the counting identities.
-Earlier AI reviews predate the final literature comparison.
-Priority remains uncertain. Proof replay addresses the formal statements only.
+Priority remains uncertain. Lean checks the formal statements only.
 
 ## Prior constructions and the extremal question
 
@@ -282,6 +285,7 @@ feasible order. Priority remains uncertain.
 - M. A. Bahmanian and M. Šajna, Connection and separation in hypergraphs, Theory and Applications of Graphs 2(2) (2015), Article 5. We cite Theorem 3.24 of the arXiv version, arXiv:1504.04274.
 - S. Herrmann and V. Moulton, Computing the blocks of a quasi-median graph, Discrete Applied Mathematics 179 (2014), 129–138, arXiv:1206.6135.
 - K. T. Huber, V. Moulton, C. Semple and T. Wu, Representing partitions on trees, SIAM Journal on Discrete Mathematics 28(3) (2014), 1152–1172. We cite Theorem 4.2 of the arXiv version, arXiv:1405.2225v1.
+- C. Chekuri and C. Xu, Computing minimum cuts in hypergraphs, preprint, 2016, [arXiv:1607.08682](https://arxiv.org/abs/1607.08682). We cite Section 4.6 of version 3 (2017). It builds on three papers that we did not open: W. H. Cunningham, Decomposition of submodular functions, Combinatorica 3 (1983), 53–68; E. Cheng, Edge-augmentation of hypergraphs, Mathematical Programming 84 (1999), 443–465; T. Fleiner and T. Jordán, Coverings and structure of crossing families, Mathematical Programming 84 (1999), 505–518.
 - S. Park, Complete partitions, The Fibonacci Quarterly 36 (1998), 354–360.
 - E. O'Shea, M-partitions: optimal partitions of weight for one scale pan, Discrete Mathematics 289 (2004), 81–93. We cite Algorithm 2.8 of the arXiv version, arXiv:math/0311230.
 - Z. Tuza, C4-saturated graphs of minimum size, Acta Universitatis Carolinae. Mathematica et Physica 30(2) (1989), 161–167, [dml.cz/dmlcz/701810](http://dml.cz/dmlcz/701810).

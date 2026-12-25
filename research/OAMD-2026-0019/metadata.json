@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0019",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -17,6 +17,16 @@
       "date": "2026-12-25",
       "changes": [
         "The conditions on the degrees that imply our lower bound were credited to Guo, Wang, Cai and Li. That paper quotes them from an earlier one by Liu, Meng and Tian. The text now names Liu, Meng and Tian first. We did not open their paper.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Three sentences left out a condition and were false as worded. The summary of the paper did not say that a host must have at least one edge. Without an edge, two or more vertices that are too few for an edge would already be a host in separate pieces. In the list of what Lean checks, one item now says that the least order concerns disconnected hosts, and another that the pattern must be connected. The theorem, its lemmas and the Lean statements always had these conditions.",
+        "The worked example credited the theorem with more than it says. That no smaller disconnected host exists for this pattern follows from Lemma 2, and the statements on orders 16 and 17 are about connected patterns. The text now says so.",
+        "The text now says that the file with the restated theorems, Audit.lean, covers the value 2h−2s only for edges of four or more vertices. For edges of three vertices it is proved in Main.lean only.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -54,5 +64,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "27bbf11952e394a9"
+  "content_digest": "24b9b2daf6671dd7"
 }

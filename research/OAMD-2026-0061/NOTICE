@@ -34,6 +34,6 @@ https://github.com/leanprover-community/ProofWidgets4/blob/b73b2425e20b658d63cd5
 
 PDF typesetting uses embedded Computer Modern Type 1 subsets from AMSFonts,
 copyright (c) 1997, 2009 American Mathematical Society, SIL Open Font License 1.1.
-Embedded faces: CMBX10, CMBX12, CMEX10, CMMI10, CMMI8, CMR10, CMR6, CMR8, CMSS10, CMSSBX10, CMSY10, CMSY8, CMTI10, CMTI12, CMTT10
+Embedded faces: CMBX10, CMBX12, CMEX10, CMMI10, CMMI12, CMMI8, CMR10, CMR12, CMR6, CMR8, CMSS10, CMSSBX10, CMSY10, CMSY8, CMTI10, CMTI12, CMTT10
 
 No toolchain, font or upstream library is redistributed here.

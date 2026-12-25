@@ -35,19 +35,19 @@
 </thead>
 <tbody>
 <tr>
-<td>Theorem 1: some burst and some signal have error above 1/k</td>
+<td>Theorem 1: for 1 ≤ b &lt; min(k, d), some cyclic burst and some signal have error above 1/k</td>
 <td><a href="lean.html#L961">OAMD.BurstGap.strict</a> (line 961), restated in <a href="audit.html#L34">Audit.strict</a> (line 34)</td>
 </tr>
 <tr>
-<td>Theorem 2: explicit gap</td>
+<td>Theorem 2: explicit gap, under the same conditions</td>
 <td><a href="lean.html#L889">OAMD.BurstGap.explicit_gap</a> (line 889), restated in <a href="audit.html#L51">Audit.explicit_gap</a> (line 51)</td>
 </tr>
 <tr>
-<td>Theorem 3: the bound by the planar value, for r ≥ 2 with rL ≡ ±1 modulo n</td>
+<td>Theorem 3: the bound by the planar value, for d ≥ 2 and 2 ≤ r ≤ n/2 with rL ≡ ±1 modulo n</td>
 <td><a href="lean.html#L1032">OAMD.BurstGap.dimension_free</a> (line 1032), restated in <a href="audit.html#L91">Audit.planar_floor</a> (line 91)</td>
 </tr>
 <tr>
-<td>Theorem 3: the case n = kL+1, and that the value is larger than 1/k</td>
+<td>Theorem 3: the case n = kL+1 with d, k, L ≥ 2, and that the value is larger than 1/k</td>
 <td><a href="lean.html#L1134">OAMD.BurstGap.one_extra</a> (line 1134), restated in <a href="audit.html#L70">Audit.one_extra</a> (line 70)</td>
 </tr>
 <tr>
@@ -110,7 +110,8 @@
 </table></div>
 <h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
 <ul>
-<li>A frame is a function on the natural numbers with period n. All vectors have the same length, and
+<li>A frame is a function on the natural numbers with period n, so a burst may run past the end of the list and continue
+at its start. All vectors have the same length, and
 the Parseval condition is that the squares of the n readings of any signal x add up to the square of the length of x.</li>
 <li>Theorem 1 is stated with a burst start j &lt; n and a signal x. A strict inequality forces x ≠ 0.</li>
 <li>Theorems 2 and 3 hold for every number E such that each burst error is at most E, that is, for every E with
@@ -123,7 +124,7 @@ the hypotheses of Theorem 1 can be satisfied.</li>
 <ul>
 <li>That the largest eigenvalue of a positive semidefinite matrix W is the smallest E with W ≤ E·I, and that the two
 forms of the Parseval condition are the same. Both are standard.</li>
-<li>The remark on b = k in Section 2, the worked example, and Section 4.</li>
+<li>The two examples at the end of Section 2 (b = k, and bursts that stay inside the list), the worked example, and Section 4.</li>
 <li>The last paragraph of Section 7, on common factors and on L = 1 and L = n−1.</li>
 <li>Theorem 4 and Theorem 5. They are written proofs. <code>tests/check.<wbr>py</code> compares their formulas with
 direct computation for selected sizes, which is not a proof.</li>

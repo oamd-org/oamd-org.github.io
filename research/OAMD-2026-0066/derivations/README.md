@@ -34,7 +34,7 @@ $$
 $$
 The upper bound comes from a pair of vectors that uses only two of the $n$ coordinates. The paper does not
 say whether either bound is sharp, and the exact value is not on its list of open problems. Our earlier study [2]
-found $L(\ell_1^2)=\frac12+\frac1\pi$ and named the case $n\ge3$ among its limits. This study settles that case. On the
+found $L(\ell_1^2)=\frac12+\frac1\pi$ and did not determine the value for $n\ge3$. This study does, and the present version of [2] refers to it. On the
 other side of the scale, [1] shows that $U(\ell_1^n)=2$ for $n\ge2$.
 
 ## 2. The theorem
@@ -72,7 +72,8 @@ value $U(\ell_\infty^n)=1+\frac n\pi\sin\frac\pi n$ from Theorem 7.3 of [1], whe
 $$
 L(\ell_1^n)=\frac{2\,U(\ell_\infty^n)}{n^2\left(1-\cos\frac\pi n\right)} .
 $$
-This is only a comparison of the two formulas.
+The reason is that one pair attains both values. Up to the order of the coordinates, the pair in (a) is the one used for Theorem 7.3 in [1]. For this pair
+$\sin\frac\pi{2n}\,\|x+e^{it}y\|_1$ equals $\|x+e^{it}y\|_\infty$ if $n$ is odd, and it equals $\|x+e^{i(t+\pi/n)}y\|_\infty$ if $n$ is even. We do not know why the same pair is extremal in both problems.
 
 ## 3. A worked example: $n=3$
 
@@ -206,8 +207,8 @@ which gives the limit and the expansion. $\square$
 
 ## 7. What Lean checks
 
-The Lean 4 proof covers part (a) in full, for every $n\ge1$: $V_n$ is the smallest element of the set of quotients $Q(x,y)$ of complex $\ell_1^n$. This contains the lower bound for all pairs and the fact that the
-pair in (a) attains it. Lean also checks $V_2=\frac12+\frac1\pi$, $V_3<\frac12+\frac1\pi$ and $V_{n+1}\le V_n$.
+The Lean 4 proof covers part (a) in full, for every $n\ge1$: $V_n$ is the smallest element of the set of quotients $Q(x,y)$ of complex $\ell_1^n$. This contains the lower bound for all pairs and the fact that
+some pair attains it. A second statement says that the pair in (a) attains it. Lean also checks $V_2=\frac12+\frac1\pi$, $V_3<\frac12+\frac1\pi$ and $V_{n+1}\le V_n$.
 
 The following is written only:
 

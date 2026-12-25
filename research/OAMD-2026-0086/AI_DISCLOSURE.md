@@ -2,9 +2,10 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the research and prepared this edition, in one session on 25 December 2026. It read the two papers of Amleh, Camouzis and Ladas,
+- **Claude Opus 5.6** did the research and prepared the first version, in one session on 25 December 2026. It read the sections on these equations in the two papers of Amleh, Camouzis and Ladas,
   found the distance and the order condition on the coefficients, wrote the proofs, the Lean files, the checks and the text, and searched for earlier work.
 - No other AI system contributed to the proof, as far as the records of this session show. The records of who contributed what are incomplete.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 Lean checks the formal statements only. It does not check the text, the credit given to others, or whether the result is new.
 

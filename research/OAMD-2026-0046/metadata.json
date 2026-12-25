@@ -1,13 +1,28 @@
 {
   "id": "OAMD-2026-0046",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "One sentence on earlier work was false. It said that x, z and w are unchanged each time a sequence returns to the region R. If z = 0 or x = w, a sequence can also meet R with other values of z and w: (5, 2, 0, 3) reaches (5, 4, 2, 5) after 8 steps. The text and the page on earlier work now say what the source shows. The proof does not use the false sentence.",
+        "The subtitle of the paper said that there is no independent fourth quantity on one region. We show this only for continuous quantities, and the subtitle now says so. The text now also says that part (c) covers only quantities that are continuous on the whole space, while the source and Zixuan He allow others.",
+        "The summary said that the abstract of Zixuan He gives the value of the third quantity on the key region. It gives it only inside this region, and the summary now says so.",
+        "An earlier paper by M. Csörnyei and M. Laczkovich, which the source names, was missing. The text now credits it.",
+        "Some statements on open sets left out the word nonempty or open. The four relations in Section 6 now say which state becomes which. The page on Lean now says that some comments in the Lean files are too strong.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "Conserved quantities of a fourth-order max recurrence",
   "field": "Difference equations",
   "one_line": "Lean-checked closed formula for a third conserved quantity of a max recurrence (Zixuan He announced one earlier), and no independent continuous fourth on one region.",
-  "summary": "Each new term is the largest of the last three and zero, minus the one before them. Two conserved quantities were known; a 2023 paper left open a third. Zixuan He announced one in December 2026, with its value and continuity on the key region. Zenodo removed the record; we read its abstract. We add a closed formula, continuous everywhere, and the statement that on the region x₁ ≥ x₄ ≥ x₂ ≥ x₃ ≥ 0 no continuous conserved quantity is independent of the three. Elsewhere there can be four.",
+  "summary": "Each new term is the largest of the last three and zero, minus the one before them. Two conserved quantities were known; a 2023 paper left open a third. Zixuan He announced one in December 2026, with its value and continuity inside the key region. Zenodo removed the record; we read its abstract. We add a closed formula, continuous everywhere, and the statement that on the region x₁ ≥ x₄ ≥ x₂ ≥ x₃ ≥ 0 no continuous conserved quantity is independent of the three. Elsewhere there can be four.",
   "topics": [
     "difference-equations",
     "max-type-equations",
@@ -46,5 +61,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "111e97bbdf735f9a"
+  "content_digest": "23a315500c29da82"
 }

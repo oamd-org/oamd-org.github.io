@@ -1,6 +1,6 @@
 # What is known and what may be new
 
-**Status.** Candidate discovery. We found no earlier proof of the parts called new below. Novelty is not established.
+**Status.** Verified note. The main result, that the three bounds are sharp for α ≤ −2 and not sharp where they are defined between −1 and 0, follows quickly from known theorems. Two smaller results may be new: equality in (9) for −2 < α < −1 and 0 < |a₂| < 2, and the answer no to the question of Elin, Jacobzon and Tuneski for 1 < β ≤ 4/3. We found no earlier proof of these two. Novelty is not established.
 
 ## The questions
 
@@ -35,13 +35,15 @@
 ## The candidate contribution
 
 1. A Lean proof of Theorem 1 as a whole. We found no earlier statement for α = −2, but the case α ≤ −2 follows in a few lines from the theorem of Marx and Strohhäcker on starlike functions (the paper gives the argument).
-2. Equality in (9) for every possible |a₂| and every α < −1, including −2 < α < −1, where Theorem 1 does not help. This is Lemma 4. For −1 < α < 0 the inequality is never an equality.
+2. Equality in (9) for every possible |a₂| and every α < −1. For α ≤ −2 it follows quickly from Theorem 1. For −2 < α < −1 Theorem 1 does not help, and Lemma 4 is needed. For −1 < α < 0 the inequality is never an equality.
 3. The exact maximum of |γ₂| for every α ≤ 0. It shows that (15) is sharp for α ≤ −2 and is not sharp for −2 < α < 0, contrary to the general claim of 2013. It follows quickly from Theorem 1 and classical facts.
-4. The maxima in Theorem 4 (d). For Theorem 4 (a) the 2013 argument lacked the existence of extremal functions. For real α ≤ −2 this is again Theorem 1.
+4. The maxima in Theorem 4 (d). They follow quickly from the bound of 2013, the classical bound for starlike functions and a convexity argument. For Theorem 4 (a) the 2013 argument lacked the existence of extremal functions. For real α ≤ −2 this is again Theorem 1.
 5. The answer to the question of Elin, Jacobzon and Tuneski on Mocanu's line: no for 1 < β < 3/2. For β < 0 the answer is yes. We found no earlier statement of this, but the main step is a lemma of Ruscheweyh (1977) in another form, and it also follows at once from a theorem of Suffridge (1976) on prestarlike functions.
 
-An expert would find most single steps routine. Points 1 and 3, and the case β < 0 in point 5, are short consequences of classical theorems. In point 5 the case 4/3 < β < 3/2 needs only the classical inequality |a₃ − a₂²| ≤ 1 and a remark in the source. The cases
+An expert would find most single steps routine. Points 1, 3 and 4, the cases α ≤ −2 and −1 < α < 0 in point 2, and the case β < 0 in point 5 are short consequences of known theorems. We do not call these results new. For point 1 only the Lean proof is new. In point 5 the case 4/3 < β < 3/2 needs only the classical inequality |a₃ − a₂²| ≤ 1 and a remark in the source. The cases
 1 < β ≤ 4/3 need more.
+
+So the results that may be new are equality in (9) for −2 < α < −1 and 0 < |a₂| < 2, and the answer no for 1 < β < 3/2, above all for β ≤ 4/3. For |a₂| = 2 the Koebe function gives equality.
 
 ## Limits of the search
 
@@ -56,4 +58,5 @@ The search was automated and was made on 25 December 2026.
 - We did not read J. H. Choi, Y. C. Kim and T. Sugawa, [A general approach to the Fekete-Szegö problem](https://doi.org/10.2969/jmsj/05930707) (2007), the older papers by J. Szynal and by Z. Jakubowski and J. Kamiński on
   alpha-convex functions, or the 1974 paper of Miller, Mocanu and Reade on Bazilevič functions.
 - For α < 0 the functions 1/f are also called meromorphic |α|-convex. The literature check of OAMD-2026-0027 searched under this name and found no coefficient result for its question. We made no separate search.
+  One paper under this name is R. M. Ali and V. Ravichandran, [Classes of meromorphic α-convex functions](https://doi.org/10.11650/twjm/1500405962) (2010). Its Theorems 2.1 and 3.1 characterize the functions of the class, by an integral formula and by a subordination. Neither says which expressions J occur. Its coefficient bounds are for starlike functions, the case α = 0.
 - Work under other names, such as Briot–Bouquet differential equations, may have been missed.

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0054",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,18 @@
         "The case of CAT(0) spaces is now also credited to classical theorems of Gromov and Schoenberg.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only, and it says which sessions found the new argument.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The remark at the end of Section 5 said without a reason that the example with the constant 4 satisfies the inequality in every order of the points. The claim is true, and the remark now proves it. A program checks the formulas with exact fractions.",
+        "The two constants for the wider class divide by values of the function. Section 5 now proves that these are positive unless the function is zero everywhere. Lean does not check this, and the list of what Lean does not check now says so.",
+        "At four places, comments in the two Lean files used the formula number and the notation of the source without saying so. They now use the names of this study. No Lean statement and no Lean proof changed.",
+        "The page on earlier work called the list of papers that cite the first paper incomplete. A later session read the titles of all 57 entries on the list of Semantic Scholar and searched some of the papers in full text. It found no answer. The page now says so.",
+        "The statement on the AI systems said that one session prepared the edition. This is true for the first version only.",
+        "No theorem of this study changed."
       ]
     }
   ],
@@ -53,5 +65,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "241a292e2e45c2f3"
+  "content_digest": "a6931c540ce4bbdb"
 }

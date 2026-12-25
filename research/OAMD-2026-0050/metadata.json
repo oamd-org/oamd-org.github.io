@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0050",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,18 @@
         "The definition of the decay in Section 1 now says that solutions start at a time zero or later. The conditions of Theorem 1 only speak about these times, and without these words the first part of the theorem would not be true.",
         "Section 5 now says what happens at the times at which all coefficients are zero.",
         "The argument of the proof is the same, and no Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The last check in lean/Audit.lean, that the class of equations is not empty, left out that the coefficients and the delays are measurable. It now states this too. The theorem behind it, class_nonempty, always had it.",
+        "Section 9 said that we had not opened the paper of Malygina of 2023. We have now read it in the Russian original. Its theorem holds for several terms too, but it measures the sum of all coefficients over the longest delay, so it does not answer the question.",
+        "Section 9 now credits a paper of Malygina and Chudinov of 2023. It decides by one test equation whether a whole family of equations with several delays is stable.",
+        "We could not open a paper of Berezansky and Braverman of 2011 whose abstract announces open problems on related constants. The text now says so.",
+        "The statement on the AI systems now says that later versions contain corrections by other sessions.",
+        "No theorem and no proof changed."
       ]
     }
   ],
@@ -58,5 +70,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "c307590ffc40e66f"
+  "content_digest": "2cb9c196836ee419"
 }

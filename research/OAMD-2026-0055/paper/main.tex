@@ -16,9 +16,9 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0055, version 2\hfill ALGORITHMIC MECHANISM DESIGN\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0055, version 3\hfill ALGORITHMIC MECHANISM DESIGN\qquad \thepage}
 \makeatother
-\newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak\csname @afterheading\endcsname}
 
 \begin{document}
 {\LARGE\bfseries Drawing one resident at random: the exact loss\\[2pt] when only one of two facilities can be built\par}
@@ -65,9 +65,9 @@ The smallest of these values is $\rho(\tfrac12)=\tfrac27(2+\sqrt{11})\approx1.51
 
 The source calls Proposition 3 ``quite easy to observe''. Together with Theorem 1 it shows that the rule conjectured in the source is strategyproof with ratio $3/2$ in the general setting.
 
-\textbf{That some strategyproof rule has this ratio is not a new result of this study.} The source states only the bound $2$, but $3/2$ follows quickly from its Theorem 5.6, for another rule. Draw one of the $n_1+n_2$ pairs (agent, facility approved by this agent) uniformly at random, and build that facility at that agent's position. Now replace every agent who approves both facilities by two agents at the same place, one for each facility. This changes neither $W_1$ nor $W_2$, and the rule becomes random dictatorship without ties. So its ratio is $3/2$ by Theorem 5.6. Lying does not help. Let $M$ be the number of pairs of the other agents, and let $U\le M$ be the sum of the utilities that agent $i$ gets from these pairs. If $i$ approves one facility, the truth gives $\frac{1+U}{M+1}$, and no lie gives more. If $i$ approves both, the truth gives $\frac{2+U}{M+2}$. Naming only one gives at most $\frac{1+U}{M+1}$, which is not larger because $U\le M$. This rule is not the proportional rule of Conjecture 7.3, and it does not prove the conjecture. For some instances its expected welfare is larger than that of the proportional rule, and for others it is smaller.
+\textbf{That some strategyproof rule has this ratio is not a new result of this study.} The source states only the bound $2$, but $3/2$ follows quickly from its Theorem 5.6, for another rule. Draw one of the $n_1+n_2$ pairs (agent, facility approved by this agent) uniformly at random, and build that facility at that agent's position. Now replace every agent who approves both facilities by two agents at the same place, one for each facility. This changes neither $W_1$ nor $W_2$, and the rule becomes random dictatorship without ties. So its ratio is $3/2$ by Theorem 5.6. Lying does not help. Let $M$ be the number of pairs of the other agents, and let $U\le M$ be the sum of the utilities that agent $i$ gets from these pairs. If $i$ approves one facility, the truth gives $\frac{1+U}{M+1}$, and no lie gives more. If $i$ approves both, the truth gives $\frac{2+U}{M+2}$. Naming both from a false position gives at most the same. Naming only one gives at most $\frac{1+U}{M+1}$, which is not larger because $U\le M$. This rule is not the proportional rule of Conjecture 7.3, and it does not prove the conjecture. For some instances its expected welfare is larger than that of the proportional rule, and for others it is smaller. Take two agents at $0$ who want both facilities and one agent at $1$ who wants only facility $2$. Then the random pair gives $\frac95$ and the proportional rule gives $\frac53$. Now take two agents at $0$, one who wants only facility $1$ and one who wants both. Then the random pair gives $\frac53$ and the proportional rule gives $\frac{11}6$.
 
-\textbf{What ``optimal'' means here.} The number $3/2$ is the best possible only among random dictatorships. A strategyproof rule of a different kind might do better. The best ratio of all randomized strategyproof rules in the general setting is still open.
+\textbf{What ``optimal'' means here.} The number $3/2$ is the best possible only among random dictatorships. A strategyproof rule of a different kind might do better. The best ratio of all randomized strategyproof rules in the general setting is still open. It lies between $\frac{10}9$ and $\frac32$ (Section 11).
 
 \topic{3. A worked example}
 
@@ -110,7 +110,7 @@ So a rule has ratio at most $\rho$ if $nW\le\rho S_P$ holds for all these number
 
 \topic{5. Step 2: the upper bound for a fixed probability}
 
-Here $P$ is $p$ or $1-p$, so $q\le P\le1$, and $q\le\frac12$. Put $t=\sqrt{(5+q)/2}-1$. Then $2t^2+4t=3+q$ and $0<t<\frac23$, because $(5+q)/2\le\frac{11}4<\frac{25}9$. We have to show $S_P\ge t\,nW$.
+Here $P$ is $p$ or $1-p$, so $q\le P\le1$, and $q\le\frac12$. Put $t=\sqrt{(5+q)/2}-1$. Then $2t^2+4t=3+q$ and $0<t<\frac23$, because $1<\frac52\le\frac{5+q}2\le\frac{11}4<\frac{25}9$. We have to show $S_P\ge t\,nW$.
 
 Both sides are affine in $P$, so it is enough to treat $P=q$ and $P=1$. Write
 \[Z=\tfrac12(a_1-b_1)^2+\tfrac12c_1^2+\tfrac12(a_1+b_1+c_1-tW)^2 .\]
@@ -221,7 +221,7 @@ The Lean 4 file covers all finite sets of agents and all real positions in $[0,1
 
 \quad$\bullet$ Proposition 3 (\texttt{proportional\_strategyproof}).
 
-Written only: that $p=\frac12$ is the \emph{only} best probability, that the ratio for $p=\frac12$ is not attained, the remark on groups in Section 8, that $\rho(p)$ is largest at $p=0$ and $p=1$, with its value there, the worked example with $50$ agents, the remark on another rule in Section 2, and the comparison with the source. The program \texttt{tests/check.py} recomputes the example, tests the identities of Sections 5 and 7 at random rational points, and tries random instances and random lies.
+Written only: that $p=\frac12$ is the \emph{only} best probability, that the ratio for $p=\frac12$ is not attained, the remark on groups in Section 8, that $\rho(p)$ is largest at $p=0$ and $p=1$, with its value there, the worked example with $50$ agents, the remark on another rule in Section 2, and the comparison with the source. The program \texttt{tests/check.py} recomputes the examples of Sections 2 and 3, tests the identities of Sections 5 and 7 at random rational points, and tries random instances and random lies.
 
 \topic{10. Prior work and credit}
 
@@ -235,13 +235,17 @@ The model, the rules, the conjecture and the question about $p$-RD are due to De
 
 New, as far as we know, are the two upper bounds when some agents approve both facilities, and hence the exact values. Writing a distance as an average over thresholds is a standard tool, and the rest is an inequality between polynomials. An expert would find the proof elementary.
 
-Kanellopoulos and Voudouris [3] study the variant in which the facility must be built at one of the given candidate places. If one of $k$ possible facilities is built, the best ratio of a randomized strategyproof rule there is $k$. Fang, Fang, Liu and Li [4] let each agent divide one unit of approval between the facilities. We read the introduction of [3] and searched the full texts of [3] and [4]. Neither mentions the conjecture. Xu, Li, Liu and Zhou [5] cite [1]. \textbf{We could not open [5] and have not read it.} A search result describes it as a study of a different problem, in which both facilities are built on a discrete line. An automatic summary on Semantic Scholar speaks of cost, not welfare, and of ratios that seem to be $25/8$, $2$ and $3/2$. This fits that other problem, for which the best deterministic ratio for the largest cost is $2$ (arXiv:2109.04234), but we could not check it.
+Kanellopoulos and Voudouris [3] study the variant in which the facility must be built at one of the given candidate places. If one of $k$ possible facilities is built, the best ratio of a randomized strategyproof rule there is $k$. Fang, Fang, Liu and Li [4] let each agent divide one unit of approval between the facilities. A preliminary version of their paper, by Fang and Liu [6], appeared at the conference AAMAS in May 2024. We have read only its abstract. We read the introduction of [3] and searched the full texts of [3] and [4]. Neither mentions the conjecture. Xu, Li, Liu and Zhou [5] cite [1]. \textbf{We could not open [5] and have not read it.} A search result describes it as a study of a different problem, in which both facilities are built on a discrete line. An automatic summary on Semantic Scholar speaks of cost, not welfare, and of ratios that seem to be $25/8$, $2$ and $3/2$. This fits that other problem, for which the best deterministic ratio for the largest cost is $2$ (arXiv:2109.04234), but we could not check it.
 
 We found no earlier proof. Novelty is not established.
 
 \topic{11. Limits}
 
-\quad$\bullet$ $3/2$ is optimal only among random dictatorships. We prove no lower bound for other strategyproof rules, and the best randomized ratio in the general setting remains open. It is at most $3/2$, and at least $\frac{24}{23}\approx1.043$ by Theorem 3.6 of [4]. That theorem is about divided approval, but in its proof every agent wants exactly one facility and only positions are misreported, so the proof holds here too.
+\quad$\bullet$ $3/2$ is optimal only among random dictatorships. This study proves no lower bound for other strategyproof rules, and the best randomized ratio in the general setting remains open. It is at most $\frac32$, and it is at least $\frac{10}9\approx1.111$ by Theorem 1 of our later study [7].
+
+\quad$\bullet$ The best earlier published lower bound that we found is $\frac{24}{23}\approx1.043$, by Theorem 3.6 of [4]. That theorem is about divided approval, but in its proof every agent wants exactly one facility and only positions are misreported, so the proof holds here too. The abstract of the preliminary version [6] already states the bound $1.043$.
+
+\quad$\bullet$ \textbf{A correction that we have not read.} The journal published a correction to [4] in April 2026 (doi:10.1007/s10458-026-09746-8). We could not open it: the publisher's site did not answer, and the other records that we found give only its title. So we do not know what it corrects. We checked the proof of Theorem 3.6 in the manuscript and found no error, so $\frac{24}{23}$ should remain a valid lower bound. We cannot exclude that the correction states a larger one. The theorems of this study use nothing from [4].
 
 \quad$\bullet$ The theorems are about two facilities of which one is built, on an interval, with utility $1-|x_i-y|$. The source also discusses choosing $k$ of $m$ facilities. We do not.
 
@@ -257,9 +261,13 @@ We found no earlier proof. Novelty is not established.
 
 [3] P. Kanellopoulos, A. A. Voudouris. \emph{Truthful facility location with candidate locations and limited resources}. arXiv:2505.03391v1 (2025).
 
-[4] J. Fang, Q. Fang, W. Liu, M. Li. \emph{Heterogeneous facility location games with fractional preferences and limited resources}. Autonomous Agents and Multi-Agent Systems 39 (2025), article 41. doi:10.1007/s10458-025-09722-8. We used the accepted manuscript.
+[4] J. Fang, Q. Fang, W. Liu, M. Li. \emph{Heterogeneous facility location games with fractional preferences and limited resources}. Autonomous Agents and Multi-Agent Systems 39 (2025), article 41. doi:10.1007/s10458-025-09722-8. We used the accepted manuscript. Correction: volume 40 (2026), article 19, not read.
 
 [5] M. Xu, M. Li, Q. Liu, Y. Zhou. \emph{Randomized strategyproof mechanisms for two-facility heterogeneous location games}. Journal of Combinatorial Optimization 53 (2026), article 10. doi:10.1007/s10878-026-01507-3. Not read.
+
+[6] J. Fang, W. Liu. \emph{Facility location games with fractional preferences and limited resources}. Proceedings of the 23rd International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2024), 553--561. doi:10.65109/jccc4064. Preliminary version of [4]. Only the abstract was read.
+
+[7] OAMD. \emph{One of two facilities: every strategyproof random rule sometimes loses at least a tenth}. Study OAMD-2026-0099, 2026. AI-generated and not peer reviewed.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements listed in

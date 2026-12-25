@@ -32,7 +32,7 @@ $1$ and $3$ are both $6$. Equation (17) is unaffected, and our own proof does no
 
 ## What this note adds
 
-- the explicit worst-case value for every $n$ and $L$, with an elementary proof in one place
+- the explicit worst-case value for cyclic bursts and all $1\le L<n$, with an elementary proof in one place
 - the list of all optimal frames
 - the exact comparison with frames of unequal power when $n=kL+1$ with $k,L\ge2$
 - a formal proof of the value

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0064",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,17 @@
         "The equation for the number x₃ in Section 9 is stated in the text only and is not checked by Lean. The two lists of what Lean does not check left this out, and now name it.",
         "No theorem and no proof changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Part (c) of the theorem, on equality, left out a condition. Its equations hold at almost every state for the stationary law, which for a finite chain means at all states of positive mass. Read at every state, the printed statement was false. The Lean statement had the condition. The theorem and Step 6 of its proof now state it too.",
+        "The summary called the new factor smaller for every n. For n = 1 this is false, because both factors are 1. It now says n≥2, as the theorem does. The page on what may be new had the same gap. The summary also said \"a known past\" where a fully known past is needed.",
+        "The weather example and the chain with two states now say that they start in their stationary law, and the identity for two terms now says that it is for stationary reversible chains. Without a stationary start the numbers of the example would be different.",
+        "The reference list now names all the places in the cited texts that are used here. The statement on the AI systems now makes clear that one session prepared the first version only.",
+        "Apart from the added condition in Step 6, no proof changed. No Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -19,7 +30,7 @@
   "title": "The exact variance factor for tangent copies of a reversible Markov chain",
   "field": "Probability theory",
   "one_line": "For a stationary reversible Markov chain, a two-term sum has at most 4/3 times the variance of its tangent copies' sum; this is optimal.",
-  "summary": "Replace each of n terms of a stationary Markov chain by a fresh draw given the previous state. How much smaller can the variance of the sum become? For stationary processes with a known past the best factor is 1+√(1−1/n). For reversible chains, a common kind in simulation, we find the exact factor for every n. It is smaller, and a chain with two states reaches it. It is 4/3 for two terms and grows towards 2. The proof combines the spectral theorem with a one-variable maximum.",
+  "summary": "Replace each of n terms of a stationary Markov chain by a fresh draw given the previous state. How much smaller can the variance of the sum become? For stationary processes with a fully known past the best factor is 1+√(1−1/n). For reversible chains, a common kind in simulation, we find the exact factor for every n≥2. It is smaller, and a chain with two states reaches it. It is 4/3 for two terms and grows towards 2. The proof combines the spectral theorem with a one-variable maximum.",
   "topics": [
     "decoupling",
     "reversible-markov-chains",
@@ -48,5 +59,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "bc36d00d98846dce"
+  "content_digest": "668fb534b6e5d5a0"
 }

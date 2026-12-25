@@ -15,7 +15,8 @@ in a paper. We found no earlier statement of the results. Novelty is not establi
   2.3.7 (PDF pages 40, 46 and 47) show that it has the smallest mean-square error among cyclic frames when n is odd
   and L = (n−1)/2.
 - **D. Kalra**, [Complex equiangular cyclic frames and erasures](https://arxiv.org/abs/math/0602342) (2006).
-  Section 6 defines burst errors with the operator norm. Proposition 6.2 says that for equiangular cyclic frames the
+  Section 6 defines burst errors with the operator norm, for consecutive positions that do not run past the end of the
+  list. Proposition 6.2 says that for equiangular cyclic frames the
   norm does not depend on where the burst starts. There is no optimization over frames in that section.
 - **B. G. Bodmann and V. I. Paulsen**, [Frames, graphs and erasures](https://arxiv.org/abs/math/0406134) (2005), and
   **R. B. Holmes and V. I. Paulsen**, [Optimal frames for erasures](https://doi.org/10.1016/j.laa.2003.07.012) (2004).
@@ -27,12 +28,13 @@ in a paper. We found no earlier statement of the results. Novelty is not establi
 
 ## What this note adds
 
-- Theorem 1: with equal strengths the worst burst error exceeds 1/k for all 1 ≤ b < min(k, d). The proof is short.
+- Theorem 1: with equal strengths the worst error over all cyclic bursts exceeds 1/k for all 1 ≤ b < min(k, d). The proof
+  is short.
 - Theorem 2: an explicit but extremely small gap.
 - Theorem 3: the optimum in the plane is a lower bound in every dimension d ≥ 2.
-- Theorem 4: the exact leading order of the smallest possible excess for b = 1 in every dimension. We regard this as
-  the main content. It is a written proof only.
-- Theorem 5: for b = 2 and d = 3 the excess can be of order n⁻⁵ or less. It is a written proof only.
+- Theorem 4: the exact leading order of the smallest possible excess for b = 1, with d ≥ 2 and k ≥ 2 fixed and L → ∞. We
+  regard this as the main content. It is a written proof only.
+- Theorem 5: for b = 2, d = 3, fixed k ≥ 3 and even L → ∞ the excess can be of order n⁻⁵ or less. It is a written proof only.
 
 Harmonic frames, sine-quotient matrices, the Cauchy–Schwarz inequality for positive forms and Ky Fan's inequality are
 standard tools.

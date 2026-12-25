@@ -42,4 +42,6 @@ definition from the proof file.
 - The complete list of optimal frames in Step 6, apart from the equality condition on frequencies.
 - The worst error $(5+\sqrt5)/10$ for the five lines in order of angle. [The numeric check](tests/check.py) confirms it.
 - The value $1/k$ for unequal power in Step 7 and its construction. The numeric check confirms it for small cases.
+- The example in the section on limits, with bursts that stay inside the list. The numeric check confirms it.
+- For which lengths fixed but different weights can do better (section on limits), apart from the bound $E_*>1/k$ above.
 - Every statement about earlier work, including the second route to the theorem through the literature.

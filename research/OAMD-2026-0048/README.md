@@ -1,6 +1,6 @@
 # When is the Maclaurin inequality on the faces of a simplex an equality?
 
-**Verified note** · Extremal combinatorics · OAMD-2026-0048 · version 3 · 2026-12-25
+**Verified note** · Extremal combinatorics · OAMD-2026-0048 · version 4 · 2026-12-25
 
 Put nonnegative numbers on all faces of one dimension of a simplex. In December 2026 Snellman proved a sharp bound for a sum of products of these numbers, a step that Sós and Straus had called easy in 1982. Equal numbers reach the bound. The paper shows that no others do when the faces are corners, and leaves the other dimensions open. We show that no others do in any dimension, and add a term that measures part of the loss. The proof is short and follows the paper's induction. The result can also be deduced from published entropy inequalities.
 
@@ -16,6 +16,15 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 4, 2026-12-25**
+
+- Section 6 could be read as if equality in the bound on the shadow held for every family whose number of sets is binomial(r, k) times the k-th power of an integer. That is false: four pairs that all contain one fixed vertex are a counterexample. The source reports only that equality occurred exactly at these sizes. The text now says so and gives the counterexample. Theorem C was always right.
+- The introduction called the case of product weights a classical inequality of Maclaurin without its conditions. The numbers must not be negative, and the inequality is about their (k-1)-th powers. Both are now stated.
+- We said that we wrote our own Lean proof, but not that the definitions of the two sums have the same names and the same form as in the files of the source. The text now says so.
+- The text said that a program computes the table in Section 3 with exact fractions. The two bounds in that table are rounded floating-point numbers, and the text now says so.
+- The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.
+- No theorem and no Lean file changed.
+
 **Version 3, 2026-12-25**
 
 - The page on the use of AI said that we had no report of a blind check of Theorem C. There was one: the session that did not see our proofs confirmed Theorem C as well.
@@ -29,4 +38,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - The text called the equality cases "new" for faces larger than single corners, although this study claims no discovery and the result also follows from published inequalities. It now says only what this study adds.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v2/research/OAMD-2026-0048), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v1/research/OAMD-2026-0048)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v3/research/OAMD-2026-0048), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v2/research/OAMD-2026-0048), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0048-v1/research/OAMD-2026-0048)

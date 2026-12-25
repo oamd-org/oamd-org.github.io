@@ -1,6 +1,6 @@
 # The circular von Neumann–Jordan constant of the complex ℓₚ plane
 
-**Verified note** · Functional analysis · OAMD-2026-0034 · version 3 · 2026-12-25
+**Verified note** · Functional analysis · OAMD-2026-0034 · version 4 · 2026-12-25
 
 Fix vectors x, y in a complex normed space and average the squared length of x+ζy over all rotations ζ. In a Hilbert space this gives ‖x‖²+‖y‖². The circular von Neumann–Jordan constants are the extreme factors by which it can differ. Li, Zhao and Li asked whether their explicit number Bₚ is exact for pairs of complex numbers with the ℓₚ norm. It is: the largest factor for 2≤p<∞, the smallest for 1≤p≤2. This result is a short consequence of a classical rearrangement theorem.
 
@@ -15,6 +15,14 @@ Motivated by: [Li, Zhao and Li, arXiv:2611.29266v1, Section 11 (Open problems fo
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 4, 2026-12-25**
+
+- Section 1 defined the constants for every complex normed space and said that 1 lies between them. For the zero space this was false, because it has no quotient at all. The text now excludes this space. Theorem 1 was not affected.
+- Section 5 defines a modulus with an exponent q and did not say that q must be positive. The 1988 paper of Pavlović does. The text now says so, and it states the remark on what may have been meant for 0 < q ≤ p ≤ 2.
+- The summary and Section 2 now name the range of the result: all finite p ≥ 1.
+- The page on the AI systems said that one session prepared this edition. That was true only of the first version. Other AI sessions made the later corrections, and the page now says so.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25**
 
@@ -31,4 +39,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Some words suggested that a person had checked a calculation by hand. No person did. The one-line description no longer uses a name that it does not explain, and Section 9 now says what this study leaves open, not what is unknown.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v2/research/OAMD-2026-0034), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v3/research/OAMD-2026-0034), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v2/research/OAMD-2026-0034), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0034-v1/research/OAMD-2026-0034)

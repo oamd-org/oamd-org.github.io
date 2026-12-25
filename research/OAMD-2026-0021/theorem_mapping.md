@@ -38,4 +38,5 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The numbers of the worked example, and the leading minors quoted in Section 6, Step 3. The program `tests/check.py` recomputes the example and
   tests the quadratic form at random rational points. It does not compute the minors. Lean proves the lower bound with squares instead.
 - The remarks on where the formula comes from and on the frequency form of the certificate.
+- The short arguments in Sections 8 and 9: failure from rest from the known cycles, the eigenvalue 2q³ and the intervals of failing starts.
 - Everything said about earlier work, credit and novelty.

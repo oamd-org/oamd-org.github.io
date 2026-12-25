@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0072",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -13,14 +13,29 @@
         "The credit to Pavlović (1988) now names the remark that extends the theorem to exponents up to 2.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 8 now gives a missing credit: the two cases with the value H(p, q) are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). The summary on the web page and the page on earlier work say so too.",
+        "Proposition 2, the summary of the paper and the one-line description did not say that p is finite. The proofs need this condition, and it now stands there.",
+        "Section 9 counted the smallest value for p = 2, q at least 2 and three or more coordinates among the open cases. That was false: this value is 1.",
+        "The proof of Corollary 4 said that all pairs which attain the values in Theorem 1 have two vectors of equal length. This is false for p = 2. The proof needs it only for the two pairs named in Theorem 1, and the text now says that.",
+        "A remark in Section 5 called the length only a quasi-norm for all p up to 2. That was false for p from 1 to 2, where it is a norm.",
+        "Two small conditions were missing: the common factor in Section 1 must not be 0, and Corollary 3 needs a space with a nonzero vector, a positive q and an epsilon that is not negative.",
+        "The page on the Lean proof said that the lemmas mem_H and mem_K name the pairs with the extreme values. Their statements say only that some pair has the value. The list of what Lean does not check left out the remarks in Section 9 on more coordinates. Both are repaired.",
+        "The page on the AI systems said that one session prepared this edition. That is true for the first version only, and the page now says so.",
+        "Theorem 1, its proof and the Lean files did not change."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
   "title": "Circular means of any exponent in the complex ℓₚ plane",
   "field": "Functional analysis",
-  "one_line": "On the complex ℓₚ plane with ‖x‖²+‖y‖² fixed, one of two explicit pairs gives the largest (p≥2) or smallest (p≤2) mean of ‖x+eⁱᵗy‖^q, q>0.",
-  "summary": "Take vectors x and y of two complex numbers, with the ℓₚ norm. Rotate y through a full turn and average the q-th power of the length of x+y. How large or small is this if ‖x‖²+‖y‖² is fixed? For every q>0 we give the largest value if 2≤p<∞ and the smallest if 1≤p≤2. The pair (1,1), (1,−1) is extreme on one side of q=p, and (1,0), (1,0) on the other. The case q=2 was known, and the second pair's cases are known or standard. This is not a discovery.",
+  "one_line": "On the complex ℓₚ plane with ‖x‖²+‖y‖² fixed, one of two explicit pairs gives the largest (2≤p<∞) or smallest (1≤p≤2) mean of ‖x+eⁱᵗy‖^q, q>0.",
+  "summary": "Take vectors x, y of two complex numbers, with the ℓₚ norm. Rotate y through a full turn and average the q-th power of the length of x+y. How large or small is this for fixed ‖x‖²+‖y‖²? For every q>0 we give the largest value if 2≤p<∞ and the smallest if 1≤p≤2. The pair (1,1), (1,−1) is extreme on one side of q=p, and (1,0), (1,0) on the other. The second pair's cases and q=2 are known or standard; the first pair's follow quickly from a classical theorem on rearrangements.",
   "topics": [
     "banach-spaces",
     "geometric-constants",
@@ -47,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "26d4b73fb5adc1a4"
+  "content_digest": "141f55ea53744dde"
 }

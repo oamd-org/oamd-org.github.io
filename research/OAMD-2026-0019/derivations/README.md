@@ -4,8 +4,8 @@ AI-generated research · No human or peer review · Novelty not established
 
 **Summary.** A host hypergraph is saturated if it avoids a forbidden pattern but adding any
 missing edge creates one. We ask how many vertices a connected pattern needs before one of its
-saturated hosts can fall into separate pieces, when every vertex of the pattern lies in at
-least $D$ edges. For edges of size $r\ge4$ and $D\ge3$ the answer is the number of binary digits of
+saturated hosts with at least one edge can fall into separate pieces, when every vertex of the
+pattern lies in at least $D$ edges. For edges of size $r\ge4$ and $D\ge3$ the answer is the number of binary digits of
 $r$ times the least size of a complete block with degrees at least $D$. For certain $r$ exactly one vertex can
 be saved, at finitely many values of $D$, which we list. This is a note on a question of our own. It continues
 our study OAMD-2026-0003, which treats $D=2$, and much of the proof is taken from there. Parts of the
@@ -122,10 +122,10 @@ because $H$ is connected and has $17$ vertices. Let $x$ be a missing edge. It ha
 blocks. If it has two in each, send $e$ to $x$, with $B_1$ into $U$ and the other $11$ vertices
 of $H$ into $W$. If it has one vertex in $U$ and three in $W$, send $f$ to $x$, with $B_2$ into $U$
 and the rest into $W$. The remaining case is symmetric. All other edges of $H$ land inside
-blocks. So $G$ is a disconnected host of order $22=2\cdot17-2\cdot6$. The theorem says that no
-smaller disconnected host exists for this $H$, that no pattern of order $16$ with all degrees at
-least $5$ has a disconnected host, and that a finite $m(H)$ is at most $22$ for every such pattern of order
-$17$.
+blocks. So $G$ is a disconnected host of order $22=2\cdot17-2\cdot6$. Lemma 2 below shows that no
+smaller disconnected host exists for this $H$. In the notation there, $S_1=\{6\}$, $S_2=\{6,11\}$ and $S_3=\{11\}$.
+The theorem says that no connected pattern of order $16$ with all degrees at least $5$ has a disconnected host, and that a finite $m(H)$ is at most $22$ for every connected pattern of order
+$17$ with all degrees at least $5$.
 
 ## 4. Splits and the least order of a host
 
@@ -426,14 +426,15 @@ elementary. Novelty is not established.
 
 The Lean 4 proof covers the following statements. Exact names and lines are in the theorem table of this study.
 
-- Part (a) in full, for all $r\ge4$, $D\ge2$ and $h>r$: which orders occur, a pattern at each such order whose hosts have least order exactly
-  $2h-2s$, and the bound $2h-2s$ for all patterns with a disconnected host.
-- The case $3\le D\le r$, with the simple answer $h\ge d(r+1)$.
+- Part (a) in full, for all $r\ge4$, $D\ge2$ and $h>r$: which orders occur, a pattern at each such order whose disconnected hosts have least order exactly
+  $2h-2s$, and the bound $m(H)\le2h-2s$ for all connected patterns $H$ of order $h$ with all degrees at least $D$ that have a disconnected host.
+- The case $r\ge4$ and $3\le D\le r$ of part (a), with the simple answer $h\ge d(r+1)$.
 - Part (b), with the same three statements.
-- The formula $m(H)=h$ for a pattern with a vertex of degree one and $h>r$.
+- The formula $m(H)=h$ for a connected pattern with a vertex of degree one and $h>r\ge2$.
 - Lemma 1 and Lemma 5, and the values $T=17$ for $(r,D)=(4,5)$, $21$ for $(4,11)$, $109$ for $(16,15505)$ and $115$ for $(16,54265)$.
 
-The file `lean/Audit.lean` restates parts (a) and (b) and the formula in (d) from basic notions and derives them.
+The file `lean/Audit.lean` restates parts (a) and (b) and the formula in (d) from basic notions and derives them. The largest finite $m(H)$ is restated there for $r\ge4$ only.
+For $r=3$ it is proved in `lean/Main.lean`.
 
 The formal proof of the lower bound uses the same counts, but it works with a smallest set of separating edges that provides all types instead of all
 separating edges, and it does not speak of trees. For $D=2$ it reuses the proof of [2].

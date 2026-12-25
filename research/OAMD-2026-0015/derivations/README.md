@@ -416,7 +416,7 @@ For $q\ge5$ one can see directly that $G_q$ is not 2-Leray. As there are no face
 second homology is the kernel of a linear map from a space of dimension $T$ to one of dimension $E$. Its
 dimension is at least $T-E=q^8-3q^7>0$.
 
-For 3-Leray graphs Fløystad and Holmsen state a weaker bound in the last section of [1]. As $\kappa$
+For $C_4$-free graphs whose clique complex is 3-Leray, Fløystad and Holmsen state a weaker bound in the last section of [1]. As $\kappa$
 tends to $0$ it reads $\tau\le(\frac3{10}+o(1))\,\varepsilon$. The graphs $G_q$ satisfy it easily.
 
 **What the right order might be.** For every $C_4$-free graph,
@@ -505,7 +505,7 @@ The estimate $(\ast)$ in Section 8 is a short consequence of the theorem of Holm
 theorem of Gyárfás, Hubenko and Solymosi [3]. Theorem 1 of [3] says that a $C_4$-free graph with average
 degree $a$ has $\omega\ge a^2/(10n)$. Buildings are classical. Systolic complexes were introduced by Januszkiewicz and Świątkowski [6] and
 independently by Haglund, and their graphs were studied earlier by Chepoi and others as bridged graphs. We take this
-history from [4], which is also our source for the facts about systolic complexes quoted in Section 7. The negative answer to Question 4 follows from Theorem H of [6] alone, as Section 7 explains. Theorem H is proved in Section 19 of [6], and the authors say there on page 7 that Haglund independently obtained roughly the results of Sections 1 to 8 and 17 to 19. Part of his work is in a preprint of 2003, which we did not read. Corollary 1.5, also used there, is from the same paper. The explicit finite quotients of buildings are from Lubotzky, Samuels and
+history from [4], which is also our source for the facts about systolic complexes quoted in Section 7. The negative answer to Question 4 follows from Theorem H of [6] alone, as Section 7 explains. Theorem H is proved in Section 19 of [6], and the authors say there on page 7 that Haglund independently obtained roughly the results of Sections 1 to 8 and 17 to 19. Part of that work is in a preprint of 2003, *Complexes simpliciaux hyperboliques de grande dimension*. We read only parts of it. Its Lemma 1.5 and Corollary 2.7.6 give Corollary 1.5 of [6] for finite complexes and $k=6$, which is the case that Section 7 uses. The preprint leaves constructions with finite groups to a later article. The explicit finite quotients of buildings are from Lubotzky, Samuels and
 Vishne [7], who build on a lattice of Cartwright and Steger. Together with [8] these results imply the same answer once more. Complexes
 of cosets of unipotent matrix groups are used in [5] and [9] to construct high-dimensional expanders.
 

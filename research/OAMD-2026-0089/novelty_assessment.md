@@ -1,8 +1,8 @@
 # What is known and what may be new
 
 **Status.** Note. The case $m=1$ is not new: it follows in a few lines from C. Dartyge and G. Tenenbaum,
-Sommes des chiffres de multiples d'entiers, Ann. Inst. Fourier 55 (2005), 2423–2474, Corollary 2.2. The same
-corollary could replace Steps 2 to 4 of our proof for every $m$. Then only the two short block arguments, Lemma D and
+Sommes des chiffres de multiples d'entiers, Ann. Inst. Fourier 55 (2005), 2423–2474, Theorem 2.3(i), and by their account it
+appears to go back at least to J. A. Solinas (1989). The same theorem could replace Steps 2 to 4 of our proof for every $m$. Then only the two short block arguments, Lemma D and
 Step 1, remain. We found no earlier statement for $m\ge2$. Novelty is not established.
 
 ## The source
@@ -31,6 +31,9 @@ which pairs $(a,c)$ occur, for every base and every number of iterations.
   $r=2$, coefficients $1$ and $-1$ and modulus $b$, or Corollary 2.2, page 2428. For $b=2$ it is also contained in
   J. Schmid, Acta Arith. 43 (1984), 391–415, Theorem 1.2, page 393. For prime $b$ it also follows from M. Drmota
   and C. Krattenthaler, Proc. Amer. Math. Soc. 147 (2019), Theorem 1 (read in arXiv:1803.02178v2).
+- Dartyge and Tenenbaum say on page 2430 that J. A. Solinas, J. Number Theory 33 (1989), 132–151, had already shown the following: under
+  the same condition on the coefficients and the modulus, some $n$ makes the combination of digit sums not divisible by the modulus. Coefficients $1$ and
+  $-1$ and modulus $b$ give the case $m=1$. We know this result only through them, and they do not repeat all its hypotheses.
 - Additivity of digit sums over separate blocks of digits, and the use of repeated blocks, are standard.
 
 ## What an expert would find routine
@@ -69,9 +72,8 @@ On 25 December 2026 we did the following.
 
 Not done: Semantic Scholar and OpenAlex refused our requests (rate limits), so the list of citing works is
 zbMATH's only. The GitHub code search was refused for the same reason. We read the
-statements quoted above from Dartyge and Tenenbaum, Schmid, and Drmota and Krattenthaler, not their proofs. We did not
-open J. A. Solinas, J. Number Theory 33 (1989), 132–151, whose result Dartyge and Tenenbaum make effective, or the
-papers of Stolarsky. Two AI reviewers remembered the case $m=1$, $b=10$ as a competition problem, but neither could
+statements quoted above from Dartyge and Tenenbaum, Schmid, and Drmota and Krattenthaler. Of their proofs we read only that of
+Theorem 2.3(i) of Dartyge and Tenenbaum. We did not open the paper of Solinas or the papers of Stolarsky. Two AI reviewers remembered the case $m=1$, $b=10$ as a competition problem, but neither could
 name or open a source. The Art of Problem Solving forum and Mathematics Stack Exchange bar automated readers and were
 not searched. We did not use Google
 Scholar or MathSciNet, and we have not contacted the author. Because the argument is short, an unpublished

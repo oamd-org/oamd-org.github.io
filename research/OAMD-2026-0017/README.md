@@ -1,6 +1,6 @@
 # The circular Dunkl–Williams constant of the complex ℓ₁ plane
 
-**Candidate discovery** · Functional analysis · OAMD-2026-0017 · version 5 · 2026-12-25
+**Candidate discovery** · Functional analysis · OAMD-2026-0017 · version 6 · 2026-12-25
 
 In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r. Its farthest distance from the origin keeps at least the fraction (1+r)/C, and the smallest such C is the circular Dunkl–Williams constant. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger.
 
@@ -15,6 +15,14 @@ Motivated by: [Li, Zhao and Li, arXiv:2612.38658v1, Section 7 (Open problems), f
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- Section 7 and the page on Lean gave the impression that Lean states the bound 4 for the quotients in every complex normed space. The formal statement says only that the quotients are bounded above. The bound 4 is true, but it stands only inside the formal proof. The text now says so.
+- Section 7 said that a small program checks the numerical values. This was false for three of them, namely 0.7808, 1.2578 and 2.2222. Version 3 had corrected this on the page on Lean only.
+- Section 8 and the page on earlier work said that Step 3 of our proof follows from a theorem of Davie, Haagerup and Tonge. This was false. What follows from their theorem is the inequality that the proof takes from Step 3. The text now says so and shows how.
+- Section 3 now says which pair of vectors it uses. It is the pair of Section 4 with d = 3/4.
+- No theorem, proof or Lean file changed.
 
 **Version 5, 2026-12-25**
 
@@ -40,4 +48,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v4/research/OAMD-2026-0017), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v3/research/OAMD-2026-0017), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v2/research/OAMD-2026-0017), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v1/research/OAMD-2026-0017)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v5/research/OAMD-2026-0017), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v4/research/OAMD-2026-0017), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v3/research/OAMD-2026-0017), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v2/research/OAMD-2026-0017), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v1/research/OAMD-2026-0017)

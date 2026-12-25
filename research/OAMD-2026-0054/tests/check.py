@@ -56,6 +56,15 @@ assert metric(d) and every_order(d) and d["yq"]*d["zp"] == 12 and d["yp"]*d["zq"
 print("   metric space, (Q) holds in every order, Ptolemy fails (12 > 11)")
 
 print("4. (Q) in every order: the ratio tends to 4(1-v)")
+for v in (F(1, 100), F(1, 10), F(3, 10), F(49, 100)):          # the formulas of the remark in Section 5, exact
+    for R in (F(1), F(3), F(30), F(3000)):
+        a = R + 1 - 2*v; c2 = a*a + 2*R*v + v*v - 2*v           # yq and zq^2
+        K = R + 1 - v - 2*v*(1 - v)/R
+        s1, s2, s3 = a*a + (R + v)**2, R*R + c2, 1 + v*v
+        assert a*a <= c2 <= (a + v)**2 and s1 - s2 == 2*v and s1 - s3 == 2*R*K and K >= 1
+        assert c2 - K*K == 4*v*(1 - v)**2*(R - v)/R**2 > 0
+        assert s2 - s3 == 2*a*(R + v) - 8*v*(1 - v) > 0
+print("   (Q) in every order: formulas checked with exact fractions for 16 pairs v, R")
 mp.dps = 60
 for v in ("0.1", "0.01", "0.001"):
     v = mpf(v); R = mpf(10)**8/v

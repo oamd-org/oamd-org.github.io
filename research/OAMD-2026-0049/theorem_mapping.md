@@ -24,6 +24,7 @@ statement file `lean/Audit.lean`. It defines h_j, critical points, slopes and se
 | Strict inequality for σ > 0 (Steps 7 and 8) | [OAMD.Hunter.Crit.strictRight](lean/Main.lean#L778) (line 778) |
 | σ = 0 exactly when b = 0; then a = −c, A = C and equality (Step 9) | [OAMD.Hunter.Crit.centre](lean/Main.lean#L861) (line 861), [OAMD.Hunter.Crit.symmetric](lean/Main.lean#L881) (line 881), [OAMD.Hunter.Crit.attained](lean/Main.lean#L906) (line 906) |
 | **Theorem 1** | [OAMD.Hunter.Crit.sharp](lean/Main.lean#L960) (line 960), [OAMD.HunterAudit.sharp](lean/Audit.lean#L128) (line 128) |
+| The constant of Theorem 1 is attained in every degree 2k ≥ 6, by the list (−r, 0, r) with r² = 1/2 (Section 3) | [OAMD.HunterAudit.symmetricPoint](lean/Audit.lean#L316) (line 316), [OAMD.HunterAudit.constantAttained](lean/Audit.lean#L339) (line 339) |
 | Pattern (ii) as the source states it: B = 1, A ≠ C, strict inequality | [OAMD.HunterAudit.prediction](lean/Audit.lean#L154) (line 154) |
 | **Theorem 2**, the bound for Δ and the case of equality | [OAMD.Hunter.Crit.factor](lean/Main.lean#L1170) (line 1170), [OAMD.HunterAudit.factor](lean/Audit.lean#L163) (line 163) |
 | The form S on vectors that are constant on the three groups (Section 6) | [OAMD.Hunter.Crit.blockForm](lean/Main.lean#L1554) (line 1554) |
@@ -39,9 +40,10 @@ statement file `lean/Audit.lean`. It defines h_j, critical points, slopes and se
   t ↦ h_{2k}(x+tv) has derivative 0 at t = 0. The condition on the values is that x is a rearrangement of A copies of a, B copies of b and C copies of c.
 - The slope is Mathlib's derivative of t ↦ h_{2k−1}(t,x) − 2k h_{2k}(x) t. The form S(v) is the second derivative of t ↦ h_{2k}(x+tv) at 0, minus 2k h_{2k}(x) times
   the sum of the squares of v.
-- `OAMD.HunterAudit.sharp` assumes B ≤ 2k−2 or k = 3. No statement in the files covers B > 2k−2 for k ≥ 4.
+- `OAMD.HunterAudit.sharp` assumes B ≤ 2k−2 or k = 3. For k ≥ 4 and B > 2k−2 the files do not prove the inequality. The signs of the slopes, the slope
+  formula and the case b = 0 are proved for every B in `Main.lean`.
 - In `OAMD.HunterAudit.vectorFails` the vector is written `[1, 1-(9+6-2), 1, 1, 1, 1, 1, 1, 1]`, so the reading of e_0 as the middle coordinate is visible in the statement.
-- An example at the end of `Audit.lean` shows that the hypotheses can be met in degree eight, by the list (−r, 0, r) with r² = 1/2. Theorem 3 shows the same for
+- `OAMD.HunterAudit.constantAttained` shows that the hypotheses can be met in every degree 2k ≥ 6, by a list (−r, 0, r). Theorem 3 shows the same for
   unequal outer multiplicities in degree six.
 
 ## What Lean does not check
@@ -50,7 +52,7 @@ statement file `lean/Audit.lean`. It defines h_j, critical points, slopes and se
 - That a tangent vector v with S(v) < 0 excludes a local minimum. This is the standard second derivative test, written at the end of Section 6.
 - Unit length only fixes the scale (Section 3).
 - The probabilistic meaning of h_j in Section 1.
-- The worked example in Section 4, except that (−1,0,1)/√2 is a critical point in degree eight.
+- The worked example in Section 4, except that (−1,0,1)/√2 is a critical point and attains the bound of Theorem 1. Lean proves this in every degree 2k ≥ 6.
 - The approximate values in Theorem 3, the explanation why the vector fails, and the list of other failures (Section 7). The programs in `tests/` compute them.
 - The computation at symmetric points in Section 8. `tests/check.py` confirms it exactly for r ≤ 5 and degrees 6 to 20.
 - Every statement about minima, in particular Section 9, and Eriksson's theorems.

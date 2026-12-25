@@ -131,7 +131,8 @@
 <li>The set of quotients contains only pairs (x, y) ≠ (0, 0), as in the source. The denominator is then positive.</li>
 <li><code>IsLeast</code> says that the number belongs to the set of quotients and that no quotient is smaller. So the infimum is attained, and the default value that Lean gives to
 the infimum of an unbounded set plays no role.</li>
-<li><code>lean/Audit.<wbr>lean</code> restates part (a), V₃ &lt; 1/2 + 1/π and Vₙ₊₁ ≤ Vₙ without any definition of this study and derives them from the declarations above. It also prints the
+<li><code>lean/Audit.<wbr>lean</code> restates part (a), V₃ &lt; 1/2 + 1/π and Vₙ₊₁ ≤ Vₙ without any definition of this study and derives them from the declarations above. Part (a) is there in
+two statements: <code>audit_<wbr>lower_<wbr>l1</code> says that Vₙ is the smallest quotient, and <code>audit_<wbr>pair</code> says that the pair (1, …, 1), (1, w, …, wⁿ⁻¹) has the quotient Vₙ. The file also prints the
 axioms used.</li>
 <li>In Lean the coordinates and the roots of unity are numbered from 0 to n − 1.</li>
 </ul>

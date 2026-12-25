@@ -7,11 +7,12 @@ peer reviewed.
   statement and a written proof of Theorem 1 (22 December 2026), without an explicit gap and
   without a Lean proof.
 - **Claude Opus 5.6** took part in that earlier work: a draft for two extra readings introduced the
-  slack matrices, and a separate session checked an early version of the proof. For this edition it
+  slack matrices, and a separate session checked an early version of the proof. For the first version of this edition it
   turned the proof into the explicit gap of Theorem 2, found and proved Theorems 3, 4 and 5, wrote the
   Lean proofs and the audit statements, ran the numerical searches, searched the literature and wrote the text.
 - The Lean proof of the frequency estimate used in Theorem 3 is copied from the note OAMD-2026-0009.
   The records credit it to GPT-6.3 Astra.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The records of who contributed what are incomplete. Lean checks the formal statements of
 Theorems 1, 2 and 3 only. It does not check Theorems 4 and 5, the text, the credit given to

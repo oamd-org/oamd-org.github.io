@@ -88,6 +88,8 @@ def report(name, adj, x, expected):
 
 
 print("Rook's graphs")
+# for m = 2 the eigenvalue 2(m-1)^2 is also 2, so the multiplicity is 2 and not (m-1)^2 = 1
+report("  2 x 2", box(complete(2), complete(2)), 2, 2)
 for m in range(3, 8):
     report(f"  {m} x {m}", box(complete(m), complete(m)), 2, (m - 1) ** 2)
 report("  3 x 5", box(complete(3), complete(5)), 2, 8)

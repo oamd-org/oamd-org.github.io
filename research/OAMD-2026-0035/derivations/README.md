@@ -14,9 +14,9 @@ elementary count. **The conjecture stays open for $n\ge10$.**
 
 Suppose people meet in groups of two or three. Can we seat everyone around a table so that each two
 neighbours share a group, using a different group for each pair of neighbours? For groups of two this is the
-question whether a graph has a Hamiltonian cycle, and Ore's theorem gives a well-known condition: any
-two vertices that are not joined have degrees with sum at least $n$. Li, Lu and Luo [1] studied a
-version with groups of up to three.
+question whether a graph has a Hamiltonian cycle, and Ore's theorem gives a well-known condition for graphs
+with $n\ge3$ vertices: any two vertices that are not joined have degrees with sum at least $n$. Li, Lu and
+Luo [1] studied a version with groups of up to three.
 
 **Definitions** (as in [1]).
 
@@ -51,7 +51,9 @@ cycle. The cases $n=6$ and $n=7$ are due to [2]. The cases $n=8$ and $n=9$ are a
 **Theorem 2.** Let $n\ge10$. Every $[3]$-graph on $n$ vertices that satisfies the degree condition has
 at least $n$ edges.
 
-Together: for $n\ge6$, the degree condition allows fewer than $n$ edges exactly when $n\le9$.
+Together: for $n\ge6$, there is a $[3]$-graph on $n$ vertices that satisfies the degree condition and has fewer
+than $n$ edges exactly when $n\le9$. The bound on the size of the edges is needed: the hypergraph
+whose only edge contains all $n$ vertices satisfies the degree condition for every $n$.
 
 Theorem 2 does not say that the conjecture is true for $n\ge10$. Having $n$ edges is necessary for a
 Hamiltonian Berge cycle and not sufficient.

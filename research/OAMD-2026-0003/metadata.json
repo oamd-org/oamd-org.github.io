@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0003",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,16 @@
         "We added a missing reference. For ordinary graphs, the crossing argument used in one half of our split test is older than the source we credited: Zsolt Tuza published it in 1989.",
         "The one-line description left out two conditions of the theorem: all edges have the same size, which is at least four, and the host has at least one edge.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "We added a missing credit. The tree in the proof is a case of a general theorem of Cunningham, Cheng, and Fleiner and Jordán on the minimum cuts of a hypergraph. That theorem gives neither the smallest order nor the largest minimum.",
+        "The conditions on the forbidden hypergraph stood before the theorem but not in it. The theorem now says itself that the hypergraph is connected and has no vertex of degree one, and that edges have at least four vertices. The headline formula says so too.",
+        "The page on Lean said that the separate statement file checks three numerical pairs. It does more: it also states the threshold and the upper bound in general.",
+        "No proof and no Lean file changed, and the theorem claims the same as before."
       ]
     }
   ],
@@ -50,5 +60,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "aa64d904abcb2a7f"
+  "content_digest": "2083ca75228051e5"
 }

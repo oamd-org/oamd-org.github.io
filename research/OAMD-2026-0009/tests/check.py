@@ -141,4 +141,14 @@ for N in range(4, 61):
         assert all(ring(N, m, t) >= ring(N, m, 1) - TOL for t in range(1, N))
 print("ring lattices N <= 60: index 1 is minimal; N=8, m=3 gives %.6f at index 1 and %.6f at index 3"
       % (ring(8, 3, 1), ring(8, 3, 3)))
+
+# 7. Bursts must be cyclic: n = 5, L = 3, a frame whose bursts inside the list all have error 0.7.
+a = complex(-1, math.sqrt(15)) / 4
+v = lines([cmath.phase(z) / 2 for z in (a, a.conjugate(), 1, a, a.conjugate())])
+assert is_parseval(v)
+inside = [largest_eigenvalue(v[j:j + 3]) for j in range(3)]
+assert max(abs(e - 0.7) for e in inside) < TOL
+assert abs(value(5, 3) - (5 + root5) / 10) < TOL and worst(v, 3) > value(5, 3)
+print("n=5, L=3: errors %.4f %.4f %.4f for bursts inside the list, %.4f for cyclic bursts, best cyclic value %.4f"
+      % (*inside, worst(v, 3), value(5, 3)))
 print("all checks passed")

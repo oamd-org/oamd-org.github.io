@@ -7,14 +7,15 @@ implicit in earlier work.
 
 ## The source
 
-The two questions are taken from the section on limits of our own study OAMD-2026-0021, *Polyak's heavy ball fails from rest in one
+The two questions are taken from the first version of the section on limits of our own study OAMD-2026-0021, *Polyak's heavy ball fails from rest in one
 dimension from 9 + 4√5 on* (25 December 2026):
 
 > So we do not know whether a whole interval of starts from rest can fail for every κ ≥ 9+4√5.
 
 > The run in part (a) stays bounded. In three dimensions, for κ > 9+4√5, the distance to the minimiser can grow exponentially [5]. We do not know whether this can happen in one dimension.
 
-They were not posed by others, as far as we know. OAMD-2026-0021 itself answers a question of M. Hernanz,
+Version 5 of that study no longer contains these sentences. It notes that, for κ > 9+4√5, some function fails from a whole interval of starts at rest, by a short
+argument from known cycles, and for the rest it refers to the present study. The questions were not posed by others, as far as we know. OAMD-2026-0021 itself answers a question of M. Hernanz,
 [arXiv:2611.12310v2](https://arxiv.org/abs/2611.12310v2), Section D.4: "Whether Polyak's tuning fails from rest in one dimension for every
 κ ≥ 9+4√5 remains open."
 
@@ -26,7 +27,7 @@ They were not posed by others, as far as we know. OAMD-2026-0021 itself answers 
 | Failure from one start at rest in one dimension for every κ ≥ 100 | [Hernanz](https://arxiv.org/abs/2611.12310v2), Theorem D |
 | Failure at κ = 25 by an attracting cycle; failure is reported for all starts at rest between 3.07 and 3.46 | [Lessard, Recht, Packard](https://arxiv.org/abs/1408.3595), Section 4.6 and Appendix B |
 | An interval of starts at rest that fails, at κ = 100 | [Liu and coauthors](https://arxiv.org/abs/2610.10369), Appendix H |
-| An interval of starts at rest that fails, for every κ ≥ 100 | follows from Hernanz, Theorem D, by a short argument (OAMD-2026-0021, Section 9) |
+| An interval of starts at rest that fails, for every κ > 9+4√5 | follows from known cycles by a short argument (OAMD-2026-0021, Sections 8 and 9) |
 | Convergence from rest for every κ < 9+4√5, in every dimension | [Pasechnyuk-Vilensky, Takáč](https://arxiv.org/abs/2610.09912), Theorem 2.2 |
 | Exponential growth of a run from rest in three dimensions for every κ > 9+4√5 | the same theorem |
 | The value 9+4√5; convergence below it for all starting values, partly by numerical solutions of a matrix inequality | [Badithela, Seiler](https://abadithela.github.io/pdf/PS_AB_ACC_2019.pdf) |
@@ -39,7 +40,7 @@ They were not posed by others, as far as we know. OAMD-2026-0021 itself answers 
 ## What may be new
 
 - For every κ ≥ 9+4√5 and every distance δ > 0, one function of one variable that fails from every start at rest at distance at least δ from its minimiser (Theorem 1).
-- For every κ ≥ 73.0040…, one function made of two parabolas that fails from every start at rest except the minimiser, with unbounded runs above this number (Theorem 2). What may be new is the link to Polyak's parameters and the constant. For a given slope, the growth from almost every start follows from a theorem of Lagarias and Rains (see the table). The constant and the proof come from a separate AI session that checked an earlier version, in which the constant was 75.596….
+- For Theorem 2, only the link to Polyak's parameters, the choice of the slope pq and the constant 73.0040…. Once the slope is chosen, the growth from almost every start follows from a theorem of Lagarias and Rains (see the table). The constant and the proof come from a separate AI session that checked an earlier version, in which the constant was 75.596….
 
 Theorem 3 is not counted here. Boundedness at the end point κ = 9+4√5 is close to the remark in the last line of the table.
 

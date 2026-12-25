@@ -150,7 +150,7 @@ The file `lean/Main.lean` proves the following in Lean 4 with Mathlib. The numbe
 
 The file `lean/Audit.lean` states these results again with $\mathrm{op}(\mathcal F)$ written out. It also states O'Neill's question as printed, with 4 for $k=3$ and 5 for larger $k$, and proves that the answer is yes exactly when $k\equiv1\pmod4$ (`printed_question`).
 
-**Written proof only, not checked in Lean:** Theorem C, the example with five singletons, the family with five odd pairs for equal sizes, and the least values in the corollary. O'Neill's bound 3 is quoted from [1]. The program `tests/check.py` counts the odd pairs in the examples, for $k\le35$ in Theorem B and $k\le21$ in the family from [1]. It also finds the least number of odd pairs in four small cases by exhaustive search (Section 9). These are tests and not proofs.
+**Written proof only, not checked in Lean:** Theorem C, the example with five singletons, the family with five odd pairs for equal sizes, and the least values in the corollary. O'Neill's bound 3 is quoted from [1]. The proof of Theorem C and the least values use it. The program `tests/check.py` counts the odd pairs in the examples, for $k\le35$ in Theorem B and $k\le21$ in the family from [1]. It also finds the least number of odd pairs in four small cases by exhaustive search (Section 9). These are tests and not proofs.
 
 ## 8. Prior work and credit
 

@@ -1,5 +1,5 @@
 one overlap 0 and nine overlaps 1/2: True
-list of Theorem 1, best fit by pure states: sum of squared errors = 3.95e-04
+list of Theorem 1, best fit by vectors of length close to 1: sum of squared errors of overlaps and squared lengths = 3.95e-04
 inequality (1): smallest slack in 5000 random cases = -1.3e-15
 K4: largest sum of squared errors in 150 random mixed lists = 8.0e-23
 K_{3,3}: largest sum of squared errors in 150 random mixed lists = 9.8e-23

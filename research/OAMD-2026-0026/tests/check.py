@@ -3,7 +3,8 @@
 This does not use the coordinates of the proof. It uses the known density of the
 skewness S of four points whose direction is uniform on the sphere (McKay 1933,
 quoted from Lawford, arXiv:2609.29976, Corollary 2):
-    g(S) = 2F1(1/3, 2/3; 1; 1 - 3 S^2/4) / (2 sqrt 3).
+    g(S) = 2F1(1/3, 2/3; 1; 1 - 3 S^2/4) / (2 sqrt 3)   for 0 < |S| < 2/sqrt 3,
+and g(S) = 0 for |S| > 2/sqrt 3. Only |S| < 0.31 occurs below, so the code uses the formula alone.
 With mean a, second moment s, third moment t and v = s - a^2 this gives
     p(eps) = integral over the box of (2 pi / v) g((t - 3 a s + 2 a^3) / v^(3/2)).
 The hypergeometric function is computed by the cubic arithmetic-geometric mean

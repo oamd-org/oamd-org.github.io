@@ -2,7 +2,7 @@
 
 AI-generated research · No human or peer review · Novelty not established
 
-**Summary.** Roll the same die twice, independently. Is the sum of the two results less predictable than the difference? Predictability is measured by Shannon entropy. For some dice the sum has the larger entropy, and Abbe, Li and Madiman asked how small such an example can be. We answer their question for remainders modulo $m$: there is an example exactly when $m\ge4$. More generally, we determine all abelian groups in which there is an example. All of them have one, except the groups in which every element is its own inverse and the group with three elements. For whole numbers we find an example with five values, where the best known had eight. We also give a written proof, not checked by Lean, that three values are not enough. Whether four are enough stays open.
+**Summary.** Roll the same die twice, independently. Is the sum of the two results less predictable than the difference? Predictability is measured by Shannon entropy. For some dice the sum has the larger entropy, and Abbe, Li and Madiman asked how small such an example can be. We answer their question for remainders modulo $m$: there is an example exactly when $m\ge4$. More generally, we determine all abelian groups in which there is an example. All of them have one, except the groups in which every element is its own inverse and the group with three elements. For whole numbers we find an example with five values, where the examples of the source have eight. We also give a written proof, not checked by Lean, that three whole numbers are not enough. Whether four are enough stays open.
 
 ## 1. The question
 
@@ -107,7 +107,7 @@ So the two distributions have the same sum and the same sum of squares. The proo
 $$
 f(x_1)+f(x_2)+f(x_3)\ \ge\ f(S)+2f(q),\qquad(1)
 $$
-which is $H(X+Y)\le H(X-Y)$.
+which is $H(X+Y)\le H(X-Y)$. The proof below does not use $a+b+c=1$, so (1) holds for all $a,b,c\ge0$.
 
 If $q=0$, at most one of $a,b,c$ is not $0$. If $q=S$, then $a=b=c$. In both cases (1) is an equality. Let $0<q<S$, and put
 $$
@@ -126,7 +126,7 @@ Now add the claim for $x_1,x_2,x_3$. We have
 $$
 \sum_i(x_i-q)^2=(S^2+2q^2)-2q(S+2q)+3q^2=(S-q)^2 .
 $$
-Hence $\sum_i\psi(x_i)\ge\psi(S)=\psi(S)+2\psi(q)$, since $\psi(q)=0$. The function $\psi$ is $f$ plus a function of the form $\alpha x+\beta$, and such functions have the same total over $x_1,x_2,x_3$ as over $S,q,q$. So (1) follows, and Theorem 1 is proved. Corollary 2 is the case $G=\mathbb Z/m\mathbb Z$: for $m=1,2$ every element is its own inverse, and for $m\ge4$ we have $1+1\ne0$. $\square$
+Hence $\sum_i\psi(x_i)\ge\psi(S)=\psi(S)+2\psi(q)$, since $\psi(q)=0$. The function $\psi$ is $f$ plus a function of the form $\alpha x+\beta$, and such functions have the same total over $x_1,x_2,x_3$ as over $S,q,q$. So (1) follows, and Theorem 1 is proved. Corollary 2 is the case $G=\mathbb Z/m\mathbb Z$: for $m=1,2$ every element is its own inverse, for $m=3$ the group has exactly three elements, and for $m\ge4$ we have $1+1\ne0$ and more than three elements. $\square$
 
 ## 6. Proof of Theorem 3
 
@@ -166,7 +166,7 @@ $$
 $$
 We also use $F_0(b)=1+\frac b2-\log M$, the limit for $t\to0$.
 
-**Step 3 ($0\le b\le2$).** We show that $F_t(b)$ does not increase when $t$ grows. Then $F_t(b)\ge F_1(b)\ge0$. For $0<t<1$ and $u=2/M$ we have
+**Step 3 ($0\le b\le2$).** The function $F_t(b)$ is continuous in $t$ for $0<t\le1$, also for $b=0$: the average in it is $\frac{f(M+2t)-f(M-2t)}{4t}-1$, and $f$ is continuous at $0$. We show that it does not increase when $t$ grows. Then $F_t(b)\ge F_1(b)\ge0$. For $0<t<1$ and $u=2/M$ we have
 $$
 -\frac{\partial F}{\partial t}=\sum_{k\ge1}\frac{c_k\,t^{k-1}}{2k+1}-\sum_{j\ge1}\frac{u^{2j}t^{2j-1}}{2j+1},\qquad c_k=1-\frac{bk}{2(k+1)} .
 $$
@@ -206,7 +206,7 @@ The series for $q$ has positive coefficients, so $q$ is convex, $g(\rho)$ is con
 
 - *$0.218\le\rho\le1$.* The tangent at $\rho=\frac12$ gives $g(\rho)\le0.2797\,(\rho+\frac12)$. The square of the right side is at most $0.1851\,\rho$ in this range.
 - *$0.029\le\rho\le0.326$.* The tangent at $\rho=0.15$ gives $g(\rho)\le0.14319+0.58165\,(\rho-0.15)$. The square of the right side is at most $0.1851\,\rho$ in this range.
-- *$0<\rho\le0.1$.* Let $K\ge10$ be the whole number with $K\le1/\rho<K+1$, let $w_k=\frac1{(k+1)(2k+1)}$ and $\Sigma_K=\sum_{k\le K}kw_k$. We have $1-(1-\rho)^k\le\min(k\rho,1)$ and $w_k\le\frac1{2k(k+1)}$. So $g(\rho)=\sum_{k\ge1}w_k\bigl(1-(1-\rho)^k\bigr)\le\rho\,\Sigma_K+\frac1{2(K+1)}\le\rho\,(\Sigma_K+\frac12)$, and $g(\rho)/\sqrt\rho\le(\Sigma_K+\frac12)/\sqrt K$. This bound decreases for $K\ge10$, since $\Sigma_{K+1}-\Sigma_K\le\frac1{2K+5}$ and $\Sigma_{10}+\frac12>1.33$. At $K=10$ it is less than $0.4235$, and $0.4235^2<0.1794$.
+- *$0<\rho\le0.1$.* Let $K\ge10$ be the whole number with $K\le1/\rho<K+1$, let $w_k=\frac1{(k+1)(2k+1)}$ and $\Sigma_K=\sum_{k\le K}kw_k$. We have $1-(1-\rho)^k\le\min(k\rho,1)$ and $w_k\le\frac1{2k(k+1)}$. So $g(\rho)=\sum_{k\ge1}w_k\bigl(1-(1-\rho)^k\bigr)\le\rho\,\Sigma_K+\frac1{2(K+1)}\le\rho\,(\Sigma_K+\frac12)$, and $g(\rho)/\sqrt\rho\le(\Sigma_K+\frac12)/\sqrt K$. This bound decreases for $K\ge10$. Indeed $\sqrt{(K+1)/K}\ge1+\frac1{2K+1}$, because $4K(K+1)\le(2K+1)^2$. Since $\Sigma_K+\frac12\ge\Sigma_{10}+\frac12>1.33$ and $\Sigma_{K+1}-\Sigma_K\le\frac1{2K+5}$, we get $(\Sigma_K+\frac12)\sqrt{(K+1)/K}>\Sigma_K+\frac12+\frac1{2K+5}\ge\Sigma_{K+1}+\frac12$. At $K=10$ it is less than $0.4235$, and $0.4235^2<0.1794$.
 
 This proves (3) and Part 3. The program `tests/three_values.py` checks the formula $\Delta=-4tF_t(b)$ and the constants of Steps 4 and 5 in floating-point arithmetic. $\square$
 
@@ -229,7 +229,7 @@ The file `lean/Main.lean` contains full proofs of Theorem 1, Corollary 2 and The
 
 ## 9. Earlier work and credit
 
-The question, the first three examples and the case of $\mathbb Z/3\mathbb Z$ are due to Abbe, Li and Madiman [1]. Their third example lies in $\mathbb Z/12\mathbb Z$ and has six values, and their introduction states that every cyclic group of order at least $21$ has an example. So Corollary 2 adds the moduli from $4$ to $20$ other than $12$. Their first example is uniform on a set of eight integers due to Conway, and their second is uniform on another set of eight integers. They report that Hegarty [2] proved that no set of seven integers has more sums than differences. Such sets concern the *number* of sums and differences, not the entropy, and our examples are not uniform. That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is a theorem of Lapidoth and Pete [3], which we know through [1]. Inequality (2) is a well-known bound for the entropy of a biased coin: with natural logarithms, a coin that shows heads with probability $p$ has entropy at most $2\log2\sqrt{p(1-p)}$. We prove it here to keep the text complete.
+The question, the first three examples and the case of $\mathbb Z/3\mathbb Z$ are due to Abbe, Li and Madiman [1]. Their third example lies in $\mathbb Z/12\mathbb Z$ and has six values, and their introduction states that every cyclic group of order at least $21$ has an example. So Corollary 2 adds the moduli from $4$ to $20$ other than $12$. Their first example is uniform on a set of eight integers due to Conway, and their second is uniform on another set of eight integers. They report that Hegarty [2] proved that no set of seven integers has more sums than differences. Such sets concern the *number* of sums and differences, not the entropy, and our examples are not uniform. That $H(X-Y)$ can exceed $H(X+Y)$ by an arbitrarily large amount for integers is a theorem of Lapidoth and Pete [3]. They report that Cohen and Zamir [6] showed the existence of i.i.d. $X,Y$ for which $|H(X+Y)-H(X-Y)|$ is as close to one bit as desired. We could not read [6], so we do not know which of the two entropies is larger there, or whether that paper contains small examples. The source cites it and still asks both questions. Inequality (2) is a well-known bound for the entropy of a biased coin: with natural logarithms, a coin that shows heads with probability $p$ has entropy at most $2\log2\sqrt{p(1-p)}$. We prove it here to keep the text complete. The second half of our proof for three elements is a special case of a theorem of Harremoës and Topsøe [4], see Section 5.
 
 We found no earlier answer to Remark 3 and no example with fewer than eight integers. Novelty is not established. The file `novelty_assessment.md` lists the searches.
 
@@ -237,6 +237,7 @@ We found no earlier answer to Remark 3 and no example with fewer than eight inte
 
 - [1] E. Abbe, J. Li and M. Madiman, Entropies of weighted sums in cyclic groups and an application to polar codes, Entropy 19 (2017), no. 9, article 235, [doi:10.3390/e19090235](https://doi.org/10.3390/e19090235). Preprint [arXiv:1512.00135v4](https://arxiv.org/abs/1512.00135v4).
 - [2] P. V. Hegarty, Some explicit constructions of sets with more sums than differences, Acta Arithmetica 130 (2007), 61-77. Cited through [1].
-- [3] A. Lapidoth and G. Pete, On the entropy of the sum and of the difference of independent random variables, 2008 IEEE 25th Convention of Electrical and Electronics Engineers in Israel, 623-625, [doi:10.1109/EEEI.2008.4736607](https://doi.org/10.1109/EEEI.2008.4736607). Cited through [1].
+- [3] A. Lapidoth and G. Pete, On the entropy of the sum and of the difference of independent random variables, 2008 IEEE 25th Convention of Electrical and Electronics Engineers in Israel, 623-625, [doi:10.1109/EEEI.2008.4736607](https://doi.org/10.1109/EEEI.2008.4736607).
 - [4] P. Harremoës and F. Topsøe, Inequalities between entropy and index of coincidence derived from information diagrams, IEEE Transactions on Information Theory 47 (2001), 2944-2960, [doi:10.1109/18.959272](https://doi.org/10.1109/18.959272). Cited through [5].
 - [5] Y. Sakai and K. Iwata, Extremal relations between Shannon entropy and $\ell_\alpha$-norm, preprint [arXiv:1601.07678](https://arxiv.org/abs/1601.07678) (2016).
+- [6] A. S. Cohen and R. Zamir, Entropy amplification property and the loss for writing on dirty paper, IEEE Transactions on Information Theory 54 (2008), 1477-1487, [doi:10.1109/TIT.2008.917675](https://doi.org/10.1109/TIT.2008.917675). Not read, cited through [3].

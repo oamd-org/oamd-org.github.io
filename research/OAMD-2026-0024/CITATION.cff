@@ -3,8 +3,8 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The zero forcing number of every power of a rectangular grid"
-abstract: "In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How many black vertices must we start with to turn everything black? For powers of rectangular grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, the printed version fails for some grids. We prove the corrected conjecture, and find the answer for all larger powers. Up to three rows the corrected conjecture was known (J. Budnitz and others). Part of the rest follows from known results."
-version: "OAMD-2026-0024-v4"
+abstract: "In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How few black vertices can turn everything black? For k-th powers of b×l grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, it fails for some grids. We prove the corrected conjecture and a formula for larger powers. Up to three rows the conjecture was known (J. Budnitz and others). For l ≥ b ≥ 4 it follows from known theorems, except for the b−3 largest k < l."
+version: "OAMD-2026-0024-v5"
 date-released: "2026-12-25"
 keywords:
   - "zero-forcing"

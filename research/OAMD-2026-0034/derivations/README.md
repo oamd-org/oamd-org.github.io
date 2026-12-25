@@ -5,12 +5,12 @@ AI-generated research · No human or peer review · Novelty not established
 **Summary.** In ordinary geometry, the average squared length of $x+\zeta y$ over all rotations
 $\zeta$ of $y$ is $\|x\|^2+\|y\|^2$. In other complex normed spaces the average can be larger or
 smaller. Li, Zhao and Li measured by how much, and found explicit bounds $B_p$ for the spaces
-$\ell_p$. They asked whether $B_p$ is the exact value in two dimensions. We prove that it is, for all finite $p$, on the side where the value was unknown. The proof is short: its main inequality is a case of a classical theorem on rearrangements. A sentence printed in 1988 can be read as saying
+$\ell_p$. They asked whether $B_p$ is the exact value in two dimensions. We prove that it is, for all finite $p\ge1$, on the side where the value was unknown. The proof is short: its main inequality is a case of a classical theorem on rearrangements. A sentence printed in 1988 can be read as saying
 otherwise for $p<2$. We explain why that reading is wrong and give a direct calculation.
 
 ## 1. The question
 
-**An average that detects Euclidean geometry.** Let $X$ be a complex normed space. A vector $y$ can
+**An average that detects Euclidean geometry.** Let $X\ne\{0\}$ be a complex normed space. A vector $y$ can
 be rotated: multiply it by a complex number $\zeta$ with $|\zeta|=1$. Fix two vectors $x$ and $y$,
 rotate $y$ through a full turn, and average the squared length of the sum:
 $$
@@ -28,7 +28,7 @@ U(X)=\sup_{(x,y)\ne(0,0)}Q(x,y),\qquad L(X)=\inf_{(x,y)\ne(0,0)}Q(x,y)
 $$
 the upper and lower **circular von Neumann–Jordan constants**. They write $C_{\mathrm{NJ}}^{\circ}(X)$ and
 $c_{\mathrm{NJ}}^{\circ}(X)$. The name recalls the classical constant of Clarkson, which uses only the two
-rotations $\zeta=1$ and $\zeta=-1$. Taking $y=0$ gives $Q=1$, so $L(X)\le1\le U(X)$.
+rotations $\zeta=1$ and $\zeta=-1$. Taking $y=0$ and $x\ne0$ gives $Q=1$, so $L(X)\le1\le U(X)$.
 
 They proved among other things that $U(X)\le2$, that $U(X)=1$ only for Hilbert spaces, and that a
 value of $U(X)$ below $1+2/\pi$ has a consequence for fixed points: every map of a nonempty bounded
@@ -70,7 +70,7 @@ $$
 and both values are attained by the pair $x=(1,1)$, $y=(1,-1)$.
 
 So the answer to both questions is yes. Together with the results of [1], both constants of
-$\ell_p^2$ are now known for every $p$.
+$\ell_p^2$ are now known for every finite $p\ge1$.
 
 ## 3. A worked example: $p=4$
 
@@ -137,7 +137,7 @@ pairs is reversed: $N(v+w)\ge N(v)+N(w)$. The angles, the substitutions, the ide
 
 ## 5. A printed remark that seems to say otherwise
 
-**The remark.** In 1988 Pavlović [2] studied averages of this kind. The following modulus is due to W. J. Davis, D. J. H. Garling and N. Tomczak-Jaegermann (J. Funct. Anal. 55 (1984), 110 to 150), whom we know through [2]. For a complex space $X$, an exponent $q$ and
+**The remark.** In 1988 Pavlović [2] studied averages of this kind. The following modulus is due to W. J. Davis, D. J. H. Garling and N. Tomczak-Jaegermann (J. Funct. Anal. 55 (1984), 110 to 150), whom we know through [2]. For a complex space $X\ne\{0\}$, an exponent $0<q<\infty$ and
 $\varepsilon\ge0$ put
 $$
 1+H_q^X(\varepsilon)=\inf\left\{\left(\frac1{2\pi}\int_0^{2\pi}\|x+e^{it}y\|^q\,dt\right)^{1/q}:\ \|x\|=1,\ \|y\|=\varepsilon\right\},
@@ -145,7 +145,7 @@ $$
 $$
 1+F_p(\varepsilon)=\left(\frac1{2\pi}\int_0^{2\pi}|1+\varepsilon e^{it}|^p\,dt\right)^{1/p}.
 $$
-Theorem 5 of [2] says that $H_q^X=F_p$ for $q\ge p$, and $H_q^X=F_q$ for $q\le p$, if $X$ is an infinite-dimensional $L_p$ space
+In [2] the value $q=\infty$ is also allowed. Theorem 5 of [2] says that $H_q^X=F_p$ for $q\ge p$, and $H_q^X=F_q$ for $0<q\le p$, if $X$ is an infinite-dimensional $L_p$ space
 and $0<p\le2$. Our average has $q=2$. The theorem does not conflict with Theorem 1, which is about a space of dimension two.
 But the text goes on (p. 123), without a proof:
 
@@ -191,7 +191,7 @@ Q(x,y)&0.818310&0.811997&0.811011&0.810596&0.810570&0.810569
 $$
 They approach $K_1$ as $n$ grows. This shows why infinite dimension matters in Theorem 5 of [2].
 
-**What may have been meant.** For $q\le p\le2$ the statement is true in every nonzero $L_p$ space: the lower bound holds in
+**What may have been meant.** For $0<q\le p\le2$ the statement is true in every nonzero $L_p$ space: the lower bound holds in
 all of them, and it is attained when $y$ is a multiple of $x$. So "$q\le2$" may be a misprint for "$q\le p$". This is our guess.
 
 ## 6. More than two coordinates

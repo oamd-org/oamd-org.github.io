@@ -432,7 +432,7 @@ theorem key {l b g : ℝ} (C : Cert l b g) (x z : ℝ) (hx : 0 ≤ x) (hx' : x �
   · exact key_le C x z hx hz' h
   · rw [G_symm, mul_comm]; exact key_le C z x hz hx' h
 
-/-- Mean at least one half: welfare is at least `b` times the sum of the positions. -/
+/-- For every profile the expected welfare is at least `b` times the sum of the positions. -/
 theorem right_half {l b g : ℝ} (C : Cert l b g) {n : ℕ} (hn : 0 < n) (x : Fin n → ℝ)
     (hx : ∀ i, 0 ≤ x i ∧ x i ≤ 1) : b * ∑ i, x i ≤ SU l x := by
   have hn' : (0:ℝ) < n := by exact_mod_cast hn

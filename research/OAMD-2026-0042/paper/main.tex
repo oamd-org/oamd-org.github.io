@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0042, version 2\hfill MATRIX ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0042, version 3\hfill MATRIX ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -28,8 +28,8 @@
 {\LARGE\bfseries The best block coefficient for the\\[2pt] average modulus of a sectorial matrix\par}
 {\large\itshape How far the average of $|T|$ and $|T^*|$ must be enlarged to control $T$\par}
 \medskip\hrule\medskip
-\textbf{Summary.} Let $T$ be a square complex matrix whose numerical range lies in a sector of
-half-angle $\alpha<90^\circ$. Alakhrass proved that a multiple of each symmetric power mean of $|T|$ and
+\textbf{Summary.} Let $T$ be a square complex matrix whose numerical range lies in the sector
+$|\arg z|\le\alpha$ with $\alpha<90^\circ$. Alakhrass proved that a multiple of each symmetric power mean of $|T|$ and
 $|T^*|$ controls $T$ in block form, and left open whether the coefficient is optimal. It was already
 known that it is not. For the ordinary average, which is the power mean of order $p=1$, the best
 coefficient is $\sqrt{1+\sin^2\alpha}$. That this number is enough follows from a theorem of Drury. We give a
@@ -89,7 +89,7 @@ Part 1 of our theorem follows from it (Section 9).
 
 \textbf{What this study adds.} For $p=1$ we show that the coefficient $\sqrt{1+\sin^2\alpha}$ cannot be lowered
 in the block condition. It cannot be lowered in inequality (3) of [1] either, if one coefficient has to work for
-sums of every number of matrices. We also give a short direct proof that it is enough, and a machine check. This note does not settle the case $p>1$.
+sums of every number of matrices of every size. We also give a short direct proof that it is enough, and a machine check. This note does not settle the case $p>1$.
 
 \topic{2. The theorem}
 \textbf{Theorem.} Let $0<\alpha<\pi/2$ and put $c=\sqrt{1+\sin^2\alpha}$.
@@ -108,9 +108,11 @@ $\gamma|T|_1\in\mathcal D(T)$ for all $T$ in the class. This is so for each fixe
 sizes, put the $2\times2$ matrix and an identity matrix on the diagonal. For size one the least number is
 $1$, and for $\alpha=0$ it is also $1$, because then $T$ is positive definite and $|T|_1=T$.
 
-The number $c$ is also the best coefficient in the triangle inequality (3) for sums in [1], and in the operator
-norm bound that follows from it, when $p=1$ and all angles equal $\alpha$. Step 7 in Section 6 proves this. For some
-other norms a smaller coefficient is enough (Section 10).
+If one coefficient has to work for sums of every number of matrices of every size, then $c$ is also the best
+coefficient in the triangle inequality (3) for sums in [1], and in the operator norm bound that follows from it, when
+$p=1$ and all angles equal $\alpha$. Step 7 in Section 6 proves this. The proof uses $2r$ matrices of size $2(r+1)$, where $r$
+depends on $\alpha$, for example 8 matrices of size 10 at $60^\circ$. For fewer matrices, for instance one, we do not know the
+best coefficient. For some other norms a smaller coefficient is enough (Section 10).
 
 Some values for $p=1$:
 \begin{center}
@@ -235,7 +237,7 @@ So $\gamma\ge c$. The example in Section 3 is this matrix for $\alpha=45^\circ$,
 \textbf{Step 6. Comparison with the source.} $c^2\cos^2\alpha=(1+s^2)(1-s^2)=1-s^4<1$ gives
 $c<1/\cos\alpha$, and $c^2=1+s^2<2$ gives $c<\sqrt2<2$. \qed
 
-\textbf{Step 7. The same coefficient is best for sums in the operator norm.} Theorem 5.1 of [1] implies, for $p=1$ and matrices
+\textbf{Step 7. The same coefficient is best in the operator norm if it has to serve all finite sums.} Theorem 5.1 of [1] implies, for $p=1$ and matrices
 $T_1,\dots,T_m$ of the same angle $\alpha$, the operator norm bound $\|\sum_jT_j\|\le\gamma\,\|\sum_j|T_j|_1\|$ with
 $\gamma=c_1(\alpha)$. By part 1 it also holds with $\gamma=c$ (see Section 7). We show that no $\gamma<c$ works for all finite
 sums. The matrix of Step 5 alone does not show this, but several
@@ -257,10 +259,11 @@ The matrices $T_{j,\pm}$ are singular, so they are not sectorial. For $\varepsil
 $T_{j,\pm}+\varepsilon(I-V_{j,\pm}V_{j,\pm}^*)$. This matrix is unitarily similar to the block diagonal matrix with blocks $T$ and
 $\varepsilon I$, so it is sectorial of angle $\alpha$. Both norms change continuously, and $\varepsilon\to0$ gives $\gamma\ge c$.
 Inequality (3) of [1] with coefficient $\gamma$ implies the operator norm bound with $\gamma$, so $c$ is best in (3) as
-well. \qed
+well, again for one coefficient that serves all finite sums. \qed
 
-The same construction works for every $p\ge1$ and every sectorial $T$, with $|T|_p$ in place of $S$. So for every order the best coefficient for sums, in (3) or in the operator norm, is the same number as the best
-coefficient in the block condition.
+The same construction works for every $p\ge1$ and every sectorial $T$, with $|T|_p$ in place of $S$. So for every order the best
+coefficient that serves all finite sums, in (3) or in the operator norm, is the same number as the best coefficient in
+the block condition.
 
 \topic{7. The earlier coefficient}
 The record [5] and later the note [2] give, for all $p\ge1$,

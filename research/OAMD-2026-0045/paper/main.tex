@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0045, version 2\hfill MATHEMATICAL OPTIMISATION\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0045, version 3\hfill MATHEMATICAL OPTIMISATION\qquad \thepage}
 \makeatother
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
 \newcommand{\qedm}{\quad{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -29,7 +29,7 @@
 \medskip\hrule\medskip
 {\small AI-generated research. No human or peer review. Novelty not established.}
 
-\textbf{Summary.} Minimising a quadratic function over a region cut out by $m$ convex quadratic
+\textbf{Summary.} Minimising a quadratic function over a bounded region cut out by $m$ convex quadratic
 inequalities is hard in general. Zhang and Xia analysed a cheap method: solve one simpler
 problem on an ellipsoid around the ``analytic centre'', then search once along the line that its
 solution gives. They asked for the sharp worst-case guarantee for any $m$. We give an explicit
@@ -203,6 +203,13 @@ Since $p-b=(m-1)\delta$, the right side is $p^2+b^2+(m-1)\delta^2=r^2$. This is 
 $\frac{b-\delta}{p+b}$. They are nonnegative, the first is positive, and their sum is $1$ because $p=b+(m-1)\delta$. The result is
 $\beta_i>2p^2\frac{m\delta+b}{p+b}+2b^2\frac{b-\delta}{p+b}-2m\delta\,\xi_i$. Together with $(\xi_i-(m-1)\delta)^2\ge0$ this again gives $r^2>r^2$. \qed
 
+There is also a shorter proof, which a later AI session found. On the line, $g_i$ is concave and equals $1$ at $t=0$, so $g_i(tu)=(1-p_it)(1+b_it)$ with $p_i,b_i\ge0$. So $\xi_i=p_i-b_i$ and $\beta_i=2p_ib_i$, which gives $\sum p_i=\sum b_i$ and
+$\sum(p_i^2+b_i^2)=r^2$. If both points were outside $F$, then the largest $p_i$, say $p'$, and the largest $b_i$, say $b'$, would satisfy $p'>p$ and $b'>b$. The other $m-1$ numbers $b_i$ add up to at least $p'-b'$, because $\sum b_i=\sum p_i\ge p'$. So the Cauchy--Schwarz inequality gives
+\[
+r^2\ \ge\ p'^2+b'^2+\frac{\max(p'-b',0)^2}{m-1} .
+\]
+The right side increases with $p'$, and it increases with $b'$ as long as $p'\le mb'$. Since $p\le mb$ by Step 1, replacing first $p'$ by $p$ and then $b'$ by $b$ makes it smaller. This leaves $p^2+b^2+(m-1)\delta^2=r^2$, a contradiction.
+
 \textbf{Step 3. The objective on the line.} Let $u=\hat x$. The usual optimality conditions for the trust-region step give a number
 $\lambda\ge0$ with $\lambda(r^2-|u|^2)=0$ and
 \[
@@ -249,8 +256,9 @@ q=w(t-1)^2-(1+w)\big(t^2+(m^2-1)s^2\big).
 \]
 
 \textbf{Step 1. The matrix of $g_1$ is positive semidefinite.} This is the case if $\beta>0$ and $\beta\gamma\ge\eta^2$. The second condition is the same as
-$(\beta+\eta)^2\le2m\beta$, where $\beta+\eta=\frac{m+1}m+m(m-1)\delta$. For each $m$ from $2$ to $15$ it follows from a short list of inequalities
-between rational numbers: they confine $w$ to an interval that ends at some $W$, and show that the condition holds for all $w\le W$. They also give $2w\le m-1$, so Step 1 of Section 4 applies. Lean checks all fourteen cases. The numbers are in the lemmas \texttt{good\_1} (for $m=2$) to \texttt{good\_14} (for $m=15$) of \texttt{lean/Main.lean}.
+$(\beta+\eta)^2\le2m\beta$, where $\beta+\eta=\frac{m+1}m+m(m-1)\delta>0$. So it also gives $\beta>0$. It gets harder to satisfy as $w$ grows: $\delta$ is a constant times $w/X$, which increases with $w$, so $\beta$ decreases and $\beta+\eta$ increases.
+So for each $m$ one number $W$ is enough, if the condition holds at $W$ and $\varphi_m$ is larger on $[W,1]$ than at some point below $W$. Then $w<W$. One can take $W=0.2$ for $m=2$, $W=0.3$ for $3\le m\le14$ and $W=0.2955$ for $m=15$.
+In each case $2W\le m-1$, so Step 1 of Section 4 applies. Lean checks all fourteen cases with inequalities between rational numbers, for slightly different $W$. Its numbers are in the lemmas \texttt{good\_1} (for $m=2$) to \texttt{good\_14} (for $m=15$) of \texttt{lean/Main.lean}.
 
 \textbf{Step 2. Centre and norm.} The gradients at $0$ add up to zero. For strictly feasible $y$, $-\log g_i(y)\ge1-g_i(y)$, and the sum of the right
 sides is $\frac12(\beta t^2+2\eta ts+\gamma s^2)\ge0$. So $0$ is the analytic centre. Expanding gives $|y|^2=\frac{m+1}m\big(t^2+(m^2-1)s^2\big)$.
@@ -273,7 +281,8 @@ and $(-w,0)\in F$ because $|w|\le1$. So the quality is
 \frac{(w^2+w)-(w^2+w-M^2)}{(w^2+w)+(1+w)m^2}=\frac{M^2}{(1+w)(m^2+w)}=\varphi_m(w)=\varphi_m^* .\qquad\qedm
 \]
 
-\textbf{Remark (dimension; written only).} The value is the same in every fixed dimension $n\ge2$: add coordinates $z$, subtract $\frac{m+1}{2m}|z|^2$ from $g_1$ and leave $q$ unchanged.
+\textbf{Remark (dimension; written only).} For $2\le m\le15$ the value is the same in every fixed dimension $n\ge2$: add coordinates $z$, subtract $\frac{m+1}{2m}|z|^2$ from $g_1$ and leave $q$ unchanged.
+The same change to the instance of Section 6 shows that the limit in Theorem 3 also holds in every fixed dimension $n\ge2$.
 For $n=1$ the method is exact: if $\hat x\ne\bar x$, the line search covers all of $F$, and if $\hat x=\bar x$, then $\bar x$ is a minimiser of $q$ inside the ellipsoid, hence on the whole line.
 
 \textbf{Why 15.} At the minimiser of $\varphi_m$ the condition of Step 1 fails numerically for $m=16$ and $m=17$. So this instance is no longer available there.
@@ -316,8 +325,8 @@ The Lean 4 proof covers Theorem 1 for every $m\ge2$, Theorem 2, and for $m=2$ th
 systems with symmetric positive semidefinite matrices, all symmetric $A$, and all choices of minimisers. The audit file states it with matrices, and defines the norm $y^THy$ as the second derivative of
 $L$ along a line.
 
-Written only: Theorem 3, the second sentence of Theorem 2 as a separate statement (Lean builds the instance inside the proof that no larger value is valid), the remark on dimensions, the uniqueness of $\hat x$ in Section 5, the worked example, all decimals other than the two for $m=2$, and the comparison with [2]. The program
-\texttt{tests/check.py} checks the example in exact arithmetic and computes the decimals.
+Written only: Theorem 3, the second sentence of Theorem 2 as a separate statement (Lean builds the instance inside the proof that no larger value is valid), the second proof of the line lemma, the numbers $W$ in Section 5, the remark on dimensions, the uniqueness of $\hat x$ in Section 5, the worked example, all decimals other than the two for $m=2$, and the comparison with [2]. The program
+\texttt{tests/check.py} checks the example and the numbers $W$ in exact arithmetic and computes the decimals.
 
 \topic{8. Prior work and credit}
 

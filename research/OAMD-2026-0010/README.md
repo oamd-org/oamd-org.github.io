@@ -1,6 +1,6 @@
 # A counterexample to a conjecture on tight saturated hypergraphs
 
-**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 5 · 2026-12-25
+**Candidate discovery** · Extremal hypergraph theory · OAMD-2026-0010 · version 6 · 2026-12-25
 
 A hypergraph is saturated if it avoids a pattern but adding any missing edge creates one. Cooper, Desai and Sahay proved that patterns without a k-bridge have only k-tight saturated hosts, and conjectured the converse for connected patterns. We show the converse fails for every edge size r ≥ 4 and every k from 1 to r−2. One example joins two complete blocks of five vertices by one edge. The existence of a bridge alone does not decide the question. For r ≥ 3 we do not settle the case k = r−1.
 
@@ -15,6 +15,16 @@ Motivated by: [Cooper, Desai and Sahay, arXiv:2401.10344v1, Conjecture 1.11, pub
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 6, 2026-12-25**
+
+- Section 11 describes smaller counterexamples, but it gave no proof and only pointed to a review that readers cannot see. The two short proofs now stand at the end of Section 11.
+- The argument for edge size 3 in Section 8 left out one reason. A forbidden hypergraph with a single edge has no further vertices, because it is connected. Without this the sentence on a single edge would be false.
+- Section 8 said that our construction for edge size 3 is the one of the source, with two blocks. This was not exact. The source uses larger blocks, and for its general theorem it extends them to a saturated host. The text now says what is the same and what is not.
+- The page on Lean said that the forbidden hypergraph has the vertices 0 to 2r+1. This is true only for our construction. The formal conjecture is about forbidden hypergraphs with any finite number of vertices, and the page now says so.
+- The headline formula now says that the forbidden hypergraph is connected.
+- The statement on the AI systems spoke of three reviewing sessions. That was the number for the first version. Two further sessions checked versions 2 to 5, and the statement now says so.
+- Neither theorem changed, and no Lean file changed.
 
 **Version 5, 2026-12-25**
 
@@ -42,4 +52,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v4/research/OAMD-2026-0010), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v3/research/OAMD-2026-0010), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v2/research/OAMD-2026-0010), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v5/research/OAMD-2026-0010), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v4/research/OAMD-2026-0010), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v3/research/OAMD-2026-0010), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v2/research/OAMD-2026-0010), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0010-v1/research/OAMD-2026-0010)

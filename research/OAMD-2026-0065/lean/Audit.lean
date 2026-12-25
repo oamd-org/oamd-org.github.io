@@ -74,15 +74,16 @@ theorem audit_median (N C : Type) [Fintype N] [Nonempty N] (d : N → C → ℝ)
   rw [e]; exact h c
 
 /-- The key lemma of the upper bound, for a tournament `T`: against every probability vector `q` some candidate `a`
-has expected payoff at least `3/m`. The payoff is `3` for `a = b`, `1` if `a` beats `b`, `-3` if `b` beats `a` and
-everybody whom `a` beats, and `-1` otherwise. -/
+that has a path of three arrows to everybody who covers it has expected payoff at least `3/m`. The payoff is `3` for
+`a = b`, `1` if `a` beats `b`, `-3` if `b` beats `a` and everybody whom `a` beats, and `-1` otherwise. -/
 theorem audit_key (C : Type) [Fintype C] (T : C → C → Prop) (h1 : ∀ a b, a ≠ b → T a b ∨ T b a)
     (h2 : ∀ a b, T a b → ¬ T b a) (hm : 3 ≤ Fintype.card C) (q : C → ℝ) (hq : ∀ b, 0 ≤ q b) (hq1 : ∑ b, q b = 1) :
-    ∃ a, 3 / (Fintype.card C : ℝ) ≤ ∑ b, q b * (open Classical in
-      if a = b then 3 else if T a b then 1 else if T b a ∧ (∀ z, T a z → T b z) then -3 else -1) := by
+    ∃ a, (∀ b, T b a → (∀ z, T a z → T b z) → ∃ y z, T a z ∧ T z y ∧ T y b) ∧
+      3 / (Fintype.card C : ℝ) ≤ ∑ b, q b * (open Classical in
+        if a = b then 3 else if T a b then 1 else if T b a ∧ (∀ z, T a z → T b z) then -3 else -1) := by
   classical
-  obtain ⟨a, -, ha⟩ := OAMD.MedianEven.exists_reply (T := T) ⟨h2, h1⟩ hm hq hq1
-  refine ⟨a, ha.trans (le_of_eq (Finset.sum_congr rfl fun b _ => ?_))⟩
+  obtain ⟨a, hr, ha⟩ := OAMD.MedianEven.exists_reply (T := T) ⟨h2, h1⟩ hm hq hq1
+  refine ⟨a, fun b hb hz => hr b ⟨hb, hz⟩, ha.trans (le_of_eq (Finset.sum_congr rfl fun b _ => ?_))⟩
   unfold OAMD.MedianEven.S OAMD.MedianEven.Cov
   congr
 

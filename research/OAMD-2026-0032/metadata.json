@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0032",
-  "version": 4,
+  "version": 5,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -28,6 +28,19 @@
       "changes": [
         "The last remark of Section 4.7 gave a wrong reason why the four-generator argument fails for five generators. The chain comes from the condition on the Betti degrees, not from the two equal smallest entries.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-25",
+      "changes": [
+        "The definition of a primitive binomial did not say that zero does not count as a binomial. If zero counted, no binomial would be primitive. The text now says nonzero. The proofs and Lean always used the definition in this sense.",
+        "Lemma 1 now says that its finite set is nonempty and consists of positive integers.",
+        "The text described some random tests as larger than they are. It spoke of 900 and of 150 random sets, but these are runs, and some sets occur more than once. In the 150 runs for Lemma 4 the set has only two elements 144 times. Sections 4.6 and 5 now say so, and the test program prints these numbers.",
+        "Section 5 now says that the count 170 of the test program is that of the universal Markov basis, and that the program does not compute a Graver basis.",
+        "The page on Lean listed Lemma 2 as checked. Lean checks only the direction that the proofs use. The page and Section 5 now say so. The page also says now that the first two parts of Lemma 5 are steps inside a formal proof and not separate statements.",
+        "The page on the AI systems said that one session prepared this edition. Other sessions made the last corrections to the first version and all corrections in later versions. The page now says so.",
+        "No theorem and no Lean file changed. The proofs are the same."
       ]
     }
   ],
@@ -66,5 +79,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "ed34b6d3d65a92e3"
+  "content_digest": "e3448ef186cac7b3"
 }

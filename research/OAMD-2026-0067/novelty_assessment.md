@@ -9,7 +9,7 @@ Z. Xu, Z. Xu and X. Zhang, [arXiv:2510.04099v3](https://arxiv.org/abs/2510.04099
 ## What belongs to others
 
 - The question of the best measurement matrix for given m and d: Y. Xia, Z. Xu and Z. Xu, [Mathematics of Computation 94 (2025)](https://doi.org/10.1090/mcom/4042), Question II. They also found the smallest condition number in the plane for odd m.
-- The conjecture, and its proof in the plane when m has an odd factor: the source, Theorem 1.2. For those m the source also describes all optimal frames.
+- The conjecture, and its proof in the plane when m is not a power of two: the source, Theorem 1.2. For those m the source also describes all optimal frames.
 - That some optimal frame is always tight: the source, Lemma 2.3.
 - The example of a tight optimal frame of four vectors in the plane: the source, Remarks 1.1 and 3.2.
 - The formula for the lower Lipschitz constant: R. Balan and Y. Wang, [arXiv:1308.4718](https://arxiv.org/abs/1308.4718), Theorem 4.3 of the journal version.

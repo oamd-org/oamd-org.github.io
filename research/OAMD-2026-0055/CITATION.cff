@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Drawing one resident at random: the exact loss when only one of two facilities can be built"
 abstract: "A street can get a library or a sports hall, not both. Residents have private positions and wishes. Random dictatorship draws one resident and builds something that resident wants, right there. Deligkas, Filos-Ratsikas and Voudouris conjectured that, with ties broken in proportion to support, the expected total benefit is always at least two thirds of the best possible. We prove this and find the exact ratio for every fixed tie-breaking probability. Among random dictatorships 3/2 is optimal. Whether other strategyproof rules do better is open."
-version: "OAMD-2026-0055-v2"
+version: "OAMD-2026-0055-v3"
 date-released: "2026-12-25"
 keywords:
   - "mechanism-design"

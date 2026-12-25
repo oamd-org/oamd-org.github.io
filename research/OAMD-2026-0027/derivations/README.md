@@ -260,7 +260,7 @@ for functions $z+a_{n+1}z^{n+1}+a_{2n+1}z^{2n+1}+\cdots$. Both bounds are sharp.
 The smaller values of $|a|$ come from the functions $f(rz)/r$ with $0<r<1$ and their rotations. The value $a=0$ comes from $f(z)=z$.
 
 **Reciprocals.** For $\alpha<0$ put $h=1/f$ and $\beta=-\alpha$. Then $J=-[(1-\beta)zh'/h+\beta(1+zh''/h')]$. So $M_\alpha$ consists of the reciprocals of the
-functions called meromorphic $\beta$-convex in [9]. For $\alpha=-1$ these are the convex functions with a pole at the origin and no zeros, and part (a) for $n\ge2$ follows from
+functions $h=1/z+\cdots$ without zeros that are called meromorphic $\beta$-convex in [9]. The definition there asks that $h$ and $h'$ have no zeros. For $\alpha=-1$ these are the convex functions with a pole at the origin and no zeros, and part (a) for $n\ge2$ follows from
 a classical bound. If $h=1/z-az^{n-1}+\cdots$ is convex, then $-zh'=1/z+(n-1)az^{n-1}+\cdots$ is starlike, and Clunie's inequality, quoted in [10, p. 229], gives
 $(n-1)|a|\le2/n$. Equality holds when $-z^2h'=(1-cz^n)^{2/n}$ with $|c|=1$. This $h$ has no zeros. Its constant term is $0$, so for each $r<1$ the mean of $h$ over the circle $|z|=r$ is $0$. The mean lies in the convex complement of the image of $0<|z|<r$, so $h$ does not take the value $0$ there.
 

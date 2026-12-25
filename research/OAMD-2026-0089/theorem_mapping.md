@@ -36,6 +36,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That the formal statements match the wording of the source. We compared them by reading both.
-- The worked example of Section 3, the example with `a = 9`, `c = 18` and the search over small pairs.
-  The program `tests/check.py` computes them.
+- The worked example of Section 3, the two values and the range `n ≤ 20000` for `a = 9`, `c = 18`, and a search for `m = 1`
+  (bases 2, 3 and 10, `a < c ≤ 60`, `n ≤ 2000`). The program `tests/check.py` computes them.
+- That 16111111111 is the least `n` with a difference for `a = 9`, `c = 18`, `m = 2`. This is a short written argument in Section 3.
 - Novelty, credit and the text itself.

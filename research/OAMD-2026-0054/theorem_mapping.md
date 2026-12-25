@@ -43,7 +43,10 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The formula that links (Q) to the Cauchy–Schwarz inequality.
 - That dᵃ is again a metric. This is well known.
 - The worked example and the example from Table 1 of the cited 2026 paper. The program `tests/check.py` checks them with exact fractions.
-- The remark on (Q) in every order of the points. The program tests the example for K = 4 numerically. The value of J for the class 𝒮₀ in that
+- That a function in 𝒮₀ other than the zero function is positive for all t > 0, so that no ratio has denominator 0. The paper proves this in
+  Section 5. In Lean a quotient with denominator 0 is 0.
+- The remark on (Q) in every order of the points. The program checks the formulas behind the example for K = 4 with exact fractions, and
+  the ratio numerically. The value of J for the class 𝒮₀ in that
   reading is open here.
 - The comparison with CAT(0) spaces, and results credited to others that the proof does not use.
 - Novelty, credit and the text itself.

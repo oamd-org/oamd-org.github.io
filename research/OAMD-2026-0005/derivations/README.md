@@ -40,7 +40,7 @@ $$
 - The unit length is a normalization. Parts 1 to 3 hold for every list of the stated shape and every real $L$ for which $h_5(z,x)=Lz$ at $z=a,b,c$, with the equality point in part 3 taken up to a positive factor. Under scaling by $r>0$ both $L$ and $\delta$ are multiplied by $r^4$, so $LR$ and $\Delta$ do not change.
 - The middle value occurs exactly once. The written proof of parts 1 and 2 also works when it occurs $M\ge1$ times, see the remark after Step 7. That extension is not checked in Lean.
 - We do not claim that $A=C$ forces equality. For a middle value occurring once, Eriksson's Theorem 1.4(4) states this. We neither use nor check it. If the middle value occurs more often it can fail: for multiplicities $(1,9,1)$ we found numerically a critical list proportional to $(-0.273191,\,-0.193692,\,1)$ with $LR\approx-0.459788$.
-- For some pairs $(A,C)$ such critical points seem not to exist: a numerical search found none, see the limits below. The theorem describes them where they do exist.
+- For some pairs $(A,C)$, for example $(1,8)$, no such critical point exists, see the limits below. The theorem describes these points where they do exist.
 
 ## A worked example
 
@@ -214,7 +214,7 @@ The following is written only.
 
 - That lines $x+\varepsilon\eta$ and curves on the sphere give the same notion of criticality. This is the chain rule.
 - In Step 9, that the expression in $U,V,W$ is the second derivative of $h_6$ along the sphere, and the conclusion that $x$ is not a local minimum.
-- The consequence on at most two values, the extension to a repeated middle value, and all of Step 10.
+- The consequence on at most two values, the extension to a repeated middle value, all of Step 10, and the four pairs without critical points in the limits below.
 
 The written proof and the Lean proof use the same key identity. Lean proves it in the form $4\Pi\,(LR+\frac12)=(N+2)\,p\,(uD-E)$, which is the identity of Step 6 because $T=(N+2)p$ and $T+E=uD-E$. The sign of the right side is obtained differently. Lean uses the bounds $u^2<P$ and $t_2\le P/2$, which need weights at least two. The argument in Step 7 is shorter, does not need those bounds, and came out of a separate check of the result. The step from equality to $a=-c$ and $A=C$ also takes a different route in Lean.
 
@@ -237,7 +237,7 @@ We found no earlier proof of the bound $-\frac12$ in degree six, or of the fact 
 - Degree eight and higher are not treated. The predicted bound $-(k-2)/(k-1)$ for $k\ge4$ is not settled here.
 - Eriksson's first numerical pattern, about one explicit test vector, is not settled here, not even in degree six.
 - We give no best constant in a fixed dimension with $A\ne C$, only the statement that $-\frac12$ is best possible over all dimensions.
-- We do not classify the pairs $(A,C)$ for which critical points exist. A numerical search found none for $(1,8)$, $(1,10)$, $(2,20)$ and $(10,60)$.
+- We do not classify the pairs $(A,C)$ for which critical points exist. There are none for $(1,8)$, $(1,10)$, $(2,20)$ and $(10,60)$. To see this, scale to $c=1$, so that $a<0$ and $b<1$. By Step 2, $a$ and $b$ solve $H_3=0$ and $H_5=sH_4$. In each of the four cases the resultant of these two equations in $b$ has exactly one negative root $a_0$, so $a=a_0$. Now $H_3$ increases strictly in $a$ and in $b$, because its derivatives $(A+1)h_2(a,y)$ and $2h_2(b,y)$ are positive by Step 2. With a rational upper bound for $a_0$ this gives $H_3<0$ at $(a_0,1)$, and then at $(a_0,b)$ for every $b\le1$, a contradiction. The program [tests/pairs.py](../tests/pairs.py) does this in exact arithmetic with the computer algebra system SymPy.
 - We do not determine the minimum of $h_6$ on the sphere.
 
 ## References

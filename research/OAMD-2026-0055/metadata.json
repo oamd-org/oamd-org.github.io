@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0055",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -12,6 +12,18 @@
         "Version 1 presented it as new that some strategyproof rule has ratio 3/2 in the general setting, where 2 was known. This already follows in a few lines from Theorem 5.6 of the source, for a slightly different rule. Section 2 now says so and gives the argument. The conjecture about the proportional rule and the formula for a fixed probability do not follow in this way.",
         "The page on Lean now says who compared the formal definitions with the source: AI systems, and no human.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 11 quoted the lower bound 24/23 for every strategyproof random rule from a paper of 2025. It did not say that the journal published a correction to that paper in April 2026. We could not open the correction and do not know what it corrects. The text now says so where it uses the number. No theorem of this study uses it.",
+        "The bound is older than the text said. The abstract of a conference paper by Fang and Liu of 2024 already states 1.043. This paper is now credited.",
+        "Our later study OAMD-2026-0099 proves the larger lower bound 10/9. The text now gives it.",
+        "Section 2 said without an example that neither of two rules is always better, and it left out one kind of lie. It now has two small examples and covers that lie. Section 5 now gives the reason for both bounds on the number t.",
+        "Three comments in the Lean files could be read as if the lower bound 3/2 were formally proved for every tie-breaking rule. The formal theorems cover the rules that use the same probability for every dictator, as Section 9 says. The comments now say so too.",
+        "No theorem, proof or formal statement changed."
       ]
     }
   ],
@@ -48,5 +60,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "3c5dd3946b330e98"
+  "content_digest": "e69a84dd901b4ac4"
 }

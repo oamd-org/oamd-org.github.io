@@ -30,7 +30,7 @@ Here C([n], k) stands for the family of all k-element subsets of [n], and op(F) 
 - Theorem B for k = 7, 11, 15, ...: n + 1 sets of size k with only three odd pairs, for infinitely many n. For k = 3 only the step to infinitely many n is added, and it is easy.
 - Theorem C: for k ≡ 3 (mod 4) three odd pairs are possible only if there are n + 1 sets and n ≡ 1 (mod 4).
 
-The question is a remark at the end of a short note. For an expert in quadratic forms with values modulo 4, Theorem A and the condition n ≡ 1 (mod 4) in Theorem C are short consequences of Brown's classification, about ten lines each. We found no place that states them. The families of Theorem B do not follow from it.
+The question is a remark at the end of a short note. For an expert in quadratic forms with values modulo 4, Theorem A is a short consequence of Brown's classification, about ten lines. So is the condition n ≡ 1 (mod 4) in Theorem C, once one knows that there are n + 1 sets and that the three odd pairs are disjoint. We found no place that states them. The families of Theorem B do not follow from it.
 
 ## The search and its limits
 

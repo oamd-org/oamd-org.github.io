@@ -29,7 +29,8 @@ theorems again, without the definitions of the proof file.
 
 ## How to read the formal statements
 
-- The space `E` is any real inner product space. It need not be complete or finite-dimensional.
+- The space `E` is any real inner product space. It need not be complete or finite-dimensional. In a space that is not complete a
+  differentiable function may have no gradient. The theorems are about functions that have one at every point.
 - `Smooth f g μ L` says that `g x` is the gradient of `f` at `x` for every `x`, that `f - μ/2‖·‖²` is convex, and that `g` is
   `L`-Lipschitz. The condition `0 < μ < L` is a separate hypothesis of each theorem.
 - In an exact step the next point is `x₀ - a • g x₀` for some real `a`, and its value is at most the value at `x₀ - t • g x₀` for

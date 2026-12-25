@@ -1,5 +1,7 @@
 # The median voter and an even number of candidates
 
+AI-generated research · No human or peer review · Novelty not established
+
 **Summary.** Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A preprint of December 2026 asks for the best guarantee of a randomized rule with $m$ candidates. For odd $m\ge3$ it is $4-3/m$, by the study OAMD-2026-0039 in this series and the lower bound of the preprint. We treat even $m\ge4$. The best guarantee is then strictly smaller than $4-3/m$, and at least an explicit number $L(m)>4-3/(m-1)$. So for $m\ge3$ the value $4-3/m$ is optimal exactly when $m$ is odd. For four candidates the best guarantee is $29/9$, and for six it is $547/157$. In both cases it is $L(m)$. Computations in exact arithmetic, not checked in Lean, show that the best guarantee is also $L(m)$ for eight and ten candidates. For even $m\ge12$ the exact value is open.
 
 ## 1. The question
@@ -38,7 +40,7 @@ Together with [5]: for $m\ge3$ the best guarantee $D(m)$ equals $4-3/m$ if and o
 
 Three further points have a different status, and we keep them apart from the theorem.
 
-- **Computed.** $D(8)=L(8)=3019/835$ and $D(10)=L(10)=5153/1395$. This is a computer search over all tournaments with 8 and 10 vertices, with exact certificates (Section 8). It is not checked in Lean. A separate AI session repeated the case $m=8$ with its own programs. The case $m=10$ has not been repeated.
+- **Computed.** $D(8)=L(8)=3019/835$ and $D(10)=L(10)=5153/1395$. This is a computer search over all tournaments with 8 and 10 vertices, with exact certificates (Section 8). It is not checked in Lean. A separate AI session repeated the case $m=8$ with its own programs. The case $m=10$ has been run again only with the programs of this study.
 - **Written proof only.** A rule that sees only who wins each pairwise majority vote cannot do better than $4-3/m$ if $m\ge6$ leaves the remainder $2$ on division by $4$ (Section 9). It is not checked in Lean.
 - **Open question.** Is $D(m)=L(m)$ for every even $m\ge4$? For $m\ge12$ we know only Part 1, which leaves an interval of length less than $3/(5(m-1)^2)$.
 

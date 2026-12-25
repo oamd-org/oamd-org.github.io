@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Frobenius monoid algebras whose character sets are not ideals"
 abstract: "In 2026 Shahzamanian asked whether the contracted algebra of a finite monoid can be Frobenius although some set I_χ, attached to a character χ of the unit group, is not an ideal. A public GitHub issue answered yes one day later, with 14 elements. This note adds two facts. Every nontrivial finite abelian group G is the unit group of such a monoid, with 4|G|+5 elements. But if G is cyclic and the orbits of G multiply in a well-defined way, no such monoid exists."
-version: "OAMD-2026-0028-v3"
+version: "OAMD-2026-0028-v4"
 date-released: "2026-12-25"
 keywords:
   - "semigroup-algebras"

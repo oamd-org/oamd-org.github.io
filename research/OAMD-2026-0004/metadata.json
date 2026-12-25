@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0004",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,17 @@
       "date": "2026-12-25",
       "changes": [
         "Several sentences about the paper of Fløystad and Holmsen left out a condition. Their Theorem 2 and Proposition 19 are for graphs without an induced four-cycle. The text now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The text said that a separate program recounted everything. One half of Theorem 2, Part 2 was tested on a single graph only: that the bound fails after many additions when too few edges are missing. The text now says so. Lean checks the proof of that half.",
+        "The PDF said that Fløystad and Holmsen left open only the graphs that their theorem does not cover. Their paper does not say that its theorem settles a part of the question. The PDF now says this.",
+        "Our lower bound for the number of missing edges is not the best possible. The text now says so and gives a slightly better one. It also credits a theorem of Han and Kwak (2012), which already implies ours in small cases.",
+        "The negative answer to the wider question of Fløystad and Holmsen also follows from a theorem of 2006. The text now says so and refers to study OAMD-2026-0015.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -51,5 +62,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "ca3b9076740b2186"
+  "content_digest": "c43137c07662e9d2"
 }

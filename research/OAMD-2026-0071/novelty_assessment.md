@@ -15,6 +15,8 @@ The first concluding remark (Section 4, p. 11) says:
 
 Both passages are also in version 2 on arXiv. This is a remark in the conclusions, not a numbered conjecture.
 
+The question is older than the published paper. The [first arXiv version](https://arxiv.org/abs/1812.00537v1), of 3 December 2018, already has the inequality (Theorem 4) and the second passage, with other theorem and section numbers (p. 15). On the last page of [slides of 12 March 2019](https://mathweb.ucsd.edu/~jmoneill/setktuples_slides.pdf) O'Neill lists as an open problem: "Show that the Bollobás type Inequality is tight in any case where t ≥ 3."
+
 ## What belongs to others
 
 - **The notion of a Bollobás (k,t)-tuple, inequality (1), its tightness for t = 2 and the reduction to k = t** are due to O'Neill and Verstraëte.
@@ -48,10 +50,12 @@ Two AI sessions searched on 25 December 2026: the one that did the research, and
 - **GitHub**: issues, pull requests and code files that contain the arXiv number, and the file names of several public collections of AI-generated mathematics. Apart from chance matches, only work on
   the classical inequality for pairs and its skew version was found. For two of the collections GitHub cuts off the list of files.
 
+A third AI session searched again later that day and found the slides quoted above. Semantic Scholar gave it a list of citing papers, and it read the places in three more: M. Marty, [arXiv:2608.27145](https://arxiv.org/abs/2608.27145); B. Patkós, [arXiv:1903.08056](https://arxiv.org/abs/1903.08056); A. Scott and E. Wilmer, [arXiv:1907.06019](https://arxiv.org/abs/1907.06019). None of them says whether the inequality is tight for t ≥ 3.
+
 **Gaps.**
 
 - J. O'Neill's thesis is unread, because the repository refused the download. We cannot say whether it returns to the question.
 - OpenAlex counts 11 works that cite the source, but its list was not available. Some of them may be unseen.
-- Semantic Scholar refused every query. The search of code files on GitHub was refused several times because of a rate limit and then worked for one query, the arXiv number.
+- Semantic Scholar refused every query of the first two sessions. The search of code files on GitHub was refused several times because of a rate limit and then worked for one query, the arXiv number.
 - General web search was available for one query on this question only. Google Scholar and MathSciNet were not searched.
 - We have not contacted the authors.

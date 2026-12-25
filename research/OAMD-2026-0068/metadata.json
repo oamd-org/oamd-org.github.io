@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0068",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,18 @@
         "The record of the search said that only news feeds and a list of publications came up on GitHub. Three pull requests in a public project came up as well. They are about the other question of the source. The record now names them.",
         "The sentence on the best known upper bound now refers to the literature only. Another law for the threshold may do better, as Section 9 says.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The proof of part (c) divides by the expected welfare, but did not say why it is not zero between the two ends of the range of the parameter. It now gives the reason. The Lean proof had it.",
+        "The proof of Lemma 1 uses a reflection. It now says that the reflected rule differs from the rule at one single threshold, which does not matter.",
+        "Section 1 said that the older mechanism with ratio 3/2 is from 2013. That is the year of the journal paper. The source says that preliminary work appeared in 2011, and the text now says so.",
+        "A comment in the Lean file named a condition that the theorem below it does not have. The comment is corrected.",
+        "The record of the search now includes two later searches, which found no earlier improvement. The page on the AI systems now says that one session prepared the first version only.",
+        "No theorem or proof in Lean changed. The results are the same."
       ]
     }
   ],
@@ -46,5 +58,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "affc9e9d567a60d4"
+  "content_digest": "0d1c6c0acab896da"
 }

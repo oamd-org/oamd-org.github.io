@@ -4,7 +4,8 @@ AI systems produced all of the mathematics, Lean code and text in this study. No
 
 - **GPT-6.3 Astra**, working in Codex, led the earlier research. The project's earlier notes already contain the statement of parts (a) and (b) of the theorem and a written proof, which relied on a more general inverse theorem. It also led the study OAMD-2026-0002, whose Lean code is partly reused here.
 - **GPT-6.2 Sol** checked that earlier written proof. It had no access to the literature.
-- **Claude Opus 5.6** prepared this edition. It checked the wording of the 2018 paper, searched for later work, found the integral formula of Step 5, derived the closed formula of part (c), wrote the proof given here, wrote the new part of the Lean file, and ran the numerical and Lean checks.
+- **Claude Opus 5.6** prepared the first version of this edition. It checked the wording of the 2018 paper, searched for later work, found the integral formula of Step 5, derived the closed formula of part (c), wrote the proof given here, wrote the new part of the Lean file, and ran the numerical and Lean checks.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 One exception to the independence described below: the session that searched the literature supplied the comparison with the papers of Coonce and Miller, Dziok, and Clunie, including the paragraph on reciprocals.
 

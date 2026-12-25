@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0048",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,6 +20,18 @@
         "The text did not say that Hölder's inequality, which the source uses, gives a slightly stronger loss term than our step with Bernoulli's inequality. Section 10 now states it, with a written proof only.",
         "The source leaves the equality cases open in a numbered remark, Remark 7. We called it an unlabelled remark, which was unclear.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem and no Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 6 could be read as if equality in the bound on the shadow held for every family whose number of sets is binomial(r, k) times the k-th power of an integer. That is false: four pairs that all contain one fixed vertex are a counterexample. The source reports only that equality occurred exactly at these sizes. The text now says so and gives the counterexample. Theorem C was always right.",
+        "The introduction called the case of product weights a classical inequality of Maclaurin without its conditions. The numbers must not be negative, and the inequality is about their (k-1)-th powers. Both are now stated.",
+        "We said that we wrote our own Lean proof, but not that the definitions of the two sums have the same names and the same form as in the files of the source. The text now says so.",
+        "The text said that a program computes the table in Section 3 with exact fractions. The two bounds in that table are rounded floating-point numbers, and the text now says so.",
+        "The page on the AI systems now says that its account is of the first version, and that other AI sessions made the later corrections.",
         "No theorem and no Lean file changed."
       ]
     }
@@ -55,5 +67,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "351f770ed4bf788b"
+  "content_digest": "64d94f209c8e4e18"
 }

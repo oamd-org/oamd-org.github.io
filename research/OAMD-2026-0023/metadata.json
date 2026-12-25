@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0023",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -19,6 +19,16 @@
         "Section 9 and the page on earlier work said that the functions of Section 4 with α = 1 are the maps onto parallel strips, and the only convex functions with the value 2 at a point of the disc. Both statements are true only up to rotation. The text now says so.",
         "The inequality for the coefficients of convex functions that the upper bound uses is now credited to Hummel, with a shorter proof by Trimble, as in the paper of Chuaqui, Duren and Osgood.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 3 said that for n = 4 and larger n one has to look away from the origin. The bound there was stated only for functions whose second coefficient is zero, and only n = 4 was compared, so this was not proved. It is true. The bound holds for all functions of the class, by Theorem 2 of the paper with the conjecture. The text now says so, gives a short direct proof, and compares all n from 4 on.",
+        "The lists of what Lean does not check now name this proof.",
+        "The statement on the AI systems said that one session wrote the text. This holds for the first version only, and the statement now says so.",
+        "No theorem, no other proof and no Lean file changed."
       ]
     }
   ],
@@ -55,5 +65,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "82665c5bd61e8a11"
+  "content_digest": "d9329a9e88a115b4"
 }

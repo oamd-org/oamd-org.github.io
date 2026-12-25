@@ -72,7 +72,7 @@ theorem conjecture_7_3 :
     have := hρ (mk ι x t hv) j y hy.1 hy.2
     rwa [← key] at this
 
-/-- No tie-breaking probability, even one that depends on the whole instance, brings the ratio below 3/2. -/
+/-- No tie-breaking probability that is the same for every dictator, even one that depends on the whole instance, brings the ratio below 3/2. -/
 theorem no_better_ties (P : Inst → ℝ) (ρ : ℝ) (h : Approx P ρ) : 3 / 2 ≤ ρ := by
   obtain ⟨x, t, hv, h1, h2⟩ := OAMD.RandomDictator.lower_instance
   have h3 := h (mk (Fin 6) x t hv) true 0 le_rfl zero_le_one

@@ -31,7 +31,7 @@ OAMD-2026-0024 proves the corrected conjecture for grids and finds the number fo
 - The value of Z for every power of every cylinder, with matching upper and lower bounds.
 - Matrices on the cycle, built from roots of unity, that replace the cut-off polynomials used for grids. They include the case where ℓ is even and two
   vertices are exactly opposite, which needs a separate choice.
-- The largest kernel dimension of a complex matrix with the same zeros, by a written proof. For real symmetric matrices we have no answer.
+- The largest kernel dimension of a complex matrix with the same zeros, by a written proof. For real symmetric matrices we know the answer only in special cases, such as b = 1.
 
 A specialist would find the upper bounds, the kernel argument and the lower bound in the ranges of the counting bound routine.
 

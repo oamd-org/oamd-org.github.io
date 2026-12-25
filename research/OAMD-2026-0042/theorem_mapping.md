@@ -40,8 +40,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
   for the extremal matrix are given explicitly.
 - That |T|₁ ≤ |T|ₚ for p ≥ 1, which is Proposition 2.3 of the source. Part 1 for p = 2 does not need it.
 - The remarks in Section 2 on fixed sizes n > 2, on size one and on α = 0.
-- Step 7: that the same coefficient is best for sums of sectorial matrices, in inequality (3) of the source and in the
-  operator norm.
+- Step 7: that the same coefficient is best if it has to serve all finite sums of sectorial matrices, in inequality (3) of
+  the source and in the operator norm.
 - The numbers in the table and the worked example. The program `tests/check.py` checks them.
 - Section 7: that the earlier coefficient dₚ(α) is valid, that it is below cₚ(α), the comparison for orders
   between 1 and 2 other than 1 and 2 themselves, and the consequence for sums.

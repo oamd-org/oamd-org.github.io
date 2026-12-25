@@ -4,8 +4,8 @@ AI-generated research · No human or peer review · Novelty not established
 
 **Summary.** Lindzey conjectured in 2026 that the largest sets of invertible $n\times n$ matrices over a field with $q$ elements, in
 which any two members differ by an element of order divisible by the characteristic $p$, are the double translates of the Sylow
-$p$-subgroups. The GitHub user Javiops showed on 4 December 2026 that this fails for $q\ge3$. We complete the answer. The
-characterisation is true exactly for $q=2$ and $n\in\{2,3\}$. Where it fails, allowing scalar factors repairs it for $n=2$, $q\ge4$, and
+$p$-subgroups. The GitHub user Javiops showed on 4 December 2026 that this fails for $q\ge3$. We complete the answer. For $n\ge2$
+the characterisation is true exactly for $q=2$ and $n\in\{2,3\}$. Where it fails, allowing scalar factors repairs it for $n=2$, $q\ge4$, and
 in no other case. The weaker statement that no such set is larger than a Sylow $p$-subgroup is not refuted. We prove it for $n=2$ and
 every $q$, and it holds in the few other cases that could be decided. For $n\ge3$ it is open in general.
 
@@ -101,9 +101,10 @@ not a double translate. Replacing $2u^2$ by its multiple $u^2$ gives the Sylow s
 
 **Without scalars.** Let $q=2$ and $n=4$. The upper triangular matrices with ones on the diagonal form a group $P$ of 64 elements. Keep the
 32 of them that have a 1 in row 1, column 2. Conjugate the other 32 by the matrix that adds row 3 to row 4. The result is again a
-2-singular family of 64 matrices, but no double translate of a Sylow 2-subgroup. The reason is that the entry in row 1, column 2 behaves
-like a sign. It adds up when matrices of this kind are multiplied. If two members differ in this entry, then their quotient has a 1 there, and this
-alone forces even order. So one half can be conjugated while the other stays where it is.
+2-singular family of 64 matrices, but no double translate of a Sylow 2-subgroup. The reason is that all members fix the first unit
+vector and send the second one to itself plus a multiple of the first. For such matrices the entry in row 1, column 2 behaves like a sign: it adds up
+when they are multiplied. If two members differ in this entry, then their quotient is again such a matrix and has a 1 there, and for such a matrix this
+forces even order. So one half can be conjugated while the other stays where it is.
 
 ## 5. Two lemmas
 
@@ -311,7 +312,7 @@ The Lean 4 proof covers these statements, for every finite field $K$ of characte
 - Proposition 4.
 - The order $q^{n(n-1)/2}$ of the Sylow $p$-subgroups of $GL_n(q)$.
 
-These parts are written only: Theorem 3 with all of Section 8, the number 21 in Step 8, the entries "up to scalars" for $n=2$ in the table, the examples in Section 4, the consequence for powers of 2 in Section 9, and
+These parts are written only: Lemma 2 for a general matrix, with the remark after it (Lean proves the case that Step 1 uses), Theorem 3 with all of Section 8, the number 21 in Step 8, the entries "up to scalars" for $n=2$ in the table, the examples in Section 4, the consequence for powers of 2 in Section 9, and
 Section 10. A small program confirms the examples, the numbers in Theorem 3 for $q=3$, Theorem 3 for $q=2,5,7$, and Steps 7 and 8.
 
 ## 12. Prior work and credit

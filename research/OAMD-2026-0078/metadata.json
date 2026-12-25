@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0078",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,15 @@
       "date": "2026-12-25",
       "changes": [
         "Two credits were missing. The example that shows that the constant 1/2 is sharp goes back to James (1945), as a later paper reports. The vectors that give equality in Theorem 1 for small r are in the proof of Example 4.1 of reference [1].",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "One sentence said that Corollary 3 is best possible. This is true for its second bound only. For the first bound it is false when the length of u - v is less than 0.585 times the length of u + v. The sentence, the page on the Lean files, the page on earlier work and the test program now name the second bound.",
+        "The list of the tools used in our direct proofs left out the intermediate value theorem. It is used to show that the bisector contains suitable points.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -48,5 +57,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "9746b4250114836c"
+  "content_digest": "127e72ae330d5c76"
 }

@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0009",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -20,14 +20,24 @@
         "Two sentences spoke of the best mean value. This is right for the root mean square of the sums, not for their ordinary mean. The text now says so.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The short summary, the one-line result and the introduction did not say that bursts are cyclic: a burst may run past the last reading and continue with the first. The theorem, its proof and the Lean statements count readings in this way. Without this condition the stated value is false, for example for 5 readings and bursts of 3. All these places now have the condition.",
+        "The section on limits has a new example that shows this. For 5 readings and bursts of 3 that stay inside the list, an error of 0.7 is possible, while the best value for cyclic bursts is about 0.724. A numerical check of the example is new too.",
+        "The limits said that fixed but different weights can do better. We had shown this only when n is kL+1 with k and L at least 2. The text now says so, and it names cases in which no choice of weights does better.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
   "kind": "note",
   "title": "Equal-power planar frames under burst erasures",
   "field": "Signal processing",
-  "one_line": "The smallest worst-case error when L consecutive readings of an n-vector equal-power planar Parseval frame are set to zero, with directions and order attaining it.",
-  "summary": "A sensor measures a planar signal along n directions of equal strength. A sum with equal weights rebuilds it. A burst sets L consecutive readings to zero. Which directions, in which order, keep the worst error smallest? We give the exact optimum for every n and L, relative to signal size. It is L/n when L and n share a factor, larger by at most 1/n otherwise. Turning by one well-chosen angle at every step attains it. It follows by short deductions from known work and is not a discovery.",
+  "one_line": "The smallest worst-case error when L cyclically consecutive readings of an n-vector equal-power planar Parseval frame are set to zero, with optimal directions and order.",
+  "summary": "A sensor measures a planar signal along n equally strong directions. An equally weighted sum rebuilds it. A burst sets L consecutive readings to zero, where the first counts as following the last. Which directions, in which order, keep the worst error smallest? We give the exact optimum for 1≤L<n, relative to signal size. It is L/n when L and n share a factor above 1, larger by at most 1/n otherwise. Repeated turns by one well-chosen angle attain it. This follows quickly from known work. No discovery is claimed.",
   "topics": [
     "frames",
     "burst-erasures",
@@ -55,5 +65,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "6db01c2cdcc02dd7"
+  "content_digest": "f1e3032d79626965"
 }

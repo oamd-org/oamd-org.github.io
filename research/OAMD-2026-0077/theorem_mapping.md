@@ -66,6 +66,6 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That the formal definitions match the wording of the cited papers. The AI system that prepared this edition compared them.
 - That the inequality for `d` is equivalent to the existence of a metric on all voters and candidates. The paper arXiv:2612.20914v1 states this.
 - These statements have a written argument only: the existence of the least number V(m) for m = 1, 2 and for multiples of 4 other than 4; the values V(1) = 1 and V(2) = 3; that one rule is good for both costs at once; the comparison of V(m) with the best guarantee D(m) of rules that see complete rankings; and the bound L(m) ≤ V(m) for the total distance.
-- The value V(8) = 3.6190… is computed only. It is taken from OAMD-2026-0065.
+- The values V(8) = 3.6190… and D(8) = 3019/835 are computed only. They are taken from OAMD-2026-0065.
 - The example of Section 3. The program `tests/check.py` checks it in exact arithmetic. It also checks the numbers of Sections 5.3 to 5.5 for m ≤ 22, and the elections of Sections 4.3 and 4.4 for all tournaments with three and four candidates and for some random ones with five to seven.
 - Novelty, credit and the text itself.

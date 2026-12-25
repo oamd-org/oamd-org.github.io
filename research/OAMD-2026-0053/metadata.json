@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0053",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,16 @@
         "The page on earlier work could be read as if the best constant were known for sums of a fixed number of matrices. It is known only for all finite sums together. For a fixed number it is open.",
         "Section 1 now says where a full proof stands that an earlier coefficient is valid for every p.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 7 said that its proof does not cover a fixed number of matrices. Section 10, the page on earlier work and the notes on version 2 said that for a fixed number the best constant for sums is open. As they stood, these sentences were false. The proof in Section 7 uses a number of matrices that depends on the angle, for example 4 at 45 degrees. For this number and for every larger one the best constant is known, and it is the one of this study. For a single matrix we do not know it. The text now says so.",
+        "Section 7 now says what inequality (3) of the source is. The number (3) also stands for another formula in this study.",
+        "The statement on the AI systems said that one session prepared the edition. This is true for the first version only.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -49,5 +59,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "fc025146ae176475"
+  "content_digest": "20ca4fef8fbd06c6"
 }

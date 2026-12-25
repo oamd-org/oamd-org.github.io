@@ -6,7 +6,7 @@ AI-generated research · No human or peer review · Novelty not established
 simpler problem on an ellipsoid around the "analytic centre" and then searches once along the line that its solution gives.
 Zhang and Xia [1] analysed it for regions cut out by $m$ convex quadratic inequalities, and our earlier study OAMD-2026-0045 [2] continued
 their work. Here all $m$ inequalities are linear, so a larger ellipsoid fits. We show that the
-worst-case guarantee $\alpha(m)$ of the method is at least the bound that [2] gives for $m-1$ quadratic inequalities, give an explicit upper bound for every
+worst-case guarantee $\alpha(m)$ of the method is, for every $m\ge3$, at least the bound that [2] gives for $m-1$ quadratic inequalities, give an explicit upper bound for every
 $m\ge4$, and prove that $m^2\alpha(m)\to1.7345\ldots$, the same constant as in [2]. The exact value of $\alpha(m)$ stays open.
 
 ## 1. The question
@@ -22,7 +22,7 @@ a quadratic function $q(x)=\frac12x^TAx+b^Tx+r$. The matrix $A$ is symmetric but
 
 1. *Centre.* Let $\bar x$ be the **analytic centre**, the point that minimises
    $L(x)=-\sum_i\log(d_i-c_i^Tx)$ over all $x$ that satisfy the inequalities strictly. Let $H$ be the matrix of second
-   derivatives of $L$ at $\bar x$.
+   derivatives of $L$ at $\bar x$. Since $F$ is bounded, the $c_i$ span $\mathbb R^n$. So $L$ is strictly convex, $\bar x$ is unique and $H$ is positive definite.
 2. *Trust-region step.* Let $\hat x$ be a minimiser of $q$ on the ellipsoid
    $(x-\bar x)^TH(x-\bar x)\le\frac m{m-1}$. This ellipsoid lies in $F$ (Section 4, Step 0). A minimum over an ellipsoid can be computed
    efficiently, even when $q$ is not convex.
@@ -246,7 +246,7 @@ So $q_{\max}\ge\Lambda$, and the quality $\frac{q_{\max}}{q_{\max}-q_{\min}}$ is
 $z=\frac1k$, and for $m=3$ on the triangle below. The point $(1,0)$ is one of the minimisers in step 2. There $q=-1$, while $q_{\max}=q(0,0)=0$ and $q_{\min}=q(1,1)=-k^2$.
 
 **The triangle.** For $m=3$ take $1+\frac12t+\frac32s\ge0$, $1-t\ge0$, $1+\frac12t-\frac32s\ge0$ and $q=(t-1)^2-3(t^2+3s^2)$. As before the origin is the centre, $|y|^2=\frac32(t^2+3s^2)$ and $\hat x=(1,0)$. The search runs over $-2\le t\le1$ and finds $-3$, while
-$q_{\min}=q(1,1)=-12$ and $q_{\max}=q(-\frac12,0)=\frac32$. The quality is $\frac{4.5}{13.5}=\frac13$. So $\alpha(3)\le\frac13$. A numerical search over all $q$ on a triangle found $0.301335$ as the smallest quality. This is not a proof.
+$q_{\min}=q(1,1)=-12$ and $q_{\max}=q(-\frac12,0)=\frac32$. The quality is $\frac{4.5}{13.5}=\frac13$. So $\alpha(3)\le\frac13$. A numerical search over all $q$ on a triangle found qualities down to about $0.301326$. This is not a proof that no smaller value occurs.
 
 ## 7. Proof of Theorem 3
 
@@ -290,7 +290,7 @@ decimals and runs the numerical search for the triangle.
 ## 10. Limits
 
 - The exact value of $\alpha(m)$ is open for every $m\ge3$. The gap between our bounds is about $4.5$ percent for $m=4$ and $0.12$ percent for $m=20$.
-- We expect that Theorem 1 is not sharp for any $m$, but we have no proof.
+- We expect that Theorem 1 is not sharp for any $m$, but this text has no proof.
 - The bounds say how good this method is, not what is best for polytopes. For large $m$ the older guarantee $\frac1{n^2}$ (Section 9) is larger than $\alpha(m)$ as soon as $m$ exceeds about $1.32\,n$. The examples of Section 5 lie in the plane, where it is $\frac14$.
 - The guarantee assumes the exact centre and exact minimisation in steps 2 and 3.
 - The number $m$ counts the inequalities in the description of $F$. Redundant ones count, because they move the analytic centre.

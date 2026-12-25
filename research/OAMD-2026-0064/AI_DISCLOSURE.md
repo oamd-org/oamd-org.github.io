@@ -5,10 +5,11 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
 - **GPT-6.3 Astra**, working in Codex, led the investigation from which this study comes. The project notes of 21 December 2026 contain the factor for every number of terms, a proof that the
   maximum is taken once, and the expansion for long sums.
 - **GPT-6.2 Sol** reviewed the written arguments of that investigation.
-- **Claude Opus 5.6** prepared this edition. One session, which read the published study OAMD-2026-0011 again, noticed the factor 4/3 for two terms. The session that wrote this edition worked out the
+- **Claude Opus 5.6** prepared the first version of this edition. One session, which read the published study OAMD-2026-0011 again, noticed the factor 4/3 for two terms. The session that wrote the first version worked out the
   general factor and compared it with the notes of 21 December. It completed the description of equality, found the identity for two terms, wrote the Lean proof, the tests and
   the text, and searched for earlier work.
 - A separate session, which ran mostly on Claude Opus 5.5, checked a first written version of the proof and proposed corrections to its wording, which are included here. The same session later checked the proofs of this edition line by line.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
 
 The records of who contributed what are incomplete. The review by GPT-6.2 Sol concerns the notes and does not cover the Lean file or this text. Lean checks the formal statements only. It does not
 check the text, the credit given to others, or whether the result is new.

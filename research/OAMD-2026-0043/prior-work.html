@@ -39,7 +39,8 @@ burst error in that chapter. For k = 2 the frame that attains Theorem 4 already 
 2.3.7 (PDF pages 40, 46 and 47) show that it has the smallest mean-square error among cyclic frames when n is odd
 and L = (n−1)/2.</li>
 <li><strong>D. Kalra</strong>, <a href="https://arxiv.org/abs/math/0602342">Complex equiangular cyclic frames and erasures</a> (2006).
-Section 6 defines burst errors with the operator norm. Proposition 6.2 says that for equiangular cyclic frames the
+Section 6 defines burst errors with the operator norm, for consecutive positions that do not run past the end of the
+list. Proposition 6.2 says that for equiangular cyclic frames the
 norm does not depend on where the burst starts. There is no optimization over frames in that section.</li>
 <li><strong>B. G. Bodmann and V. I. Paulsen</strong>, <a href="https://arxiv.org/abs/math/0406134">Frames, graphs and erasures</a> (2005), and
 <strong>R. B. Holmes and V. I. Paulsen</strong>, <a href="https://doi.org/10.1016/j.laa.2003.07.012">Optimal frames for erasures</a> (2004).
@@ -51,12 +52,13 @@ frames, with other objectives.</li>
 </ul>
 <h2 id="what-this-note-adds">What this note adds<a class="anchor" href="#what-this-note-adds" aria-label="Link to this section">#</a></h2>
 <ul>
-<li>Theorem 1: with equal strengths the worst burst error exceeds 1/k for all 1 ≤ b &lt; min(k, d). The proof is short.</li>
+<li>Theorem 1: with equal strengths the worst error over all cyclic bursts exceeds 1/k for all 1 ≤ b &lt; min(k, d). The proof
+is short.</li>
 <li>Theorem 2: an explicit but extremely small gap.</li>
 <li>Theorem 3: the optimum in the plane is a lower bound in every dimension d ≥ 2.</li>
-<li>Theorem 4: the exact leading order of the smallest possible excess for b = 1 in every dimension. We regard this as
-the main content. It is a written proof only.</li>
-<li>Theorem 5: for b = 2 and d = 3 the excess can be of order n⁻⁵ or less. It is a written proof only.</li>
+<li>Theorem 4: the exact leading order of the smallest possible excess for b = 1, with d ≥ 2 and k ≥ 2 fixed and L → ∞. We
+regard this as the main content. It is a written proof only.</li>
+<li>Theorem 5: for b = 2, d = 3, fixed k ≥ 3 and even L → ∞ the excess can be of order n⁻⁵ or less. It is a written proof only.</li>
 </ul>
 <p>Harmonic frames, sine-quotient matrices, the Cauchy–Schwarz inequality for positive forms and Ky Fan’s inequality are
 standard tools.</p>
@@ -75,7 +77,7 @@ full texts of
 <a href="https://doi.org/10.1117/12.730796">Bodmann 2007</a> and
 <a href="https://doi.org/10.1109/TIT.2011.2146150">Bodmann and Singh 2011</a>. We know them only from summaries of their abstracts, which speak of the mean-square
 error. Either could contain related bounds. We did not search Google Scholar or MathSciNet, and we have not contacted the authors.</p>
-</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0043%2C%20version%203%3A%20">Tell us on GitHub</a>.</p>
+</article><p class="intro">Do you know an earlier source? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0043%2C%20version%204%3A%20">Tell us on GitHub</a>.</p>
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>

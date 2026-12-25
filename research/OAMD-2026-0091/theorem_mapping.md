@@ -30,8 +30,9 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - Lean gives the value 0 to an integral that does not converge. This does not matter here, because every plan between two laws with finite means has a
   convergent cost. `lean/Audit.lean` states this for the plans in question, and also that the denominator of eCor is positive.
 - `eVar μ` is defined as the mean of |x − x″| for independent x, x″ with law μ, which is Gini's mean difference.
-- `lean/Audit.lean` restates the main theorems without any definition of this study and derives them from the declarations above. It also prints the
-  axioms used.
+- `lean/Audit.lean` restates the results without any definition of this study and derives them from the declarations above: the exact range, the strict
+  inequality below the threshold, the case of equal variances, the inequality "≥" in Theorem 2, and the optimality of a plan that moves all mass towards the
+  line. It also prints the axioms used.
 
 ## What Lean does not check
 
@@ -40,7 +41,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That the formal definitions match those of the source. AI systems compared them with the source. No human has.
 - That eCov(X, X) equals Gini's mean difference. This is Theorem 3.2 of the source.
 - That the law called `binormal r ϱ` is the bivariate normal law with these standard deviations and this correlation. This is standard.
-- The reduction of general means and standard deviations to the normalised case, and the case ϱ = 0.
+- The reduction of general means and standard deviations to the normalised case, and the cases ϱ = 0 and ϱ = ±1.
 - The worked example, which `tests/check.py` checks with exact fractions, and the approximations in Section 2.
 - The remarks in Section 7 on other distances, on Conjecture 2, on a change of one unit and on the bound in the source.
 - The lower bound from the special case in Section 9, and the short proof of Theorem 1 from the duality theorem there. Lean checks Theorem 1 by the cycle.

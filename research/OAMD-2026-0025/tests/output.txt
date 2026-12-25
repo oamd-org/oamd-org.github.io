@@ -1,4 +1,5 @@
 Rook's graphs
+  2 x 2: n = 4, eccentricities [2], eigenvalue 2 has multiplicity 2 (not more than n/2)
   3 x 3: n = 9, eccentricities [2], eigenvalue 2 has multiplicity 4 (not more than n/2)
   4 x 4: n = 16, eccentricities [2], eigenvalue 2 has multiplicity 9 (more than n/2)
   5 x 5: n = 25, eccentricities [2], eigenvalue 2 has multiplicity 16 (more than n/2)

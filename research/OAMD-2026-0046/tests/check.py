@@ -68,6 +68,7 @@ for _ in range(20000):
     x, w, z = sorted((random.randint(0, 99) for _ in range(3)), reverse=True); u, v = (x, z, z, w), (x, x-w, x-w, x-z)
     assert (V1(u), V2(u), V3(u)) == (V1(v), V2(v), V3(v))
     x, y, z, w = sorted((random.randint(0, 99) for _ in range(4)), reverse=True); assert V1((x, y, z, w)) == V2((x, y, z, w)) == x
+assert seq((5, 2, 0, 3), 12)[8:] == [5, 4, 2, 5]
 u, v = (5, 2, 1, 3), (5, 3, 2, 4); assert [V(u) for V in (V1, V2, V3)] == [V(v) for V in (V1, V2, V3)] == [5, 7, 2] and not set(orbit(u)) & set(orbit(v))
 print("examples for R1 and R2, equal values in the two halves, V1 = V2 on decreasing starts: ok")
 

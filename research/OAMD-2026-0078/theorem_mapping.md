@@ -37,7 +37,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 - Section 3: that the answer follows from the results of James and Mizuguchi, and the comparison of Theorem 1 with the inequalities of James and of Ji and Wu.
 - That a plane is linearly isometric to ℝ² with the maximum norm exactly when its unit circle is a parallelogram.
-- That Corollary 3 is stronger than the Dunkl–Williams inequality for u ≠ ±v, and that it is best possible.
+- That the second bound of Corollary 3 is stronger than the Dunkl–Williams inequality for u ≠ ±v, and that this bound is best possible.
 - The hexagonal norm in Section 8, and the numbers in the example of Section 4. The first is tested numerically in `tests/check.py`.
 - That the formal definitions match the wording of the source. An AI system compared them with the source. No human has.
 - Novelty, credit and the text itself.

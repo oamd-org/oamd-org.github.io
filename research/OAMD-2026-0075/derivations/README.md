@@ -17,7 +17,7 @@ for the distance from the origin to its farthest point. It depends on $u$ and $v
 - In a Hilbert space the largest value of $M(1)/M(r)$ is $\frac2{1+r}$. It is reached for $u=v$.
 - In $\mathbf C^2$ with the norm $\max(|x_1|,|x_2|)$ it is $2-r$, for every $r$ in $[0,1]$. Li, Zhao and Li [1] proved this in their Theorem 2.1.
 
-**A constant.** The same authors introduced the circular Dunkl–Williams constant of a space $X$,
+**A constant.** The same authors introduced the circular Dunkl–Williams constant of a nonzero complex normed space $X$,
 $$
 DW_C(X)=\sup_{\|u\|=\|v\|=1,\ 0\le r\le1}\ (1+r)\,\frac{M(1)}{M(r)} .
 $$
@@ -42,13 +42,13 @@ DW_C(H_1\oplus_1H_2)=(1+d)\sqrt{2-d^2}=\sqrt{\frac{71+17\sqrt{17}}{32}}=2.09979\
 $$
 and the supremum is attained.
 
-**Corollary 3 (outer radius one).** Let $0<r<1$. For $t=1$ the equation for $p$ is $r^2(2p-1)=(1-p)^2(1+p)$, and the largest value of $M(1)/M(r)$ is $(1+p)\sqrt{2-1/p}$.
+**Corollary 3 (outer radius one).** Let $0<r<1$. Let $H_1,H_2$ and $p$ be as in Theorem 1, with $t=1$. The equation for $p$ is then $r^2(2p-1)=(1-p)^2(1+p)$, still with $0<p<1$, and the largest value of $M(1)/M(r)$ over all unit vectors $u,v$ of $H_1\oplus_1H_2$ is $(1+p)\sqrt{2-1/p}$.
 
 *Two summands are needed.* If $H_1,H_2,H_3$ are nonzero, then $H_1\oplus_1H_2\oplus_1H_3$ contains $\mathbf C^3$ with the norm $|x_1|+|x_2|+|x_3|$. The constant of a space is at least that of each subspace, and by Theorem 2 of [2] it is larger than $21/10$ for this one. The value in Theorem 2 is below $21/10$, so Theorem 2 fails for three summands.
 
 ## 3. A worked example
 
-Take $t=1$ and $p=\frac57$. Then $2p-1=\frac37$ and $(1-p)^2(1+p)=\frac4{49}\cdot\frac{12}7$, so Corollary 3 belongs to $r^2=\frac{16}{49}$, that is $r=\frac47$. The largest quotient is
+Take $t=1$ and $p=\frac57$. Then $2p-1=\frac37$ and $(1-p)^2(1+p)=\frac4{49}\cdot\frac{12}7$, so by Corollary 3 this $p$ belongs to $r^2=\frac{16}{49}$, that is $r=\frac47$. The largest quotient is
 $$
 \frac{12}7\sqrt{2-\frac75}=\frac{12}7\sqrt{\frac35}\approx1.3279 .
 $$
@@ -186,21 +186,21 @@ The Lean 4 proof covers the following statements, for all nonzero complex inner 
 - Theorem 2, except the closed form with $71+17\sqrt{17}$ and the decimals: the set of quotients in the definition of the constant has a greatest element, which is $(1+d)\sqrt{2-d^2}$.
 - The maximum over all rotations in the definition of $M$ is attained, in every complex normed space.
 
-The following is written only: the closed form and the decimals, the worked example, the remark on three summands, the bound $1+t-r$ and the statements about other spaces in Section 1, and the results of [1] and [3] in the generality stated there (the range of the constant, the case of Hilbert spaces, formula (2) of [1] for all Banach spaces, the value $2-r$ for the maximum norm, and the result on Jarosz constants). The special cases used here are proved again in Lean: Step 1, the pair of Step 8 with the lower bound in Theorem 2, and the case $H_1=H_2=\mathbf C$ of Theorem 2. In Lean, Theorem 2 is proved directly from Steps 1 to 4, as in [2], and not from Theorem 1. A small program tests the identities in exact arithmetic and compares the formula with random pairs of vectors.
+The following is written only: the closed form and the decimals, the worked example, the remark on three summands, the bound $1+t-r$ and the statements about other spaces in Section 1, the remark on the Grothendieck constant in Section 7, the statements in Section 8, and the results of [1] and [3] in the generality stated there (the range of the constant, the case of Hilbert spaces, formula (2) of [1] for all Banach spaces, the value $2-r$ for the maximum norm, and the result on Jarosz constants). The special cases used here are proved again in Lean: Step 1, the pair of Step 8 with the lower bound in Theorem 2, and the case $H_1=H_2=\mathbf C$ of Theorem 2. In Lean, Theorem 2 is proved directly from Steps 1 to 4, as in [2], and not from Theorem 1. A small program tests the identities in exact arithmetic and compares the formula with random pairs of vectors.
 
 ## 7. Prior work and credit
 
 - The constant, its range, formula (2) of [1] (our Step 1), the lower bound for the complex $\ell_1$ plane, the pair of vectors in Step 8, and the value $2-r$ for the norm $\max(|x_1|,|x_2|)$ are due to Li, Zhao and Li [1].
-- The case $H_1=H_2=\mathbf C$ of Theorem 2, and the interpolation of Step 3 in that case, are from the companion study [2]. In that case the inequality $\sqrt{1-ks^2}+rsR\le M(r)$, which Step 4 uses, also follows from a theorem of Davie, Haagerup and Tonge [4], that the complex Grothendieck constant for $2\times2$ matrices is $1$. Section 8 of [2] says how.
+- The case $H_1=H_2=\mathbf C$ of Theorem 2, and the interpolation of Step 3 in that case, are from the companion study [2]. The inequality $\sqrt{1-ks^2}+rsR\le M(r)$, which Step 4 uses, also follows from a theorem of Davie, Haagerup and Tonge [4], that the complex Grothendieck constant for $2\times2$ matrices is $1$. For $H_1=H_2=\mathbf C$, Section 8 of [2] says how. The theorem gives it for all $H_1,H_2$: there are complex numbers $x_j,y_j$ with $|x_j|^2+|y_j|^2=\|u_j\|^2+r^2\|v_j\|^2$ and $x_j\overline{y_j}=r\langle u_j,v_j\rangle$. Then $\|a\otimes u_j+r\,b\otimes v_j\|=\|x_ja+y_jb\|$ for all unit vectors $a,b$ of a Hilbert space, and the theorem applies to the matrix with columns $(x_j,y_j)$. It says that the sum of these two norms is at most $M(r)$. Pairing with the unit vectors $\sqrt{1-s^2}\,\varepsilon_1\otimes e_j+s\,\varepsilon_2\otimes f_j$, where $\varepsilon_1,\varepsilon_2$ are orthonormal, gives the inequality for suitable $a$ and $b$. Our proof does not use this.
 - The idea of replacing the coordinates of $\ell_p^n$ by Hilbert spaces is not new either. In [3] Li, Zhao and Li proved that this replacement does not change the two Jarosz constants. These are the infimum of $\max_\zeta\|u+\zeta v\|$ and the supremum of $\min_\zeta\|u+\zeta v\|$ over unit vectors $u,v$. Only one radius occurs there, and the result holds for any number $n\ge2$ of summands and $1\le p<\infty$ (Theorem 2.1 there).
 
-What we add is the exact quotient for every pair of radii, and the step from $\mathbf C$ to Hilbert spaces for this problem. An expert would find both short and the methods standard. We did not find the question in print, so we call this a note and not an answer to an open problem. Novelty is not established.
+What we add is the exact largest quotient for every pair of radii $0<r<t$, and the step from $\mathbf C$ to Hilbert spaces for this problem. An expert would find both short and the methods standard. We did not find the question in print, so we call this a note and not an answer to an open problem. Novelty is not established.
 
 ## 8. Limits
 
-- We do not know the largest quotient or the constant for three or more summands. We also do not know whether the constant of $H_1\oplus_1\dots\oplus_1H_n$ is always that of $\ell_1^n$, as it is for $n=2$.
+- We do not know the largest quotient or the constant for three or more summands. We also do not know whether the constant of $H_1\oplus_1\dots\oplus_1H_n$ is that of $\ell_1^n$ for all nonzero complex inner product spaces $H_1,\dots,H_n$, as it is for $n=2$.
 - Step 3 needs two summands, because one phase makes two real parts equal, but in general not three.
-- For $t\le r$ the theorem says nothing. There $M(t)\le M(r)$, since $M$ does not decrease.
+- For $t\le r$ the theorem says nothing. There $M(t)\le M(r)$, because $u+t\zeta v$ lies on the segment from $u-r\zeta v$ to $u+r\zeta v$.
 
 ## 9. References
 
@@ -210,4 +210,4 @@ What we add is the exact quotient for every pair of radii, and the step from $\m
 
 [3] H. Li, Y. Zhao and Y. Li. *Jarosz constants of complex Banach spaces and sharp weighted polarization on the circle.* [arXiv:2612.28383v1](https://arxiv.org/abs/2612.28383v1), 17 December 2026.
 
-[4] A. Tonge. *The complex Grothendieck inequality for $2\times2$ matrices.* Bulletin de la Société Mathématique de Grèce (N.S.) 27 (1986), 133–136. That Davie and Haagerup proved it independently is said in G. Pisier, [arXiv:1101.4195](https://arxiv.org/abs/1101.4195).
+[4] A. Tonge. *The complex Grothendieck inequality for $2\times2$ matrices.* Bulletin de la Société Mathématique de Grèce (N.S.) 27 (1986), 133–136. We read the version in [report TR/04/85 of Brunel University](https://bura.brunel.ac.uk/bitstream/2438/2310/1/TR_04_85.pdf) (1985). That Davie and Haagerup proved it independently is said in G. Pisier, [arXiv:1101.4195](https://arxiv.org/abs/1101.4195).

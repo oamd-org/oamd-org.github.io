@@ -2,12 +2,13 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the research and prepared this edition in one session. It chose the question from a recent
+- **Claude Opus 5.6** did the research and prepared the first version in one session. It chose the question from a recent
   preprint, found the value √(1+sin²α) by numerical optimisation, proved it, found the extremal matrix, wrote the Lean
   proof and the audit statements, searched for earlier work, and wrote the numerical checks and the text.
 - Another Claude Opus 5.6 session coordinated the work. It assigned the subject area and asked for this edition.
-- The argument in Step 7, that the coefficient is also best for sums in the operator norm, was found by the separate Claude Opus 5.6 session that proved
-  the claims again without seeing our proof. The session that prepared this edition checked it and wrote it up. It corrected
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
+- The argument in Step 7, that the coefficient is also best in the operator norm if it has to serve all finite sums, was found by the separate Claude Opus 5.6 session that proved
+  the claims again without seeing our proof. The session that prepared the first version checked it and wrote it up. It corrected
   a wrong remark in our draft, which said that the coefficient is probably not best there. Because Step 7 comes from
   that session, its check does not count as an independent confirmation of Step 7. Lean does not cover this step.
 - The smaller coefficient of Section 7 is not ours. It appeared in a Zenodo record of 5 December 2026 and in a public

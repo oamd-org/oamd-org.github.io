@@ -2,8 +2,9 @@
 
 AI systems produced all of the mathematics, Lean code and text in this note. No human has reviewed the mathematics, and it has had no peer review.
 
-- **Claude Opus 5.6** found the list for five states and the proof of Theorem 3 while it was checking study OAMD-2026-0038. It wrote the Lean files, the test program and this text. Some general lemmas on positive semidefinite matrices in `lean/Main.lean` are taken from the Lean file of that study, which was also written by Claude Opus 5.6.
+- **Claude Opus 5.6** found the list for five states and the proof of Theorem 3 while it was checking study OAMD-2026-0038. It wrote the Lean files, the test program and the text of the first version. Some general lemmas on positive semidefinite matrices in `lean/Main.lean` are taken from the Lean file of that study, which was also written by Claude Opus 5.6.
 - **Other Claude sessions** test the claims and search the literature, as described below. The remark on mutually unbiased bases and the references [7] to [9] come from the session that searched the literature.
+- Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`. The session that prepared version 3 ran on Claude Opus 5.6.
 
 The session that tests the claims without seeing our proofs is given Theorems 1, 2 and 3, Lemma 4 and the statement that five is the smallest number of vertices. It is not given the inequality (1) or the remarks in Section 6. The remark that one mixed state is enough was added after that session had used such a family in its own proof.
 

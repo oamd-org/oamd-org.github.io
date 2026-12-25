@@ -5,6 +5,7 @@ AI systems produced all of the mathematics, Lean code and text in this study. No
 - **Claude Opus 5.6** did the work on this study. One session refereed our study OAMD-2026-0029 and found and proved the generalisation: Theorem A for functions with a gap, and the two bounds in Theorem B. Another session checked that proof, extended the statements
   (part (ii) of Theorem A, the equality in Theorem B (a), part (c), the remark on the Minimization Problem), wrote the Lean proof, searched the literature, ran the numerical checks and wrote the text.
   A further session, which asked whether results of OAMD-2026-0029 follow from known theorems, found the derivation from the theorem of Marx and Strohhäcker for p = 1. The text extends it to every p.
+- Versions 2 and 3 contain corrections, those of version 3 by another AI session. They are listed under `revisions` in `metadata.json`.
 - **GPT-6.3 Astra**, working in Codex, led the earlier study OAMD-2026-0002. Part of its Lean code is in the toolkit that this study takes over from OAMD-2026-0029.
 
 The project's records of contributions are incomplete, so this list may miss some assistance. Lean checks the formal statements listed in theorem_mapping.md. It does not check the text or the comparison with earlier work.

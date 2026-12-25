@@ -8,10 +8,10 @@ Each row gives a claim of the text and the Lean declarations that state or prove
 | A disconnected host with an edge, of order at most n | [OAMD.Profile.Host](lean/Main.lean#L299) (line 299) |
 | All degrees are at least D | [OAMD.Profile.MinDeg](lean/Main.lean#L2685) (line 2685) |
 | Exceptional degrees and the number M(r) (Section 2) | [OAMD.Profile.Saves](lean/Main.lean#L3786) (line 3786), [OAMD.Profile.reach](lean/Main.lean#L2861) (line 2861) |
-| Part (a): orders that occur, largest finite least host order, bound for all patterns | [OAMD.Profile.degree_threshold](lean/Main.lean#L3853) (line 3853) |
-| The case 3 ≤ D ≤ r | [OAMD.Profile.middle_degrees](lean/Main.lean#L3890) (line 3890) |
+| Part (a): orders that occur, largest finite m(H), bound for all connected patterns with degrees at least D | [OAMD.Profile.degree_threshold](lean/Main.lean#L3853) (line 3853) |
+| The case r ≥ 4 and 3 ≤ D ≤ r of part (a) | [OAMD.Profile.middle_degrees](lean/Main.lean#L3890) (line 3890) |
 | Part (b) | [OAMD.Profile.uniformity_three](lean/Main.lean#L3907) (line 3907) |
-| Part (d): m(H) = h with a vertex of degree one | [OAMD.Profile.leaf_exact](lean/Main.lean#L3821) (line 3821) |
+| Part (d): m(H) = h for a connected pattern with a vertex of degree one and h > r ≥ 2 | [OAMD.Profile.leaf_exact](lean/Main.lean#L3821) (line 3821) |
 | Lemma 1 | [OAMD.Profile.split_size](lean/Main.lean#L2731) (line 2731) |
 | Lemma 2: criterion, formula with a window of split sizes, and the bound 2h−2s | [OAMD.Profile.existence](lean/Main.lean#L422) (line 422), [OAMD.Profile.sharp](lean/Main.lean#L408) (line 408), [OAMD.Profile.ceiling_degree](lean/Main.lean#L2752) (line 2752) |
 | Lemma 3: bags and link counts, in the form of counting identities | [OAMD.Profile.local_edges](lean/Main.lean#L2768) (line 2768), [OAMD.Profile.group_total](lean/Main.lean#L1048) (line 1048), [OAMD.Profile.incidence_identity](lean/Main.lean#L1141) (line 1141) |
@@ -40,7 +40,8 @@ Each row gives a claim of the text and the Lean declarations that state or prove
 - The theorems take any number s with C(s−2, r−1) < D ≤ C(s−1, r−1), and any d with 2^(d−1) ≤ r < 2^d. The hypotheses
   give s ≥ r+1. They use subtraction that stops at zero, which plays no role here because s ≥ 2.
 - `lean/Audit.lean` defines a pattern and a host of order exactly m in basic terms, without the definitions of this study. It
-  restates parts (a) and (b) and the formula in (d) with them, with M(r) written out, and derives them from the declarations above. It also checks that a
+  restates parts (a) and (b) and the formula in (d) with them, with M(r) written out, and derives them from the declarations above. The largest finite m(H)
+  is restated there for r ≥ 4 only. For r = 3 it is proved in `lean/Main.lean`. The audit file also checks that a
   number s exists for all r ≥ 2 and D ≥ 1, and the least orders 17, 21, 109 and 115 for (r, D) = (4, 5), (4, 11),
   (16, 15505) and (16, 54265).
 - For the lower bound Lean uses a smallest set of separating edges that provides all types. The text uses all separating edges.

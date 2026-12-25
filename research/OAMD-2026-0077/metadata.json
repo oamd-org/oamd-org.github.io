@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0077",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -11,6 +11,17 @@
         "The introduction said that Kizilkaya, Kalayci, Kempe and Micha studied the median mainly for rules that see all rankings. They also have rules and bounds for rules that see only the duels. The text now says so.",
         "Three credits were added: a rule of the same authors with the guarantee 4 minus 1/m, and in the paper on the total distance, earlier claims by Anshelevich and others and by Kempe and a bound of 4.",
         "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The PDF did not say that no human has reviewed the study. It now says so at the end.",
+        "The argument that a best guarantee exists left out a step: for every tournament, some candidate reaches all others by paths of at most two arrows, so that some guarantee is possible at all. The step is now in Section 2.",
+        "For eight candidates, the comparison with rules that see complete rankings said only that the exact value is not known. Two computed values from an earlier study in this series suggest that a rule that sees only the duels loses something there, too. The text now gives both numbers and says that they are computed and not proved.",
+        "The page on the use of AI said that one session prepared this edition. That is true for the first version only, and the page now says so.",
+        "No theorem changed, and no proof of a theorem and no Lean file changed."
       ]
     }
   ],
@@ -50,5 +61,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "9dae7b452395e3e2"
+  "content_digest": "e1a6f53ae3befcb6"
 }

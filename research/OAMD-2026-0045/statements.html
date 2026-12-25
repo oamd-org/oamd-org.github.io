@@ -125,7 +125,10 @@ not proved in Lean and is not needed there.</li>
 <ul>
 <li>Theorem 3, that is everything about the limit of m²α(m) and the second family of instances (Section 6).</li>
 <li>That the condition in Section 5, Step 1 fails at m = 16 and 17, and the 0.13 percent in Section 6. These are floating-point computations in <code>tests/check.<wbr>py</code>.</li>
-<li>The remark that the value is the same in every fixed dimension n ≥ 2, and that the method is exact for n = 1.</li>
+<li>The remark that, for 2 ≤ m ≤ 15, the value is the same in every fixed dimension n ≥ 2, that the limit in Theorem 3 also
+holds in every fixed dimension n ≥ 2, and that the method is exact for n = 1.</li>
+<li>The second, shorter proof of the line lemma in Section 4, Step 2, and the numbers W in Section 5, Step 1. Lean has the first
+proof and slightly different numbers. <code>tests/check.<wbr>py</code> checks the numbers W in exact arithmetic.</li>
 <li>The uniqueness of the trust-region solution in Section 5.</li>
 <li>The worked example. The program <code>tests/check.<wbr>py</code> checks it in exact arithmetic.</li>
 <li>The rounded values in Section 2, and the agreement with Wang’s constant. The program computes them.</li>

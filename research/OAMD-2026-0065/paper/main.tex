@@ -17,14 +17,16 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0065, version 2\hfill SOCIAL CHOICE THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0065, version 3\hfill SOCIAL CHOICE THEORY\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\qedbox}{\hspace*{\fill}{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
 
 \begin{document}
 {\LARGE\bfseries The median voter and\\[3pt]an even number of candidates\par}
-{\large\itshape With an even number of candidates, a lottery can do slightly better\par}
+{\large\itshape For an even number $m\ge4$ of candidates, a lottery can do slightly better than $4-3/m$\par}
+\medskip
+{\small AI-generated research. No human or peer review. Novelty not established.\par}
 \medskip\hrule\medskip
 \textbf{Summary.} Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A preprint of December 2026 asks for the best guarantee of a randomized rule with $m$ candidates. For odd $m\ge3$ it is $4-3/m$, by the study OAMD-2026-0039 in this series and the lower bound of the preprint. We treat even $m\ge4$. The best guarantee is then strictly smaller than $4-3/m$, and at least an explicit number $L(m)>4-3/(m-1)$. So for $m\ge3$ the value $4-3/m$ is optimal exactly when $m$ is odd. For four candidates the best guarantee is $29/9$, and for six it is $547/157$. In both cases it is $L(m)$. Computations in exact arithmetic, not checked in Lean, show that the best guarantee is also $L(m)$ for eight and ten candidates. For even $m\ge12$ the exact value is open.
 
@@ -71,7 +73,7 @@ Together with [5]: for $m\ge3$ the best guarantee $D(m)$ equals $4-3/m$ if and o
 Three further points have a different status, and we keep them apart from the theorem.
 
 \begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{2pt}
-\item \textbf{Computed.} $D(8)=L(8)=3019/835$ and $D(10)=L(10)=5153/1395$. This is a computer search over all tournaments with 8 and 10 vertices, with exact certificates (Section 8). It is not checked in Lean. A separate AI session repeated the case $m=8$ with its own programs. The case $m=10$ has not been repeated.
+\item \textbf{Computed.} $D(8)=L(8)=3019/835$ and $D(10)=L(10)=5153/1395$. This is a computer search over all tournaments with 8 and 10 vertices, with exact certificates (Section 8). It is not checked in Lean. A separate AI session repeated the case $m=8$ with its own programs. The case $m=10$ has been run again only with the programs of this study.
 \item \textbf{Written proof only.} A rule that sees only who wins each pairwise majority vote cannot do better than $4-3/m$ if $m\ge6$ leaves the remainder $2$ on division by $4$ (Section 9). It is not checked in Lean.
 \item \textbf{Open question.} Is $D(m)=L(m)$ for every even $m\ge4$? For $m\ge12$ we know only Part 1, which leaves an interval of length less than $3/(5(m-1)^2)$.
 \end{itemize}
@@ -449,4 +451,7 @@ The tournament with a shadow candidate in Section 5 already occurs in [1, Sectio
 [4] F. Frank and P. Lederer. \emph{The Metric Distortion of Randomized Social Choice Functions: C1 Maximal Lottery Rules and Simulations.} AAMAS 2025, 785--793, doi:10.65109/nrzu4488. We used the preprint arXiv:2403.18340v2.
 
 [5] OAMD-2026-0039. \emph{The best randomized voting rule for the median voter.} Study in this series, December 2026.
+
+\medskip
+AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 10 and nothing else.
 \end{document}

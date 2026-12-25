@@ -34,7 +34,7 @@ $$
 
 In (c) the product $0\cdot\infty$ counts as $0$. So (c) asks that $p_c=0$ for every $c$ from which some candidate cannot be reached.
 
-For a fixed tournament the lotteries in (c) form a compact set and the conditions are closed, so there is a least $D$. There are finitely many tournaments on $C$. Hence there is a least $D$ in Theorem 1, and it depends only on $m$. We call it $V(m)$. It is the best guarantee of a majority rule, for the median and for the total distance.
+For a fixed tournament some candidate reaches every other candidate by a path of at most two arrows: take one with the largest number of wins. So (c) holds for some $D$. The lotteries on the candidates that reach everybody form a compact set, and the conditions are closed, so there is a least $D$. There are finitely many tournaments on $C$. Hence there is a least $D$ in Theorem 1, and it depends only on $m$. We call it $V(m)$. It is the best guarantee of a majority rule, for the median and for the total distance.
 
 **Theorem 2.** *Let $m\ge3$. Then $V(m)\le4-3/m$, with equality if and only if $m$ is not divisible by $4$. Also $V(4)=29/9$.*
 
@@ -46,7 +46,7 @@ For one candidate $V(1)=1$. For two candidates $V(2)=3$: take the winner of the 
 
 - For odd $m$ and for $m=4$ we have $V(m)=D(m)$. The duels are enough for the best median guarantee.
 - For $m=6,10,14,\dots$ we have $V(m)=4-3/m>D(m)$. The duels are not enough. This was shown in [5, Section 9].
-- For $m=8,12,16,\dots$ we do not know the exact value of $V(m)$.
+- For $m=8,12,16,\dots$ we have no proof of the exact value of $V(m)$. For $m=8$ the computer calculations in [5, Section 8] give $D(8)=3019/835=3.6155\ldots$ and $V(8)=3.6190\ldots$. If they are correct, the duels are not enough for eight candidates.
 
 For the total distance there are rules that see the complete rankings and have distortion at most $2.753$ (see [1]). So for $m\ge3$ they are better than every majority rule. But every randomized rule with total distortion below $3$ has unbounded median distortion, as [2, Section 1] points out. For majority rules there is no such conflict: the rule in our proof is good for both.
 
@@ -286,7 +286,7 @@ The Lean 4 proof uses Mathlib and nothing else. It repeats the parts of [4] and 
 The following is **not** checked in Lean.
 
 - *Written argument only:* the existence of the least number $V(m)$ for $m=1,2$ and for multiples of four other than $4$; the values $V(1)=1$ and $V(2)=3$; that one rule is good for both costs at once; the comparison of $V(m)$ with $D(m)$; and the bound $L(m)\le V(m)$ for the total distance.
-- *Computed only:* the value $V(8)=3.6190\ldots$, which is taken from [5].
+- *Computed only:* the values $V(8)=3.6190\ldots$ and $D(8)=3019/835$, which are taken from [5].
 - *Taken from [2]:* that the inequality for $d$ is equivalent to the existence of a metric on all voters and candidates.
 - The example of Section 3 and the comparison with other papers.
 

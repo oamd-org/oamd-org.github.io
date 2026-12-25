@@ -66,13 +66,13 @@ svg text { font-size: 14px; fill: var(--ink); font-weight: 600; }
 .slide::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--open); }
 .slide::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--page); background: var(--ink); box-sizing: border-box; }
 .slide::-webkit-slider-thumb { -webkit-appearance: none; margin-top: -8px; width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--page); background: var(--ink); box-sizing: border-box; }
-.strip { display: grid; grid-template-columns: repeat(${FULL}, minmax(0, 1fr)); margin: 4px 0 0; text-align: center; font-size: 15px; line-height: 32px; font-variant-numeric: tabular-nums; min-height: 32px; }
+.strip { display: grid; white-space: nowrap; grid-template-columns: repeat(${FULL}, minmax(0, 1fr)); margin: 4px 0 0; text-align: center; font-size: 15px; line-height: 32px; font-variant-numeric: tabular-nums; min-height: 32px; }
 .strip span { background: var(--wash); } .strip span:first-child { border-radius: 8px 0 0 8px; } .strip span.last { border-radius: 0 8px 8px 0; }
 .strip .top { font-weight: 600; box-shadow: inset 0 -3px var(--blue); }
 .status { margin: 12px 0 0; min-height: 4.5em; } .status b { font-weight: 600; }
 .status span { display: block; color: var(--grey); font-size: 15px; }
 .key { font-size: 14px; color: var(--grey); margin: 12px 0 0; }
-@media (max-width: 480px) { .bar .group button { padding: 0 11px; } .start { grid-template-columns: 1fr 1fr; gap: 8px; } .strip { font-size: 14px; } .status { min-height: 7.6em; } }
+@media (max-width: 480px) { .bar .group button { padding: 0 11px; } .start { grid-template-columns: 1fr 1fr; gap: 8px; } .strip { font-size: 12.5px; letter-spacing: -.02em; } .status { min-height: 7.6em; } }
 `;
 
 export function mount(element) {

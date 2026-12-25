@@ -112,6 +112,10 @@ statement file <code>lean/Audit.<wbr>lean</code>. It defines h_j, critical point
 <td><a href="lean.html#L960">OAMD.Hunter.Crit.sharp</a> (line 960), <a href="audit.html#L128">OAMD.HunterAudit.sharp</a> (line 128)</td>
 </tr>
 <tr>
+<td>The constant of Theorem 1 is attained in every degree 2k ≥ 6, by the list (−r, 0, r) with r² = 1/2 (Section 3)</td>
+<td><a href="audit.html#L316">OAMD.HunterAudit.symmetricPoint</a> (line 316), <a href="audit.html#L339">OAMD.HunterAudit.constantAttained</a> (line 339)</td>
+</tr>
+<tr>
 <td>Pattern (ii) as the source states it: B = 1, A ≠ C, strict inequality</td>
 <td><a href="audit.html#L154">OAMD.HunterAudit.prediction</a> (line 154)</td>
 </tr>
@@ -148,9 +152,10 @@ statement file <code>lean/Audit.<wbr>lean</code>. It defines h_j, critical point
 t ↦ h_{2k}(x+tv) has derivative 0 at t = 0. The condition on the values is that x is a rearrangement of A copies of a, B copies of b and C copies of c.</li>
 <li>The slope is Mathlib’s derivative of t ↦ h_{2k−1}(t,x) − 2k h_{2k}(x) t. The form S(v) is the second derivative of t ↦ h_{2k}(x+tv) at 0, minus 2k h_{2k}(x) times
 the sum of the squares of v.</li>
-<li><code>OAMD.<wbr>HunterAudit.<wbr>sharp</code> assumes B ≤ 2k−2 or k = 3. No statement in the files covers B &gt; 2k−2 for k ≥ 4.</li>
+<li><code>OAMD.<wbr>HunterAudit.<wbr>sharp</code> assumes B ≤ 2k−2 or k = 3. For k ≥ 4 and B &gt; 2k−2 the files do not prove the inequality. The signs of the slopes, the slope
+formula and the case b = 0 are proved for every B in <code>Main.<wbr>lean</code>.</li>
 <li>In <code>OAMD.<wbr>HunterAudit.<wbr>vectorFails</code> the vector is written <code>[1, 1-(9+6-2), 1, 1, 1, 1, 1, 1, 1]</code>, so the reading of e_0 as the middle coordinate is visible in the statement.</li>
-<li>An example at the end of <code>Audit.<wbr>lean</code> shows that the hypotheses can be met in degree eight, by the list (−r, 0, r) with r² = 1/2. Theorem 3 shows the same for
+<li><code>OAMD.<wbr>HunterAudit.<wbr>constantAttained</code> shows that the hypotheses can be met in every degree 2k ≥ 6, by a list (−r, 0, r). Theorem 3 shows the same for
 unequal outer multiplicities in degree six.</li>
 </ul>
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
@@ -159,7 +164,7 @@ unequal outer multiplicities in degree six.</li>
 <li>That a tangent vector v with S(v) &lt; 0 excludes a local minimum. This is the standard second derivative test, written at the end of Section 6.</li>
 <li>Unit length only fixes the scale (Section 3).</li>
 <li>The probabilistic meaning of h_j in Section 1.</li>
-<li>The worked example in Section 4, except that (−1,0,1)/√2 is a critical point in degree eight.</li>
+<li>The worked example in Section 4, except that (−1,0,1)/√2 is a critical point and attains the bound of Theorem 1. Lean proves this in every degree 2k ≥ 6.</li>
 <li>The approximate values in Theorem 3, the explanation why the vector fails, and the list of other failures (Section 7). The programs in <code>tests/</code> compute them.</li>
 <li>The computation at symmetric points in Section 8. <code>tests/check.<wbr>py</code> confirms it exactly for r ≤ 5 and degrees 6 to 20.</li>
 <li>Every statement about minima, in particular Section 9, and Eriksson’s theorems.</li>

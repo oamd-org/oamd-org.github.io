@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0034",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,6 +22,17 @@
         "The study called its theorem a candidate discovery. The main inequality in the proof is a case of a classical theorem on rearrangements that goes back to Lorentz (1953), so the theorem is a short consequence of it. The text now says so, and the study is now called a note.",
         "Section 9 now says that a later study in this collection, OAMD-2026-0066, gives the constant for p = 1 in every dimension.",
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "Section 1 defined the constants for every complex normed space and said that 1 lies between them. For the zero space this was false, because it has no quotient at all. The text now excludes this space. Theorem 1 was not affected.",
+        "Section 5 defines a modulus with an exponent q and did not say that q must be positive. The 1988 paper of Pavlović does. The text now says so, and it states the remark on what may have been meant for 0 < q ≤ p ≤ 2.",
+        "The summary and Section 2 now name the range of the result: all finite p ≥ 1.",
+        "The page on the AI systems said that one session prepared this edition. That was true only of the first version. Other AI sessions made the later corrections, and the page now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -58,5 +69,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "36f935967c7c36d1"
+  "content_digest": "c128f241b588c07e"
 }

@@ -5,7 +5,7 @@ AI-generated research · No human or peer review · Novelty not established
 **Summary.** Rotate one vector through a full turn, add it to a second vector each time, and average a power of the
 length of the sum. Li, Zhao and Li studied the average of the square and proposed, as a project, to allow other
 exponents. For pairs of complex numbers with the $\ell_p$ norm and any exponent $q>0$ we find the largest possible value
-of this average divided by $(\|x\|^2+\|y\|^2)^{q/2}$ if $p\ge2$, and the smallest if $p\le2$. One simple pair of vectors gives the answer when $q$ is on one side of $p$, another pair when
+of this average divided by $(\|x\|^2+\|y\|^2)^{q/2}$ if $2\le p<\infty$, and the smallest if $1\le p\le2$. One simple pair of vectors gives the answer when $q$ is on one side of $p$, another pair when
 $q$ is on the other side. This is a note: the method is standard. For one of the two pairs the result is known if $p\le2$ and standard if $p\ge2$.
 
 ## 1. The question
@@ -27,7 +27,7 @@ treat one precise part of it. For $q>0$ and $(x,y)\ne(0,0)$ put
 $$
 V_q(x,y)=\frac{\dfrac1{2\pi}\displaystyle\int_0^{2\pi}\|x+e^{it}y\|^q\,dt}{\bigl(\|x\|^2+\|y\|^2\bigr)^{q/2}} .
 $$
-The denominator is our choice. With it, $q=2$ gives back the quotient of [1], and $V_q$ does not change if both vectors are multiplied by the same number. Section 6 treats another
+The denominator is our choice. With it, $q=2$ gives back the quotient of [1], and $V_q$ does not change if both vectors are multiplied by the same nonzero number. Section 6 treats another
 natural denominator.
 
 **The space.** For $1\le p<\infty$, complex $\ell_p^2$ is the space of pairs of complex numbers with the norm $\|x\|=(|x_1|^p+|x_2|^p)^{1/p}$. For
@@ -162,14 +162,14 @@ So $E\|x+e^{it}y\|^q\le(A+B)^s\,k(q)$, and (2) gives $V_q(x,y)\le k(q)$. For $q\
 
 For $x=y=(1,0)$ we have $\|x+e^{it}y\|^q=2^m(1+\cos t)^m$ and $(\|x\|^2+\|y\|^2)^{q/2}=2^m$. The quotient is $k(q)$. $\square$
 
-**Remarks.** The proof of (b) nowhere uses $p\ge1$. It holds for $0<p\le2$, where $\|\cdot\|$ is only a quasi-norm. For $q=2$ this is a second proof of the theorem in [2]. The proof in [2] first reduces to
+**Remarks.** The proof of (b) nowhere uses $p\ge1$. It holds for $0<p\le2$. For $p<1$ the function $\|\cdot\|$ is only a quasi-norm. For $q=2$ this is a second proof of the theorem in [2]. The proof in [2] first reduces to
 vectors with $|x_j|=|y_j|$. This is not needed here, because Lemma B allows the factors $h$ and $k$.
 
 ## 6. Three consequences, with written proofs only
 
 Proposition 2 and Corollaries 3 and 4 are not checked in Lean.
 
-**Proposition 2 (all $L_p$ spaces; not in Lean).** Let $L_p(\mu)\ne\{0\}$, with complex-valued functions.
+**Proposition 2 (all $L_p$ spaces; not in Lean).** Let $1\le p<\infty$ and $L_p(\mu)\ne\{0\}$, with complex-valued functions.
 
 (i) If $q\ge p\ge2$, the largest value of $V_q$ on $L_p(\mu)$ is $k(q)$. If $1\le p\le2$ and $0<q\le p$, the smallest value is $k(q)$.
 
@@ -191,7 +191,7 @@ V_q(x,y)=E\Bigl(\frac1n\sum_{j=1}^n\bigl(1+\cos(t+\tfrac{2\pi j}n)\bigr)^r\Bigr)
 $$
 The inner sum with its factor tends to $k(p)$ uniformly in $t$ as $n\to\infty$. So the bound is approached. For $p\le2$ and $q\ge p$ everything is reversed. $\square$
 
-**Corollary 3 (a remark printed in 1988; not in Lean).** For a complex space $X$ put
+**Corollary 3 (a remark printed in 1988; not in Lean).** For a complex space $X\ne\{0\}$, $q>0$ and $\varepsilon\ge0$ put
 $$
 1+H_q^X(\varepsilon)=\inf\Bigl\{\bigl(E\|x+e^{it}y\|^q\bigr)^{1/q}:\ \|x\|=1,\ \|y\|=\varepsilon\Bigr\},\qquad1+F_p(\varepsilon)=\bigl(E|1+\varepsilon e^{it}|^p\bigr)^{1/p}.
 $$
@@ -217,8 +217,7 @@ $$
 $$
 If $1\le p\le2$ and $0<q\le2$, the same holds with both maxima replaced by minima.
 
-*Proof.* For $q\ge2$ and $\alpha,\beta\ge0$ we have $(\alpha^2+\beta^2)^{q/2}\le2^{q/2-1}(\alpha^q+\beta^q)$, with equality for $\alpha=\beta$. For $q\le2$ the inequality is reversed. The pairs that attain the values in
-Theorem 1 have $\|x\|=\|y\|$. $\square$
+*Proof.* For $q\ge2$ and $\alpha,\beta\ge0$ we have $(\alpha^2+\beta^2)^{q/2}\le2^{q/2-1}(\alpha^q+\beta^q)$, with equality for $\alpha=\beta$. For $q\le2$ the inequality is reversed. The two pairs named in Theorem 1 have $\|x\|=\|y\|$. $\square$
 
 ## 7. What Lean checks
 
@@ -239,7 +238,7 @@ numerical values, tests both lemmas on random numbers, and searches for pairs of
 - For $p=2$ the theorem is elementary. In a Hilbert space $\|x+e^{it}y\|^2=S\,(1+h\cos(t-c))$ with $S=\|x\|^2+\|y\|^2$, and only Lemma A is needed.
 - **Averages of a $q$-th power in this setting** already occur in a second paper of Li, Zhao and Li [5] (23 December 2026), Section 6. For $1\le q<\infty$ it studies the $q$-th root of $E\|x+e^{it}y\|^q$ in connection with another constant. On p. 45 it computes
   $E\|x+re^{it}y\|^4=1+4r^2\int|x|^2|y|^2\,d\mu+r^4\le1+4r^2+r^4$ for unit vectors in $L_4(\mu)$. For $r=1$ this is the bound $k(4)$ of Theorem 1 with $p=q=4$, for unit vectors. Its Proposition 6.6 concerns the smallest value for $p\ge2$; see Section 9.
-- The four-point argument extends the one in [2]. Exchange arguments, Jensen's inequality and Minkowski's inequality are standard tools. A specialist would call the proof routine once the statement is known.
+- The two cases with the value $H(p,q)$ are a short consequence of a classical theorem on rearrangements that goes back to Lorentz (1953). Section 8 of [2] says this for $q=2$ and names the sources. Let $p\ge2$ and $q\le p$. By the exchange inequality in Section 4, $W(a,b)+W(a',b')\le W(a,b')+W(a',b)$ for $a\ge a'$ and $b\ge b'$. For such functions the theorem says that the average of $W(\cos(t-c_1),\cos(t-c_2))$ is at most that of $W(\cos t,-\cos t)$. The last step of Section 4 (half a turn) then gives $H(p,q)$. For $p\le2$ and $q\ge p$ the inequalities are reversed. We prove directly what is needed of that theorem, by a four-point argument that extends the one in [2]. Exchange arguments, Jensen's inequality and Minkowski's inequality are standard tools. A specialist would call the proof routine once the statement is known.
 
 We claim no discovery. What we did not find in earlier work are the two cases with the value $H(p,q)$ for $q\ne2$ and $p\ne2$, $q\ne p$. Novelty is not established. Problem (3) of [1] is a project, and this note does not settle it.
 
@@ -248,7 +247,7 @@ We claim no discovery. What we did not find in earlier work are the two cases wi
 - For $p>2$ the smallest value of $V_q$, and for $p<2$ the largest, are not part of Theorem 1. For some exponents they follow quickly from known results. The pair $(1,0)$, $(0,1)$ has $V_q=2^{q/p-q/2}$. This is the smallest value for $p\ge2$ and $q\ge2$, and the
   largest for $p\le2$ and $q\le2$: for $q=2$ these are Theorems 7.7 and 7.6 of [1], and Jensen's inequality for the power $q/2$ gives the other $q$. For $q\ge p\ge2$ it also follows from Proposition 6.6 of [5] (p. 52). We do not treat the smallest value for $p>2$, $q<2$ and the largest for
   $p<2$, $q>2$. This remark is not checked in Lean.
-- Theorem 1 is about two coordinates. For $n\ge3$ coordinates the cases with $k(q)$ are covered by Proposition 2(i). If $p=2k$ is an even integer, $q\le p$ and $n\ge k+1$, the largest value is $k(p)^{q/p}$: the bound in the proof of Proposition 2(ii) holds in every dimension, and the vectors there reach it, because the average of the polynomial $(1+\cos t)^k$ over $n$ equally spaced points is exactly $k(p)$. The other cases are open here. For $q=2$ see Section 9 of [2].
+- Theorem 1 is about two coordinates. For $n\ge3$ coordinates the cases with $k(q)$ are covered by Proposition 2(i). If $p=2d$ is an even integer, $q\le p$ and $n\ge d+1$, the largest value is $k(p)^{q/p}$: the bound in the proof of Proposition 2(ii) holds in every dimension, and the vectors there reach it, because the average of the polynomial $(1+\cos t)^d$ over $n$ equally spaced points is exactly $k(p)$. For $p=2$ and $q\ge2$ the smallest value is $1$ in every dimension $n\ge2$. The other cases are open here. For $q=2$ see Section 9 of [2].
 - The second part of problem (3) of [1], the comparison with complex convexity and smoothness of power type, is not addressed beyond Corollary 3.
 - We used version 1 of [1].
 

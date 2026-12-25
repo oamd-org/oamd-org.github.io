@@ -34,7 +34,8 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The set of quotients contains only pairs (x, y) ≠ (0, 0), as in the source. The denominator is then positive.
 - `IsLeast` says that the number belongs to the set of quotients and that no quotient is smaller. So the infimum is attained, and the default value that Lean gives to
   the infimum of an unbounded set plays no role.
-- `lean/Audit.lean` restates part (a), V₃ < 1/2 + 1/π and Vₙ₊₁ ≤ Vₙ without any definition of this study and derives them from the declarations above. It also prints the
+- `lean/Audit.lean` restates part (a), V₃ < 1/2 + 1/π and Vₙ₊₁ ≤ Vₙ without any definition of this study and derives them from the declarations above. Part (a) is there in
+  two statements: `audit_lower_l1` says that Vₙ is the smallest quotient, and `audit_pair` says that the pair (1, …, 1), (1, w, …, wⁿ⁻¹) has the quotient Vₙ. The file also prints the
   axioms used.
 - In Lean the coordinates and the roots of unity are numbered from 0 to n − 1.
 

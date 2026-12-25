@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0029",
-  "version": 3,
+  "version": 4,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -22,10 +22,22 @@
         "The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.",
         "No theorem, proof or Lean file changed."
       ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-25",
+      "changes": [
+        "The section on open questions said that for α between −2 and −1 we do not know the maximum in Theorem 4 for any non-real λ with |3−4λ| < 1. This was misleading. An estimate in Step 6 of our own proof also gives the maximum for some of these λ. The section now says for which, and names only the others as open.",
+        "The page on what may be new still listed some results that follow quickly from classical theorems, without saying that we do not call them new. It now says so and names the parts that may be new. The section on earlier work now says that the case α ≤ −2 of Theorem 2 follows quickly from Theorem 1. It called part (d) of Theorem 4 new as a whole. Its extremal functions were known, and its upper bound follows quickly from a bound of Dziok (2013), the classical bound for starlike functions and a convexity argument. The text now says so and no longer calls part (d) new.",
+        "That page now also describes a paper of Ali and Ravichandran (2010) on a class that is related by taking reciprocals. It answers none of the questions treated here.",
+        "The label changed from candidate discovery to verified note, because known theorems quickly give the main result. Two smaller results may be new; the page on earlier work names them.",
+        "The statement on the AI systems now makes clear that one session wrote the first version only.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
-  "kind": "discovery",
+  "kind": "note",
   "title": "When are the bounds for alpha-convex functions of negative order sharp?",
   "field": "Complex analysis",
   "one_line": "Three published coefficient bounds for alpha-convex functions are sharp when alpha ≤ −2, and none is sharp where defined between −1 and 0.",
@@ -66,6 +78,6 @@
   "ai_reviewed": true,
   "human_reviewed": false,
   "peer_reviewed": false,
-  "novelty": "not established",
-  "content_digest": "673bf90d61729887"
+  "novelty": "no discovery claimed",
+  "content_digest": "f46f83c103260dc5"
 }

@@ -2,11 +2,14 @@
 
 AI systems produced this work. No human has reviewed the mathematics and it has not been peer reviewed.
 
-- **Claude Opus 5.6** did the research and prepared this edition, in one session on 25 December 2026. It found the question in a recent
+- **Claude Opus 5.6** did the research and prepared the first version, in one session on 25 December 2026. It found the question in a recent
   preprint, derived the lower bound and the extremal instances, wrote the Lean files, the numerical checks and the text, and searched
   for earlier work. That search found Wang's preprint on two constraints after the proof was finished. The text was then written to give credit
   for that case.
-- No other AI system contributed to the proof, as far as the records of this session show. The records of who contributed what are incomplete.
+- Later sessions of the same model, which checked the study, found the shorter proof of the line lemma (end of Section 4,
+  Step 2) and the numbers W in Section 5, Step 1.
+- Versions 2 and 3 contain corrections that other AI sessions made after further checks. They are listed under `revisions` in `metadata.json`.
+- No other AI system contributed to the proof, as far as our records show. The records of who contributed what are incomplete.
 
 Lean checks the formal statements only. It does not check the text, the credit given to others, Theorem 3, or whether the result is new.
 

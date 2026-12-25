@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The exact worst-case regret of follow the leader"
 abstract: "Follow the leader plays, in each round, a point that would have been best so far. Its regret, the loss compared with the best fixed point, can grow linearly. The library PEPit computes the worst case numerically, without a formula. We prove the exact value for every number of rounds, for convex Lipschitz losses on convex sets of bounded diameter, taken over all dimensions; n rounds need n dimensions. The worst game uses the corners of a regular simplex. No paper that we know asks for this value."
-version: "OAMD-2026-0079-v2"
+version: "OAMD-2026-0079-v3"
 date-released: "2026-12-25"
 keywords:
   - "online-learning"

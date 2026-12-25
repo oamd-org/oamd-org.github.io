@@ -10,6 +10,7 @@ reviewed.
   written afterwards by the session that did the study.
 - **The session that reviewed the mathematics** found Theorem 3 (a) and pointed out that Construction 31 of the source already gives the order r². Several remarks in Section 7 also come from its report.
 - **The session that checked the citations** proposed the credit to the work on coverings and, in Section 7, the bound (r−1)² + 1 for the case that all pairs are adjacent.
+- **Version 2** contains corrections by another AI session. They are listed under `revisions` in `metadata.json`.
 
 The blind check was first given Theorem 1 in the weaker form, Theorem 2, Theorem 3 (b) and Corollary 4 (a) to (c) with the weaker upper bound. Later it was given Theorem 3 (a), the examples for even q in Section 7 and the values N₀(3) = 10 and N₁(3) = 9, again without proofs. It confirmed all of these.
 

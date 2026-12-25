@@ -25,7 +25,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 
 ## How to read the formal statements
 
-- The theorems are about every simple graph on a finite vertex type `V`. `Fintype.card V` is n, `G.edgeSet.ncard` is E, `(G.cliqueSet 3).ncard`
+- The theorems are about every simple graph without an induced four-cycle on a finite vertex type `V`. `Fintype.card V` is n, `G.edgeSet.ncard` is E, `(G.cliqueSet 3).ncard`
   is T, and `G.cliqueNum` is ω. The powers 3/4, 1/4, 4/3 and 1/3 are real powers.
 - `NoInducedC4` says: whenever a, b, c, d form a four-cycle with a ≠ c and b ≠ d, then a and c are adjacent or b and d are adjacent.
 - The steps of the proof use whole-number counts. `D G S` is the sum of the degrees inside S, which is 2e(S), and `Tr G S` counts ordered triangles, which is 6t(S).
@@ -40,5 +40,5 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The upper end 4/5 in Corollary 2. It is Corollary 3 of OAMD-2026-0015.
 - The comparisons at the end of Section 2 and the worked example in Section 3. The program `tests/check.py` checks their numbers.
 - Section 5, on why the proof stops at 3/4.
-- The remarks in Section 6: the short derivation for bounded clique number from the theorem of Fox and coauthors, the constant 5 that follows from Holmsen's theorem, and the better constants found by separate AI sessions.
+- The remarks in Section 6: the short derivation from the theorem of Gyárfás, Hubenko and Solymosi, the one for bounded clique number from the theorem of Fox and coauthors, the constant 5 that follows from Holmsen's theorem, and the better constants found by separate AI sessions.
 - Credit and the text itself.

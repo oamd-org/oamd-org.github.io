@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Laplacian energy of a tree from a connected core"
 abstract: "Laplacian energy measures how widely the eigenvalues of a graph spread around their average. We prove a lower bound for trees of diameter at least four that needs only the number of vertices and two leaf counts: ℓ, and ℓ′ after all leaves are removed. It improves a published leaf bound. For many trees, especially long ones, other known bounds are stronger. So this is a verified note, not a discovery: the bound is correct and machine-checked, and large subdivided stars come arbitrarily close to equality."
-version: "OAMD-2026-0006-v1"
+version: "OAMD-2026-0006-v2"
 date-released: "2026-12-25"
 keywords:
   - "laplacian-energy"

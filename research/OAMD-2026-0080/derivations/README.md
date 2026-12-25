@@ -6,8 +6,9 @@ AI-generated research · No human or peer review · Novelty not established
 the terms up to it. A mean is called *weak Hardy* if the new sum is always finite, and *Hardy* if
 the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two
 properties are different. Pasteczka conjectured in 2018 that a quasi-arithmetic mean is weak Hardy
-exactly when it is Hardy for terms below some $\varepsilon>0$. One direction was known. We prove the
-other one. The proof works for every symmetric, nondecreasing, repetition-invariant mean.
+exactly when it is Hardy for terms below some $\varepsilon>0$. One direction was known, and for
+some generating functions the other one followed from known results (Section 8). We prove it in general. The proof works for
+every symmetric, nondecreasing, repetition-invariant mean.
 
 ## 1. The question
 
@@ -49,7 +50,7 @@ The preprint, arXiv:1812.00358v1, states it on page 6 in nearly the same words. 
 **What was known.** If $A^{[f]}$ is a Hardy mean on some $(0,\varepsilon)$, then it is a weak Hardy
 mean on $I$ ([1], Theorem 3.1), and it is a Hardy mean on every $(0,s)$ with $s\in I$
 ([1], Corollary 3.3). The open part was the step from "finite for every sequence" to "one constant
-for all sequences of small terms".
+for all sequences of small terms". For some functions $f$ this step follows from known results, see Section 8.
 
 ## 2. The results
 
@@ -91,8 +92,8 @@ the sequence is $N^2\pi^2/6$. No constant works for all $N$.
 Its means are $4,3,\frac73$, with sum $\frac{28}3$. Now write each term twice: $4,4,2,2,1,1$. The
 means are $4,4,\frac{10}3,3,\frac{13}5,\frac73$, with sum $\frac{289}{15}$. This is at least
 $2\cdot\frac{28}3$, and the sum of the list has doubled. So the ratio of the two sums has not
-become smaller. Repeating terms raises the sum of the list, and leaving out terms at regular
-distances lowers it. Together the two operations let us choose the sum of the list almost freely
+become smaller. Repeating terms raises the sum of the list, and keeping only every $L$-th term
+lowers it. Together the two operations let us choose the sum of the list almost freely
 while the ratio stays large and no new term is larger than the old maximum.
 
 For the arithmetic mean one can see the effect directly. Start with a list of $p$ terms equal to $1/p$, followed by
@@ -227,7 +228,7 @@ Corollary 3. The audit file states them again with notions of the library Mathli
 as a test of the definition, that the arithmetic mean is not a weak Hardy mean on $(0,\infty)$.
 
 Lean does not check the direct argument at the end of Section 6, the examples of Section 3, Carleman's inequality, the consequence of Mulholland's
-theorem in Section 8, the two examples of means in Section 9, the comparison with the literature, or the text. The numbers in Section 3 were computed by a small program. The page on the Lean files has the details.
+theorem in Section 8, the two examples of means in Section 9, the remark there that every $\varepsilon\in I$ works, the comparison with the literature, or the text. The numbers in Section 3 were computed by a small program. The page on the Lean files has the details.
 
 ## 8. Earlier work and credit
 
@@ -246,12 +247,12 @@ The inequality at the end of Step 3 also follows in a few lines from a later pap
 nondecreasing, repetition-invariant mean to rational weights. So the mean has a value $F(u)$ for a step function on $[0,u)$, and if the step function
 is nonincreasing, then $F(u)$ does not increase with $u$ (Lemma 5.1 there). Let $h(t)=b_{\lfloor t\rfloor}$ and $c=p/L$. The sequence with the terms $h(i/c)$, $i\ge0$, has a
 sum of at most $b_0+c\sum b_i$. Its $n$-th mean is at least $F(n/c)$, so its means have a sum of at least $c\sum_mM_m(b)-b_0$. The paper [4]
-compares the constants for different weights. It does not mention weak Hardy means. What we add is the combination with Step 6.
+compares the constants for different weights. It does not mention weak Hardy means. What we add is the choice of the sum in Step 5 and the combination with Step 6.
 
 **A special case that was known in other words.** Let $f$ be increasing and concave with a finite limit at $0$. We may take the limit to be $0$.
 Then $\varphi=f^{-1}$ is convex with $\varphi(0)=0$, and $A^{[f]}$ is a weak Hardy mean exactly when $\sum\varphi(b_n)<\infty$ always implies
 $\sum\varphi\bigl(\frac{b_1+\dots+b_n}n\bigr)<\infty$. The theory of Cesàro–Orlicz spaces studies this property. In this case the conjecture follows from
-results of Kiwerski and Kolwicz on functions on a half-line ([5], Corollary 5, Lemma 12 and Proposition 8 of the preprint). For sequences, Kamińska and Kubiak [6] give three
+results of Kiwerski and Kolwicz on functions on a half-line ([5], Corollary 5, Lemma 12 and Proposition 8 of the preprint). The step from sequences to functions on a half-line needs a short argument, which we leave out. For sequences, Kamińska and Kubiak [6] give three
 conditions that are equivalent to this property, as the review Zbl 1210.46015 says. We have not read [6]. A generator with the limit $-\infty$ at $0$, such as $f=\ln$, is not covered.
 
 **Combination with Mulholland's theorem.** Mulholland proved in 1932 that $A^{[f]}$ is a Hardy mean
@@ -263,11 +264,11 @@ We found no earlier proof of the conjecture. Novelty is not established. The pag
 
 ## 9. Limits and open points
 
-- The proof is by contradiction. It gives no value for $\varepsilon$ or for the constant.
+- The proof is by contradiction. It gives no value for the constant. For quasi-arithmetic means every positive $\varepsilon\in I$ works, by Corollary 3.3 of [1].
 - We use that the mean is symmetric, nondecreasing and repetition invariant. Neither of the last two conditions can be dropped. Each of the next two means on $(0,\infty)$ has the other two properties. Each is a weak Hardy mean, but not a Hardy mean on any $(0,\varepsilon)$. Let $x$ be the maximum and $y$ the minimum of the list $a_1,\dots,a_n$. (1) The mean $\max(y,\min(x,1/n^2))$ is not repetition invariant. It is at most $a_n+1/n^2$, so the sum of the means is finite. If the first term is $x<1$ and the others are smaller and have a negligible sum, then the means with $n\le1/\sqrt x$ are equal to $x$ and add up to about $\sqrt x$, which is $1/\sqrt x$ times the sum of the sequence. (2) Let the mean be $x$ if at least the fraction $x^2$ of the terms is equal to $x$, and $y$ otherwise. This mean is not nondecreasing. If the largest term $X$ of a sequence with a finite sum occurs $k$ times, then for all large $n$ the fraction is at most $k/n<X^2$, and the mean is $y\le a_n$. For the sequence in (1) the means with $n\le1/x^2$ are equal to $x$ and add up to about $1/x$, which is $1/x^2$ times the sum of the sequence. Whether symmetry can be dropped is not settled here.
 - Remark 3.7 of [1] asks more generally whether one can verify that the two properties agree without verifying them separately. Corollary 3 answers this for one class of means only. For means that
-  are not homogeneous, Theorem 1 gives the Hardy property only near zero, and the example in Section 3 shows
-  that more is not true in general.
+  are not homogeneous, Theorem 1 gives the Hardy property for small terms only. The example in Section 3 shows that the Hardy property on all of $I$ can fail when $I$ is unbounded.
+  The proof gives more than Theorem 1 says: every $\varepsilon\in I$ works, with a constant that may depend on $\varepsilon$. Suppose that $M$ restricted to $(0,\varepsilon)$ is not a Hardy mean. In Step 3 we have $\sum_{i\ge1}c_i\le\frac pL\sum_i b_i$, so only the first term of a bad sequence need not be small. With $C=6(K+\varepsilon)/\eta$, Step 5 then gives, for every $\eta>0$, a sequence $c$ with terms in $(0,\varepsilon)$, $\sum_{i\ge1}c_i\le\eta$ and $\sum_{n\le R}M_n(c)\ge K$. In Step 6 we can use the same $\varepsilon$ for all $j$. Then $a_i\le\varepsilon$ for all $i$, and $\sum_i a_i\le\varepsilon+2$.
 
 ## References
 

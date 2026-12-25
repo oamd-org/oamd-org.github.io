@@ -22,8 +22,8 @@ project. The additions here are elementary counting, and an expert would find th
 ## Added here
 
 - Examples with 8 and 9 vertices.
-- For n ≥ 10 the degree condition forces at least n edges. So, among n ≥ 6, the obstruction occurs exactly for
-  n = 6, 7, 8 and 9.
+- For n ≥ 10 the degree condition forces at least n edges if every edge has at most three vertices. So, for such
+  hypergraphs and among n ≥ 6, the obstruction occurs exactly for n = 6, 7, 8 and 9.
 - A smaller point: an example with 6 vertices and 4 edges instead of 5.
 
 We found no earlier source for these. Novelty is not established. The conjecture stays open for n ≥ 10.

@@ -4,7 +4,7 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "Five quantum states whose overlaps no pure states have"
 abstract: "A 2025 thesis conjectures that every list of overlaps on the boundary of the possible lists comes from pure quantum states. This is false for five states: one overlap 0 and nine overlaps ½ are possible, but not for pure states. The same happens in every graph with five pairwise adjacent vertices. Lean checks these two statements. If each state is compared with at most three others, pure states are always enough, so five is the smallest number. This part is only written and follows quickly from a known theorem."
-version: "OAMD-2026-0081-v2"
+version: "OAMD-2026-0081-v3"
 date-released: "2026-12-25"
 keywords:
   - "quantum-information"

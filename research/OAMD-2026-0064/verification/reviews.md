@@ -1,11 +1,15 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus, the family of models
+Three separate AI sessions examined this study. None of them wrote it. Some sentences may use wording that they proposed. All three ran Claude Opus, the family of models
 that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under
+`revisions`. The reviews of the mathematics and of earlier work then checked the corrected text. The independent
+re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session checked the first written proof and later the final text line by line, and compared the Lean statements with it. It found no error in the mathematics. It asked for several clearer definitions and steps, and for a complete list of what Lean does not check. All of this was changed.
+This session checked the first written proof and later the final text line by line, and compared the Lean statements with it. It found no error in the mathematics. It asked for several clearer definitions and steps, and for a complete list of what Lean does not check. All of this was changed. A later reading found that the statement on equality lacked a condition for states without mass. This session confirmed the gap, which it had missed, and the corrected statement in version 3.
 
 ## Earlier work
 

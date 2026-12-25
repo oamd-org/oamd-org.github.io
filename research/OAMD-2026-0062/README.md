@@ -1,6 +1,6 @@
 # General linear methods of order two: the SSP coefficient is at most twice the number of stages
 
-**Verified note** · Numerical analysis · OAMD-2026-0062 · version 2 · 2026-12-25
+**Verified note** · Numerical analysis · OAMD-2026-0062 · version 3 · 2026-12-25
 
 Time-stepping methods can inherit the stability of small forward Euler steps. The SSP coefficient says how much larger their steps may be. In 2009 Ketcheson called it an open problem to prove that general linear methods with s stages and order two have coefficient at most 2s. We give a direct, Lean-checked proof. Every new function evaluation counts as a stage, and no finishing procedure is allowed. The bound also follows in a few lines from a theorem of Aldous and Shepp of 1987.
 
@@ -16,6 +16,14 @@ AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
 
+**Version 3, 2026-12-25**
+
+- The headline formula and the one-line result left out a condition of Theorem 1: every stage and every value that a method carries from step to step must approximate the solution at some time. Both now state it. Theorem 1 always had this condition. For lack of room the one-line result no longer says that the bound is attained. This is still true and stands in the text.
+- Section 8 said that one of the proofs in the paper of Gottlieb and coauthors uses the theorem of Aldous and Shepp. That was wrong: both proofs in the main text of that paper use it. The text now says so.
+- Section 8 called the numbers sigma_l the errors of the carried values. That was wrong: they are coefficients of second order, and the text now calls them so. The proof is not affected.
+- The statement on the AI systems said that one session prepared the edition. This is true only of the first version, and the statement now says so.
+- No theorem, proof or Lean file changed.
+
 **Version 2, 2026-12-25**
 
 - Version 1 claimed too much. The bound already follows in about ten lines from a theorem on random waiting times that D. Aldous and L. Shepp proved in 1987, applied to many steps of the method at once. We had not seen this. Section 8 now gives the argument, in writing only.
@@ -24,4 +32,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Two credits are more exact now: for the earlier bound for multistep methods, and for the remark that the stability function alone cannot give a proof.
 - No theorem and no Lean file changed. The direct proof is the same.
 
-Earlier versions: [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0062-v1/research/OAMD-2026-0062)
+Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0062-v2/research/OAMD-2026-0062), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0062-v1/research/OAMD-2026-0062)
