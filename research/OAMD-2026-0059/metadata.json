@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0059",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Counting transversals of Latin squares of even order modulo four",
+  "field": "Combinatorial design theory",
+  "one_line": "A written proof of the Best–Wanless congruences for transversals of Latin squares of even order, which the GitHub user burgerge had already proved in Lean.",
+  "summary": "In a Latin square every symbol occurs once in each row and column. A transversal is a choice of cells meeting every row, column and symbol exactly once. For even orders Best and Wanless conjectured how the number of transversals is related, modulo four, to counts of near misses. The GitHub user burgerge published Lean proofs of both conjectures on 13 December 2026. We found our proof separately and later. This note gives a complete written proof and a second proof in Lean. It claims no discovery.",
+  "topics": [
+    "latin-squares",
+    "transversals",
+    "congruences",
+    "permanents",
+    "enumeration"
+  ],
+  "targets": [
+    "OAMD.LatinParity.main",
+    "OAMD.LatinParity.conjecture_15",
+    "OAMD.LatinParity.conjecture_44_zero",
+    "OAMD.LatinParity.conjecture_44_two"
+  ],
+  "origin": {
+    "text": "Best and Wanless, Parity of transversals of Latin squares, Algebraic Combinatorics 3 (2020), Conjectures 2.13 and 4.13 (Conjectures 15 and 44 in arXiv:1912.11230v1). Proved earlier in Lean by burgerge, github.com/burgerge/latin-square-transversal-parity, 13 December 2026.",
+    "url": "https://arxiv.org/abs/1912.11230v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "63b18623c9413156"
+}

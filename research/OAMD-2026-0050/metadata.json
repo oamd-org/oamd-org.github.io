@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0050",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The best constant in an integral stability test with several delays",
+  "field": "Delay differential equations",
+  "one_line": "For delay equations with n≥4 bounded, nonnegative coefficients that do not fade out and bounded delays, an integral stability test has best constant 1/(n−1).",
+  "summary": "For equations with n delayed terms, add up the strength each term gathers during its delay. A 2026 review asked whether solutions must decay when this total stays below 1, and for the best constant. For nonnegative bounded coefficients that do not fade out, and bounded delays, the answer is yes for n=1 and no for n≥2. The best constants for n=1,2,3 are 3/2, about 0.7483 and about 0.4845; for n≥4 it is 1/(n−1). Lean checks n≥4 for normalised equations.",
+  "topics": [
+    "delay-equations",
+    "exponential-stability",
+    "sharp-constants",
+    "several-delays",
+    "oscillation"
+  ],
+  "targets": [
+    "OAMD.DelayConstant.best_constant",
+    "OAMD.DelayConstant.best_constant_isLUB",
+    "OAMD.DelayConstant.no_for_two_or_more",
+    "OAMD.DelayConstant.stable",
+    "OAMD.DelayConstant.unstable",
+    "OAMD.DelayConstant.unstable_two",
+    "OAMD.DelayConstant.class_nonempty"
+  ],
+  "origin": {
+    "text": "Berezansky, Braverman and Domoshnitsky, arXiv:2601.03454v1, Section 6, second open problem (page 21)",
+    "url": "https://arxiv.org/abs/2601.03454v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "37c8730ebfd4e5cd"
+}

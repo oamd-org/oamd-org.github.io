@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The price of equal strength under burst erasures"
+abstract: "A sensor sends kL+b readings of a d-dimensional signal, and a burst replaces L in a row by zeros. If strengths may differ and b < d ≤ L, a good Parseval frame keeps the worst error at 1/k. We prove that with equal strengths it always exceeds 1/k when 1 ≤ b < min(k,d). Lean checks this with an explicit gap. For b = 1 and long bursts, a written proof finds the smallest possible excess to leading order, which shrinks like 1/n³. The question is our own."
+version: "OAMD-2026-0043-v1"
+date-released: "2026-12-25"
+keywords:
+  - "frames"
+  - "burst-erasures"
+  - "minimax"
+  - "harmonic-frames"
+  - "signal-processing"
+url: "https://oamd-org.github.io/research/OAMD-2026-0043/"

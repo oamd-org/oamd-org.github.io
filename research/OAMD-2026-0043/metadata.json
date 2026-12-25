@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0043",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The price of equal strength under burst erasures",
+  "field": "Signal processing",
+  "one_line": "For equal-norm Parseval frames of kL+b vectors in dimension d, 1 ≤ b < min(k,d), losing L consecutive readings costs worst-case error above 1/k.",
+  "summary": "A sensor sends kL+b readings of a d-dimensional signal, and a burst replaces L in a row by zeros. If strengths may differ and b < d ≤ L, a good Parseval frame keeps the worst error at 1/k. We prove that with equal strengths it always exceeds 1/k when 1 ≤ b < min(k,d). Lean checks this with an explicit gap. For b = 1 and long bursts, a written proof finds the smallest possible excess to leading order, which shrinks like 1/n³. The question is our own.",
+  "topics": [
+    "frames",
+    "burst-erasures",
+    "minimax",
+    "harmonic-frames",
+    "signal-processing"
+  ],
+  "targets": [
+    "OAMD.BurstGap.strict",
+    "OAMD.BurstGap.explicit_gap",
+    "OAMD.BurstGap.dimension_free",
+    "OAMD.BurstGap.one_extra"
+  ],
+  "origin": {
+    "text": "Our own question, not posed in a paper. It continues the note OAMD-2026-0009 on signals in the plane. The burst model is that of Chapter 2 of P. K. Singh, Frames as Codes for Structured Erasures (University of Houston, 2012).",
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0009/"
+  },
+  "lead_models": [
+    "Claude Opus 5.6",
+    "GPT-6.3 Astra"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "d313fb507558b66d"
+}

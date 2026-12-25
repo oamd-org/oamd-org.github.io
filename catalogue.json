@@ -765,6 +765,28 @@
     "sha256sums": "dc6363773780c9e399c61ec99b3c26f4d54f0dbdb944b9ce12143e10e4ae50d3"
   },
   {
+    "id": "OAMD-2026-0043",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The price of equal strength under burst erasures",
+    "field": "Signal processing",
+    "one_line": "For equal-norm Parseval frames of kL+b vectors in dimension d, 1 ≤ b < min(k,d), losing L consecutive readings costs worst-case error above 1/k.",
+    "topics": [
+      "frames",
+      "burst-erasures",
+      "minimax",
+      "harmonic-frames",
+      "signal-processing"
+    ],
+    "lean_theorems": 61,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0043/",
+    "sha256sums": "512166ca90b9075995d795ab06d0556f595bbeb6d31f9fe10baa156ecb7100cd"
+  },
+  {
     "id": "OAMD-2026-0045",
     "version": 1,
     "date": "2026-12-25",
@@ -830,6 +852,51 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0048/",
     "sha256sums": "d3b7d98772cac1686502aaf61ccf483b2d90c2c353a1c595f45b174cb6f3292a"
+  },
+  {
+    "id": "OAMD-2026-0049",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Hunter's problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails",
+    "field": "Symmetric polynomial inequalities",
+    "one_line": "At three-value critical points of h2k with one middle entry, Eriksson's observed slope bound holds for 2k ≥ 6, while a companion pattern fails.",
+    "topics": [
+      "symmetric-polynomials",
+      "critical-points",
+      "sharp-constants",
+      "spherical-optimization",
+      "hunter-conjecture",
+      "counterexample"
+    ],
+    "lean_theorems": 81,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0049/",
+    "sha256sums": "c40cd833623c9c699119238d30dd178e2de61bd36f4cf6be1aca84de858da803"
+  },
+  {
+    "id": "OAMD-2026-0050",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The best constant in an integral stability test with several delays",
+    "field": "Delay differential equations",
+    "one_line": "For delay equations with n≥4 bounded, nonnegative coefficients that do not fade out and bounded delays, an integral stability test has best constant 1/(n−1).",
+    "topics": [
+      "delay-equations",
+      "exponential-stability",
+      "sharp-constants",
+      "several-delays",
+      "oscillation"
+    ],
+    "lean_theorems": 72,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0050/",
+    "sha256sums": "a5c771130440d20e22c38338cebce89e1139b3119dbbac785ed0710591ef1254"
   },
   {
     "id": "OAMD-2026-0052",
@@ -918,5 +985,27 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0055/",
     "sha256sums": "26cffcafd85d07636e50677d198fee35955b1e58c916a54707a85dfef0b7dfb3"
+  },
+  {
+    "id": "OAMD-2026-0059",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Counting transversals of Latin squares of even order modulo four",
+    "field": "Combinatorial design theory",
+    "one_line": "A written proof of the Best–Wanless congruences for transversals of Latin squares of even order, which the GitHub user burgerge had already proved in Lean.",
+    "topics": [
+      "latin-squares",
+      "transversals",
+      "congruences",
+      "permanents",
+      "enumeration"
+    ],
+    "lean_theorems": 107,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0059/",
+    "sha256sums": "2eed344845d5f0db647a75f0450c7ea3f2036b9ae2fdb473c28b533f17aa8aa0"
   }
 ]

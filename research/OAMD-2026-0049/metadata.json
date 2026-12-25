@@ -1,0 +1,45 @@
+{
+  "id": "OAMD-2026-0049",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Hunter's problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails",
+  "field": "Symmetric polynomial inequalities",
+  "one_line": "At three-value critical points of h2k with one middle entry, Eriksson's observed slope bound holds for 2k ≥ 6, while a companion pattern fails.",
+  "summary": "Where on the unit sphere is the complete homogeneous polynomial of degree 2k smallest? For an odd number of variables, critical points with three different values must be excluded. Eriksson reported two numerical patterns for those whose middle value occurs once. We prove one, a sharp bound on a sum of reciprocal slopes, in every degree 2k ≥ 6, and show that only symmetric points attain it. The other, an explicit descent direction, fails for nine variables in degree six. Zixuan He announced earlier that these points are saddles.",
+  "topics": [
+    "symmetric-polynomials",
+    "critical-points",
+    "sharp-constants",
+    "spherical-optimization",
+    "hunter-conjecture",
+    "counterexample"
+  ],
+  "targets": [
+    "OAMD.Hunter.Crit.sharp",
+    "OAMD.Hunter.Crit.symmetric",
+    "OAMD.Hunter.Crit.factor",
+    "OAMD.Hunter.Crit.saddle",
+    "OAMD.Hunter.vectorFails",
+    "OAMD.Hunter.critical",
+    "OAMD.Hunter.Crit.flow",
+    "OAMD.Hunter.Crit.cubicNeg",
+    "OAMD.Hunter.Crit.firstNonneg",
+    "OAMD.Hunter.positive"
+  ],
+  "origin": {
+    "text": "L. Eriksson, preprint ARR-2026-378GWFZM8589MAZB, version 1 (9 December 2026), Section 7: the two numerical patterns reported in the paragraph after Conjecture 7.1.",
+    "url": "https://airr.science/papers/ARR-2026-378GWFZM8589MAZB/versions/v1/"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "931d2ce4ef255cd7"
+}

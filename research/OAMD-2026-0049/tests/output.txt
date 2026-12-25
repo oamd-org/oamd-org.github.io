@@ -1,0 +1,24 @@
+PART 1: exact
+ (-1,0,1), degree 8: L = 4  slopes = 12 -3 12  LR = -2/3  det_fac = 2/3
+ symmetric points (r,1,r), r = 1..5, degree 6..20: equality in the bound, and v_D is exact: 40 cases
+ degree-seven polynomial for a+b: signs at -3.06728 and -3.06727: - +
+ elimination identity: confirmed at three rational values
+PART 2: the bound, floating point
+ degree 6: 16 critical points with h_1 > 0 found
+ degree 8: 17 critical points with h_1 > 0 found
+ degree 10: 18 critical points with h_1 > 0 found
+ degree 12: 18 critical points with h_1 > 0 found
+ total 69; largest residual of the critical equations 1.2e-13
+ smallest LR + (k-2)/(k-1): 0.000894   smallest |a|/c - 1: 0.2063   smallest det_fac - k/(2(k-1)): 0.055186
+ open range B > 2k-2, degrees 8 to 12: 22 points, smallest LR + (k-2)/(k-1): 0.012558, smallest |a|/c - 1: 0.8464
+ (1,1,2), degree 6: -1.475001 0.128454 1.000000  LR = -0.493219  det_fac = 0.902798
+ (1,1,2), degree 8: -1.370745 0.099874 1.000000  L = 17.115743  slopes 55.899348 -11.129491 30.071625  LR = -0.662518  det_fac = 0.763602
+PART 3: the vector v_D, floating point, values divided by L
+ (1, 1, 2) degree 6: a=-1.475001 b=0.128454 c=1  theta=0.163363  slopes/L 2.221509 -0.543535 1.115516  form at v_D -26.1303, tangent part -26.2639, det_fac 0.9028
+ (1, 1, 6) degree 6: a=-3.505969 b=0.781885 c=1  theta=0.818979  slopes/L 2.467191 -0.094883 0.103441  form at v_D 2.3172, tangent part -5.5739, det_fac 4.2193
+ (1, 1, 7) degree 6: a=-4.046367 b=0.979095 c=1  theta=0.983182  slopes/L 2.485958 -0.008348 0.008409  form at v_D 19.0385, tangent part 6.3208, det_fac 45.3630
+ (2, 1, 10) degree 6: a=-3.675786 b=0.858336 c=1  theta=0.876691  slopes/L 1.651339 -0.042768 0.044840  form at v_D 8.9434, tangent part -4.0733, det_fac 9.9868
+ (1, 1, 8) degree 8: a=-3.696827 b=0.831203 c=1  theta=0.855729  slopes/L 3.694430 -0.088522 0.096181  form at v_D 10.4788, tangent part -7.4119, det_fac 4.7289
+ (1, 1, 9) degree 8: a=-4.103785 b=0.974253 c=1  theta=0.978411  slopes/L 3.715250 -0.012805 0.012953  form at v_D 38.0403, tangent part 12.4379, det_fac 31.5674
+ (1, 1, 11) degree 10: a=-4.155847 b=0.973569 c=1  theta=0.977215  slopes/L 4.940569 -0.014982 0.015190  form at v_D 63.9005, tangent part 20.2447, det_fac 28.0753
+ALL CHECKS PASSED

@@ -148,11 +148,12 @@ const near = new IntersectionObserver((entries) => {
     near.unobserve(target);
     import(new URL(target.dataset.demo, document.baseURI).href)
       .then(({ mount }) => mount(target))
-      .catch(() => target.closest(".try")?.setAttribute("hidden", ""));
+      .catch(() => { target.closest(".try")?.setAttribute("hidden", ""); $$(".play").forEach((link) => { link.hidden = true; }); });
   }
 }, { rootMargin: "400px" });
 for (const demo of $$("[data-demo]")) {
   demo.closest(".try")?.removeAttribute("hidden");
+  $$(".play").forEach((link) => { link.hidden = false; });
   near.observe(demo);
 }
 
@@ -213,4 +214,5 @@ if (formulas.length || inline.length) {
   document.fonts.ready.then(() => new ResizeObserver(([entry]) => {
     if (Math.abs(entry.contentRect.width - width) > 1) { width = entry.contentRect.width; fit(); }
   }).observe($("main")));
+  for (const terms of $$(".terms")) terms.addEventListener("toggle", fit);
 }

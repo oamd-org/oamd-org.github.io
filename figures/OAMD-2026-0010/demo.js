@@ -9,13 +9,13 @@ const ALL = choose(POINTS, 4);                                   // the 210 poss
 export const BLOCKS = ALL.filter(link => link.every(left) || !link.some(left)); // the ten links of the network
 const JOIN = [0, 1, 5, 6];                                       // the eleventh link of the forbidden pattern
 export const MISSING = ALL.filter(link => !BLOCKS.includes(link));
-const HALVES = choose(POINTS, 5).filter(half => half.includes(0));
+const HALVES = choose(POINTS, 5).filter(half => half.includes(0))  // each way to split the ten points, and the ten links of its full blocks
+  .map(half => ({ half, links: [half, POINTS.filter(v => !half.includes(v))].flatMap(block => choose(block, 4)).map(key) }));
 
 /** Does a network on ten points contain the pattern: two full blocks of five and a link with two points in each? */
 export function hasPattern(links) {
-  const have = new Set(links.map(key)), full = half => choose(half, 4).every(link => have.has(key(link)));
-  return HALVES.some(half => full(half) && full(POINTS.filter(v => !half.includes(v)))
-    && links.some(link => link.filter(v => half.includes(v)).length === 2));
+  const have = new Set(links.map(key));
+  return HALVES.some(({ half, links: full }) => full.every(k => have.has(k)) && links.some(link => link.filter(v => half.includes(v)).length === 2));
 }
 const evenSplit = link => link.filter(left).length === 2;        // two and two, or three and one
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
@@ -182,7 +182,7 @@ export function mount(element) {
       const next = rest.splice(Math.floor(Math.random() * rest.length), 1)[0];
       if (!next) { timer = 0; chosen = []; draw(); return; }
       test(next); chosen = next;
-      timer = setTimeout(step, rest.length > 190 ? 160 : 22);
+      timer = setTimeout(step, rest.length > 193 ? 180 : 14);
       draw(false);
     };
     step();

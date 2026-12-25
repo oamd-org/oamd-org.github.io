@@ -1,0 +1,55 @@
+$ lean -o Main.olean Main.lean
+Main.lean:155:66: warning: This simp argument is unused:
+  Matrix.updateCol_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [mC, mG, hp, hq]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:158:66: warning: This simp argument is unused:
+  Matrix.updateCol_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [mF, mG, hp, hq]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:162:60: warning: This simp argument is unused:
+  Matrix.updateCol_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [mG, hp, hq]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:185:23: warning: This simp argument is unused:
+  Matrix.updateCol_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [mC, hM1, Matrix.updateRow_apply, hp, hq]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:189:23: warning: This simp argument is unused:
+  Matrix.updateCol_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [mF, hM1, Matrix.updateRow_apply, hp, hq]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:207:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Main.lean:207:72: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Main.lean:1097:9: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:1281:30: warning: `if_true` has been deprecated: Use `ite_true` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Main.lean:1664:36: warning: Variable name `hpos` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpos
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+exit 0
+
+$ lean Audit.lean
+'Audit.congruences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.conjecture_2_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.conjecture_4_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

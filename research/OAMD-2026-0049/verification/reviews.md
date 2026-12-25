@@ -1,0 +1,16 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
+that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived every step of the proof, recomputed the counterexample exactly and compared the Lean statements with the source. It found no error and asked for no required change.
+
+## Earlier work
+
+This session found no earlier answer to the conjecture. It asked for one more credit: Brazitikos and Pandis proved the bound on the number of different values before the paper we had named. The study now says so.
+
+## Independent re-derivation
+
+This session was given only the claims and proved the inequality again in its own way. It confirmed the counterexample to the second observation with rigorous numerical bounds. It also found one of our statements too vague to test, and the study now names the point and the degrees it is about.

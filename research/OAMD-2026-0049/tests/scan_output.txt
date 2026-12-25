@@ -1,0 +1,5 @@
+degree 6: 26 critical points with h_1 > 0; bounds of Theorems 1 and 2 hold: True; v_D fails at (1,1,6): 2.317 L, tangent part -5.574 L; (1,1,7): 19.039 L, tangent part 6.321 L; (2,1,10): 8.943 L, tangent part -4.073 L
+degree 8: 28 critical points with h_1 > 0; bounds of Theorems 1 and 2 hold: True; v_D fails at (1,1,8): 10.479 L, tangent part -7.412 L; (1,1,9): 38.040 L, tangent part 12.438 L
+degree 10: 30 critical points with h_1 > 0; bounds of Theorems 1 and 2 hold: True; v_D fails at (1,1,10): 24.774 L, tangent part -7.990 L; (1,1,11): 63.900 L, tangent part 20.245 L
+degree 12: 30 critical points with h_1 > 0; bounds of Theorems 1 and 2 hold: True; v_D fails at (1,1,11): 1.484 L, tangent part -39.240 L
+degree 14: 30 critical points with h_1 > 0; bounds of Theorems 1 and 2 hold: True; v_D fails at none

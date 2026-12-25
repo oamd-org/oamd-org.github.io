@@ -1,0 +1,16 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "Hunter's problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails"
+abstract: "Where on the unit sphere is the complete homogeneous polynomial of degree 2k smallest? For an odd number of variables, critical points with three different values must be excluded. Eriksson reported two numerical patterns for those whose middle value occurs once. We prove one, a sharp bound on a sum of reciprocal slopes, in every degree 2k ≥ 6, and show that only symmetric points attain it. The other, an explicit descent direction, fails for nine variables in degree six. Zixuan He announced earlier that these points are saddles."
+version: "OAMD-2026-0049-v1"
+date-released: "2026-12-25"
+keywords:
+  - "symmetric-polynomials"
+  - "critical-points"
+  - "sharp-constants"
+  - "spherical-optimization"
+  - "hunter-conjecture"
+  - "counterexample"
+url: "https://oamd-org.github.io/research/OAMD-2026-0049/"

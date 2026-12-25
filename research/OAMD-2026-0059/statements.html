@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Counting transversals of Latin squares of even order modulo four · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Counting transversals of Latin squares of even order modulo four”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0059/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Counting transversals of Latin squares of even order modulo four"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Counting transversals of Latin squares of even order modulo four”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0059/statements.html"><meta property="og:image" content="https://oamd-org.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Counting transversals of Latin squares of even order modulo four"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0059</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">When near misses prove that a perfect choice exists</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declarations that state or prove it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definitions of Section 1, restated from scratch: Latin square, E, t, N, R, the four types, the signed count</td>
+<td><a href="audit.html#L27">Audit.Latin</a> (line 27), <a href="audit.html#L29">Audit.weight</a> (line 29), <a href="audit.html#L31">Audit.E</a> (line 31), <a href="audit.html#L33">Audit.t</a> (line 33), <a href="audit.html#L36">Audit.N</a> (line 36), <a href="audit.html#L39">Audit.R</a> (line 39), <a href="audit.html#L46">Audit.Typ</a> (line 46), <a href="audit.html#L53">Audit.Epm</a> (line 53)</td>
+</tr>
+<tr>
+<td>The same definitions in the file with the proof</td>
+<td><a href="lean.html#L1377">OAMD.LatinParity.IsLatin</a> (line 1377), <a href="lean.html#L1381">OAMD.LatinParity.symbols</a> (line 1381), <a href="lean.html#L1385">OAMD.LatinParity.E</a> (line 1385), <a href="lean.html#L1391">OAMD.LatinParity.t</a> (line 1391), <a href="lean.html#L1397">OAMD.LatinParity.N</a> (line 1397), <a href="lean.html#L1402">OAMD.LatinParity.Rs</a> (line 1402), <a href="lean.html#L1413">OAMD.LatinParity.W</a> (line 1413), <a href="lean.html#L1407">OAMD.LatinParity.Esgn</a> (line 1407)</td>
+</tr>
+<tr>
+<td>Theorem 1, all congruences for the counts</td>
+<td><a href="lean.html#L1488">OAMD.LatinParity.main</a> (line 1488), <a href="audit.html#L134">Audit.congruences</a> (line 134)</td>
+</tr>
+<tr>
+<td>Theorem 1, the four types are equally frequent modulo 2, and Conjecture 2.13 (15 in the preprint)</td>
+<td><a href="lean.html#L1611">OAMD.LatinParity.conjecture_15</a> (line 1611), <a href="audit.html#L144">Audit.conjecture_2_13</a> (line 144)</td>
+</tr>
+<tr>
+<td>Conjecture 4.13 (44 in the preprint) for n divisible by 4, with (17)</td>
+<td><a href="lean.html#L1664">OAMD.LatinParity.conjecture_44_zero</a> (line 1664), <a href="audit.html#L161">Audit.conjecture_4_13</a> (line 161)</td>
+</tr>
+<tr>
+<td>Conjecture 4.13 for n ≡ 2 mod 4</td>
+<td><a href="lean.html#L1712">OAMD.LatinParity.conjecture_44_two</a> (line 1712), <a href="audit.html#L161">Audit.conjecture_4_13</a> (line 161)</td>
+</tr>
+<tr>
+<td>For order two (Section 3): E_1, E_2, one t_ij and one N_r</td>
+<td><a href="audit.html#L175">Audit.order_two</a> (line 175)</td>
+</tr>
+<tr>
+<td>Pairing a set with its complement (Section 4)</td>
+<td><a href="lean.html#L37">OAMD.LatinParity.half</a> (line 37), <a href="lean.html#L45">OAMD.LatinParity.half_univ</a> (line 45)</td>
+</tr>
+<tr>
+<td>Exchange of rows and symbols, and transpose (Section 4)</td>
+<td><a href="lean.html#L253">OAMD.LatinParity.Lat.sw</a> (line 253), <a href="lean.html#L263">OAMD.LatinParity.Lat.tr</a> (line 263)</td>
+</tr>
+<tr>
+<td>Lemma 3 (1)</td>
+<td><a href="lean.html#L164">OAMD.LatinParity.det_lines</a> (line 164)</td>
+</tr>
+<tr>
+<td>Lemma 3 (2)</td>
+<td><a href="lean.html#L199">OAMD.LatinParity.det_F_compl</a> (line 199)</td>
+</tr>
+<tr>
+<td>Lemma 3 (3)</td>
+<td><a href="lean.html#L211">OAMD.LatinParity.det_C_compl</a> (line 211)</td>
+</tr>
+<tr>
+<td>Display (4) (Section 6)</td>
+<td><a href="lean.html#L406">OAMD.LatinParity.Lat.Hs_F</a> (line 406)</td>
+</tr>
+<tr>
+<td>t and H have the same parity (Section 6)</td>
+<td><a href="lean.html#L410">OAMD.LatinParity.Lat.T_eq</a> (line 410)</td>
+</tr>
+<tr>
+<td>Display (5), inclusion and exclusion over the rows (Section 7, Step 1)</td>
+<td><a href="lean.html#L642">OAMD.LatinParity.Lat.per_incl</a> (line 642)</td>
+</tr>
+<tr>
+<td>The symmetries of p (Section 7, Step 2)</td>
+<td><a href="lean.html#L616">OAMD.LatinParity.Lat.p_compl_left</a> (line 616), <a href="lean.html#L623">OAMD.LatinParity.Lat.p_compl_right</a> (line 623), <a href="lean.html#L633">OAMD.LatinParity.Lat.p_odd</a> (line 633)</td>
+</tr>
+<tr>
+<td>Display (6) (Section 7, Step 2)</td>
+<td><a href="lean.html#L699">OAMD.LatinParity.Lat.Hs_p</a> (line 699), <a href="lean.html#L757">OAMD.LatinParity.Lat.two_x</a> (line 757)</td>
+</tr>
+<tr>
+<td>The sum of signs that gives p (Section 7, Step 3)</td>
+<td><a href="lean.html#L810">OAMD.LatinParity.Lat.sum_char’</a> (line 810), <a href="lean.html#L848">OAMD.LatinParity.Lat.a_v</a> (line 848)</td>
+</tr>
+<tr>
+<td>The cancelling sums (Section 7, Step 3)</td>
+<td><a href="lean.html#L820">OAMD.LatinParity.Lat.vanish</a> (line 820)</td>
+</tr>
+<tr>
+<td>The free action and a ≡ b mod 4 (Section 7, Step 4)</td>
+<td><a href="lean.html#L865">OAMD.LatinParity.Lat.w_v</a> (line 865), <a href="lean.html#L895">OAMD.LatinParity.Lat.a_sw</a> (line 895)</td>
+</tr>
+<tr>
+<td>Proposition 4</td>
+<td><a href="lean.html#L908">OAMD.LatinParity.Lat.Hs_sw</a> (line 908), <a href="lean.html#L1156">OAMD.LatinParity.Lat.Hs_tr</a> (line 1156)</td>
+</tr>
+<tr>
+<td>N_r = 2 H_r(L’) (Section 8)</td>
+<td><a href="lean.html#L1273">OAMD.LatinParity.Lat.Nr_eq</a> (line 1273)</td>
+</tr>
+<tr>
+<td>The signed count modulo 4 (Section 8)</td>
+<td><a href="lean.html#L487">OAMD.LatinParity.Lat.Epm_mod</a> (line 487)</td>
+</tr>
+<tr>
+<td>The sum of the four counts is a multiple of 4 (Section 8)</td>
+<td><a href="lean.html#L1133">OAMD.LatinParity.Lat.four_types</a> (line 1133)</td>
+</tr>
+<tr>
+<td>The number of transversals modulo 4 (Section 8)</td>
+<td><a href="lean.html#L1168">OAMD.LatinParity.Lat.E_top</a> (line 1168)</td>
+</tr>
+<tr>
+<td>Display (7) (Section 9)</td>
+<td><a href="lean.html#L1024">OAMD.LatinParity.Lat.E_even</a> (line 1024), <a href="lean.html#L1036">OAMD.LatinParity.Lat.E_odd</a> (line 1036), <a href="lean.html#L1469">OAMD.LatinParity.Rs_sum</a> (line 1469)</td>
+</tr>
+<tr>
+<td>The bracket modulo 4 (Section 9)</td>
+<td><a href="lean.html#L943">OAMD.LatinParity.Lat.bracket</a> (line 943)</td>
+</tr>
+<tr>
+<td>The even sum modulo 4 (Section 9)</td>
+<td><a href="lean.html#L1051">OAMD.LatinParity.Lat.E_sum</a> (line 1051)</td>
+</tr>
+<tr>
+<td>E_(n−2) modulo 2 (Section 9)</td>
+<td><a href="lean.html#L538">OAMD.LatinParity.Lat.E_two</a> (line 538)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Rows, columns and symbols are the numbers 0 to n−1. A Latin square is a function <code>L</code> with entry <code>L i j</code> in row <code>i</code> and column <code>j</code>. All statements are for every n of the stated kind and every Latin square, with no bound.</li>
+<li><code>lean/Audit.<wbr>lean</code> defines everything again from Mathlib notions only, proves that its counts agree with those of <code>lean/Main.<wbr>lean</code>, and derives the two conjectures in the form of the source.</li>
+<li>A diagonal is a permutation <code>σ</code> with the cells <code>(i, σ i)</code>. In <code>Audit.<wbr>t</code> the transversals of the array without row <code>i</code> and column <code>j</code> are bijections from the other rows to the other columns. <code>Main.<wbr>lean</code> counts the same objects as permutations with <code>σ i = j</code>; the row <code>i</code> is then ignored.</li>
+<li>In <code>Audit.<wbr>Typ</code> the three permutations row to column, column to symbol and symbol to row appear explicitly, with their signs. Sign 1 is parity 0 and sign −1 is parity 1. So <code>Typ L 1 1 1</code>, <code>Typ L 1 (-1) (-1)</code>, <code>Typ L (-1) 1 (-1)</code> and <code>Typ L (-1) (-1) 1</code> are the numbers w, x, y and z.</li>
+<li>Theorem 1 speaks of the parity h of the numbers t. In Lean the number <code>t L i j</code> itself takes the place of h. This is equivalent, since only its remainder modulo 2 matters in each congruence.</li>
+<li>Counting starts at 0, and <code>n - 1</code> and <code>n - 2</code> are natural numbers. The theorems need a row, so n is at least 1, and as n is even it is at least 2.</li>
+<li>The equality N_r = 2 H_r(L’) is stated for every order, as in the paper.</li>
+<li>The auxiliary quantity H of the paper is <code>Lat.<wbr>Hs</code>. In <code>Main.<wbr>lean</code> diagonals are often written as maps from columns to rows, and <code>Lat</code> is a Latin square together with the two functions that find a row or a column from the other two data.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match the wording of the source. We compared them when writing this edition.</li>
+<li>The example of order eight in Section 3. The program <code>tests/check.<wbr>py</code> counts it.</li>
+<li>The two consequences after Corollary 2: that an odd t forces a transversal when 4 divides n, which follows at once from the checked statement, and the statement about (n−1) × n rectangles, which also uses Lemma 3.10 of the source.</li>
+<li>The statement that all four combinations of the parities of h and w occur for order eight. The program finds an example of each.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

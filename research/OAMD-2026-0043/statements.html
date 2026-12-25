@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The price of equal strength under burst erasures · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The price of equal strength under burst erasures”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0043/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: The price of equal strength under burst erasures"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The price of equal strength under burst erasures”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0043/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0043/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: The price of equal strength under burst erasures"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0043</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">What does equal strength cost when readings are lost?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theorem 1: some burst and some signal have error above 1/k</td>
+<td><a href="lean.html#L961">OAMD.BurstGap.strict</a> (line 961), restated in <a href="audit.html#L34">Audit.strict</a> (line 34)</td>
+</tr>
+<tr>
+<td>Theorem 2: explicit gap</td>
+<td><a href="lean.html#L889">OAMD.BurstGap.explicit_gap</a> (line 889), restated in <a href="audit.html#L51">Audit.explicit_gap</a> (line 51)</td>
+</tr>
+<tr>
+<td>Theorem 3: the bound by the planar value, for r ≥ 2 with rL ≡ ±1 modulo n</td>
+<td><a href="lean.html#L1032">OAMD.BurstGap.dimension_free</a> (line 1032), restated in <a href="audit.html#L91">Audit.planar_floor</a> (line 91)</td>
+</tr>
+<tr>
+<td>Theorem 3: the case n = kL+1, and that the value is larger than 1/k</td>
+<td><a href="lean.html#L1134">OAMD.BurstGap.one_extra</a> (line 1134), restated in <a href="audit.html#L70">Audit.one_extra</a> (line 70)</td>
+</tr>
+<tr>
+<td>All squared lengths equal d/n (Section 2)</td>
+<td><a href="lean.html#L725">OAMD.BurstGap.norm_count</a> (line 725)</td>
+</tr>
+<tr>
+<td>The slack as a form and as a vector (Section 5). Lean uses E·I − W_i, without the factor n/d</td>
+<td><a href="lean.html#L574">OAMD.BurstGap.slack</a> (line 574), <a href="lean.html#L577">OAMD.BurstGap.slackVec</a> (line 577)</td>
+</tr>
+<tr>
+<td>Trace of a slack (Section 5)</td>
+<td><a href="lean.html#L625">OAMD.BurstGap.slack_trace</a> (line 625)</td>
+</tr>
+<tr>
+<td>Tool (a), slide</td>
+<td><a href="lean.html#L643">OAMD.BurstGap.slide_vec</a> (line 643), <a href="lean.html#L658">OAMD.BurstGap.slide_form</a> (line 658)</td>
+</tr>
+<tr>
+<td>Tool (b), packing</td>
+<td><a href="lean.html#L709">OAMD.BurstGap.packing</a> (line 709)</td>
+</tr>
+<tr>
+<td>Tool (c), contraction</td>
+<td><a href="lean.html#L635">OAMD.BurstGap.slack_contract</a> (line 635), from <a href="lean.html#L606">OAMD.BurstGap.slack_cs</a> (line 606)</td>
+</tr>
+<tr>
+<td>Section 6, Step 1</td>
+<td><a href="lean.html#L666">OAMD.BurstGap.one_step</a> (line 666)</td>
+</tr>
+<tr>
+<td>Section 6, Step 2</td>
+<td><a href="lean.html#L745">OAMD.BurstGap.chain</a> (line 745)</td>
+</tr>
+<tr>
+<td>A vector orthogonal to b &lt; d given ones (Section 6, Step 3)</td>
+<td><a href="lean.html#L734">OAMD.BurstGap.exists_normal</a> (line 734)</td>
+</tr>
+<tr>
+<td>Section 6, Step 3</td>
+<td><a href="lean.html#L810">OAMD.BurstGap.gap_of_cap</a> (line 810)</td>
+</tr>
+<tr>
+<td>Section 6, Step 4</td>
+<td><a href="lean.html#L889">OAMD.BurstGap.explicit_gap</a> (line 889)</td>
+</tr>
+<tr>
+<td>The size of the frequency factor (Section 7)</td>
+<td><a href="lean.html#L282">OAMD.Burst.gain</a> (line 282)</td>
+</tr>
+<tr>
+<td>The frequency factor is at least ρ, and ρ &gt; 1/r (Section 7)</td>
+<td><a href="lean.html#L325">OAMD.Burst.spectral</a> (line 325)</td>
+</tr>
+<tr>
+<td>The Fourier estimate for a sequence with sum zero (Section 7)</td>
+<td><a href="lean.html#L514">OAMD.Burst.energy</a> (line 514)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A frame is a function on the natural numbers with period n. All vectors have the same length, and
+the Parseval condition is that the squares of the n readings of any signal x add up to the square of the length of x.</li>
+<li>Theorem 1 is stated with a burst start j &lt; n and a signal x. A strict inequality forces x ≠ 0.</li>
+<li>Theorems 2 and 3 hold for every number E such that each burst error is at most E, that is, for every E with
+W_j ≤ E·I for all j. The worst burst error is the smallest such number.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates the four theorems with vectors given by real coordinates and without any definition of
+<code>Main.<wbr>lean</code>, and derives them from the declarations above. It also shows, with four vectors in the plane, that
+the hypotheses of Theorem 1 can be satisfied.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the largest eigenvalue of a positive semidefinite matrix W is the smallest E with W ≤ E·I, and that the two
+forms of the Parseval condition are the same. Both are standard.</li>
+<li>The remark on b = k in Section 2, the worked example, and Section 4.</li>
+<li>The last paragraph of Section 7, on common factors and on L = 1 and L = n−1.</li>
+<li>Theorem 4 and Theorem 5. They are written proofs. <code>tests/check.<wbr>py</code> compares their formulas with
+direct computation for selected sizes, which is not a proof.</li>
+<li>The numerical statements in Section 12.</li>
+<li>That the planar value is optimal for d = 2. This is checked in the note OAMD-2026-0009.</li>
+<li>Credit, novelty and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

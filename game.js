@@ -27,6 +27,8 @@ export function play(figure) {
       cell.classList.toggle("start", start.has(i));
       cell.classList.toggle("full", filled.has(i) && !start.has(i));
       cell.classList.toggle("now", move?.[1] === i);
+      cell.setAttribute("aria-pressed", start.has(i));
+      cell.setAttribute("aria-label", `Row ${row(i) + 1}, column ${col(i) + 1}, ${filled.has(i) ? "filled" : "empty"}`);
     });
     arrow.classList.toggle("on", Boolean(move));
     if (move) {
@@ -43,7 +45,7 @@ export function play(figure) {
   function end() {
     stop(); draw();
     const left = size - filled.size, fewest = k * rows;
-    if (left) say(`Stuck. ${squares(left)} ${left === 1 ? "stays" : "stay"} empty. This grid needs at least ${fewest} squares, and our study proves it.${start.size < fewest ? " Click an empty square to add one." : " Try other places."}`);
+    if (left) say(`Stuck. ${squares(left)} ${left === 1 ? "stays" : "stay"} empty. This grid needs at least ${fewest} squares, and our study proves it.${start.size < fewest ? " Choose an empty square to add one." : " Try other places."}`);
     else say(`All ${size} squares are filled, from ${start.size}. ${start.size === fewest ? "Fewer can never do it, and our study proves that." : `It can be done with ${fewest}.`}`);
   }
   function step() {
@@ -64,15 +66,27 @@ export function play(figure) {
     play: run,
     reset: () => { k = 2; steps.value = "2"; begin(first(), "11 squares are filled at the start."); },
     solve: () => begin(solution(), `${squares(k * rows)}, the fewest possible. Press Play.`),
-    clear: () => begin(new Set(), "Click squares to choose your own start, then press Play."),
+    clear: () => begin(new Set(), "Choose squares for your own start, then press Play."),
   };
   for (const node of figure.querySelectorAll("[data-do]")) node.addEventListener("click", () => actions[node.dataset.do]());
   steps.addEventListener("change", () => { k = Number(steps.value); begin(start, `Now every square reaches ${k} step${k === 1 ? "" : "s"}. This grid then needs at least ${k * rows} squares.`); });
-  cells.forEach((cell, i) => cell.addEventListener("click", () => {
-    const from = new Set(start);
-    if (!from.delete(i)) from.add(i);
-    begin(from);
-  }));
-  start = first(); filled = new Set(start);
+  const choose = (i) => { const from = new Set(start); if (!from.delete(i)) from.add(i); begin(from); };
+  // One square at a time takes part in the tab order; the arrow keys move between them.
+  board.setAttribute("role", "group");
+  board.setAttribute("aria-label", `Grid of ${rows} rows and ${cols} columns. The arrow keys move, space fills or empties a square of the start.`);
+  let at = 0;
+  const go = (i) => { cells[at].setAttribute("tabindex", "-1"); at = i; cells[at].setAttribute("tabindex", "0"); };
+  cells.forEach((cell, i) => {
+    cell.setAttribute("role", "button"); cell.setAttribute("tabindex", i ? "-1" : "0");
+    cell.addEventListener("click", () => { go(i); choose(i); });
+  });
+  board.addEventListener("keydown", (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const to = { ArrowLeft: col(at) ? at - 1 : at, ArrowRight: col(at) < cols - 1 ? at + 1 : at, ArrowUp: row(at) ? at - cols : at,
+      ArrowDown: row(at) < rows - 1 ? at + cols : at, Home: row(at) * cols, End: row(at) * cols + cols - 1 }[event.key];
+    if (to !== undefined) { go(to); cells[at].focus(); } else if (event.key === " " || event.key === "Enter") choose(at); else return;
+    event.preventDefault();
+  });
+  start = first(); filled = new Set(start); draw();
   figure.classList.add("ready");
 }

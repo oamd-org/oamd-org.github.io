@@ -1,0 +1,19 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.DelayConstant.best_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DelayConstant.unstable_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DelayConstant.class_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DelayConstant.best_constant_isLUB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DelayConstant.no_for_two_or_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DelayConstant.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.DelayConstant.unstable' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Hunter&#x27;s problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Hunter&#x27;s problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0049/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Hunter&#x27;s problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Hunter&#x27;s problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0049/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0049/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Hunter&#x27;s problem on the sphere: a sharp slope bound in every even degree, and a test vector that fails"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0049</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Two patterns from experiments: one true, one false</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declarations that state or prove it. Names that begin with <code>OAMD.<wbr>HunterAudit</code> are in the
+statement file <code>lean/Audit.<wbr>lean</code>. It defines h_j, critical points, slopes and second derivatives again from scratch and derives the main statements for them.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definition of h_j, by the recursion over the entries (Section 1)</td>
+<td><a href="lean.html#L49">OAMD.Hunter.hom</a> (line 49), <a href="audit.html#L14">OAMD.HunterAudit.h</a> (line 14)</td>
+</tr>
+<tr>
+<td>The number L, the function Φ and the slope δ (Section 3)</td>
+<td><a href="lean.html#L54">OAMD.Hunter.poly</a> (line 54), <a href="lean.html#L57">OAMD.Hunter.delta</a> (line 57), <a href="audit.html#L47">OAMD.HunterAudit.slope</a> (line 47)</td>
+</tr>
+<tr>
+<td>Critical point on the unit sphere (Section 3)</td>
+<td><a href="lean.html#L1091">OAMD.Hunter.Stationary</a> (line 1091), <a href="audit.html#L42">OAMD.HunterAudit.CriticalPoint</a> (line 42)</td>
+</tr>
+<tr>
+<td>A list with three values, multiplicities A, B, C ≥ 1, and h_{2k−1}(z,x) = Lz at the three values</td>
+<td><a href="lean.html#L314">OAMD.Hunter.Crit</a> (line 314)</td>
+</tr>
+<tr>
+<td>Critical points satisfy these three equations with L = 2k h_{2k}(x) (Section 5, Step 2)</td>
+<td><a href="lean.html#L1156">OAMD.Hunter.critical</a> (line 1156), <a href="audit.html#L86">OAMD.HunterAudit.toCrit</a> (line 86)</td>
+</tr>
+<tr>
+<td>Difference formula and Euler’s identity (Step 1)</td>
+<td><a href="lean.html#L60">OAMD.Hunter.peel</a> (line 60), <a href="lean.html#L153">OAMD.Hunter.eulerSum</a> (line 153)</td>
+</tr>
+<tr>
+<td>Positive power sums make all h_j positive, in the form used here (Step 1)</td>
+<td><a href="lean.html#L487">OAMD.Hunter.allPositive</a> (line 487)</td>
+</tr>
+<tr>
+<td>Hunter’s theorem: h_{2j} is positive away from the origin</td>
+<td><a href="lean.html#L246">OAMD.Hunter.positive</a> (line 246)</td>
+</tr>
+<tr>
+<td>h_{2k−3}(y) = 0, h_{2k−2}(y) = L, δ = F′Q, and part 1 of Theorem 1 (Step 2)</td>
+<td><a href="lean.html#L356">OAMD.Hunter.Crit.vanish</a> (line 356), <a href="lean.html#L359">OAMD.Hunter.Crit.multiplier</a> (line 359), <a href="lean.html#L367">OAMD.Hunter.Crit.slopes</a> (line 367), <a href="lean.html#L373">OAMD.Hunter.Crit.signs</a> (line 373)</td>
+</tr>
+<tr>
+<td>The formula for the slopes (Step 3)</td>
+<td><a href="lean.html#L400">OAMD.Hunter.Crit.slopeLaw</a> (line 400)</td>
+</tr>
+<tr>
+<td>The differential equation for Q (Step 4)</td>
+<td><a href="lean.html#L448">OAMD.Hunter.Crit.flow</a> (line 448)</td>
+</tr>
+<tr>
+<td>The slope sum as one value (Step 5)</td>
+<td><a href="lean.html#L694">OAMD.Hunter.Crit.residue</a> (line 694), <a href="lean.html#L727">OAMD.Hunter.Crit.residueQ</a> (line 727)</td>
+</tr>
+<tr>
+<td>Reflection x → −x, and a &lt; 0 &lt; b &lt; θ &lt; c (Step 6)</td>
+<td><a href="lean.html#L848">OAMD.Hunter.Crit.reflect</a> (line 848), <a href="lean.html#L540">OAMD.Hunter.Crit.order</a> (line 540)</td>
+</tr>
+<tr>
+<td>Degree six: h₁(y) ≥ 0 for every B (Step 7)</td>
+<td><a href="lean.html#L741">OAMD.Hunter.Crit.firstNonneg</a> (line 741)</td>
+</tr>
+<tr>
+<td></td>
+<td>a</td>
+</tr>
+<tr>
+<td>The function J and its derivative; G(θ) &lt; 0 (Step 8)</td>
+<td><a href="lean.html#L614">OAMD.Hunter.Crit.bump</a> (line 614), <a href="lean.html#L617">OAMD.Hunter.Crit.bumpDeriv</a> (line 617), <a href="lean.html#L656">OAMD.Hunter.Crit.cubicNeg</a> (line 656)</td>
+</tr>
+<tr>
+<td>Strict inequality for σ &gt; 0 (Steps 7 and 8)</td>
+<td><a href="lean.html#L778">OAMD.Hunter.Crit.strictRight</a> (line 778)</td>
+</tr>
+<tr>
+<td>σ = 0 exactly when b = 0; then a = −c, A = C and equality (Step 9)</td>
+<td><a href="lean.html#L861">OAMD.Hunter.Crit.centre</a> (line 861), <a href="lean.html#L881">OAMD.Hunter.Crit.symmetric</a> (line 881), <a href="lean.html#L906">OAMD.Hunter.Crit.attained</a> (line 906)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong></td>
+<td><a href="lean.html#L960">OAMD.Hunter.Crit.sharp</a> (line 960), <a href="audit.html#L128">OAMD.HunterAudit.sharp</a> (line 128)</td>
+</tr>
+<tr>
+<td>Pattern (ii) as the source states it: B = 1, A ≠ C, strict inequality</td>
+<td><a href="audit.html#L154">OAMD.HunterAudit.prediction</a> (line 154)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>, the bound for Δ and the case of equality</td>
+<td><a href="lean.html#L1170">OAMD.Hunter.Crit.factor</a> (line 1170), <a href="audit.html#L163">OAMD.HunterAudit.factor</a> (line 163)</td>
+</tr>
+<tr>
+<td>The form S on vectors that are constant on the three groups (Section 6)</td>
+<td><a href="lean.html#L1554">OAMD.Hunter.Crit.blockForm</a> (line 1554)</td>
+</tr>
+<tr>
+<td>Subtracting the component along x lowers S by M L τ² (Section 6)</td>
+<td><a href="lean.html#L1581">OAMD.Hunter.Crit.project</a> (line 1581)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>, a tangent vector v with S(v) &lt; 0</td>
+<td><a href="lean.html#L1595">OAMD.Hunter.Crit.saddle</a> (line 1595), <a href="audit.html#L193">OAMD.HunterAudit.saddle</a> (line 193)</td>
+</tr>
+<tr>
+<td>The point of Theorem 3, with the bounds for a and b (Section 7)</td>
+<td><a href="lean.html#L1310">OAMD.Hunter.point</a> (line 1310)</td>
+</tr>
+<tr>
+<td><strong>Theorem 3</strong>, both inequalities</td>
+<td><a href="lean.html#L1434">OAMD.Hunter.vectorFails</a> (line 1434), <a href="audit.html#L279">OAMD.HunterAudit.vectorFails</a> (line 279)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A point is a list of real numbers. In <code>Main.<wbr>lean</code> the degree is written 2k = 2i+6 with i ≥ 0. In <code>Audit.<wbr>lean</code> it is 2k with k ≥ 3.</li>
+<li>In <code>Audit.<wbr>lean</code> a critical point is a list x of length one (sum of squares) such that, for every list v of the same number of entries orthogonal to x, the function
+t ↦ h_{2k}(x+tv) has derivative 0 at t = 0. The condition on the values is that x is a rearrangement of A copies of a, B copies of b and C copies of c.</li>
+<li>The slope is Mathlib’s derivative of t ↦ h_{2k−1}(t,x) − 2k h_{2k}(x) t. The form S(v) is the second derivative of t ↦ h_{2k}(x+tv) at 0, minus 2k h_{2k}(x) times
+the sum of the squares of v.</li>
+<li><code>OAMD.<wbr>HunterAudit.<wbr>sharp</code> assumes B ≤ 2k−2 or k = 3. No statement in the files covers B &gt; 2k−2 for k ≥ 4.</li>
+<li>In <code>OAMD.<wbr>HunterAudit.<wbr>vectorFails</code> the vector is written <code>[1, 1-(9+6-2), 1, 1, 1, 1, 1, 1, 1]</code>, so the reading of e_0 as the middle coordinate is visible in the statement.</li>
+<li>An example at the end of <code>Audit.<wbr>lean</code> shows that the hypotheses can be met in degree eight, by the list (−r, 0, r) with r² = 1/2. Theorem 3 shows the same for
+unequal outer multiplicities in degree six.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That these definitions agree with those of the source, and that e_0 in the source means the middle coordinate.</li>
+<li>That a tangent vector v with S(v) &lt; 0 excludes a local minimum. This is the standard second derivative test, written at the end of Section 6.</li>
+<li>Unit length only fixes the scale (Section 3).</li>
+<li>The probabilistic meaning of h_j in Section 1.</li>
+<li>The worked example in Section 4, except that (−1,0,1)/√2 is a critical point in degree eight.</li>
+<li>The approximate values in Theorem 3, the explanation why the vector fails, and the list of other failures (Section 7). The programs in <code>tests/</code> compute them.</li>
+<li>The computation at symmetric points in Section 8. <code>tests/check.<wbr>py</code> confirms it exactly for r ≤ 5 and degrees 6 to 20.</li>
+<li>Every statement about minima, in particular Section 9, and Eriksson’s theorems.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>
