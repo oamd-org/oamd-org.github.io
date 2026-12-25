@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0054",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Two sentences called this study a \"note\". On this site a note claims no discovery, but this study is a candidate discovery. They now say \"study\".",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "Power metrics keep the Cauchy–Schwarz quadruple inequality",
@@ -32,5 +43,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "358074e004466510"
+  "content_digest": "fdf3669e0ee683b4"
 }

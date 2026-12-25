@@ -30,7 +30,6 @@ hypotheses. It did not prove again the inclusion that this edition cites from th
 Proposition 5.3(c). It tested that inclusion by computer on small examples.
 
 Most of this edition was prepared while the research session ran as Claude Opus 5.5. The session
-made the corrections that followed the literature check and the blind check as Claude Opus 5.6. So
-the statement below that the reviewing sessions run the same model is true only in part.
+made the corrections that followed the literature check and the blind check as Claude Opus 5.6.
 
-Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.
+Before publication, OAMD has every edition checked by separate Claude Opus sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. In this study the first of these sessions ran mostly as Claude Opus 5.5 and the other two as Claude Opus 5.6. The results are in `verification/reviews.md`. A copy without that file has not passed these checks. All of these sessions run the same family of models that prepared this edition, so they may miss the same mistakes, and reviews by AI systems do not replace expert review.

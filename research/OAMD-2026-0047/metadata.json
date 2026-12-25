@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0047",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Cycles and short paths minimise the variance of the random resolving time",
+  "field": "Graph theory",
+  "one_line": "Among connected graphs on n≥4 vertices, the random resolving time has least variance only for the cycle, or only for the path when n=4,6,8,10.",
+  "summary": "Draw random vertices of a connected graph until the distances to them tell all vertices apart. Geneson, Lu and Worley asked which graphs of each order minimise and maximise the variance of the number of draws. We settle the minimum for every order n ≥ 4: the path for n = 4, 6, 8, 10, and the cycle otherwise. The same holds when edges must be told apart. The mixed version stays open. The asymptotic maximum was found earlier by Blake Stone; we add only an explicit family.",
+  "topics": [
+    "metric-dimension",
+    "resolving-sets",
+    "variance",
+    "cycles",
+    "coupon-collector",
+    "graph-distance"
+  ],
+  "targets": [
+    "OAMD.ResolvingTime.min_variance_vertices",
+    "OAMD.ResolvingTime.min_variance_edges",
+    "OAMD.ResolvingTime.badPairs_ge",
+    "OAMD.ResolvingTime.varP_pairs",
+    "OAMD.ResolvingTime.edge_cases",
+    "OAMD.ResolvingTime.complete_graph_not_maximal"
+  ],
+  "origin": {
+    "text": "Geneson, Lu and Worley, Probabilistic metric dimension of graphs, arXiv:2612.35538v1, Question 8.6 (page 30)",
+    "url": "https://arxiv.org/abs/2612.35538v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "3d2d5a90d6f06811"
+}

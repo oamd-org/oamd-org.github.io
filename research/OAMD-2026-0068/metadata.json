@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0068",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "A sharper guarantee for the random threshold dictator in obnoxious facility location",
+  "field": "Algorithmic game theory",
+  "one_line": "A known lottery for siting an unwanted facility on an interval has total-distance ratio at most 1.43083 for one parameter, at least 1.4303 for all.",
+  "summary": "Residents of a street report their positions. A rule should place an unwanted facility far away in total, without rewarding false reports. In 2026 Chan, Lin and Wang analysed a lottery and proved that the best total distance is at most 1.47359 times the expected one. They asked whether a sharper certificate can do better. We lower this bound to 1.43534 for their parameter and to 1.43083 for another one, and no parameter gets below 1.4303. This is a sharper analysis of a known mechanism, not a new mechanism.",
+  "topics": [
+    "mechanism-design",
+    "facility-location",
+    "strategyproofness",
+    "approximation-ratio",
+    "copositive-kernels"
+  ],
+  "targets": [
+    "OAMD.Obnoxious.strategyproof",
+    "OAMD.Obnoxious.ratio_21_25",
+    "OAMD.Obnoxious.ratio_93_100",
+    "OAMD.Obnoxious.family_floor"
+  ],
+  "origin": {
+    "text": "Chan, Lin and Wang, arXiv:2609.07261v1, Section 5 (Conclusion), p. 18: whether a sharper kernel certificate can improve the guarantee for the same random-threshold dictator mechanism",
+    "url": "https://arxiv.org/abs/2609.07261v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "62c19f91fd9827ef"
+}

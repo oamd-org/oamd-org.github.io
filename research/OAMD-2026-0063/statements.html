@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Small cliques, no induced four-cycle: a better bound for triangles · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Small cliques, no induced four-cycle: a better bound for triangles”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0063/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Small cliques, no induced four-cycle: a better bound for triangles"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Small cliques, no induced four-cycle: a better bound for triangles”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0063/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0063/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Small cliques, no induced four-cycle: a better bound for triangles"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0063</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">How many triangles fit if tight groups stay small?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No induced four-cycle (Section 1), and the same condition as “the cycle on four vertices is not an induced subgraph”</td>
+<td><a href="lean.html#L30">OAMD.CliqueTriangles.NoInducedC4</a> (line 30), <a href="lean.html#L35">OAMD.CliqueTriangles.noInducedC4_iff</a> (line 35)</td>
+</tr>
+<tr>
+<td>Neighbours of x in S, twice the number of edges in S, six times the number of triangles in S (Section 4)</td>
+<td><a href="lean.html#L92">OAMD.CliqueTriangles.nb</a> (line 92), <a href="lean.html#L98">OAMD.CliqueTriangles.D</a> (line 98), <a href="lean.html#L101">OAMD.CliqueTriangles.Tr</a> (line 101)</td>
+</tr>
+<tr>
+<td>Fact (F): common neighbours of two non-adjacent vertices number at most ω</td>
+<td><a href="lean.html#L128">OAMD.CliqueTriangles.codeg</a> (line 128)</td>
+</tr>
+<tr>
+<td>Step 1: a largest subset of S without edges has a ≥ √(m/ω) vertices, in the form m ≤ a²ω</td>
+<td><a href="lean.html#L139">OAMD.CliqueTriangles.exists_indep</a> (line 139)</td>
+</tr>
+<tr>
+<td>Step 1: the sum over J, in the form 2 Σ d_S(x) + kω ≤ 2m + k²ω</td>
+<td><a href="lean.html#L233">OAMD.CliqueTriangles.sum_bound</a> (line 233)</td>
+</tr>
+<tr>
+<td>Lemma 1, for twice the number of edges</td>
+<td><a href="lean.html#L296">OAMD.CliqueTriangles.edges_le</a> (line 296)</td>
+</tr>
+<tr>
+<td>Lemma 2</td>
+<td><a href="lean.html#L365">OAMD.CliqueTriangles.sum_sq_le</a> (line 365)</td>
+</tr>
+<tr>
+<td>Lemma 3, for six times the number of triangles, with u = ω^(1/4) and c = m^(1/4)</td>
+<td><a href="lean.html#L409">OAMD.CliqueTriangles.tri_le</a> (line 409)</td>
+</tr>
+<tr>
+<td>Step 4: each triangle has a vertex outside H or lies inside H</td>
+<td><a href="lean.html#L495">OAMD.CliqueTriangles.split</a> (line 495)</td>
+</tr>
+<tr>
+<td>Step 4: the two estimates and their sum</td>
+<td><a href="lean.html#L536">OAMD.CliqueTriangles.main_aux</a> (line 536)</td>
+</tr>
+<tr>
+<td>The sum of all degrees is 2E</td>
+<td><a href="lean.html#L593">OAMD.CliqueTriangles.D_univ</a> (line 593)</td>
+</tr>
+<tr>
+<td>Six times the number of triangles is at most the number of ordered triangles</td>
+<td><a href="lean.html#L601">OAMD.CliqueTriangles.six_le_Tr</a> (line 601)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, T ≤ 9 ω^(3/4) n^(1/4) E</td>
+<td><a href="lean.html#L647">OAMD.CliqueTriangles.triangles_le</a> (line 647), <a href="audit.html#L57">audit_triangles</a> (Audit, line 57)</td>
+</tr>
+<tr>
+<td>Theorem 1 without roots, T⁴ ≤ 6561 ω³ n E⁴</td>
+<td><a href="lean.html#L687">OAMD.CliqueTriangles.triangles_pow_le</a> (line 687), <a href="audit.html#L65">audit_triangles_pow</a> (Audit, line 65)</td>
+</tr>
+<tr>
+<td>Definitions of ε, τ and κ (Section 1)</td>
+<td><a href="lean.html#L702">OAMD.CliqueTriangles.eps</a> (line 702), <a href="lean.html#L706">OAMD.CliqueTriangles.tau</a> (line 706), <a href="lean.html#L710">OAMD.CliqueTriangles.kap</a> (line 710)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1 for densities</strong>, τ ≤ 27 κ^(3/4) ε n/(n−2)</td>
+<td><a href="lean.html#L730">OAMD.CliqueTriangles.density_le</a> (line 730), <a href="audit.html#L72">audit_densities</a> (Audit, line 72)</td>
+</tr>
+<tr>
+<td>Corollary 2, lower end: τ ≤ 81 κ^(3/4) ε for n ≥ 3</td>
+<td><a href="lean.html#L757">OAMD.CliqueTriangles.admissible</a> (line 757), <a href="audit.html#L72">audit_densities</a> (Audit, line 72)</td>
+</tr>
+<tr>
+<td><strong>Corollary 3</strong>: a clique with at least t^(4/3) / (81 n^(1/3)) vertices</td>
+<td><a href="lean.html#L768">OAMD.CliqueTriangles.clique_ge</a> (line 768), <a href="audit.html#L83">audit_clique</a> (Audit, line 83)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The theorems are about every simple graph on a finite vertex type <code>V</code>. <code>Fintype.card V</code> is n, <code>G.<wbr>edgeSet.<wbr>ncard</code> is E, <code>(G.cliqueSet 3).ncard</code>
+is T, and <code>G.<wbr>cliqueNum</code> is ω. The powers 3/4, 1/4, 4/3 and 1/3 are real powers.</li>
+<li><code>NoInducedC4</code> says: whenever a, b, c, d form a four-cycle with a ≠ c and b ≠ d, then a and c are adjacent or b and d are adjacent.</li>
+<li>The steps of the proof use whole-number counts. <code>D G S</code> is the sum of the degrees inside S, which is 2e(S), and <code>Tr G S</code> counts ordered triangles, which is 6t(S).
+So Lemma 1 appears with the constant 3 and Lemma 3 with the constant 36. Lean proves the link to edges and triangles only for the whole vertex set.</li>
+<li>The densities need n ≥ 3. Corollary 3 needs at least one edge.</li>
+<li><code>Audit.<wbr>lean</code> spells out four-cycles, cliques, the clique number, triangles and densities without the definitions of this study, and derives its statements from the
+theorems above.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal statements match the text. An AI session compared them.</li>
+<li>The upper end 4/5 in Corollary 2. It is Corollary 3 of OAMD-2026-0015.</li>
+<li>The comparisons at the end of Section 2 and the worked example in Section 3. The program <code>tests/check.<wbr>py</code> checks their numbers.</li>
+<li>Section 5, on why the proof stops at 3/4.</li>
+<li>The remarks in Section 6: the short derivation for bounded clique number from the theorem of Fox and coauthors, the constant 5 that follows from Holmsen’s theorem, and the better constants found by separate AI sessions.</li>
+<li>Credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,194 @@
+{
+ "id": "OAMD-2026-0063",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "3cc2a8967a3380b149982ed1c4cece9a1331b84a604879bc9ece4a51823b596f",
+  "Audit.lean": "0e8520ed7431be17abc56ca017200815e8d8e11a7eb1ac1d3a535330fbdeda58"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 26,
+ "checked": 37,
+ "axioms": {
+  "OAMD.CliqueTriangles.main_aux": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.sum_nb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.D_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.tri_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.i_symm": [
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.D_erase": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.sum_sq_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.exists_indep": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.triangles_pow_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.eps.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.nb.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.D.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.choose_three": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.kap.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.D_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.clique_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.Tr_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.admissible": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.Tr.eq_1": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.i.eq_1": [],
+  "OAMD.CliqueTriangles.Tr.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.tau.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.edges_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.sum_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.D_univ": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.Tr_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.codeg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.split": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.noInducedC4_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.D.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.nb.congr_simp": [
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.card_nb_nb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.i.congr_simp": [
+   "Quot.sound"
+  ],
+  "OAMD.CliqueTriangles.card_nb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.six_le_Tr": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.triangles_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.CliqueTriangles.density_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 24.2,
+  "audit": 3.0,
+  "axioms": 7.8,
+  "replay": 345.3
+ }
+}

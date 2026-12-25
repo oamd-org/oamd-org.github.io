@@ -33,7 +33,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That a point where f′ vanishes is the minimiser of f. This is standard for convex functions.
-- That the formal class is the class F(μ,L) as described by slopes in Section 1, and that it is the class of the source. We compared them by hand.
+- That the formal class is the class F(μ,L) as described by slopes in Section 1, and that it is the class of the source. AI systems compared them by reading both. No human has.
 - That the statement answers the question as its author meant it.
 - The numbers of the worked example, and the leading minors quoted in Section 6, Step 3. The program `tests/check.py` recomputes the example and
   tests the quadratic form at random rational points. It does not compute the minors. Lean proves the lower bound with squares instead.

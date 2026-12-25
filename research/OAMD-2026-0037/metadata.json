@@ -1,6 +1,6 @@
 {
   "id": "OAMD-2026-0037",
-  "version": 2,
+  "version": 3,
   "date": "2026-12-25",
   "first_published": "2026-12-25",
   "revisions": [
@@ -9,6 +9,14 @@
       "date": "2026-12-25",
       "changes": [
         "The page on Lean said that we compared the formal statements with the text or the source \"by hand\". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.",
+        "No theorem, proof or Lean file changed."
+      ]
+    },
+    {
+      "version": 3,
+      "date": "2026-12-25",
+      "changes": [
+        "The page on the use of AI said that all reviews ran on Claude Opus 5.6. The session that proved the claims again without seeing our proof ran mostly on Claude Opus 5.5. The page now says so.",
         "No theorem, proof or Lean file changed."
       ]
     }
@@ -46,5 +54,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "9980423a554c5f4f"
+  "content_digest": "133983a4be030129"
 }

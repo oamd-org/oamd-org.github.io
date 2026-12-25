@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Cycles and short paths minimise the variance of the random resolving time · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Cycles and short paths minimise the variance of the random resolving time”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0047/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Cycles and short paths minimise the variance of the random resolving time"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Cycles and short paths minimise the variance of the random resolving time”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0047/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0047/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Cycles and short paths minimise the variance of the random resolving time"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0047</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">In which networks are random landmarks most predictable?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S resolves the vertices of G (Section 1)</td>
+<td><a href="lean.html#L67">OAMD.ResolvingTime.Resolves</a> (line 67)</td>
+</tr>
+<tr>
+<td>S resolves the edges of G (Section 1)</td>
+<td><a href="lean.html#L2400">OAMD.ResolvingTime.EResolves</a> (line 2400)</td>
+</tr>
+<tr>
+<td>P(M &gt; t), the variance, vertex version (Sections 1, 11)</td>
+<td><a href="lean.html#L77">OAMD.ResolvingTime.surv</a> (line 77), <a href="lean.html#L110">OAMD.ResolvingTime.variance</a> (line 110)</td>
+</tr>
+<tr>
+<td>The same for an arbitrary family of sets, and the variance in the edge version</td>
+<td><a href="lean.html#L1644">OAMD.ResolvingTime.survP</a> (line 1644), <a href="lean.html#L1648">OAMD.ResolvingTime.varP</a> (line 1648), <a href="lean.html#L2704">OAMD.ResolvingTime.varianceE</a> (line 2704)</td>
+</tr>
+<tr>
+<td>Both series converge</td>
+<td><a href="lean.html#L114">OAMD.ResolvingTime.summable_surv</a> (line 114), <a href="lean.html#L1685">OAMD.ResolvingTime.summable_survP</a> (line 1685)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, all three cases, with the equality statements</td>
+<td><a href="lean.html#L2376">OAMD.ResolvingTime.min_variance_vertices</a> (line 2376); restated in <a href="audit.html#L77">Audit.vertices</a> (line 77)</td>
+</tr>
+<tr>
+<td>Theorem 1, odd n, together with strictness of the bound n/(n−1)² for all other graphs</td>
+<td><a href="lean.html#L797">OAMD.ResolvingTime.min_variance</a> (line 797)</td>
+</tr>
+<tr>
+<td>Theorem 1, even n</td>
+<td><a href="lean.html#L2276">OAMD.ResolvingTime.min_variance_even</a> (line 2276)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>, all three cases, with the equality statements</td>
+<td><a href="lean.html#L2757">OAMD.ResolvingTime.min_variance_edges</a> (line 2757); restated in <a href="audit.html#L86">Audit.edges</a> (line 86)</td>
+</tr>
+<tr>
+<td><strong>Theorem 3</strong>, number of ordered bad pairs at least 2(n−3)</td>
+<td><a href="lean.html#L1556">OAMD.ResolvingTime.badPairs_ge</a> (line 1556); restated in <a href="audit.html#L97">Audit.many_bad_pairs</a> (line 97)</td>
+</tr>
+<tr>
+<td>Splitting off the first waiting time (Section 4), as an identity between series</td>
+<td><a href="lean.html#L153">OAMD.ResolvingTime.var_split</a> (line 153)</td>
+</tr>
+<tr>
+<td>Lemma 4, for every upward closed family with at least one bad pair</td>
+<td><a href="lean.html#L1848">OAMD.ResolvingTime.varP_pairs</a> (line 1848)</td>
+</tr>
+<tr>
+<td>Lemma 5, the part p &gt; p₀</td>
+<td><a href="lean.html#L2016">OAMD.ResolvingTime.varP_ge_even</a> (line 2016)</td>
+</tr>
+<tr>
+<td>The path: value of the variance, and a graph with a resolving vertex is a path (Section 5)</td>
+<td><a href="lean.html#L2201">OAMD.ResolvingTime.var_path</a> (line 2201)</td>
+</tr>
+<tr>
+<td>The even cycle: bad pairs, triples, value of the variance (Section 5)</td>
+<td><a href="lean.html#L2127">OAMD.ResolvingTime.cyc_badPairs</a> (line 2127), <a href="lean.html#L2096">OAMD.ResolvingTime.cyc_triples</a> (line 2096), <a href="lean.html#L2175">OAMD.ResolvingTime.var_even_cycle</a> (line 2175)</td>
+</tr>
+<tr>
+<td>A graph without bad pairs has no vertex of degree three (end of Section 6)</td>
+<td><a href="lean.html#L510">OAMD.ResolvingTime.deg2_of_pairs</a> (line 510)</td>
+</tr>
+<tr>
+<td>A connected graph in which every vertex has exactly two neighbours is a cycle (Section 6)</td>
+<td><a href="lean.html#L736">OAMD.ResolvingTime.exists_cycle_iso</a> (line 736)</td>
+</tr>
+<tr>
+<td>Exceptional vertices (Section 7)</td>
+<td><a href="lean.html#L879">OAMD.ResolvingTime.Exc</a> (line 879)</td>
+</tr>
+<tr>
+<td>Step 2: four neighbours</td>
+<td><a href="lean.html#L1534">OAMD.ResolvingTime.no_exc_of_four</a> (line 1534)</td>
+</tr>
+<tr>
+<td>Facts (F1), (F2)</td>
+<td><a href="lean.html#L894">OAMD.ResolvingTime.Exc.coord</a> (line 894), <a href="lean.html#L886">OAMD.ResolvingTime.Exc.good</a> (line 886)</td>
+</tr>
+<tr>
+<td>Facts (F3), (F4), (F5)</td>
+<td><a href="lean.html#L940">OAMD.ResolvingTime.Exc.nbrV</a> (line 940), <a href="lean.html#L957">OAMD.ResolvingTime.Exc.nbrV’</a> (line 957), <a href="lean.html#L971">OAMD.ResolvingTime.Exc.nxtW</a> (line 971)</td>
+</tr>
+<tr>
+<td>Step 4: near neighbours differ</td>
+<td><a href="lean.html#L1035">OAMD.ResolvingTime.near_ne</a> (line 1035)</td>
+</tr>
+<tr>
+<td>Step 5</td>
+<td><a href="lean.html#L1163">OAMD.ResolvingTime.caseA</a> (line 1163), with the induction of Case 2c in <a href="lean.html#L1094">OAMD.ResolvingTime.claimS</a> (line 1094)</td>
+</tr>
+<tr>
+<td>Step 6</td>
+<td><a href="lean.html#L1341">OAMD.ResolvingTime.caseB</a> (line 1341)</td>
+</tr>
+<tr>
+<td>At most two exceptional vertices</td>
+<td><a href="lean.html#L1512">OAMD.ResolvingTime.no_three</a> (line 1512)</td>
+</tr>
+<tr>
+<td>Paths and cycles have the same resolving sets in both versions (Section 9)</td>
+<td><a href="lean.html#L2488">OAMD.ResolvingTime.path_edges</a> (line 2488), <a href="lean.html#L2636">OAMD.ResolvingTime.cyc_edges</a> (line 2636)</td>
+</tr>
+<tr>
+<td>A vertex of degree three spoils n−1 pairs in the edge version (Section 9)</td>
+<td><a href="lean.html#L2450">OAMD.ResolvingTime.badE_ge</a> (line 2450)</td>
+</tr>
+<tr>
+<td>The graphs of Proposition 6</td>
+<td><a href="lean.html#L2937">OAMD.ResolvingTime.Gr</a> (line 2937)</td>
+</tr>
+<tr>
+<td>The two bounds for P(M &gt; t) in Section 10</td>
+<td><a href="lean.html#L3462">OAMD.ResolvingTime.surv_Gr_le</a> (line 3462), <a href="lean.html#L3524">OAMD.ResolvingTime.le_surv_Gr</a> (line 3524)</td>
+</tr>
+<tr>
+<td><strong>Proposition 6</strong></td>
+<td><a href="lean.html#L3623">OAMD.ResolvingTime.complete_graph_not_maximal</a> (line 3623); consequence for arbitrarily large n in <a href="audit.html#L136">Audit.complete_graph_not_maximal</a> (line 136)</td>
+</tr>
+<tr>
+<td>The exact variance for the complete graph (Section 10)</td>
+<td><a href="lean.html#L3636">OAMD.ResolvingTime.variance_top_eq</a> (line 3636)</td>
+</tr>
+<tr>
+<td>Check of the definitions: the values 2/3, 5/16 and 6/25 for the path on 4 and the cycles on 5 and 12 vertices</td>
+<td><a href="audit.html#L122">Audit.small_values</a> (line 122)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Graphs are Mathlib’s simple graphs on a finite type with n elements, and <code>dist</code> is Mathlib’s graph
+distance. The path and the cycle are Mathlib’s <code>pathGraph n</code> and <code>cycleGraph n</code>. “Only for the cycle”
+is stated as: the variance equals the bound if and only if G is isomorphic to <code>cycleGraph n</code>.</li>
+<li>P(M &gt; t) is defined as the number of sequences of t vertices whose entries do not resolve G, divided
+by n^t. The variance is the sum of (2t+1)·P(M &gt; t) over t ≥ 0, minus the square of the sum of P(M &gt; t).</li>
+<li><code>badPairs</code> counts ordered pairs, so it is twice the number of bad pairs in the paper.</li>
+<li><code>var_<wbr>split</code> and <code>varP_<wbr>pairs</code> work with these series. They replace the argument with independent waiting
+times in Section 4.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates Theorems 1, 2 and 3 and a consequence of Proposition 6 in basic terms, without the definitions
+of <code>lean/Main.<wbr>lean</code>, and derives them from the declarations above.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match the wording of the source. AI systems compared them with the source.
+No human has.</li>
+<li>That the two series give the usual variance of a random variable. This is a standard fact.</li>
+<li>The orders n ≤ 3.</li>
+<li>The intermediate steps of the worked example and the table in Section 3. The program <code>tests/check.<wbr>py</code> confirms the table.</li>
+<li>That n−3 is attained for n = 4, 5, 6 but not for n = 7, 8, 9 (Section 8), and that the complete graph and the star are the
+only maximisers for 4 ≤ n ≤ 9 in the vertex version (Section 10). These come from exhaustive computation with
+<code>tests/exhaustive.<wbr>c</code>.</li>
+<li>The bound n/(n−1)² + 2n/(n−2)² for the other graphs in Section 9. Lean proves that their variance is larger than 2n/(n−2)²,
+which is enough for Theorem 2.</li>
+<li>The star, the statements about large n, the simulation, and everything quoted from Stone’s manuscript in Section 10.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

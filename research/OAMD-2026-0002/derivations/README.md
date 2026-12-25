@@ -21,7 +21,12 @@ $$
 J_\alpha=(1-\alpha)\frac{zf'}f+\alpha\left(1+\frac{zf''}{f'}\right).
 $$
 Away from the origin we require both denominators to be nonzero.
-At zero use the removable value 1. We show that for every $-2\le\alpha\le0$
+At zero use the removable value 1. The functions in $M_\alpha$ are the $\alpha$-convex functions.
+For $\alpha=0$ they are the starlike functions, which map the disk one-to-one onto a region that contains, with each
+point, the segment from that point to $0$. For $\alpha=1$ they are the convex functions, which map the disk one-to-one onto a convex region.
+The number $a_2a_4-a_3^2$ is the determinant with rows $(a_2,a_3)$ and $(a_3,a_4)$. It is called the second Hankel determinant of $f$.
+
+We show that for every $-2\le\alpha\le0$
 $$
 \max_{f\in M_\alpha}|a_2a_4-a_3^2|=1.
 $$

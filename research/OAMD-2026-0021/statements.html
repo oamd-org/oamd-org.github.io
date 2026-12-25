@@ -112,7 +112,7 @@ condition <code>x 1 = x 0</code>. The limits of <code>x (3k+1)</code>, <code>x (
 <h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>That a point where f′ vanishes is the minimiser of f. This is standard for convex functions.</li>
-<li>That the formal class is the class F(μ,L) as described by slopes in Section 1, and that it is the class of the source. We compared them by hand.</li>
+<li>That the formal class is the class F(μ,L) as described by slopes in Section 1, and that it is the class of the source. AI systems compared them by reading both. No human has.</li>
 <li>That the statement answers the question as its author meant it.</li>
 <li>The numbers of the worked example, and the leading minors quoted in Section 6, Step 3. The program <code>tests/check.<wbr>py</code> recomputes the example and
 tests the quadratic form at random rational points. It does not compute the minors. Lean proves the lower bound with squares instead.</li>

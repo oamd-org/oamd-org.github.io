@@ -1,0 +1,13 @@
+kernel formula and strategyproofness: 4000 random rational cases, exact
+lambda=21/25: key inequality holds on the grid; smallest value with z<1: 6.36e-06 at x=119/120, z=119/120
+lambda=93/100: key inequality holds on the grid; smallest value with z<1: 5.22e-06 at x=119/120, z=119/120
+random profiles, largest ratio: lambda=21/25: 1.4305, lambda=93/100: 1.4347
+3 agents at 13/28 and 4 at 1:
+  lambda=0.00: ratio 1057/739 = 1.430311
+  lambda=0.84: ratio 105700/73897 = 1.430369
+  lambda=0.93: ratio 2959600/2069107 = 1.430376
+  lambda=1.00: ratio 29596/20691 = 1.430380
+21 agents at 19/40 and 29 at 1: at least 1.430659 for every lambda
+lambda=0.93, 18 agents at 0.412 and 32 at 1: 1.435299
+guarantees: lambda=21/25: 1.430820 lambda=93/100: 1.435338
+all checks passed

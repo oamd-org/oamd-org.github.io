@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0063-figure-dark" role="img" aria-label="Two horizontal bars over a scale of exponents from 0 to 1. In the upper bar, labelled before, the part where the bound holds ends at one half and the part where it fails starts at four fifths. In the lower bar, labelled now, the part where it holds reaches three quarters, so only a narrow open gap remains." font-family="Inter, system-ui, sans-serif">
+<text x="480" y="62" font-size="28" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">Triangle share ≤ constant × <tspan font-style="italic">κ</tspan><tspan font-size="19.04" dy="-10.08">α</tspan><tspan dy="10.08"> × edge share</tspan></text>
+<text x="480" y="100" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">for which exponents <tspan font-style="italic">α</tspan>?</text>
+<text x="70" y="152" font-size="22" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Before</text>
+<rect x="70" y="172" width="410" height="64" rx="0" fill="#338ced"/>
+<rect x="480" y="172" width="246" height="64" rx="0" fill="#1d2228" stroke="#69727d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="726" y="172" width="164" height="64" rx="0" fill="#e76624"/>
+<line x1="480" y1="162" x2="480" y2="246" fill="none" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="726" y1="162" x2="726" y2="246" fill="none" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="275" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#0b0e11" xml:space="preserve">holds</text>
+<text x="808" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#0b0e11" xml:space="preserve">fails</text>
+<text x="70" y="302" font-size="22" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Now</text>
+<rect x="70" y="322" width="615" height="64" rx="0" fill="#338ced"/>
+<rect x="685" y="322" width="41" height="64" rx="0" fill="#1d2228" stroke="#69727d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="726" y="322" width="164" height="64" rx="0" fill="#e76624"/>
+<line x1="685" y1="312" x2="685" y2="396" fill="none" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="726" y1="312" x2="726" y2="396" fill="none" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="377.5" y="362" font-size="24" font-weight="600" text-anchor="middle" fill="#0b0e11" xml:space="preserve">holds</text>
+<text x="808" y="362" font-size="24" font-weight="600" text-anchor="middle" fill="#0b0e11" xml:space="preserve">fails</text>
+<text x="603" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#eceef0" xml:space="preserve">open</text>
+<text x="671" y="312" font-size="20" font-weight="600" text-anchor="end" fill="#eceef0" xml:space="preserve">open</text>
+<line x1="677" y1="308" x2="705.5" y2="330" fill="none" stroke="#eceef0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="440" x2="890" y2="440" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="70" y1="434" x2="70" y2="446" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="474" font-size="22" font-weight="500" text-anchor="middle" fill="#eceef0" xml:space="preserve">0</text>
+<line x1="480" y1="434" x2="480" y2="446" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="474" font-size="22" font-weight="500" text-anchor="middle" fill="#eceef0" xml:space="preserve">1/2</text>
+<line x1="685" y1="434" x2="685" y2="446" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="675" y="474" font-size="22" font-weight="500" text-anchor="middle" fill="#eceef0" xml:space="preserve">3/4</text>
+<line x1="726" y1="434" x2="726" y2="446" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="736" y="474" font-size="22" font-weight="500" text-anchor="middle" fill="#eceef0" xml:space="preserve">4/5</text>
+<line x1="890" y1="434" x2="890" y2="446" fill="none" stroke="#a3abb5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="890" y="474" font-size="22" font-weight="500" text-anchor="middle" fill="#eceef0" xml:space="preserve">1</text>
+<text x="480" y="518" font-size="20" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">exponent <tspan font-style="italic">α</tspan></text>
+</svg>

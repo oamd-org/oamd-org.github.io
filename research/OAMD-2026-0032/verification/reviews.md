@@ -1,7 +1,8 @@
 # AI reviews
 
-Three separate AI sessions examined this study. None of them wrote it. All three ran Claude Opus 5.6, the same model
-that prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+Three separate AI sessions examined this study. None of them wrote it.
+The independent proof ran mostly on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 ## Mathematics and Lean statement
 

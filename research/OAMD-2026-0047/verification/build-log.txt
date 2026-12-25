@@ -1,0 +1,44 @@
+$ lean -o Main.olean Main.lean
+Main.lean:221:0: warning: automatically included section variable(s) unused in theorem `OAMD.ResolvingTime.resolves_mono`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main.lean:972:5: warning: Variable name `h0` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:1341:51: warning: Variable name `ht` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:1420:24: warning: Variable name `yu` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _yu
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:3253:0: warning: automatically included section variable(s) unused in theorem `OAMD.ResolvingTime.dist_top`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Main.lean:3441:17: warning: This simp argument is unused:
+  Nat.add_zero
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_zero, sub_self, mul_zero, add_zero]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+exit 0
+
+$ lean Audit.lean
+'Audit.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.many_bad_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.small_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.complete_graph_not_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

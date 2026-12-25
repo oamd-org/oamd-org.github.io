@@ -1,7 +1,18 @@
 {
   "id": "OAMD-2026-0027",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "Two sentences used \"he\" for the author of a cited paper, whose pronouns we do not know. They now use the name or speak of the paper.",
+        "No theorem, proof or Lean file changed."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "note",
   "title": "The first free coefficient of alpha-convex functions for nonpositive alpha",
@@ -33,5 +44,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "478d4a94279fa6ec"
+  "content_digest": "757810fe75d4c979"
 }

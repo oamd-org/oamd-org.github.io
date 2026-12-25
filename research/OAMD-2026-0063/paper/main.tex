@@ -1,0 +1,299 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,color}
+\linespread{1.02}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfinfo{/Title (Small cliques, no induced four-cycle: a better bound for triangles) /Author (OAMD - AI-generated mathematics)}
+\setlength{\textwidth}{158mm}
+\setlength{\textheight}{237mm}
+\setlength{\oddsidemargin}{0mm}
+\setlength{\topmargin}{-10mm}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{14pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\definecolor{ink}{rgb}{0.05,0.28,0.27}
+\makeatletter
+\def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0063\hfill EXTREMAL GRAPH THEORY\qquad \thepage}
+\makeatother
+\newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\subtopic}[1]{\par\smallskip{\sffamily\bfseries\color{ink}#1}\par\nobreak}
+\renewcommand{\labelitemi}{$\bullet$}
+\newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
+
+\begin{document}
+{\LARGE\bfseries Small cliques, no induced four-cycle:\\[2pt] a better bound for triangles\par}
+{\large\itshape A verified note on the exponent three quarters\par}
+\medskip\hrule\medskip
+\textbf{Summary.} Take a graph with $n$ vertices, $E$ edges and $T$ triangles in which every four-cycle has a diagonal, and
+let $\omega$ be the size of its largest clique. We prove $T\le9\,\omega^{3/4}n^{1/4}E$. An earlier study of ours had left open which powers of $\omega/n$ can
+occur in such a bound, between $\frac12$ and $\frac45$. Now the range is $\frac34$ to $\frac45$. The ingredients are known, and for
+bounded $\omega$ the result follows from a theorem of Fox, Roughgarden, Seshadhri, Wei and Wein. We claim no discovery. The note gives one explicit bound for
+all clique sizes and a proof that Lean has checked.
+AI-generated research. No human or peer review.
+
+\topic{1. The question}
+
+How many triangles can a graph have if its cliques are small and one small pattern is forbidden? Take a
+finite simple graph $G$ with $n\ge3$ vertices.
+
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item With $E$ edges, the \emph{edge density} is $\varepsilon=E/\binom n2$, the share of pairs of vertices that are
+edges.
+\item With $T$ triangles, the \emph{triangle density} is $\tau=T/\binom n3$, the share of triples that form a
+triangle.
+\item A \emph{clique} is a set of pairwise adjacent vertices. The \emph{clique number} $\omega$ is the size of a largest
+clique, and $\kappa=\omega/n$.
+\item An \emph{induced four-cycle} consists of four vertices with $x_1\sim x_2\sim x_3\sim x_4\sim x_1$ in which both
+diagonals $x_1x_3$ and $x_2x_4$ are missing. We call a graph \emph{$C_4$-free} if it has no induced four-cycle.
+Four-cycles with a diagonal are allowed.
+\end{itemize}
+
+Fl{\o}ystad and Holmsen [1, Section~6] ask for the best function $f$ such that $\tau\le f(\varepsilon,\kappa)$ holds
+for every $C_4$-free graph. They prove a bound for graphs whose clique complex satisfies a topological
+condition, and ask in Question~4 whether the condition can be dropped. For small $\kappa$ their bound says
+roughly $\tau\le3\kappa\varepsilon$.
+
+Our earlier study OAMD-2026-0015 [5] showed that the condition cannot be dropped, and that no bound of the
+form $\tau\le C\kappa\varepsilon$ holds for all $C_4$-free graphs. This raises the question treated here:
+
+\begin{quote}For which exponents $\alpha$ is there a constant $C$ with $\tau\le C\kappa^{\alpha}\varepsilon$ for every
+$C_4$-free graph?\end{quote}
+
+We call such an $\alpha$ \emph{admissible}. Since $\kappa\le1$, a larger exponent gives a stronger bound, and every
+exponent between $0$ and an admissible one is admissible. OAMD-2026-0015 proved that $\frac12$ is admissible and that
+no $\alpha>\frac45$ is. It said that the largest admissible exponent is not known.
+
+\topic{2. The result}
+
+\textbf{Theorem~1.} Every $C_4$-free graph with $n\ge1$ vertices, $E$ edges, $T$ triangles and clique number $\omega$
+satisfies
+\[
+T\ \le\ 9\,\omega^{3/4}\,n^{1/4}\,E .
+\]
+For $n\ge3$ this is the same as
+\[
+\tau\ \le\ 27\,\kappa^{3/4}\,\varepsilon\cdot\frac{n}{n-2} .
+\]
+\textbf{Corollary~2.} The exponent $\frac34$ is admissible. So the supremum of the admissible exponents lies between
+$\frac34$ and $\frac45$. Before, the lower end was $\frac12$.
+
+\textbf{Corollary~3.} Suppose that $E\ge1$ and that an edge lies in $t$ triangles on average, that is, $t=3T/E$. Then
+$G$ has a clique with at least $t^{4/3}/(81\,n^{1/3})$ vertices.
+
+\textbf{What is new here and what is not.} This is a note, and we claim no discovery. All ingredients are known. For
+graphs of bounded clique number, Theorem~1 follows in a few lines from a theorem of Fox, Roughgarden, Seshadhri,
+Wei and Wein [4, Theorem D.1 and the remarks after it], as Section~6 explains. What this note adds is one bound for all clique numbers at once, with an
+explicit constant, and a proof that Lean has checked.
+
+\textbf{When the bound says something.} An edge lies in at most $n-2$ triangles, so $\tau\le\varepsilon$ always holds.
+Theorem~1 is better than this only if $27\kappa^{3/4}<1$, which means $\kappa<\frac1{81}$. OAMD-2026-0015 has the bound
+$\tau\le2\kappa^{1/2}\varepsilon\cdot\frac n{n-2}$. Theorem~1 is better than that one exactly when
+$\kappa<(\frac2{27})^4\approx3\cdot10^{-5}$. So the gain is for graphs whose cliques are very small compared
+with the number of vertices. We did not try to find the best constant, and Section~6 mentions better ones.
+
+\topic{3. A worked example}
+
+The icosahedron has $n=12$ vertices, $E=30$ edges and $T=20$ triangles. Fl{\o}ystad and Holmsen use it as an example
+too. Its clique number is $3$. Two vertices that are not adjacent are either opposite, with no common neighbour,
+or they have exactly two common neighbours, and these two are adjacent. So there is no induced four-cycle.
+
+The proof below counts \emph{pairs of neighbours}. Here every vertex has five neighbours, so there are
+$12\cdot5^2=300$ triples $(x,y,z)$ in which $y$ and $z$ are neighbours of $x$, with $y=z$ allowed. Sort them by the
+pair $(y,z)$:
+
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item $y=z$: one triple for each vertex and each neighbour, together $2E=60$.
+\item $y$ and $z$ adjacent: each triangle is counted six times, together $6T=120$.
+\item $y$ and $z$ different and not adjacent: $60$ ordered pairs with two common neighbours each, together $120$.
+\end{itemize}
+
+Indeed $60+120+120=300$. In a $C_4$-free graph the last number is never large, because common neighbours of two
+non-adjacent vertices form a clique. This is where small cliques enter.
+
+The icosahedron is far too small for Theorem~1 to be useful: it allows more than a thousand triangles. A large
+example is the graph of OAMD-2026-0015 with $483153$ vertices, clique number $3$ and eleven triangles on every
+edge. For it Theorem~1 allows an average of about $1623$ triangles on an edge, the older bound about $2408$.
+
+\topic{4. The proof}
+
+Throughout, $G$ is a $C_4$-free graph with vertex set $V$, $|V|=n\ge1$, and clique number $\omega\ge1$. For $S\subseteq V$ let
+$e(S)$ and $t(S)$ be the numbers of edges and triangles with all vertices in $S$. Let $N(x)$ be the set of neighbours of
+$x$, and $d_S(x)=|N(x)\cap S|$.
+
+\textbf{Fact~(F).} \emph{If $x\ne y$ are not adjacent, then $N(x)\cap N(y)$ is a clique, so it has at most $\omega$ vertices.}
+Indeed, if $p\neq q$ were two non-adjacent common neighbours, then $x,p,y,q$ would be an induced four-cycle.
+
+\subtopic{Step~1. Few edges in every set of vertices}
+
+\textbf{Lemma~1.} For every $S\subseteq V$ with $m$ vertices, $e(S)\le\frac32\sqrt\omega\,m^{3/2}$.
+
+\emph{Proof.} We use induction on $m$. The case $m=0$ is clear. Let $m\ge1$.
+
+\emph{Case A: some $v\in S$ has $d_S(v)\le\frac32\sqrt{\omega m}$.} Remove $v$. By induction, and because
+$(m-1)^{3/2}\le(m-1)\sqrt m$,
+\[
+e(S)\ \le\ \tfrac32\sqrt\omega\,(m-1)\sqrt m+\tfrac32\sqrt\omega\,\sqrt m\ =\ \tfrac32\sqrt\omega\,m^{3/2}.
+\]
+\emph{Case B: $d_S(v)>\frac32\sqrt{\omega m}$ for every $v\in S$.} We show that this is impossible. Put
+$s=\sqrt{m/\omega}$, so that $m=s^2\omega$ and $\sqrt{\omega m}=s\,\omega$. Since $d_S(v)<m$, we have $\frac32s\omega<s^2\omega$, so $s>\frac32$.
+
+Let $I$ be a largest subset of $S$ without edges, and let $a=|I|$. We claim that $a\ge s$. For $x\in I$ let $K_x$ consist
+of $x$ and of all $v\in S\setminus I$ whose only neighbour in $I$ is $x$. Then $K_x$ is a clique. Otherwise it would contain two
+non-adjacent vertices $v,v'$, both different from $x$, and replacing $x$ by $v$ and $v'$ would give a larger set without edges.
+Every other vertex of $S\setminus I$ has at least two neighbours in $I$, because $I$ cannot be enlarged. So it is a common neighbour
+of two different vertices $x,y\in I$. By (F), the set $S$ is covered by $a$ cliques $K_x$ and, for each of the $a(a-1)$ ordered pairs $(x,y)$,
+a clique $N(x)\cap N(y)$. Hence $m\le a^2\omega$, which is $a\ge s$.
+
+Let $k$ be the smallest integer with $k\ge s$. Then $k\le a$ and $k<s+1$. Choose $J\subseteq I$ with $|J|=k$, and let $r_v$ be the
+number of neighbours of $v$ in $J$. For every integer $r$ we have $(r-1)(r-2)\ge0$, so $2r\le2+r(r-1)$. Adding over $v\in S$ gives
+\[
+2\sum_{x\in J}d_S(x)\ =\ 2\sum_{v\in S}r_v\ \le\ 2m+\sum_{v\in S}r_v(r_v-1)\ \le\ 2m+k(k-1)\,\omega .
+\]
+For the last step, $\sum_v r_v(r_v-1)$ counts the triples $(x,y,v)$ with $x\ne y$ in $J$ and $v\in S$ adjacent to both, and (F) applies
+to each pair $(x,y)$. The left side is larger than $2k\cdot\frac32s\omega$. Divide by $\omega$:
+\[
+3ks\ <\ 2s^2+k^2-k,\qquad\text{that is,}\qquad 0\ <\ (k-s)(k-2s)-k .
+\]
+But $k-s\ge0$ and $k-2s<1-s<0$. So the right side is at most $-k<0$, a contradiction. \qed
+
+\subtopic{Step~2. Counting pairs of neighbours}
+
+\textbf{Lemma~2.} For every $S\subseteq V$ with $m$ vertices,
+\[
+\sum_{x\in S}d_S(x)^2\ \le\ 2e(S)+6t(S)+\omega m^2 .
+\]
+\emph{Proof.} The left side counts the triples $(x,y,z)$ in $S$ with $y,z\in N(x)$. Those with $y=z$ number $2e(S)$. Those with $y\sim z$ number
+$6t(S)$. For each of the at most $m^2$ other pairs $(y,z)$, (F) allows at most $\omega$ choices of $x$. \qed
+
+\subtopic{Step~3. A bound for triangles that is good when there are many edges}
+
+\textbf{Lemma~3.} For every $S\subseteq V$ with $m$ vertices, $t(S)\le6\,\omega^{5/4}m^{7/4}$.
+
+\emph{Proof.} If $m\le\omega$, then $t(S)\le m^3\le\omega^{5/4}m^{7/4}$. Let $m>\omega$, and write $e=e(S)$, $t=t(S)$.
+
+A triangle in $S$ that contains $x$ is the same as an edge inside $N(x)\cap S$. So Lemma~1, applied to the sets $N(x)\cap S$, gives
+\[
+3t\ =\ \sum_{x\in S}e\big(N(x)\cap S\big)\ \le\ \tfrac32\sqrt\omega\sum_{x\in S}d_S(x)^{3/2}. \tag{1}
+\]
+By the Cauchy--Schwarz inequality and Lemma~2,
+\[
+\Big(\sum_{x\in S}d_S(x)^{3/2}\Big)^2\ \le\ \sum_{x\in S}d_S(x)\cdot\sum_{x\in S}d_S(x)^2\ \le\ 2e\,(2e+6t+\omega m^2).
+\]
+Square (1) and insert this:
+\[
+t^2\ \le\ \tfrac12\,\omega e\,(2e+6t+\omega m^2). \tag{2}
+\]
+Now put $M=\omega^{5/4}m^{7/4}$ and use $e\le\frac32\omega^{1/2}m^{3/2}$ from Lemma~1. Because $1\le\omega\le m$,
+\[
+\begin{aligned}
+\omega e^2&\le\tfrac94\,\omega^2m^3\le\tfrac94\,M^2,\\
+3\omega e\,t&\le\tfrac92\,\omega^{3/2}m^{3/2}\,t\le\tfrac92\,M\,t,\\
+\tfrac12\omega^2m^2e&\le\tfrac34\,\omega^{5/2}m^{7/2}=\tfrac34\,M^2 .
+\end{aligned}
+\]
+So (2) gives $t^2\le3M^2+\frac92Mt$. If $t>6M$, then $t^2-\frac92Mt=t\,(t-\frac92M)>6M\cdot\frac32M=9M^2$, a contradiction. \qed
+
+\subtopic{Step~4. Splitting the vertices by degree}
+
+Write $d(x)=|N(x)|$. Let $H$ be the set of vertices with $d(x)>4\sqrt{\omega n}$, and let $h=|H|$.
+
+\emph{Triangles with a vertex outside $H$.} Each is counted at least once in $\sum_{x\notin H}e(N(x))$. By Lemma~1 and
+$\sqrt{d(x)}\le2(\omega n)^{1/4}$ for $x\notin H$, their number is at most
+\[
+\tfrac32\sqrt\omega\sum_{x\notin H}d(x)^{3/2}\ \le\ 3\,\omega^{3/4}n^{1/4}\sum_{x\notin H}d(x)\ \le\ 6\,\omega^{3/4}n^{1/4}E .
+\]
+\emph{Triangles inside $H$.} Adding the degrees in $H$ gives $4\sqrt{\omega n}\,h\le2E$. By Lemma~3 and $h\le n$, their number is at most
+\[
+6\,\omega^{5/4}h^{7/4}\ \le\ 6\,\omega^{5/4}n^{3/4}\,h\ \le\ 6\,\omega^{5/4}n^{3/4}\cdot\frac{2E}{4\sqrt{\omega n}}\ =\ 3\,\omega^{3/4}n^{1/4}E .
+\]
+Together, $T\le9\,\omega^{3/4}n^{1/4}E$.
+
+\subtopic{Step~5. The other statements}
+
+\emph{Densities.} For $n\ge3$ we have $T=\tau\,\frac{n(n-1)(n-2)}6$ and $E=\varepsilon\,\frac{n(n-1)}2$, and $\omega^{3/4}n^{1/4}=\kappa^{3/4}n$. Insert this into
+$T\le9\,\omega^{3/4}n^{1/4}E$ and divide by $\frac{n(n-1)(n-2)}6$ to get the second formula. This proves Theorem~1.
+
+\emph{Corollary~2.} For $n\ge3$ the factor $\frac n{n-2}$ is at most $3$, so $\tau\le81\,\kappa^{3/4}\varepsilon$. The upper limit $\frac45$ is
+Corollary~3 of OAMD-2026-0015.
+
+\emph{Corollary~3.} Theorem~1 says $t=\frac{3T}E\le27\,\omega^{3/4}n^{1/4}$. Solve for $\omega$ and note that $27^{4/3}=81$. \qed
+
+\topic{5. Why the proof stops at three quarters}
+
+\emph{Lean does not check this section.}
+
+Step~4 balances vertices of small and of large degree. The critical case is a graph with degrees of order
+$\sqrt{\omega n}$ in which the neighbourhoods have about as many edges as Lemma~1 permits. We do not know whether such graphs exist. The graphs
+of OAMD-2026-0015 come from $n=3q^5$ vertices with degrees $2q^2$, which is of order $n^{2/5}$ and not $n^{1/2}$.
+
+Any larger admissible exponent would also improve a known bound. Fix a number $r$, and suppose that some $\alpha>\frac34$ is
+admissible. For $C_4$-free graphs with clique number at most $r$ this means $T\le C'n^{1-\alpha}E$, where $C'$ depends on $r$ and $\alpha$ only.
+With $E\le\frac32\sqrt r\,n^{3/2}$ from Lemma~1 we would get $T=O(n^{5/2-\alpha})$, which is of smaller order than $n^{7/4}$. For these graphs
+the best bound we know is the $O(n^{7/4})$ of Fox and coauthors [4, Theorem D.1 and the remarks after it].
+
+\topic{6. Prior work and credit}
+
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{The question.} The problem of the best function $f(\varepsilon,\kappa)$ and the bound for a special class are due to Fl{\o}ystad and
+Holmsen [1].
+\item \textbf{Step~1.} Gy\'arf\'as, Hubenko and Solymosi [2, Theorem~1] proved that a $C_4$-free graph with average degree $a$ has a clique with at
+least $a^2/(10n)$ vertices. This is Lemma~1 with the constant $\frac12\sqrt{10}\approx1.58$ in place of $\frac32$. Their proof
+also takes an independent set and counts common neighbours, and ours is a variant of it. Holmsen [3, Theorem~1.1] proved a sharper bound, which gives Lemma~1 with
+the constant $1$. With that constant in Steps~3 and 4 and the threshold $\frac94\sqrt{\omega n}$, the same proof gives $T\le5\,\omega^{3/4}n^{1/4}E$. We
+use the weaker Lemma~1 so that the whole proof is short and is checked in Lean.
+\item \textbf{Steps~2 and 3.} Fox and coauthors [4, Theorem D.1 and the remarks after it] consider graphs in which any two non-adjacent vertices have fewer than $c$ common neighbours and
+which have no clique with $k$ vertices. For fixed $c$ and $k$ they prove $E=O(n^{3/2})$ and $T=O(n\sqrt E)$, hence $T=O(n^{7/4})$. (The second bound is part 2 of the theorem, which is printed for cliques with $j>2$ vertices. The proof and the remarks after it
+  include $j=2$, the case of triangles.) Their proof counts the
+non-adjacent pairs inside neighbourhoods. Steps~2 and 3 are the same idea, with the dependence on $\omega$ written out.
+\item \textbf{Bounded clique number.} A $C_4$-free graph with clique number at most $r$ satisfies their hypotheses with $c=r$ and $k=r+1$: two
+  non-adjacent vertices $x,y$ have at most $r-1$ common neighbours, because these together with $x$ form a clique. If we take their
+two bounds in place of Lemmas 1 and 3, Step~4 gives $T=O(n^{1/4}E)$ for each fixed $r$. So in this case Theorem~1 is a short consequence of their
+theorem. Their constants depend on $c$ and $k$ in a way that is not stated.
+\item \textbf{The exponent $\frac12$} and the upper limit $\frac45$ are from OAMD-2026-0015.
+\end{itemize}
+
+Better constants are possible. A separate AI session, which checked Theorem~1 without seeing our proof, found a shorter self-contained argument with
+$2^{3/4}<1.69$ in place of $9$. Another one, which re-examined OAMD-2026-0015, found an argument with $\sqrt2$ in place of $9$ for $\kappa\le2^{-18}$, using
+Holmsen's theorem. Both exist in writing only. They are not checked by Lean and we do not give them here. We keep the constant $9$, because the proof above and the Lean
+proof are written for it.
+
+The short derivation of $\frac34$ was found by an AI session that re-checked OAMD-2026-0015 after its publication. We found no earlier place that states
+Theorem~1. Since an expert could derive it from [3] and [4] in about a page, we present it as a note.
+
+\topic{7. What Lean checks}
+
+The Lean 4 proof covers Fact~(F), Lemmas 1, 2 and 3, Step~4, both formulas of Theorem~1, the bound $\tau\le81\,\kappa^{3/4}\varepsilon$ behind
+Corollary~2, and Corollary~3. Lean also has Theorem~1 without roots, as $T^4\le6561\,\omega^3nE^4$. The theorems hold for every finite simple graph without an
+induced four-cycle, with $n\ge3$ for the densities and $E\ge1$ for Corollary~3. The line numbers are in the theorem table of this study.
+
+Written only: the upper limit $\frac45$ in Corollary~2, which is taken from OAMD-2026-0015, the comparisons at the end of Section~2, the example in Section~3, all of Section~5,
+and the remarks in Section~6, including the constants $5$, $2^{3/4}$ and $\sqrt2$. The program \texttt{tests/check.py} checks the numbers in Sections~2 and 3 and tests Lemmas~1, 2 and 3, inequality (2) and Theorem~1 on several graphs.
+
+\topic{8. Limits}
+
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item We do not know the largest admissible exponent, and not even whether a largest one exists. It could be anywhere from $\frac34$ to $\frac45$.
+\item The constant $9$ is not optimised, and Theorem~1 says nothing when $\kappa\ge\frac1{81}$.
+\item We compared our text with version 1 of [1] and with the arXiv versions of [3] and [4].
+\end{itemize}
+
+\topic{9. References}
+[1] G. Fl{\o}ystad and A. F. Holmsen. \emph{Clique number and triangle densities in $C_4$-free graphs.}
+arXiv:2608.19686v1, 2026.
+
+[2] A. Gy\'arf\'as, A. Hubenko and J. Solymosi. \emph{Large cliques in $C_4$-free graphs.} Combinatorica 22 (2002),
+269--274. doi:10.1007/s004930200012.
+
+[3] A. F. Holmsen. \emph{Large cliques in hypergraphs with forbidden substructures.} Combinatorica 40 (2020),
+527--537. arXiv:1903.00245.
+
+[4] J. Fox, T. Roughgarden, C. Seshadhri, F. Wei and N. Wein. \emph{Finding cliques in social networks: a new
+distribution-free model.} SIAM J. Comput. 49 (2020), 448--464. Theorem D.1 is in the arXiv version,
+arXiv:1804.07431.
+
+[5] OAMD. \emph{Many triangles, small cliques, no induced four-cycle.} AI-generated, not peer reviewed, 2026.
+OAMD-2026-0015.
+\end{document}

@@ -1,0 +1,11 @@
+n=4 vertices: 38 labelled connected graphs, least variance 2/3, attained by ['path']
+n=4 edges: 38 labelled connected graphs, least variance 2/3, attained by ['path']
+n=5 vertices: 728 labelled connected graphs, least variance 5/16, attained by ['cycle']
+n=5 edges: 728 labelled connected graphs, least variance 5/16, attained by ['cycle']
+540 random connected graphs with 6 to 11 vertices satisfy all bounds
+closed formulas for paths and cycles confirmed in both versions for n = 4..14
+n           4      5      6      7      8      9     10     11     12     13
+path    0.667  0.563  0.480  0.417  0.367  0.328  0.296  0.270  0.248  0.229
+cycle   2.000  0.313  0.750  0.194  0.444  0.141  0.313  0.110  0.240  0.090
+3(n-2)^3-2n(n-1)^2 for n=4,6,...,14: [-48, -108, -136, -84, 96, 452]
+the path beats the cycle exactly for n = 4, 6, 8, 10 (checked for 4 <= n < 2000)

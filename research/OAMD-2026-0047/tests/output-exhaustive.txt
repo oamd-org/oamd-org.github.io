@@ -1,0 +1,12 @@
+n=4 vertices      6 graphs | least 0.666667 by 1: path (next 1.333333) | largest 2.444444 by 2: star complete | fewest bad pairs, degree>=3: 1
+n=4 edges         6 graphs | least 0.666667 by 1: path (next 2.000000) | largest 2.444444 by 4: star other other complete | fewest bad pairs, degree>=3: 3
+n=5 vertices     21 graphs | least 0.312500 by 1: cycle (next 0.562500) | largest 5.173611 by 2: star complete | fewest bad pairs, degree>=3: 2
+n=5 edges        21 graphs | least 0.312500 by 1: cycle (next 0.562500) | largest 5.423611 by 1: other | fewest bad pairs, degree>=3: 5
+n=6 vertices    112 graphs | least 0.480000 by 1: path (next 0.750000) | largest 8.990000 by 2: star complete | fewest bad pairs, degree>=3: 3
+n=6 edges       112 graphs | least 0.480000 by 1: path (next 0.750000) | largest 9.230000 by 5: other other other other | fewest bad pairs, degree>=3: 7
+n=7 vertices    853 graphs | least 0.194444 by 1: cycle (next 0.416667) | largest 13.928056 by 2: star complete | fewest bad pairs, degree>=3: 5
+n=7 edges       853 graphs | least 0.194444 by 1: cycle (next 0.416667) | largest 14.178056 by 16: other other other other | fewest bad pairs, degree>=3: 9
+n=8 vertices  11117 graphs | least 0.367347 by 1: path (next 0.444444) | largest 20.012154 by 2: star complete | fewest bad pairs, degree>=3: 7
+n=8 edges     11117 graphs | least 0.367347 by 1: path (next 0.444444) | largest 20.257052 by 243: other other other other | fewest bad pairs, degree>=3: 12
+n=9 vertices 261080 graphs | least 0.140625 by 1: cycle (next 0.328125) | largest 27.260472 by 2: star complete | fewest bad pairs, degree>=3: 9
+n=9 edges    261080 graphs | least 0.140625 by 1: cycle (next 0.328125) | largest 27.510472 by 1487: other other other other | fewest bad pairs, degree>=3: 15
