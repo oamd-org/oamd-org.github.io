@@ -1,0 +1,25 @@
+Part 1: n, V_n, quotient of the pair, 1/U(l_inf^n) from (7.5a), 1/2 + 1/pi from (7.5b)
+  1   1.000000 1.000000 1.000000 0.818310
+  2   0.818310 0.818310 0.611015 0.818310
+  3   0.811997 0.811997 0.547347 0.818310
+  4   0.811011 0.811011 0.526228 0.818310
+  5   0.810748 0.810748 0.516665 0.818310
+  6   0.810655 0.810655 0.511527 0.818310
+  8   0.810596 0.810596 0.506459 0.818310
+  20  0.810570 0.810570 0.501029 0.818310
+  limit 8/pi^2 = 0.810569
+Part 2: n, smallest quotient found by random hill climbing, V_n
+  2   0.818310  0.818310
+  3   0.812247  0.811997
+  4   0.811363  0.811011
+Part 3: smallest margins (never below zero up to rounding): Step 1 6.9e-12, Step 2 3.4e-15
+Part 4: F is concave on a grid and F' has the stated form
+  n = 10: 720 n^4 / pi^4 * (pi^2 V_n / 8 - 1) = 1.0047
+  n = 20: 720 n^4 / pi^4 * (pi^2 V_n / 8 - 1) = 1.0012
+  n = 40: 720 n^4 / pi^4 * (pi^2 V_n / 8 - 1) = 1.0003
+Part 5: n, regular 2n-gon, smallest of 4000 random polygons (mean of H^2, equal perimeter)
+  2  0.409155  0.409181
+  3  0.405999  0.406197
+  4  0.405505  0.405658
+  5  0.405374  0.405594
+Part 6: M = 14.6159 for n = 3, M/18 = 0.811997 = V_3; the comparison with U(l_inf^n) and the decrease hold for n < 50

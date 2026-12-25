@@ -1,0 +1,11 @@
+two-state chains: Var X = V_n(x), Var Y = D_n(x) for n = 1..5: ok
+random reversible chains: bound ok; largest ratios {2: 1.3314, 3: 1.3824}
+two-term gap identity: ok on 150 chains
+n = 2, one component with eigenvalue -1: equality 3/2 9/8
+n=  2  x_n=0.500000  C_n=1.333333  value at 1/2=1.333333  general factor=1.707107
+n=  3  x_n=0.497023  C_n=1.517270  value at 1/2=1.517241  general factor=1.816497
+n=  4  x_n=0.497400  C_n=1.629658  value at 1/2=1.629630  general factor=1.866025
+n=  5  x_n=0.498483  C_n=1.703361  value at 1/2=1.703349  general factor=1.894427
+n= 10  x_n=0.501802  C_n=1.857313  value at 1/2=1.857292  general factor=1.948683
+n= 20  x_n=0.501970  C_n=1.931063  value at 1/2=1.931035  general factor=1.974679
+n= 50  x_n=0.500997  C_n=1.972981  value at 1/2=1.972973  general factor=1.989949

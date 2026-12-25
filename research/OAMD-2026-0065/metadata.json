@@ -1,0 +1,45 @@
+{
+  "id": "OAMD-2026-0065",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The median voter and an even number of candidates",
+  "field": "Social choice theory",
+  "one_line": "For m ≥ 3 candidates, the best randomized voting rule has median distortion exactly 4 − 3/m if and only if m is odd.",
+  "summary": "Voters rank candidates by distance, but a voting rule sees only the rankings. How well can a lottery do for the median voter? A December 2026 preprint asked for the best guarantee with m candidates. For odd m ≥ 3 it is 4−3/m, by an earlier study here. For even m ≥ 4 it is strictly smaller, and at least an explicit number L(m). It equals L(m) for four and six candidates (29/9, 547/157) and, by computer search outside Lean, for eight and ten. Even m ≥ 12 stay open.",
+  "topics": [
+    "voting",
+    "metric-distortion",
+    "tournaments",
+    "sharp-constants",
+    "game-theory"
+  ],
+  "targets": [
+    "OAMD.MedianEven.even_bounds",
+    "OAMD.MedianEven.optimal_four",
+    "OAMD.MedianEven.optimal_six",
+    "OAMD.MedianEven.optimal_iff_odd",
+    "OAMD.MedianEven.evenValue_between",
+    "OAMD.MedianEven.lower_even",
+    "OAMD.MedianEven.strict_upper",
+    "OAMD.MedianEven.achievable",
+    "OAMD.MedianEven.optimal_odd",
+    "OAMD.MedianEven.exists_reply",
+    "OAMD.MedianEven.exists_medianCost"
+  ],
+  "origin": {
+    "text": "Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 8 (Conclusion and Open Problems), last paragraph",
+    "url": "https://arxiv.org/abs/2612.20914v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "41d1320f0806ba07"
+}

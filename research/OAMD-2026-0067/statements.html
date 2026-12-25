@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The most stable frames for phase retrieval: tight in the plane, icosahedral in space · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The most stable frames for phase retrieval: tight in the plane, icosahedral in space”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0067/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: The most stable frames for phase retrieval: tight in the plane, icosahedral in space"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The most stable frames for phase retrieval: tight in the plane, icosahedral in space”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0067/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0067/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: The most stable frames for phase retrieval: tight in the plane, icosahedral in space"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. The main theorems are checked by Lean, a program that verifies proofs. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0067</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Which measuring directions work best without signs?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lower and upper Lipschitz bounds, squared, with distances up to sign (Section 1)</td>
+<td><a href="lean.html#L34">OAMD.PhaseFrames.IsLower</a> (line 34), <a href="lean.html#L39">OAMD.PhaseFrames.IsUpper</a> (line 39)</td>
+</tr>
+<tr>
+<td>Optimal frame and tight frame (Section 1)</td>
+<td><a href="lean.html#L44">OAMD.PhaseFrames.IsOptimal</a> (line 44), <a href="lean.html#L49">OAMD.PhaseFrames.IsTight</a> (line 49)</td>
+</tr>
+<tr>
+<td>Lemma 1 as a statement about sums of minima, in every dimension (Section 4)</td>
+<td><a href="lean.html#L61">OAMD.PhaseFrames.isLower_iff</a> (line 61), <a href="lean.html#L81">OAMD.PhaseFrames.isUpper_iff</a> (line 81)</td>
+</tr>
+<tr>
+<td>Lemma 1, formula (1), for planar frames</td>
+<td><a href="lean.html#L816">OAMD.PhaseFrames.lower_iff_val</a> (line 816)</td>
+</tr>
+<tr>
+<td>The smaller eigenvalue of a symmetric 2 × 2 matrix and its unit vector</td>
+<td><a href="lean.html#L703">OAMD.PhaseFrames.lam</a> (line 703), <a href="lean.html#L717">OAMD.PhaseFrames.lam_le</a> (line 717), <a href="lean.html#L735">OAMD.PhaseFrames.lam_attained</a> (line 735)</td>
+</tr>
+<tr>
+<td>Theorem 1, Step 2, inequality (2) and its equality case (3)</td>
+<td><a href="lean.html#L767">OAMD.PhaseFrames.lam_stretch</a> (line 767)</td>
+</tr>
+<tr>
+<td>Theorem 1, Steps 1 to 4: a planar frame with largest eigenvalue 1 that is not tight can be improved</td>
+<td><a href="lean.html#L867">OAMD.PhaseFrames.improve</a> (line 867)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>: every optimal planar frame is tight</td>
+<td><a href="lean.html#L1054">OAMD.PhaseFrames.planar_tight</a> (line 1054)</td>
+</tr>
+<tr>
+<td>Inequality (4) for six vectors (Section 6)</td>
+<td><a href="lean.html#L208">OAMD.PhaseFrames.erase_two</a> (line 208)</td>
+</tr>
+<tr>
+<td>The projection P and inequality (5) for six vectors (Section 6)</td>
+<td><a href="lean.html#L244">OAMD.PhaseFrames.proj_data</a> (line 244)</td>
+</tr>
+<tr>
+<td>Lemma 2, the inequality, for six vectors: bounds for the entries of P</td>
+<td><a href="lean.html#L103">OAMD.PhaseFrames.welch_core</a> (line 103)</td>
+</tr>
+<tr>
+<td>The sum (6) and the bound for λ (Section 7)</td>
+<td><a href="lean.html#L160">OAMD.PhaseFrames.welch</a> (line 160)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>, bound: L² ≤ (5−√5)/10 · U²</td>
+<td><a href="lean.html#L329">OAMD.PhaseFrames.six_bound</a> (line 329)</td>
+</tr>
+<tr>
+<td>The icosahedral frame and its constants L² ≥ 2, U² ≤ 5+√5 (Section 7)</td>
+<td><a href="lean.html#L339">OAMD.PhaseFrames.icosa</a> (line 339), <a href="lean.html#L438">OAMD.PhaseFrames.icosa_lower</a> (line 438), <a href="lean.html#L484">OAMD.PhaseFrames.icosa_upper</a> (line 484)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: the icosahedral frame is optimal</td>
+<td><a href="lean.html#L686">OAMD.PhaseFrames.icosa_optimal</a> (line 686)</td>
+</tr>
+<tr>
+<td>Equality: all diagonal entries of P are 1/2 and the squares of the others 1/20</td>
+<td><a href="lean.html#L496">OAMD.PhaseFrames.welch_eq</a> (line 496)</td>
+</tr>
+<tr>
+<td>At the least ratio the frame is tight</td>
+<td><a href="lean.html#L548">OAMD.PhaseFrames.six_tight</a> (line 548)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: every optimal frame of six vectors in space is tight</td>
+<td><a href="lean.html#L673">OAMD.PhaseFrames.six_optimal_tight</a> (line 673)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A system of m vectors in dimension d is a function <code>A : Fin m → Fin d → ℝ</code>. <code>IsLower A ℓ</code> says that ℓ is a lower bound for the squared quotient in Section 1, for all x and y. <code>IsUpper A u</code> is the upper bound. The best possible ℓ and u are the squares of L and U.</li>
+<li><code>IsOptimal A</code> says that A has bounds ℓ &gt; 0 and u such that ℓ′/u′ ≤ ℓ/u for all bounds ℓ′, u′ of all systems of m vectors. It is written without division. This means that the condition number of A is finite and least.</li>
+<li><code>planar_<wbr>tight</code> holds for every m. For m ≤ 2 no planar system has a lower bound ℓ &gt; 0, so the statement is empty there. For m ≥ 3 optimal planar frames exist, by the written argument in Section 4. Lean does not prove their existence.</li>
+<li><code>lean/Audit.<wbr>lean</code> states the results again for vectors in Euclidean space, with norms and with the condition number as a quotient U/L: <code>plane</code> (Theorem 1), <code>six_<wbr>value</code>, <code>six_<wbr>attained</code> and <code>six</code> (Theorem 2), and <code>six_<wbr>exists</code>, which shows that <code>six</code> is not an empty statement. These statements do not use definitions from <code>Main.<wbr>lean</code>.</li>
+<li>In two places the Lean proof takes another way than the text. For the lower bound of the icosahedral frame it uses ten triples of vectors, one of which lies in one class of every splitting. For tightness it adds up the equalities over all pairs instead of using the eigenspace K.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match the wording of the source. An AI system compared them by reading both.</li>
+<li>That the icosahedral frame is the only optimal frame of six vectors in space, up to rotation, reflection, order, signs and a common factor (last part of Section 7).</li>
+<li>Theorem 3 on five vectors in space, with all its parts, including the planar inequality in (7), which was known (Acevedo, Blekherman, Debus, Lee and Riener; Colbrook).</li>
+<li>The existence of optimal frames for general m and d (Section 4).</li>
+<li>The consequence at the end of Section 5 about polygons. It rests on Theorem 3.1 and Remark 3.2 of the source, which we did not check.</li>
+<li>The examples in Section 3. The program <code>tests/check.<wbr>py</code> checks them with floating-point numbers.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

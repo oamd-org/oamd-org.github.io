@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0067",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The most stable frames for phase retrieval: tight in the plane, icosahedral in space",
+  "field": "Signal processing",
+  "one_line": "The most stable planar frames for real phase retrieval are always tight, and in space the best six measuring directions are the icosahedron's axes.",
+  "summary": "Some detectors record the size of a signal but not its sign. Which m measuring vectors make small errors do the least harm? In 2025 Z. Xu, Z. Xu and X. Zhang conjectured that every best choice is a tight frame, and proved it in the plane when m has an odd factor. We prove it in the plane for every m ≥ 3, and in space for five and six vectors. The best six lie along the axes of an icosahedron. The matrix bounds used in space were known.",
+  "topics": [
+    "phase-retrieval",
+    "tight-frames",
+    "condition-number",
+    "icosahedron",
+    "equiangular-lines"
+  ],
+  "targets": [
+    "OAMD.PhaseFrames.planar_tight",
+    "OAMD.PhaseFrames.six_bound",
+    "OAMD.PhaseFrames.icosa_optimal",
+    "OAMD.PhaseFrames.six_optimal_tight"
+  ],
+  "origin": {
+    "text": "Z. Xu, Z. Xu and X. Zhang, Optimal frames for phase retrieval from edge vectors of optimal polygons, arXiv:2510.04099v3, Conjecture 1.2",
+    "url": "https://arxiv.org/abs/2510.04099v3"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "51a28602b799cc3b"
+}

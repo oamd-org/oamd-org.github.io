@@ -1051,5 +1051,94 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0062/",
     "sha256sums": "014b6b8e21e86ecf2c0820938c896e123d48414d33d40e1d2187b840da473e99"
+  },
+  {
+    "id": "OAMD-2026-0064",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The exact variance factor for tangent copies of a reversible Markov chain",
+    "field": "Probability theory",
+    "one_line": "For a stationary reversible Markov chain, a two-term sum has at most 4/3 times the variance of its tangent copies' sum; this is optimal.",
+    "topics": [
+      "decoupling",
+      "reversible-markov-chains",
+      "variance-inequalities",
+      "sharp-constants",
+      "spectral-theory"
+    ],
+    "lean_theorems": 87,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0064/",
+    "sha256sums": "9dae4b62a564d67b1ff4b0274f57871c6b69de8af64b2f3c40f2f26be920e0d4"
+  },
+  {
+    "id": "OAMD-2026-0065",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The median voter and an even number of candidates",
+    "field": "Social choice theory",
+    "one_line": "For m ≥ 3 candidates, the best randomized voting rule has median distortion exactly 4 − 3/m if and only if m is odd.",
+    "topics": [
+      "voting",
+      "metric-distortion",
+      "tournaments",
+      "sharp-constants",
+      "game-theory"
+    ],
+    "lean_theorems": 122,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0065/",
+    "sha256sums": "d9aa9788240dbc88ed2bc01398cb420565ccd1bfd06fb84d4ff32fa2abab2a02"
+  },
+  {
+    "id": "OAMD-2026-0066",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ",
+    "field": "Functional analysis",
+    "one_line": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ has a closed formula for every n; all-ones and the n-th roots of unity attain it.",
+    "topics": [
+      "banach-spaces",
+      "geometric-constants",
+      "norm-inequalities",
+      "functional-analysis",
+      "sharp-constants",
+      "convex-polygons"
+    ],
+    "lean_theorems": 53,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0066/",
+    "sha256sums": "a4a92ddbb5952624e13e307692d385c5a578557f9e5a8d637d90fae204650554"
+  },
+  {
+    "id": "OAMD-2026-0067",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The most stable frames for phase retrieval: tight in the plane, icosahedral in space",
+    "field": "Signal processing",
+    "one_line": "The most stable planar frames for real phase retrieval are always tight, and in space the best six measuring directions are the icosahedron's axes.",
+    "topics": [
+      "phase-retrieval",
+      "tight-frames",
+      "condition-number",
+      "icosahedron",
+      "equiangular-lines"
+    ],
+    "lean_theorems": 44,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0067/",
+    "sha256sums": "05d53d0c75c58b7828e6033e8d2944046ca59230977edb2b4514fccdcae776dd"
   }
 ]

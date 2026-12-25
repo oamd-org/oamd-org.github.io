@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The exact variance factor for tangent copies of a reversible Markov chain"
+abstract: "Replace each of n terms of a stationary Markov chain by a fresh draw given the previous state. How much smaller can the variance of the sum become? For stationary processes with a known past the best factor is 1+√(1−1/n). For reversible chains, a common kind in simulation, we find the exact factor for every n. It is smaller, and a chain with two states reaches it. It is 4/3 for two terms and grows towards 2. The proof combines the spectral theorem with a one-variable maximum."
+version: "OAMD-2026-0064-v1"
+date-released: "2026-12-25"
+keywords:
+  - "decoupling"
+  - "reversible-markov-chains"
+  - "variance-inequalities"
+  - "sharp-constants"
+  - "spectral-theory"
+url: "https://oamd-org.github.io/research/OAMD-2026-0064/"

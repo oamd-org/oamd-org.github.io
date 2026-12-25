@@ -1,0 +1,18 @@
+1. Lemma 1 against direct sampling (random frames, 4000 random pairs x, y each)
+   m=4 d=2: L^2 0.1741 <= 0.1854 ... 8.7449 <= U^2 8.7449
+   m=5 d=2: L^2 0.4754 <= 0.5034 ... 4.0858 <= U^2 4.0858
+   m=5 d=3: L^2 0.0166 <= 0.0439 ... 5.6081 <= U^2 5.6362
+   m=6 d=3: L^2 0.0396 <= 0.1752 ... 13.5794 <= U^2 13.6086
+2. Condition numbers of the frames in the text
+   three directions in the plane      1.732051   expected 1.732051
+   (1,0), (0,1), (1,1)                2.802517   expected 2.802517
+   icosahedron                        1.902113   expected 1.902113
+   five vectors on a cone             3.618034   expected 3.618034
+3. The tie in Section 3
+   tight      L^2 0.300000  U^2 1.000000  largest minus smallest eigenvalue 0.000
+   not tight  L^2 0.300000  U^2 1.000000  largest minus smallest eigenvalue 0.100
+   Step 4 with t = 0.05: L^2 0.310500 (formula 0.310500), U^2 1.000000
+4. Theorems 2 and 3 against other frames in space
+   m=5: theorem 3.61803, least of 1500 random frames 7.64617, least of 1500 small changes of the best frame 3.67170
+   m=6: theorem 1.90211, least of 1500 random frames 4.70880, least of 1500 small changes of the best frame 1.91985
+All checks passed.

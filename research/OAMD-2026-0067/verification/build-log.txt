@@ -1,0 +1,23 @@
+$ lean -o Main.olean Main.lean
+Main.lean:667:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:668:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+exit 0
+
+$ lean Audit.lean
+'Audit.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.six_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.six_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.six_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

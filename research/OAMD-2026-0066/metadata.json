@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0066",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ",
+  "field": "Functional analysis",
+  "one_line": "The lower circular von Neumann–Jordan constant of complex ℓ₁ⁿ has a closed formula for every n; all-ones and the n-th roots of unity attain it.",
+  "summary": "Fix two vectors x and y of n complex numbers, with length the sum of absolute values. Rotate y through a full turn and average the squared length of x+y. In a Hilbert space the average is always ‖x‖²+‖y‖². Here it can be smaller. Li, Zhao and Li bounded the smallest factor from both sides in 2026. They did not pose the exact value as a question. We give it for every n: 1 for n=1, about 0.818 for n=2, then decreasing towards 8/π²≈0.811.",
+  "topics": [
+    "banach-spaces",
+    "geometric-constants",
+    "norm-inequalities",
+    "functional-analysis",
+    "sharp-constants",
+    "convex-polygons"
+  ],
+  "targets": [
+    "OAMD.CircularL1.lower_l1",
+    "OAMD.CircularL1.lower_l1_eq",
+    "OAMD.CircularL1.V_two",
+    "OAMD.CircularL1.V_three_lt",
+    "OAMD.CircularL1.V_succ_le"
+  ],
+  "origin": {
+    "text": "Li, Zhao and Li, arXiv:2611.29266v1, Corollary 7.5, which bounds this constant from both sides and does not pose its exact value as a problem",
+    "url": "https://arxiv.org/abs/2611.29266v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "7478e44771fe7a0b"
+}

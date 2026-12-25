@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0065-figure-light" role="img" aria-label="Left: four candidates joined by arrows; A, B and C beat each other in a circle, and the shadow A′, drawn with dashes, loses to A and C and beats B. Right: a chart over 3 to 12 candidates with dots at zero for odd numbers and bars of falling height for 4, 6, 8 and 10; the bar for 12 is only an outline." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">A candidate with a shadow</text>
+<line x1="182.21" y1="162.84" x2="283.14" y2="140.41" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M297.79 137.16L284.7 147.44L281.58 133.38Z" fill="#f47230"/>
+<line x1="172.08" y1="194.53" x2="297.89" y2="334.32" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M307.92 345.47L292.54 339.14L303.24 329.51Z" fill="#14181d"/>
+<line x1="330" y1="163" x2="330" y2="322" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M330 337L322.8 322L337.2 322Z" fill="#f47230"/>
+<line x1="297" y1="370" x2="138" y2="370" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M123 370L138 362.8L138 377.2Z" fill="#14181d"/>
+<line x1="99.48" y1="338.39" x2="136.21" y2="215.98" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140.52 201.61L143.1 218.04L129.31 213.91Z" fill="#14181d"/>
+<line x1="113.33" y1="346.67" x2="296.06" y2="163.94" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M306.67 153.33L301.15 169.03L290.97 158.85Z" fill="#f47230"/>
+<circle cx="150" cy="170" r="27" fill="#14181d"/>
+<circle cx="330" cy="130" r="27" fill="#ffffff" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<circle cx="330" cy="370" r="27" fill="#14181d"/>
+<circle cx="90" cy="370" r="27" fill="#14181d"/>
+<text x="150" y="179" font-size="26" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve">A</text>
+<text x="330" y="139" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">A′</text>
+<text x="330" y="379" font-size="26" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve">B</text>
+<text x="90" y="379" font-size="26" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve">C</text>
+<text x="40" y="462" font-size="21" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">Arrow: wins the majority vote</text>
+<text x="40" y="506" font-size="23" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">Best guarantee: 29/9 instead of 13/4</text>
+<text x="490" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Gain below 4 − 3/<tspan font-style="italic">m</tspan></text>
+<line x1="496" y1="420" x2="924" y2="420" fill="none" stroke="#5b6470" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="420" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">3</text>
+<rect x="549.22" y="130" width="26" height="290" rx="3" fill="#f47230"/>
+<text x="562.22" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">4</text>
+<circle cx="604.44" cy="420" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="604.44" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">5</text>
+<rect x="633.67" y="253.76" width="26" height="166.24" rx="3" fill="#f47230"/>
+<text x="646.67" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">6</text>
+<circle cx="688.89" cy="420" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="688.89" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">7</text>
+<rect x="718.11" y="321.54" width="26" height="98.46" rx="3" fill="#f47230"/>
+<text x="731.11" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">8</text>
+<circle cx="773.33" cy="420" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="773.33" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">9</text>
+<rect x="802.56" y="356.39" width="26" height="63.61" rx="3" fill="#f47230"/>
+<text x="815.56" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">10</text>
+<circle cx="857.78" cy="420" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="857.78" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">11</text>
+<rect x="887" y="375.82" width="26" height="44.18" rx="0" fill="#ffffff" stroke="#5b6470" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="900" y="456" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">12</text>
+<text x="562.22" y="118" font-size="21" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">1/36</text>
+<text x="900" y="359.82" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">open</text>
+<text x="710" y="492" font-size="21" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">candidates <tspan font-style="italic">m</tspan></text>
+<rect x="690" y="158" width="20" height="20" rx="3" fill="#f47230"/>
+<text x="724" y="176" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">even: a gain</text>
+<circle cx="700" cy="204" r="8" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="724" y="212" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">odd: none</text>
+</svg>

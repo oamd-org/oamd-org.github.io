@@ -1,0 +1,25 @@
+Section 3
+  ballots, table, weights, lottery and metric: ok, both averages are 29/9
+Section 5
+  m =  4:  5 voters, every weighted average is L(m) = 29/9 = 3.222222
+  m =  6:  9 voters, every weighted average is L(m) = 547/157 = 3.484076
+  m =  8: 13 voters, every weighted average is L(m) = 3019/835 = 3.615569
+  m = 10: 17 voters, every weighted average is L(m) = 5153/1395 = 3.693907
+  m = 12: 21 voters, every weighted average is L(m) = 75451/20143 = 3.745768
+  m = 14: 25 voters, every weighted average is L(m) = 356371/94213 = 3.782610
+Section 6
+  condition for u_0 fails: worst expected cost 679/195 = 3.48205 < 547/157
+  condition for a_0 fails: worst expected cost 259/75 = 3.45333 < 547/157
+  one ranking satisfies at most 3 of the six conditions; four tournaments with four candidates: ok
+Section 2
+  m =  4: 3.00000  3.22222  3.25000
+  m =  6: 3.40000  3.48408  3.50000
+  m =  8: 3.57143  3.61557  3.62500
+  m = 10: 3.66667  3.69391  3.70000
+  m = 12: 3.72727  3.74577  3.75000
+Section 9
+  m =  6: one lottery for all 6 elections costs at least 7/2 on average
+  m = 10: one lottery for all 10 elections costs at least 37/10 on average
+  m = 14: one lottery for all 14 elections costs at least 53/14 on average
+  m = 18: one lottery for all 18 elections costs at least 23/6 on average
+All checks passed.

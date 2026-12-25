@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The most stable frames for phase retrieval: tight in the plane, icosahedral in space"
+abstract: "Some detectors record the size of a signal but not its sign. Which m measuring vectors make small errors do the least harm? In 2025 Z. Xu, Z. Xu and X. Zhang conjectured that every best choice is a tight frame, and proved it in the plane when m has an odd factor. We prove it in the plane for every m ≥ 3, and in space for five and six vectors. The best six lie along the axes of an icosahedron. The matrix bounds used in space were known."
+version: "OAMD-2026-0067-v1"
+date-released: "2026-12-25"
+keywords:
+  - "phase-retrieval"
+  - "tight-frames"
+  - "condition-number"
+  - "icosahedron"
+  - "equiangular-lines"
+url: "https://oamd-org.github.io/research/OAMD-2026-0067/"

@@ -1,0 +1,17 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it.
+The review of the mathematics ran on Claude Opus 5.5, and the other two reviews ran on Claude Opus 5.6.
+This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived all steps, also of the parts that Lean does not check, compared the Lean statements with the text and tested the bound with its own program. It found no error in the mathematics. It corrected a page number and asked for one clearer sentence in the proof that the best pairs are the only ones.
+
+## Earlier work
+
+This session found a paper of 1988 in which J. Linhart proved the polygon statement behind the result for equal segments and conjectured it for unequal ones. The study now tells this history, credits it, and says that it proves the planar case. No earlier statement of the formula itself was found.
+
+## Independent re-derivation
+
+This session was given only the formula and proved it again for every n, with a proof of its own. It also checked the cases n = 1 and n = 2 directly, compared the formula with the limits in the source, and searched for a smaller value by computer. It found none.

@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "The median voter and an even number of candidates"
+abstract: "Voters rank candidates by distance, but a voting rule sees only the rankings. How well can a lottery do for the median voter? A December 2026 preprint asked for the best guarantee with m candidates. For odd m ≥ 3 it is 4−3/m, by an earlier study here. For even m ≥ 4 it is strictly smaller, and at least an explicit number L(m). It equals L(m) for four and six candidates (29/9, 547/157) and, by computer search outside Lean, for eight and ten. Even m ≥ 12 stay open."
+version: "OAMD-2026-0065-v1"
+date-released: "2026-12-25"
+keywords:
+  - "voting"
+  - "metric-distortion"
+  - "tournaments"
+  - "sharp-constants"
+  - "game-theory"
+url: "https://oamd-org.github.io/research/OAMD-2026-0065/"

@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0064",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The exact variance factor for tangent copies of a reversible Markov chain",
+  "field": "Probability theory",
+  "one_line": "For a stationary reversible Markov chain, a two-term sum has at most 4/3 times the variance of its tangent copies' sum; this is optimal.",
+  "summary": "Replace each of n terms of a stationary Markov chain by a fresh draw given the previous state. How much smaller can the variance of the sum become? For stationary processes with a known past the best factor is 1+√(1−1/n). For reversible chains, a common kind in simulation, we find the exact factor for every n. It is smaller, and a chain with two states reaches it. It is 4/3 for two terms and grows towards 2. The proof combines the spectral theorem with a one-variable maximum.",
+  "topics": [
+    "decoupling",
+    "reversible-markov-chains",
+    "variance-inequalities",
+    "sharp-constants",
+    "spectral-theory"
+  ],
+  "targets": [
+    "OAMD.Reversible.reversible_bound",
+    "OAMD.Reversible.sharp_factor",
+    "OAMD.Reversible.two_terms",
+    "OAMD.Reversible.exists_unique_max",
+    "OAMD.Reversible.equality_iff"
+  ],
+  "origin": {
+    "text": "Bou-Rabee and de la Peña, Decoupling for Markov chains, arXiv:2512.19351v1 (2025), Theorem 3.1: the factor 2 for every number of terms; the reversible case was left open in Section 11 of OAMD-2026-0011",
+    "url": "https://arxiv.org/abs/2512.19351v1"
+  },
+  "lead_models": [
+    "GPT-6.3 Astra",
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "01a12e2cfd96beaf"
+}

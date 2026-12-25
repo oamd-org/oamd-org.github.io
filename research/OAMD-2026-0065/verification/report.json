@@ -1,0 +1,755 @@
+{
+ "id": "OAMD-2026-0065",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "c421050a84b3a618365372059c24f42d5f45eaaad93406c7f50d6eb0ffdb84ed",
+  "Audit.lean": "4186401e574d07641bda36ce37d44acca73830d66a7bd525e10b63b5ecb6e513"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 122,
+ "checked": 194,
+ "axioms": {
+  "OAMD.MedianEven.rk.match_1.congr_eq_5": [],
+  "OAMD.MedianEven.exists_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.optimal_iff_odd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.achievable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.equalize": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.match_1.congr_eq_6": [],
+  "OAMD.MedianEven.Nr.eq_5": [],
+  "OAMD.MedianEven.sum_pieces": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.sum_wt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pos_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.exists_group": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.maj_total": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.l.inj": [],
+  "OAMD.MedianEven.Maj.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.layer_metric": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.equalizer": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.tripleS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.eq_1": [],
+  "OAMD.MedianEven.leaf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pos_inj_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.dist'_quad": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.sum_cand": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.near_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.dst_walk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay.eq_3": [],
+  "OAMD.MedianEven.sg_same": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.dist'_med": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.sum_med": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.wt.match_1.congr_eq_2": [],
+  "OAMD.MedianEven.sum_affine": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.special_of_tight": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.optimal_odd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.peelS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.fit_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.gain_mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.dist'_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.cross": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.IsTournament.irrefl": [],
+  "OAMD.MedianEven.cyc.eq_1": [],
+  "OAMD.MedianEven.lay.eq_2": [],
+  "OAMD.MedianEven.rk.match_1.congr_eq_2": [],
+  "OAMD.MedianEven.rk.match_1.congr_eq_4": [],
+  "OAMD.MedianEven.Cert.check.match_1.congr_eq_3": [],
+  "OAMD.MedianEven.Special.bal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.l.injEq": [
+   "propext"
+  ],
+  "OAMD.MedianEven.triple": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.check.eq_def": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_anti": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.match_1.congr_eq_2": [],
+  "OAMD.MedianEven.IsTournament.asymm": [],
+  "OAMD.MedianEven.Nr.match_1.congr_eq_4": [],
+  "OAMD.MedianEven.med'.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.e.sizeOf_spec": [],
+  "OAMD.MedianEven.peel": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.pne": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.eq_1": [],
+  "OAMD.MedianEven.starS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.match_1.congr_eq_3": [],
+  "OAMD.MedianEven.Tight.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pairS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.n.injEq": [
+   "propext"
+  ],
+  "OAMD.MedianEven.sg_out": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.better": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.card_near": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lower_of_layers": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_col": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.eq_5": [],
+  "OAMD.MedianEven.Special.mod": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.reach_of_adm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.reply_weak": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay.eq_4": [],
+  "OAMD.MedianEven.Walk.one": [],
+  "OAMD.MedianEven.cert4_ok": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.solve_top": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.check.eq_3": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.reply_full": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.split3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pos_self": [
+   "propext"
+  ],
+  "OAMD.MedianEven.card_window": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay.match_1.congr_eq_1": [],
+  "OAMD.MedianEven.Tight.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.normal_form": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pos.eq_1": [],
+  "OAMD.MedianEven.wt.eq_2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Walk.mono": [],
+  "OAMD.MedianEven.arc.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.card_out": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.star": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.fits_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lower_rk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cov.trans": [],
+  "OAMD.MedianEven.wt.match_1.congr_eq_1": [],
+  "OAMD.MedianEven.rk.eq_3": [],
+  "OAMD.MedianEven.wt.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.pp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.wit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.wt_nonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.optimal_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay.match_1.congr_eq_3": [],
+  "OAMD.MedianEven.Cert.n.inj": [],
+  "OAMD.MedianEven.Solvable.rename": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_ge3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pair_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.brecOn.eq": [],
+  "OAMD.MedianEven.Nr.eq_2": [],
+  "OAMD.MedianEven.Walk.three": [],
+  "OAMD.MedianEven.lay_self": [
+   "propext"
+  ],
+  "OAMD.MedianEven.sum_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.exists_reply": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Solvable.mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.tree_sound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.match_1.congr_eq_1": [],
+  "OAMD.MedianEven.list_sum_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.total.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.solve": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.per_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.fit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.even_bounds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.cov": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_self": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.walk_cost": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.reply_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.sg_in": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.eq_6": [],
+  "OAMD.MedianEven.achievable_six": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.inter": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.check.match_1.congr_eq_1": [],
+  "OAMD.MedianEven.strict_upper": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay.eq_1": [],
+  "OAMD.MedianEven.colOK.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.evenValue_between": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.tp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.back": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lower_even": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.minimax": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.pair": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Nr.eq_4": [],
+  "OAMD.MedianEven.pexc_ok": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.eq_4": [],
+  "OAMD.MedianEven.pos_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay.match_1.congr_eq_2": [],
+  "OAMD.MedianEven.lay.match_1.congr_eq_4": [],
+  "OAMD.MedianEven.Maj.meet": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.exists_out": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.eq_6": [],
+  "OAMD.MedianEven.cert6_ok": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.exists_groupS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.minimax_strict": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.geom4": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.exists_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.median_distortion_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.cost_sound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.lay_gap": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_beats": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.fib": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.IsTournament.ne": [],
+  "OAMD.MedianEven.gain_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.le_near": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.eq_2": [],
+  "OAMD.MedianEven.Cert.n.sizeOf_spec": [],
+  "OAMD.MedianEven.Walk.two": [],
+  "OAMD.MedianEven.pos_inj_right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.achievable_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.exists_unc_cover": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.sg.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.check.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.S_le_gain": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.card_Nr": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.tt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.dst_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.evenValue_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.match_1.congr_eq_1": [],
+  "OAMD.MedianEven.Nr.eq_3": [],
+  "OAMD.MedianEven.special": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.payoff_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.step": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.exists_medianCost": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.IsTournament.total": [],
+  "OAMD.MedianEven.Cov.irrefl": [],
+  "OAMD.MedianEven.median_distortion_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.arc_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.check.eq_2": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MedianEven.rk.match_1.congr_eq_3": [],
+  "OAMD.MedianEven.solvable_of": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Special.fit_both": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.optimal_six": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianEven.Cert.check.match_1.congr_eq_2": [],
+  "OAMD.MedianEven.Cert.l.sizeOf_spec": [],
+  "OAMD.MedianEven.rk.match_1.congr_eq_6": [],
+  "OAMD.MedianEven.Nr.match_1.congr_eq_5": []
+ },
+ "seconds": {
+  "compile": 80.2,
+  "audit": 1.1,
+  "axioms": 2.6,
+  "replay": 502.3
+ }
+}
