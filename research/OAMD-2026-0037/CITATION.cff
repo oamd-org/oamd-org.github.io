@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "When are the largest p-singular families of GL(n,q) Sylow translates?"
+abstract: "Lindzey conjectured that the largest sets of invertible matrices whose pairwise quotients have order divisible by the characteristic p are the double translates of Sylow p-subgroups. As a description of all largest sets, this was refuted for q ≥ 3 by Javiops (December 2026). We show: for n ≥ 2 it is true exactly for q = 2, n ≤ 3. Scalar factors repair it only for n = 2, q ≥ 4. The size claim holds for n = 2 and is open in general for n ≥ 3."
+version: "OAMD-2026-0037-v1"
+date-released: "2026-12-25"
+keywords:
+  - "finite-groups"
+  - "general-linear-group"
+  - "sylow-subgroups"
+  - "extremal-combinatorics"
+  - "counterexample"
+url: "https://oamd-org.github.io/research/OAMD-2026-0037/"

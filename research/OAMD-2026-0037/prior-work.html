@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Earlier work: When are the largest p-singular families of GL(n,q) Sylow translates? · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← When are the largest p-singular families of GL(n,q) Sylow translates?</a></p><h1>Earlier work</h1><article class="paper"><p><strong>No discovery is claimed. This is a verified note.</strong> The conjecture, read as a characterisation, was refuted in public before this note. We complete the answer,
+and an expert would find each step routine.</p>
+<h2>The source</h2>
+<p>N. Lindzey, <em>An eventown result for permutations</em>, <a href="https://arxiv.org/abs/2601.12613v1">arXiv:2601.12613v1</a> (18 January 2026), Conjecture 17. The article appeared in the
+Proceedings of the American Mathematical Society 155, 1007–1022 (<a href="https://doi.org/10.1090/proc/17883">doi:10.1090/proc/17883</a>). The journal's page did not let us open the
+text, so we do not know its wording of the conjecture. The same sentence is in an extended abstract for the conference FPSAC 2026.</p>
+<h2>Already known</h2>
+<ul>
+<li><strong>4 December 2026.</strong> The GitHub user Javiops refuted the characterisation
+(<a href="https://github.com/Javiops/conjeturas-resultados/tree/main/results/lindzey-p-singular-families-gl">result 17 of conjeturas-resultados</a>). The entry contains a counterexample in GL(2,3) with a
+Lean proof, and the argument with scalar factors for every q ≥ 3 and n ≥ 2, which is Step 1 of our proof. It reports computer checks that uniqueness holds for GL(2,2) and
+GL(3,2), that GL(3,3) has largest size 27, with 1612 largest families through 1 but only 52 Sylow subgroups modulo scalars, that GL(2,q) has largest size q for q = 2, 3, 4, 5, 7, 8, 9, 11, 13, and
+that for n = 2 uniqueness modulo scalars holds for q = 2, 5, 7 and fails for q = 3. It says that the largest size stays open.</li>
+<li><strong>The bound</strong> q^(n²−n) for all p-singular families is Theorem 15 of the source.</li>
+<li><strong>The companion Conjecture 16 on permutations</strong> was refuted by <a href="https://github.com/8xp4jtb47i5h/eventown7-lean">A. Wilms</a> (November 2026, n = 7) and
+<a href="https://doi.org/10.5281/zenodo.25544673">K. Buehler</a> (December 2026, n = 5, 6 and the size for many further n).</li>
+</ul>
+<h2>What this note adds</h2>
+<p>We did not find these points elsewhere:</p>
+<ol>
+<li>The case q = 2, where there are no scalars to use: the characterisation fails for every n ≥ 4, and there is a proof for the two true cases. This gives the exact list in Theorem 1, with a formal proof.</li>
+<li>Theorem 2: for n ≥ 3 the characterisation fails even up to scalar factors, except for GL(3,2), again with a formal proof.</li>
+<li>A proof of Theorem 3 for every q. The small cases listed above were known by computer.</li>
+<li>Proposition 4 for all n ≥ 5. For n = 8, 16, 32 and so on it gives largest families in the symmetric group that are not double translates.</li>
+</ol>
+<p>We found no earlier proof of these points. Novelty is not established. For n = 2 the statement is about sets of permutations of the projective line any two of which agree in exactly one point. Such sets
+may have been studied under another name.</p>
+<h2>Limits of the search</h2>
+<p>The search was made on 25 December 2026 and was automated. Our first search missed the refutation of 4 December. A second search of GitHub, for the phrase &quot;p-singular families&quot;, found it. We searched
+arXiv, Crossref, Zenodo and GitHub for the title, the author, the arXiv number and the terms &quot;p-singular&quot; and &quot;eventown&quot;, and the text of three arXiv papers that cite the source
+(<a href="https://arxiv.org/abs/2609.21645">2609.21645</a>, <a href="https://arxiv.org/abs/2610.21636">2610.21636</a>, <a href="https://arxiv.org/abs/2606.03613">2606.03613</a>). MathSciNet, zbMATH, Google Scholar and MathOverflow were not searched. We have not contacted
+the authors.</p>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

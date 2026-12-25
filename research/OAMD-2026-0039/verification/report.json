@@ -1,0 +1,228 @@
+{
+ "id": "OAMD-2026-0039",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "d4262b5bbf3277e81591ba8c135ca37c97ad33bc999c0b6b25c0327232853273",
+  "Audit.lean": "3dc79c2feca46e83d302f3143ea6407293d775fa14afbd782243e091aa14e3a3"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 42,
+ "checked": 47,
+ "axioms": {
+  "OAMD.MedianDistortion.IsTournament.ne": [],
+  "OAMD.MedianDistortion.IsTournament.asymm": [],
+  "OAMD.MedianDistortion.med'.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S_ge3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.exists_group": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.pos_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.pos_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.minimax": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.pair": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.lower_even": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S_col": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.card_near": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.exists_unc_cover": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.pos_inj_right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.peel": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S_anti": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.one_lottery": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.median_distortion_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S_beats": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.exists_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.IsTournament.irrefl": [],
+  "OAMD.MedianDistortion.pos_self": [
+   "propext"
+  ],
+  "OAMD.MedianDistortion.star": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.dist'_quad": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.pos_inj_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S_self": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.isLeast_const": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.achievable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.exists_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.exists_reply": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.sum_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.cross": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.Cov.trans": [],
+  "OAMD.MedianDistortion.triple": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.pos.eq_1": [],
+  "OAMD.MedianDistortion.dist'_med": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.sum_med": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.Cov.irrefl": [],
+  "OAMD.MedianDistortion.dist'_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.IsTournament.total": [],
+  "OAMD.MedianDistortion.optimal_odd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.step_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.S.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.step": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.exists_medianCost": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MedianDistortion.median_distortion_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 16.6,
+  "audit": 5.1,
+  "axioms": 11.5,
+  "replay": 856.1
+ }
+}

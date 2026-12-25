@@ -1,0 +1,16 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.Realize.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Realize.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Realize.cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Asymmetry.byHand' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

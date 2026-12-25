@@ -1,0 +1,384 @@
+{
+ "id": "OAMD-2026-0037",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "dec86beff2205938493840fc042b9f98337e04efbab6d5f51b49706fd7a5d62d",
+  "Audit.lean": "998cd4b72233df7d3dbf3e694ff660d00257983ed73f1f30a4a4ea53f4062143"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 69,
+ "checked": 80,
+ "axioms": {
+  "OAMD.SylowTwist.bound2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Matrix.GeneralLinearGroup.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.fin.eq_1": [],
+  "OAMD.SylowTwist.card_gl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.sq.eq_1": [],
+  "OAMD.SylowTwist.card_unitri": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.scalarSylowExtremal_GL_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.not_dvd_index_unitri": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.code_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bound3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.cube_id": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.IsFamily.map": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.IsDoubleTranslate.rescales": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasTwist_GL": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.det_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.indep": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.SylowTwist.rescales_iff_of_two": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.sylowExtremal_GL_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.rightTwist_family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.translate_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bit_neg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.mk.inj": [],
+  "OAMD.SylowTwist.trace_of_even": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasTwist_of_central": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.tv_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.mem_flagStab": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.search_ok": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasTwist_perm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.tv_apply": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.swap_pair_sq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.adj.eq_1": [],
+  "OAMD.SylowTwist.M3.mk.injEq": [
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasTwist_of_four_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.code_det": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.sq_of_even": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.dvd_orderOf_of_mem_sylow": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bit_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.sylowExtremal_of_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.conj_mul_split": [
+   "propext"
+  ],
+  "OAMD.SylowTwist.sc_val": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.conj_id": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bit_det": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.p_dvd_q": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.translate_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasScalarTwist_of_three_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.card_li": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.odd_order": [],
+  "OAMD.SylowTwist.tv.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.code_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.swap_disjoint_comm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.sc_mul_val": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.code_inv": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.HasTwist.not_sylowExtremal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.mk.sizeOf_spec": [],
+  "OAMD.SylowTwist.M3.sound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasTwist_of_family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.HasScalarTwist.not_scalarSylowExtremal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.mem_sylowU": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.cover": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bit_adj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.two_cases'": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bit_m2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.bit_dot": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.card_sylow": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.code_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.mul.eq_1": [],
+  "OAMD.SylowTwist.hasTwist_of_three_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.sc_comm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.pow21.eq_1": [],
+  "OAMD.SylowTwist.dg_val": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.mem_unitri": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasTwist_of_block": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.M3.core": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.translate_family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.isPGroup_unitri": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.code.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.swap_conj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.hasScalarTwist_GL": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.sylowExtremal_two": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.SylowTwist.two_cases": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 43.4,
+  "audit": 2.1,
+  "axioms": 4.2,
+  "replay": 585.0
+ }
+}

@@ -1,0 +1,12 @@
+1. Theorem 1
+  C1   : 9 elements, least k with N^k = 0 is 4, determinant of lambda(mn) = 1, orbit product well defined: True
+  C2   : 13 elements, least k with N^k = 0 is 4, determinant of lambda(mn) = 16, orbit product well defined: False
+  C3   : 17 elements, least k with N^k = 0 is 4, determinant of lambda(mn) = 81, orbit product well defined: False
+  C4   : 21 elements, least k with N^k = 0 is 4, determinant of lambda(mn) = 256, orbit product well defined: False
+  C2xC2: 21 elements, least k with N^k = 0 is 4, determinant of lambda(mn) = 256, orbit product well defined: False
+  S3   : 29 elements, least k with N^k = 0 is 4, determinant of lambda(mn) = 1296, orbit product well defined: False
+2. Worked example
+  I_chi = 0 a ag ay b y yx
+3. The example of issue 45195
+  14 elements, least k with N^k = 0 is 4, determinant = -256, orbit product well defined: True, I_chi not an ideal for 2 of 3 nontrivial characters
+all checks passed

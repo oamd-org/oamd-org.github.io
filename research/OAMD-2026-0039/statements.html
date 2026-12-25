@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The best randomized voting rule for the median voter · OAMD</title><meta name="description" content="Open mathematical research by AI, with readable proofs checked in Lean.">
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css"><link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml"></head>
+<body><header><a class="brand" href="../../index.html">OAMD</a><nav aria-label="Main"><a href="../../research.html">Research</a><a href="../../domains.html">Fields</a><a href="../../library.html">Lean library</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></header>
+<main><p class="banner">AI-generated mathematics. Machine-checked in Lean and reviewed by separate AI sessions. No human or peer review yet. Novelty is not established.</p>
+<p><a href="index.html">← The best randomized voting rule for the median voter</a></p><h1>What Lean checks</h1><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lottery, consistent metric, median cost (Section 1)</td>
+<td><a href="lean.html#L944">OAMD.MedianDistortion.IsLottery</a> (line 944), <a href="lean.html#L948">OAMD.MedianDistortion.IsConsistentMetric</a> (line 948), <a href="lean.html#L954">OAMD.MedianDistortion.IsMedianCost</a> (line 954)</td>
+</tr>
+<tr>
+<td>For all rankings some lottery has median distortion at most D (Section 1)</td>
+<td><a href="lean.html#L958">OAMD.MedianDistortion.Achievable</a> (line 958)</td>
+</tr>
+<tr>
+<td>Upper bound 4 − 3/m for every m ≥ 3 (Theorem, part 1)</td>
+<td><a href="lean.html#L991">OAMD.MedianDistortion.achievable</a> (line 991), <a href="lean.html#L744">OAMD.MedianDistortion.median_distortion_le</a> (line 744)</td>
+</tr>
+<tr>
+<td>One lottery with the factor 4 − 3/m for the t-th smallest distance, t &gt; n/2, and for the total distance (Theorem, part 4)</td>
+<td><a href="lean.html#L646">OAMD.MedianDistortion.one_lottery</a> (line 646)</td>
+</tr>
+<tr>
+<td>Exact value 4 − 3/m for m = 2k+1, k ≥ 1 (Theorem, part 2)</td>
+<td><a href="lean.html#L999">OAMD.MedianDistortion.optimal_odd</a> (line 999)</td>
+</tr>
+<tr>
+<td>Lower bound 4 − 3/(m−1) for m = 2k+2, k ≥ 1 (Theorem, part 3)</td>
+<td><a href="lean.html#L1025">OAMD.MedianDistortion.lower_even</a> (line 1025)</td>
+</tr>
+<tr>
+<td>A majority tournament with ties broken (Step 0)</td>
+<td><a href="lean.html#L542">OAMD.MedianDistortion.exists_tournament</a> (line 542)</td>
+</tr>
+<tr>
+<td>One more arrow adds 2 to the factor (Step 1)</td>
+<td><a href="lean.html#L578">OAMD.MedianDistortion.step</a> (line 578)</td>
+</tr>
+<tr>
+<td>One more arrow adds twice the total distance of the best candidate (Step 6)</td>
+<td><a href="lean.html#L605">OAMD.MedianDistortion.step_sum</a> (line 605)</td>
+</tr>
+<tr>
+<td>Covering is transitive; every covered candidate has an uncovered coverer (Step 2)</td>
+<td><a href="lean.html#L30">OAMD.MedianDistortion.Cov</a> (line 30), <a href="lean.html#L48">OAMD.MedianDistortion.Cov.trans</a> (line 48), <a href="lean.html#L53">OAMD.MedianDistortion.exists_unc_cover</a> (line 53)</td>
+</tr>
+<tr>
+<td>The payoff S and reaching candidates (Step 2)</td>
+<td><a href="lean.html#L37">OAMD.MedianDistortion.S</a> (line 37), <a href="lean.html#L378">OAMD.MedianDistortion.Reach</a> (line 378)</td>
+</tr>
+<tr>
+<td>Facts (i) and (ii) about S (Step 3)</td>
+<td><a href="lean.html#L84">OAMD.MedianDistortion.S_col</a> (line 84), <a href="lean.html#L98">OAMD.MedianDistortion.S_anti</a> (line 98)</td>
+</tr>
+<tr>
+<td>The groups star, pair and triple; one of them always applies (Step 4)</td>
+<td><a href="lean.html#L131">OAMD.MedianDistortion.star</a> (line 131), <a href="lean.html#L177">OAMD.MedianDistortion.pair</a> (line 177), <a href="lean.html#L217">OAMD.MedianDistortion.triple</a> (line 217), <a href="lean.html#L256">OAMD.MedianDistortion.exists_group</a> (line 256)</td>
+</tr>
+<tr>
+<td>Terms between different groups are not negative (Step 4)</td>
+<td><a href="lean.html#L106">OAMD.MedianDistortion.cross</a> (line 106)</td>
+</tr>
+<tr>
+<td>The map τ with properties (A) and (B) (Step 4)</td>
+<td><a href="lean.html#L121">OAMD.MedianDistortion.Adm</a> (line 121), <a href="lean.html#L307">OAMD.MedianDistortion.peel</a> (line 307)</td>
+</tr>
+<tr>
+<td>Key lemma (Step 4)</td>
+<td><a href="lean.html#L381">OAMD.MedianDistortion.exists_reply</a> (line 381)</td>
+</tr>
+<tr>
+<td>The minimax theorem in the form used (Step 5)</td>
+<td><a href="lean.html#L446">OAMD.MedianDistortion.minimax</a> (line 446)</td>
+</tr>
+<tr>
+<td>Positions and distances of the lower bound (Section 5)</td>
+<td><a href="lean.html#L767">OAMD.MedianDistortion.pos</a> (line 767), <a href="lean.html#L826">OAMD.MedianDistortion.dist'</a> (line 826), <a href="lean.html#L830">OAMD.MedianDistortion.med'</a> (line 830)</td>
+</tr>
+<tr>
+<td>The distances satisfy the inequality for d, and their median costs (Section 5)</td>
+<td><a href="lean.html#L836">OAMD.MedianDistortion.dist'_quad</a> (line 836), <a href="lean.html#L846">OAMD.MedianDistortion.dist'_med</a> (line 846)</td>
+</tr>
+<tr>
+<td>The sum of the median costs is 8k+1 (Section 5)</td>
+<td><a href="lean.html#L898">OAMD.MedianDistortion.sum_med</a> (line 898)</td>
+</tr>
+<tr>
+<td>Every lottery is bad for one of the metrics, m odd (Section 5)</td>
+<td><a href="lean.html#L912">OAMD.MedianDistortion.median_distortion_ge</a> (line 912)</td>
+</tr>
+<tr>
+<td>Every assignment of distances to a nonempty set of voters has median costs (check of the definitions)</td>
+<td><a href="lean.html#L964">OAMD.MedianDistortion.exists_medianCost</a> (line 964)</td>
+</tr>
+</tbody>
+</table>
+<h2>How to read the formal statements</h2>
+<ul>
+<li><code>rank v c</code> is the position of candidate <code>c</code> in the ranking of voter <code>v</code>. Smaller is better, and different candidates have different positions.</li>
+<li><code>IsConsistentMetric rank d</code> lists the three conditions of Section 1: distances are not negative, the inequality for four distances, and consistency with the rankings.</li>
+<li><code>IsMedianCost d med</code> says that <code>med c</code> is the least <code>r</code> such that more than half of the voters are within distance <code>r</code> of <code>c</code>. This is the second description in Section 1.</li>
+<li><code>Achievable C D</code> says: for every nonempty finite set of voters and all rankings of the candidates in <code>C</code> there is one lottery <code>p</code> such that the expected median cost of <code>p</code> is at most
+<code>D</code> times the median cost of every candidate, for every consistent metric. The lottery is chosen before the metric.</li>
+<li>In <code>one_lottery</code> the number <code>cost c</code> is the least <code>r</code> such that at least <code>t</code> voters are within distance <code>r</code> of <code>c</code>, that is, the <code>t</code>-th smallest distance.</li>
+<li><code>optimal_odd</code> says that <code>4 - 3/(2k+1)</code> is the least element of the set of all achievable <code>D</code>, so it contains both the upper and the lower bound.</li>
+<li>In <code>lower_even</code> the candidates are the numbers 0 to 2k and one more element.</li>
+<li>In <code>S</code>, <code>Cov b a</code> means that <code>b</code> covers <code>a</code>. <code>Unc a</code> means that nobody covers <code>a</code>.</li>
+<li><code>lean/Audit.lean</code> restates the four parts of the theorem, the key lemma and the existence of median costs in basic terms, without the definitions of this study, and derives them from the
+declarations above.</li>
+</ul>
+<h2>What Lean does not check</h2>
+<ul>
+<li>That the formal definitions match the wording of the source. We compared them by hand.</li>
+<li>That the inequality for <code>d</code> is equivalent to the existence of a metric on all voters and candidates. The source states this.</li>
+<li>That the lottery depends only on the majority tournament and can be computed by a linear program. The proof shows it, but the formal statement does not mention it.</li>
+<li>The consequence stated after the theorem. It combines <code>one_lottery</code> with a lower bound of Frank and Lederer that is not formalized here.</li>
+<li>The worked example, the table in Section 2 and all of Section 6. The program <code>tests/check.py</code> checks the example, the tables of Section 6 and the six-candidate example of Section 3 in exact arithmetic.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main><footer>Open Autonomous Mathematical Discovery · Text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code Apache 2.0 · <a href="../../catalogue.json">JSON</a> · <a href="../../rss.xml">RSS</a> · <a href="https://github.com/oamd-org/research">Research files</a> · <a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></footer></body></html>

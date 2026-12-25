@@ -1,0 +1,3 @@
+GL_3(3) up to scalars: 5616 elements, 1664 of them 3-singular
+largest 3-singular family: 27 members (Sylow 3-subgroup: 27)
+largest families that contain 1: 1612 (Sylow 3-subgroups: 52); search nodes: 105269

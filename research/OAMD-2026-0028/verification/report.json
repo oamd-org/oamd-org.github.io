@@ -1,0 +1,533 @@
+{
+ "id": "OAMD-2026-0028",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "1ba9b5f1d61778162cd06524bf025997fddb7c218440a3c28ef418ee179b63a3",
+  "Audit.lean": "2397ab5fccac4801ee96cd1e0dde98894e3ca2e7cbc9e877cbfc8123972d0bb0"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 45,
+ "checked": 155,
+ "axioms": {
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_3": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_4": [],
+  "OAMD.FrobeniusMonoid.El.b.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.f_s": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.ay.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_3": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_19": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_2": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_19": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_21": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.zeroIdeal_twoSided": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_2": [],
+  "OAMD.FrobeniusMonoid.ideal_of_cube_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_4": [],
+  "OAMD.FrobeniusMonoid.El.zero_eq": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.card_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_13": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_22": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_9": [],
+  "OAMD.FrobeniusMonoid.mem_zeroIdeal_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_12": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_ay": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.eq_4": [],
+  "OAMD.FrobeniusMonoid.El.s.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_3": [],
+  "OAMD.FrobeniusMonoid.El.d.eq_8": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_5": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_def": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_7": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.z.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.d.eq_6": [],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_6": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_9": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.nilpotentNonunits": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.one_eq": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.cyclic_ideal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_25": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.eq_zero_of_d": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_5": [],
+  "OAMD.FrobeniusMonoid.mem_zeroIdeal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_4": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.isFrobenius_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_6": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_8": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.s.inj": [],
+  "OAMD.FrobeniusMonoid.El.d.eq_5": [],
+  "OAMD.FrobeniusMonoid.El.four_nonunits": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_18": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.eq_2": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_12": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_6": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_16": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_20": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_u": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_26": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.form_single_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_y": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_1": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_20": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_26": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.form_single": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.form_mul_single": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d_list": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_16": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.frobenius": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.u.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.isUnit_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_1": [],
+  "OAMD.FrobeniusMonoid.El.y.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.mul_eq": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_24": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_yx": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_23": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.zero_central": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.eq_3": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_15": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_10": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_7": [],
+  "OAMD.FrobeniusMonoid.El.s.injEq": [
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_17": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_2": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_2": [],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_4": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_23": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_5": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_15": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_b": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.sum_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_8": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.form_of_frobenius": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.annihilators": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_9": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_14": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_3": [],
+  "OAMD.FrobeniusMonoid.El.x.inj": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_4": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_3": [],
+  "OAMD.FrobeniusMonoid.form.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_2": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_6": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.eq_7": [],
+  "OAMD.FrobeniusMonoid.El.d.eq_9": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_25": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_9": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_22": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_14": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_x": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_8": [],
+  "OAMD.FrobeniusMonoid.El.unitsHom_bij": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_ite": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.every_group": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_9": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_11": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.a.inj": [],
+  "OAMD.FrobeniusMonoid.El.f_z": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.three_nonunits": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_7": [],
+  "OAMD.FrobeniusMonoid.El.x.injEq": [
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.nonunit_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.match_1.congr_eq_8": [],
+  "OAMD.FrobeniusMonoid.El.pair_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_1": [],
+  "OAMD.FrobeniusMonoid.El.d_mul": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f_a": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_13": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_7": [],
+  "OAMD.FrobeniusMonoid.El.a.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_6": [],
+  "OAMD.FrobeniusMonoid.El.a.injEq": [
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.equiv.eq_1": [],
+  "OAMD.FrobeniusMonoid.El.nondeg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.u.injEq": [
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.match_1.congr_eq_5": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_10": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_24": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_21": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.d.eq_1": [],
+  "OAMD.FrobeniusMonoid.El.mul.eq_18": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.x.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_7": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.not_wellDefined": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.frobenius_of_form": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.yx.sizeOf_spec": [],
+  "OAMD.FrobeniusMonoid.El.f_symm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_5": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.orbits_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.mul.eq_17": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.idem": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.u.inj": [],
+  "OAMD.FrobeniusMonoid.El.equiv.match_3.congr_eq_8": [],
+  "OAMD.FrobeniusMonoid.El.mul.match_1.congr_eq_11": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.FrobeniusMonoid.El.f.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 22.1,
+  "audit": 3.0,
+  "axioms": 4.4,
+  "replay": 738.1
+ }
+}

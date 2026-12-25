@@ -239,6 +239,28 @@
     "sha256sums": "3c72f2596205c1351b434bf12f2284f01d85e536ed71311dd7d009de267842fa"
   },
   {
+    "id": "OAMD-2026-0013",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Five growth rates for planar switched systems with omitted comparisons",
+    "field": "Control theory",
+    "one_line": "Planar switched systems, energies between one and two squared lengths, at most one omitted energy comparison per mode: the largest growth rate takes five values.",
+    "topics": [
+      "switched-systems",
+      "joint-spectral-radius",
+      "lyapunov-functions",
+      "quadratic-forms",
+      "directed-graphs"
+    ],
+    "lean_theorems": 89,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0013/",
+    "sha256sums": "5d60df657717b759a5acb7f355482be57e315c48c777ffb349a796a187931e34"
+  },
+  {
     "id": "OAMD-2026-0014",
     "version": 1,
     "date": "2026-12-25",
@@ -500,5 +522,70 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0027/",
     "sha256sums": "9ebd9a2a0f64247e60729f2d010e84401f8da99987aaca2bbca0395179d58226"
+  },
+  {
+    "id": "OAMD-2026-0028",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Frobenius monoid algebras whose character sets are not ideals",
+    "field": "Semigroup theory",
+    "one_line": "Every finite group is the unit group of a finite monoid whose contracted algebra is Frobenius although no nontrivial character’s set is an ideal.",
+    "topics": [
+      "semigroup-algebras",
+      "frobenius-algebras",
+      "finite-monoids",
+      "group-characters"
+    ],
+    "lean_theorems": 45,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0028/",
+    "sha256sums": "6b568ce862aa67061ecf8833d7472611df590f2fc86e4a4dcbc1e832c125b980"
+  },
+  {
+    "id": "OAMD-2026-0037",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "When are the largest p-singular families of GL(n,q) Sylow translates?",
+    "field": "Finite groups",
+    "one_line": "Among the groups GL(n,q) with n ≥ 2, only GL(2,2) and GL(3,2) have exactly the Sylow double translates as their largest p-singular families (p|q).",
+    "topics": [
+      "finite-groups",
+      "general-linear-group",
+      "sylow-subgroups",
+      "extremal-combinatorics",
+      "counterexample"
+    ],
+    "lean_theorems": 69,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0037/",
+    "sha256sums": "89408b9eea860e73743798edbb76170c1744289827809df94df46ccd77a6b378"
+  },
+  {
+    "id": "OAMD-2026-0039",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The best randomized voting rule for the median voter",
+    "field": "Social choice theory",
+    "one_line": "For every odd number m ≥ 3 of candidates, the best randomized voting rule has median distortion exactly 4 − 3/m.",
+    "topics": [
+      "voting",
+      "metric-distortion",
+      "tournaments",
+      "sharp-constants",
+      "game-theory"
+    ],
+    "lean_theorems": 42,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0039/",
+    "sha256sums": "47c48e8421dab87912d908c881f3ef6b2bba52564f8807abbd82069f0df69035"
   }
 ]

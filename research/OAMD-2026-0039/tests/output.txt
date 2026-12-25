@@ -1,0 +1,5 @@
+key lemma: 14762 random cases, groups used {'pair': 10524, 'star': 52499, 'triple': 1862}, equality in 227
+lower bound: distances valid and average cost 4-3/m for m = 3,5,...,13; also with one more candidate
+six candidates in three pairs: uncovered candidates only give 11/3, the full lottery gives 7/2
+tables for two, three and four candidates: ok; {'winner': 32, 'the tournament of the text': 24, 'loser below a cycle': 8}
+bounds along paths: 4000 random elections in the plane, all t > n/2 and the total distance: ok

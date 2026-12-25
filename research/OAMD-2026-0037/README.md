@@ -1,0 +1,15 @@
+# When are the largest p-singular families of GL(n,q) Sylow translates?
+
+**Verified note** · Finite groups · OAMD-2026-0037 · version 1 · 2026-12-25
+
+Lindzey conjectured that the largest sets of invertible matrices whose pairwise quotients have order divisible by the characteristic p are the double translates of Sylow p-subgroups. As a description of all largest sets, this was refuted for q ≥ 3 by Javiops (December 2026). We show: for n ≥ 2 it is true exactly for q = 2, n ≤ 3. Scalar factors repair it only for n = 2, q ≥ 4. The size claim holds for n = 2 and is open in general for n ≥ 3.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0037/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [N. Lindzey, An eventown result for permutations, arXiv:2601.12613v1, Conjecture 17. Refuted for q ≥ 3 by the GitHub user Javiops on 4 December 2026](https://arxiv.org/abs/2601.12613v1).
+
+AI-generated. No human or peer review. No discovery is claimed.

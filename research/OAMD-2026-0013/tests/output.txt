@@ -1,0 +1,24 @@
+1. Examples, each with two additional unused modes
+loop             worst comparison +0.0e+00  gain of one round 1       rate 1.000000  value 1.000000  min |x_k|^2/R^k 1.000000
+opposite pair    worst comparison +0.0e+00  gain of one round 1       rate 1.000000  value 1.000000  min |x_k|^2/R^k 1.000000
+triangle         worst comparison -2.2e-16  gain of one round 64/125  rate 0.800000  value 0.800000  min |x_k|^2/R^k 1.000000
+two arcs         worst comparison +9.4e-16  gain of one round 81/200  rate 0.739864  value 0.739864  min |x_k|^2/R^k 1.000000
+one arc          worst comparison +4.4e-16  gain of one round 1/2     rate 0.707107  value 0.707107  min |x_k|^2/R^k 1.000000
+nothing omitted  worst comparison +4.4e-16  gain of one round 1/2     rate 0.500000  value 0.500000  min |x_k|^2/R^k 1.000000
+
+2. Search over energies for the largest rate (never above the value)
+loop, n=2                    tried 4441  best found 1.00000  value 1.00000
+opposite pair, n=2           tried 4441  best found 1.00000  value 1.00000
+triangle, n=3                tried 4441  best found 0.79907  value 0.80000
+triangle plus one arc, n=4   tried 4441  best found 0.79736  value 0.80000
+two arcs, n=3                tried 4441  best found 0.73799  value 0.73986
+four-cycle, n=4              tried 4441  best found 0.73947  value 0.73986
+one arc, n=2                 tried 4441  best found 0.70711  value 0.70711
+two arcs into one mode, n=3  tried 4441  best found 0.70711  value 0.70711
+nothing omitted, n=3         tried 4441  best found 0.50000  value 0.50000
+
+3. Polynomial inequality of the return step
+expansion in powers of t agrees at 96 rational points (a 12 x 8 grid, degrees at most 8 and 4)
+smallest value on a grid of 101 x 101 points: 0 at e = 1/3 tau = 0
+
+all checks passed

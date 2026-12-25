@@ -1,0 +1,13 @@
+ok    one member of P replaced by a multiple, GL_2(3): 3 members, p-singular, not a group
+ok    one member of P replaced by a multiple, GL_2(5): 5 members, p-singular, not a group
+ok    one member of P replaced by a multiple, GL_3(3): 27 members, p-singular, not a group
+ok    conjugated half, GL_4(2): 64 members, 2-singular, not a group
+ok    half multiplied by D, GL_3(3): 27 members, p-singular, contains 1 and tD, and no multiple of tD has p-power order
+ok    half multiplied by D, GL_3(5): 125 members, p-singular, contains 1 and tD, and no multiple of tD has p-power order
+ok    GL_2(2): largest size 2, 3 largest families contain 1, all are groups
+ok    GL_3(2): largest size 8, 21 largest families contain 1, all are groups
+ok    GL_2(3): largest size 3; up to scalars 16 largest families contain 1, 4 of them are Sylow subgroups
+ok    GL_2(5): largest size 5; up to scalars 6 largest families contain 1, 6 of them are Sylow subgroups
+ok    GL_2(7): largest size 7; up to scalars 8 largest families contain 1, 8 of them are Sylow subgroups
+ok    GL_2(3): 1024 families of size 3, none of size 4; 64 double translates, 256 rescaled double translates
+ok    worked example: orders of the six quotients [[3, 6], [3, 6], [6, 6]]

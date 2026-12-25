@@ -1,0 +1,42 @@
+{
+  "id": "OAMD-2026-0039",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The best randomized voting rule for the median voter",
+  "field": "Social choice theory",
+  "one_line": "For every odd number m ≥ 3 of candidates, the best randomized voting rule has median distortion exactly 4 − 3/m.",
+  "summary": "Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A December 2026 preprint placed the best guarantee of a randomized rule with m candidates between 4 − 3/m and 4 − 1/m for odd m, and asked to close the gap. Some lottery achieves 4 − 3/m for every m ≥ 3, the exact answer for odd m. For odd m ≤ 9 an earlier computer result implies this. The even case stays open.",
+  "topics": [
+    "voting",
+    "metric-distortion",
+    "tournaments",
+    "sharp-constants",
+    "game-theory"
+  ],
+  "targets": [
+    "OAMD.MedianDistortion.achievable",
+    "OAMD.MedianDistortion.optimal_odd",
+    "OAMD.MedianDistortion.lower_even",
+    "OAMD.MedianDistortion.one_lottery",
+    "OAMD.MedianDistortion.median_distortion_ge",
+    "OAMD.MedianDistortion.exists_reply",
+    "OAMD.MedianDistortion.minimax",
+    "OAMD.MedianDistortion.exists_medianCost"
+  ],
+  "origin": {
+    "text": "Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 8 (Conclusion and Open Problems), last paragraph",
+    "url": "https://arxiv.org/abs/2612.20914v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "28c0028fc6e788a3"
+}
