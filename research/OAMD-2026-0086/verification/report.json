@@ -1,0 +1,253 @@
+{
+ "id": "OAMD-2026-0086",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "a1846927ec7c24c0dacc42dcbab43947249cb7131396f29d7c6351af87edda1b",
+  "Audit.lean": "44773fe643e88b6e8274a2366b75ae1ffd8108adee8d467329f03b4e0ac348df"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 34,
+ "checked": 46,
+ "axioms": {
+  "OAMD.RatioOrder.lasalle": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.common": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.h3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.global_stability_nonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.unique_equilibrium": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.prod_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.converges": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation30": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.P.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.V_G_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.V_G_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation25": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.G_tendsto": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation22": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.hb": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.hB": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.hc": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.den_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.P_cont": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.converges_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.attract": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.stable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation11": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.global_stability": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.hA": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.exists_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation7": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.abs_log_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.hg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.V.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.ha": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.F_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.ratio_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.num_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.contraction": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation27": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.G_cont": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.hC": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.h1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation14": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.L_bounds": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.orbit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.contr": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.equation11_stable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.RatioOrder.Good.h2": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 9.2,
+  "audit": 1.3,
+  "axioms": 4.2,
+  "replay": 257.6
+ }
+}

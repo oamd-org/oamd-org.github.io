@@ -1,0 +1,15 @@
+# Further cases of the Hao–Wang–Zhang conjecture, from n = 60 on: a Davenport bound for Erdős–Burgess constants
+
+**Verified note** · Combinatorial number theory and finite rings · OAMD-2026-0058 · version 1 · 2026-12-25
+
+The Erdős–Burgess constant of a ring is the least length at which every sequence has a nonempty subproduct that is idempotent. Hao, Wang and Zhang conjectured its value modulo n; it was known for squarefree n, for at most two distinct primes, and for twice an odd n of these kinds. We bound it, for every finite commutative ring, by the Davenport constant of a larger group. Known Davenport constants then prove the conjecture for n = 60, 240, 340 and others, including 12q for primes q ≥ 5.
+
+[Read online](https://oamd-org.github.io/research/OAMD-2026-0058/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
+
+- [What Lean checks](theorem_mapping.md) · [how to replay it](verification/README.md) · [AI reviews](verification/reviews.md)
+- [Earlier work and what may be new](novelty_assessment.md)
+- [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
+
+Motivated by: [Hao, Wang and Zhang, On the modular Erdős–Burgess constant, arXiv:1807.07266v1, Conjecture 3.2 (Open J. Discrete Math. 9 (2019)); Kravitz and Sah, J. Number Theory 210 (2020), Conjecture 1.4 and Section 6; G. Wang, arXiv:2002.11489v2, closing Problem](https://arxiv.org/abs/1807.07266).
+
+AI-generated. No human or peer review. No discovery is claimed.

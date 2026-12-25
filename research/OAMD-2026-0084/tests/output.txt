@@ -1,0 +1,12 @@
+1. mean square of the width, 4 random segments in space: integral 11.52796, formula 11.52798
+2. 4500 random systems: smallest ratio of mean square to bound 1.00004
+3. square, n=2, d=2: ratio 1.000000000000
+3. hexagon, n=3, d=2: ratio 1.000000000000
+3. cube, n=3, d=3: ratio 1.000000000000, variance / mean^2 = 0.01033
+3. diagonals of the cube, n=4, d=3: ratio 1.000000000000, variance / mean^2 = 0.00566
+3. diagonals of the icosahedron, n=6, d=3: ratio 1.000000000000, variance / mean^2 = 0.00157
+3. 28 lines, n=28, d=7: ratio 1.000000000000
+4. lengths 1, 1, right angle: mean 1.27324, variance by integration 0.01548, by formula 0.01548
+4. lengths 3/2, 1/2, right angle: mean 1.27324, variance by integration 0.10633, by formula 0.10633
+4. lengths 1, 1, angle 60 degrees: mean 1.27324, variance by integration 0.09686, by formula 0.09686
+4. lengths 2, 0: mean 1.27324, variance by integration 0.37886, by formula 0.37886

@@ -1,0 +1,36 @@
+{
+  "id": "OAMD-2026-0090",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "The Kreiss constant of a 2×2 matrix and its largest transient growth",
+  "field": "Control theory",
+  "one_line": "For stable linear systems with two variables, the largest temporary growth is always less than twice the Kreiss constant, and 2 is the best factor.",
+  "summary": "A stable linear system can grow before it decays. The Kreiss constant estimates the peak without following the solutions. A monograph of November 2026 asks how large the ratio of peak to Kreiss constant can be for 2×2 matrices. The supremum is 2, and it is not attained. If the constant is at most K ≥ 1, the largest possible peak is K + √(K² − 1). Lean checks both statements. The analogous exact constant for powers was already public. A formula for the constant has a written proof only.",
+  "topics": [
+    "kreiss-matrix-theorem",
+    "transient-growth",
+    "matrix-exponential",
+    "resolvent",
+    "non-normal-matrices"
+  ],
+  "targets": [
+    "OAMD.KreissTwo.sharp_kreiss_two",
+    "OAMD.KreissTwo.ratio_two"
+  ],
+  "origin": {
+    "text": "A. Kaupp, The Non-Normal Paradigm: Physics of Collapse, monograph, Zenodo, 25 November 2026, Section 12.7, item 4, and Section 13.8, O12.4",
+    "url": "https://doi.org/10.5281/zenodo.24524962"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "d474b1915de294f8"
+}

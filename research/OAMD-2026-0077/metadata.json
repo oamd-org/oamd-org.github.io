@@ -1,0 +1,42 @@
+{
+  "id": "OAMD-2026-0077",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Voting rules that see only who wins each duel",
+  "field": "Social choice theory",
+  "one_line": "With m ≥ 3 candidates, the best lottery rule seeing only majority duels has median and total distortion exactly 4−3/m unless 4 divides m.",
+  "summary": "Voters rank candidates by hidden distances. A voting rule sees only which of two candidates wins each majority duel, and may use a lottery. How far from the best candidate can its choice be? The best guarantee is the same for the median distance and for the total distance. With m ≥ 3 candidates it is 4−3/m if 4 does not divide m, and smaller if it does. For four candidates it is 29/9. This is a note: large parts were known from earlier work.",
+  "topics": [
+    "voting",
+    "metric-distortion",
+    "tournaments",
+    "majority-relation",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.MajorityOnly.median_iff",
+    "OAMD.MajorityOnly.total_iff",
+    "OAMD.MajorityOnly.median_iff_total",
+    "OAMD.MajorityOnly.achievable",
+    "OAMD.MajorityOnly.optimal_iff",
+    "OAMD.MajorityOnly.optimal_four",
+    "OAMD.MajorityOnly.exists_reply",
+    "OAMD.MajorityOnly.exists_medianCost"
+  ],
+  "origin": {
+    "text": "Frank and Lederer, arXiv:2403.18340v2, Section 3 (Proposition 1, Theorem 1 and Remark 2), and the study OAMD-2026-0065, Section 9",
+    "url": "https://arxiv.org/abs/2403.18340v2"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "d34b4929b16ea5ed"
+}

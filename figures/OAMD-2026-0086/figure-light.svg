@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0086-figure-light" role="img" aria-label="Left, a dotted zigzag of numbers that starts at 1 and 8 and settles around a dashed line at 2. Right, the same numbers as points on nested hexagons that become smaller around a common centre." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="50" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">The values swing around 2</text>
+<text x="500" y="50" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">The hexagon never grows</text>
+<line x1="40" y1="364" x2="430" y2="364" fill="none" stroke="#14181d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M62 408L97 100L132 408L167 373.78L202 309.44L237 388.36L272 365.03L307 344.29L342 376.81L377 363.3L412 355.89" fill="none" stroke="#a9b0b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="62" cy="408" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="97" cy="100" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="132" cy="408" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="167" cy="373.78" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="202" cy="309.44" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="237" cy="388.36" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="272" cy="365.03" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="307" cy="344.29" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="376.81" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="377" cy="363.3" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="412" cy="355.89" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="444" font-size="22" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
+<text x="113" y="108" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">8</text>
+<text x="430" y="398" font-size="22" font-weight="600" text-anchor="end" fill="#14181d" xml:space="preserve">2</text>
+<text x="40" y="508" font-size="20" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">time →</text>
+<path d="M908.85 280L712 83.15L515.15 83.15L515.15 280L712 476.85L908.85 476.85Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M827.15 280L712 164.85L596.85 164.85L596.85 280L712 395.15L827.15 395.15Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M780.5 280L712 211.5L643.5 211.5L643.5 280L712 348.5L780.5 348.5Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M759.68 280L712 232.32L664.32 232.32L664.32 280L712 327.68L759.68 327.68Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M740.69 280L712 251.31L683.31 251.31L683.31 280L712 308.69L740.69 308.69Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M734.35 280L712 257.65L689.65 257.65L689.65 280L712 302.35L734.35 302.35Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M725.64 280L712 266.36L698.36 266.36L698.36 280L712 293.64L725.64 293.64Z" fill="#257de0" stroke="#257de0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M613.57 83.15L908.85 378.43L613.57 296.73L695.27 211.5L780.5 326.02L665.98 281.67L710.33 251.31L740.69 302.35L689.65 278.88L713.12 267.48" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<circle cx="613.57" cy="83.15" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="908.85" cy="378.43" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="613.57" cy="296.73" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695.27" cy="211.5" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="780.5" cy="326.02" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="665.98" cy="281.67" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="710.33" cy="251.31" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="740.69" cy="302.35" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="689.65" cy="278.88" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="713.12" cy="267.48" r="8" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="599.57" y="113.15" font-size="22" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve">start</text>
+<text x="500" y="508" font-size="20" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">one point for each pair of consecutive values</text>
+</svg>

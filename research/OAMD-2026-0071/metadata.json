@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0071",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2",
+  "field": "Extremal combinatorics",
+  "one_line": "In O'Neill and Verstraëte's set-tuple inequality with t ≥ 3, the sum is at most 1/2, not only 1, and six permutations attain 1/2.",
+  "summary": "In 1965 Bollobás proved an inequality for pairs of sets that is now a standard tool. O'Neill and Verstraëte generalised it from pairs to tuples in 2021, with a parameter t. For t = 2 their bound 1 is reached. They asked whether it is always tight. It is not. For every t ≥ 3 the sum is at most 1/2, and it tends to 0 when the number of indices grows. The six permutations of 1, 2, 3 give exactly 1/2 for t = 3. The proof is short.",
+  "topics": [
+    "bollobas-set-pairs",
+    "set-tuples",
+    "extremal-set-theory",
+    "lym-inequality",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.SetTuples.tupleSum_le",
+    "OAMD.SetTuples.tupleSum_le_half",
+    "OAMD.SetTuples.eq_half_only",
+    "OAMD.SetTuples.perms_tuple",
+    "OAMD.SetTuples.perms_sum"
+  ],
+  "origin": {
+    "text": "J. O'Neill and J. Verstraëte, A generalization of the Bollobás set pairs inequality, Electronic Journal of Combinatorics 28(3) (2021), P3.8, first concluding remark (Section 4)",
+    "url": "https://doi.org/10.37236/9627"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "cfdcfe3681446f43"
+}

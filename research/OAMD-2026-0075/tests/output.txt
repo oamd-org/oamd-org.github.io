@@ -1,0 +1,16 @@
+1. Identities, exact, at 500 random rational points
+   five identities hold
+2. Worked example and decimals
+   p = 0.714286 = 5/7, largest quotient 1.327880; Hilbert space 1.272727, maximum norm 1.428571
+   constant 2.09979758
+   largest (1+r) Phi(r,1) on a grid of 1999 radii: 2.09979757
+3. Formula against vectors
+   r = 0.3904, t = 1.0: formula 1.510224, pair of Step 8 1.510224, best of a search 1.508032
+   r = 0.1000, t = 1.0: formula 1.862434, pair of Step 8 1.862434, best of a search 1.818177
+   r = 0.8000, t = 1.0: formula 1.136421, pair of Step 8 1.136421, best of a search 1.133001
+   r = 0.3000, t = 0.6: formula 1.260255, pair of Step 8 1.260255, best of a search 1.256889
+   r = 1.0000, t = 3.0: formula 2.298526, pair of Step 8 2.298526, best of a search 2.291544
+   r = 2.0000, t = 2.5: formula 1.209090, pair of Step 8 1.209090, best of a search 1.206919
+4. Interpolation
+   5000 random cases, no failure
+All checks passed.

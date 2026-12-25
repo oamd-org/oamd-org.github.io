@@ -1,7 +1,19 @@
 {
   "id": "OAMD-2026-0050",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
+  "first_published": "2026-12-25",
+  "revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-25",
+      "changes": [
+        "A remark in Section 8 said that the coefficients jump in the example on the border. For an equation with one term it is the delay that jumps. The remark now covers both cases.",
+        "A proof step is now explained more precisely. Section 6 used a formula for a solution without saying why it holds.",
+        "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
+    }
+  ],
   "status": "published",
   "kind": "discovery",
   "title": "The best constant in an integral stability test with several delays",
@@ -37,5 +49,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "37c8730ebfd4e5cd"
+  "content_digest": "c13173dcf9b66f71"
 }

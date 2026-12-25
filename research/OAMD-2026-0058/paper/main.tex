@@ -1,0 +1,175 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,color}
+\linespread{0.98}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfinfo{/Title (Further cases of the Hao-Wang-Zhang conjecture, from n = 60 on) /Author (OAMD - AI-generated mathematics)}
+\setlength{\textwidth}{158mm}
+\setlength{\textheight}{237mm}
+\setlength{\oddsidemargin}{0mm}
+\setlength{\topmargin}{-10mm}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{14pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\definecolor{ink}{rgb}{0.05,0.28,0.27}
+\makeatletter
+\def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD\hfill FORMAL MATHEMATICS\qquad \thepage}
+\makeatother
+\newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\qedbox}{\rule{0.6em}{0.6em}}
+\newcommand{\Ind}{\operatorname{Ind}}
+
+\begin{document}
+{\LARGE\bfseries Further cases of the Hao--Wang--Zhang conjecture, from $n=60$ on\par}
+{\large\itshape A Davenport bound for Erd\H{o}s--Burgess constants of finite commutative rings\par}
+\medskip\hrule\medskip
+\textbf{Summary.} The Erd\H{o}s--Burgess constant $I(R)$ of a finite ring is the least $\ell$ such that
+every sequence of $\ell$ elements has a nonempty subsequence whose product is idempotent. Hao, Wang
+and Zhang [1] conjectured that $I(\Z/n)=D((\Z/n)^\times)+\Omega(n)-\omega(n)$, where $D$ is the Davenport
+constant. This was known when $n$ is squarefree, has at most two distinct prime factors, or is twice an odd number of these kinds [1,2]. We show
+that for every finite commutative ring $I(R)\le D\big(U(R)\oplus\bigoplus_M C_{\Ind M}\big)$. With
+Olson's theorem this proves the conjecture for $n=60,240,340,\dots$; with classical Davenport values it
+also gives $n=4qr$ for distinct odd primes $q,r$ with $\gcd(q-1,r-1)=2$, which includes $n=12q$ for every prime $q\ge5$. The upper bound and Wang's lower
+bound [3] are checked in Lean~4, stated for sequences of a given length rather than with $I$ and $D$ as numbers. Olson's theorem and the Davenport values are cited, not checked in Lean, so the cases of the conjecture are proved on paper only.
+
+AI-generated mathematics. No human has reviewed this text. Novelty is not established: we found no
+earlier proof of these cases.
+
+\topic{1. The question}
+For a finite abelian group $G$, the Davenport constant $D(G)$ is the least $\ell$ such that every
+sequence of $\ell$ elements of $G$ has a nonempty subsequence with product $1$. Write $\Omega(n)$ and
+$\omega(n)$ for the number of prime factors of $n$ with and without multiplicity. Hao, Wang and Zhang
+stated [1, Conjecture 3.2]: \emph{``Let $n > 1$ be an integer, and let $R = \Z_n$ be the ring of
+integers modulo $n$. Then $I(S_R) = D(R^\times) + \Omega(n) - \omega(n)$.''} They proved $\ge$ for every
+$n$, and equality for prime powers and squarefree $n$. Kravitz and Sah [2] proved the conjecture when $n$ has
+at most two distinct prime factors, and $I(\Z/2m)=I(\Z/m)$ for odd $m$. For $n=sp^k$ with $s>1$ squarefree and $p$ a prime not dividing $s$, their Theorem 1.5 gives an upper bound that is $\varphi(s)-1$ more than the conjectured value; all the new cases below have this form. In their Section~6 they wrote that
+the general conjecture ``is still open and seems quite difficult'', and named the case of three distinct
+prime factors as approachable. For a finite commutative ring $R$ with unit group $U(R)$, Wang [3] proved
+$I(R)\ge D(U(R))+\sum_M(\Ind M-1)$. Here $M$ runs over the maximal ideals and $\Ind M$ is the least
+$k\ge0$ with $M^k=M^{k+1}$. Equality holds when $R$ is local or every index is $1$ [3, Theorem 1.1]. Wang asked when it holds in general [3, final Problem].
+
+\topic{2. Results}
+Let $R$ be a finite commutative ring with maximal ideals $M_1,\dots,M_r$ and $k_i=\Ind M_i\ge1$. Let
+$C_k$ be cyclic of order $k$, so that $C_1$ is trivial.
+
+\textbf{Theorem A.} $I(R)\le D\big(U(R)\oplus C_{k_1}\oplus\dots\oplus C_{k_r}\big)$. For
+$n=\prod_pp^{e_p}$ this gives $I(\Z/n)\le D\big((\Z/n)^\times\oplus\bigoplus_{p\mid n}C_{e_p}\big)$.
+
+\textbf{Corollary B.} If $D\big(U(R)\oplus\bigoplus_iC_{k_i}\big)=D(U(R))+\sum_i(k_i-1)$, then
+$I(R)=D(U(R))+\sum_i(k_i-1)$.
+
+\textbf{Corollary C.} If $U(R)$ is a $2$-group and each $k_i$ is $1$ or a power of $2$, then
+$I(R)=D(U(R))+\sum_i(k_i-1)$.
+
+\textbf{Corollary D.} The conjecture of [1] holds for:
+(1) $n=2^am$ with $a\in\{0,1,2,4,8,\dots\}$ and $m$ a product of distinct Fermat primes. This is new
+exactly when $a\ge2$ and $m$ has at least two prime factors; the smallest new case is $n=60$.
+(2) $n=4qr$ for distinct odd primes $q,r$ with $\gcd(q-1,r-1)=2$, including $n=12q$ for every prime
+$q\ge5$. The smallest case is $n=60$, which is also in (1); the smallest case not in (1) is $n=84$.
+(3) $n=q^2rs$ and $2q^2rs$ for distinct odd primes such that $q(q-1)$, $r-1$, $s-1$ have pairwise
+greatest common divisor $2$. The smallest case is $n=495$.
+Items (2) and (3) rest on the classical value $D(C_2^3\oplus C_L)=L+3$ for even $L$, which we did not
+prove again; it is stated in [8, p.~2] and follows from [5, Remark 2.1.1(c),(d)]. Item (3) has not been tested by computation.
+
+Below $1000$, Corollary D covers $42$ of the $115$ values of $n$ that earlier results left open.
+Exhaustive computer searches give $I(\Z/60)=7$ and $I(\Z/84)=9$, as predicted.
+
+\topic{3. Example: $n=60$}
+Here $\Z/60\cong\Z/4\times\Z/3\times\Z/5$ and $U\cong C_2\times C_2\times C_4$, so $D(U)=6$ and the
+conjecture predicts $7$. Five units with no subproduct $1$, together with $46\equiv(2,1,1)$, have no
+idempotent subproduct, because a subproduct containing $46$ is $\equiv2\pmod 4$. Conversely, map $x$
+to its unit part (replace each non-unit coordinate by $1$) and to a counter in $C_2$ recording whether
+$x$ is even. The target $C_2^3\oplus C_4$ is a $2$-group with $D=7$ by Olson's theorem. Among any $7$
+elements, some nonempty subsequence has lifts multiplying to the identity. Its product is then $0$ or
+$1$ in each coordinate: modulo $4$ it has either no even factor or at least two, and modulo $3$ and $5$
+each non-unit is $0$. So the product is idempotent, and $I(\Z/60)=7$.
+
+\topic{4. Proofs}
+\emph{Facts.} (F1) $R\cong R_1\times\dots\times R_r$ with $(R_i,m_i)$ local, and
+$\Ind M_i=\Ind m_i$ [4, Thm 8.7]. (F2) In $R_i$ the non-units form $m_i$, which is
+nilpotent. So $m_i^{k_i}=0\ne m_i^{k_i-1}$: any $k_i$ non-units multiply to $0$,
+and some $k_i-1$ have nonzero product. (F3) Elements with all coordinates in $\{0,1\}$ are idempotent,
+and a local ring has no idempotents except $0$ and $1$.
+
+\emph{Proof of Theorem A.} Let $\tilde G=\prod_iU(R_i)\times\prod_i\Z/k_i$. Map $x$ to
+$\varphi(x)=(u,c)$, where $u_i=x_i$ if $x_i$ is a unit and $u_i=1$ otherwise, and $c_i=1$ if $x_i$ is a
+non-unit and $c_i=0$ otherwise. Given $D(\tilde G)$ elements of $R$, choose a nonempty $J$ with
+$\prod_J\varphi(x^{(j)})$ trivial. Fix $i$ and let $N_i$ be the set of $j\in J$ with $x^{(j)}_i$ a
+non-unit, so $k_i\mid|N_i|$. If $N_i=\emptyset$, the $i$-th coordinate of $\prod_Jx^{(j)}$ equals the
+product of unit parts, which is $1$. Otherwise $|N_i|\ge k_i$ and the coordinate is $0$ by (F2). By (F3)
+the product is idempotent. For $\Z/n$ use the Chinese remainder theorem. $\qedbox$
+
+\emph{Lower bound} [3, Thm 1.1]. Take $D(U(R))-1$ units with no nonempty subproduct $1$. For each $i$
+add $k_i-1$ non-units of $R_i$ with nonzero product, each placed in coordinate $i$ with $1$ elsewhere.
+A nonempty subproduct containing an added element has a nonzero non-unit coordinate, so it is not
+idempotent by (F3). A subproduct of units only is a unit other than $1$. $\qedbox$
+
+\emph{Corollary B} combines the two bounds. \emph{Corollary C:} $\tilde G$ is then a $2$-group, and
+Olson's theorem [6] gives $D(\tilde G)=D(U(R))+\sum(k_i-1)$.
+
+\emph{Corollary D.} (1) $U(\Z/n)$ is a $2$-group exactly when $n=2^am$ with $m$ a product of distinct
+Fermat primes; the indices are $e_2=a$ and $1$. Apply Corollary C. The cases $a\le1$ or $\omega(m)\le1$
+were known.
+(2) For $n=4qr$, $U=C_2\oplus C_{q-1}\oplus C_{r-1}\cong C_2^2\oplus C_L$ with
+$L=\operatorname{lcm}(q-1,r-1)$, since $\gcd(q-1,r-1)=2$. The prime $2$ has index $2$, so
+$\tilde G\cong C_2^3\oplus C_L$, and $D(\tilde G)=L+3$ by [8, p.~2 and p.~28]. This also follows from [5]. If $4\mid L$, then $D(\tilde G)=L+3$ by [5, Remark 2.1.1(c)] with
+$G_1=C_2^3$ and $2^{v_2(L)}\ge4=D^*(G_1)$, where $D^*(C_{n_1}\oplus\dots\oplus C_{n_s})=1+\sum_j(n_j-1)$ for $n_1\mid\dots\mid n_s$. If $L\equiv2\pmod4$, this is [5, Remark 2.1.1(d)]. Theorem A
+gives $I\le L+3$. Since $L+2=D^*(U)\le D(U)\le D(\tilde G)-1=L+2$, this is $D(U)+1$, the conjectured value.
+(3) The orders $q(q-1)$, $r-1$, $s-1$ have pairwise coprime odd parts, and at most one is divisible by
+$4$. So $U\cong C_2^2\oplus C_L$ with $L$ their least common multiple. The prime $q$ has index $2$, so
+$\tilde G\cong C_2^3\oplus C_L$ and (2) applies. For $2q^2rs$ use [2, Thm 1.6]. $\qedbox$
+
+\topic{5. Lean}
+{\raggedright
+The Lean~4 file proves Theorem A for every finite commutative ring (\texttt{EBLift.ring\_hasIdemSub\_ind}),
+with $\Ind$ defined as in [3]. It also proves Wang's lower-bound construction
+(\texttt{EBLift.exists\_free\_seq}) and Corollary B (\texttt{EBLift.corollaryB}), and Theorem A for
+$\Z/n$ in product form (\texttt{EBLift.zmod\_hasIdemSub}). The statements speak of sequences of a
+given length rather than of the numbers $I$ and $D$. Lean does not use (F1). Its unit part of $x$ is
+$xe+1-e$, where $e$ is an idempotent power of $x$, and it shows that an element of every
+$M^{\Ind M}$ is $0$. Lean does not check Olson's theorem, the values from [5] and [8], the structure of
+$U(\Z/n)$, the identity $\sum_M(\Ind M-1)=\Omega(n)-\omega(n)$, the example for $n=60$, the counts of new $n$, or the computer values. So Corollaries C and D are proved on paper only: they apply the Lean-checked results to these unchecked inputs.\par}
+
+\topic{6. Credit and limits}
+The lower bound is due to [1] for $\Z/n$ and to [3] in general. The values of $D$ are from [6], [8] and the
+sources quoted in [5]; we did not open [4] and [6]. The unit part is already in [1, proof of Theorem 1.1, Case 2] and
+[2, Lemma 2.3]. Wang [9, Theorem 3.6, Corollary 3.9] has a similar bound, with equality for a similar reason, for
+products of cyclic semigroups, and [10, Conjecture 3.8] is a weighted conjecture that contains the one of [1].
+What we add is the counter and the upper bound of Theorem A. We found
+it in none of the papers we read [1--3,7,9,10], nor in web, GitHub or Zenodo searches. An expert would find the
+idea short. The method gives equality only when the Davenport constant of $\tilde G$ is additive. For
+$n=8$, for instance, $\tilde G\cong C_2\oplus C_6$ and Theorem A gives only $I\le7$, while
+$I(\Z/8)=5$. The general conjecture, including the full case of three distinct primes, remains open.
+
+\topic{References}
+\footnotesize\setlength{\parskip}{2pt}
+[1] J. Hao, H. Wang and L. Zhang. \emph{On the modular Erd\H{o}s--Burgess constant}. Open J. Discrete
+Math.\ 9 (2019), 11--16. arXiv:1807.07266v1, Conjecture 3.2.
+
+[2] N. Kravitz and A. Sah. \emph{A stronger connection between the Erd\H{o}s--Burgess and Davenport
+constants}. J. Number Theory 210 (2020), 373--388. arXiv:1808.06031, Conjecture 1.4, Theorems 1.5 and 1.6, Lemma 2.3, Section 6.
+
+[3] G. Wang. \emph{Lower bound for the Erd\H{o}s--Burgess constant of finite commutative rings}.
+AIMS Math.\ 5 (2020), 4424--4431. Read as arXiv:2002.11489v2, Theorem 1.1 and final Problem.
+
+[4] M. F. Atiyah and I. G. Macdonald. \emph{Introduction to Commutative Algebra}. Addison-Wesley, 1969.
+
+[5] M. Zakarczemny. \emph{On the zero-sum constant, the Davenport constant and their analogues}.
+arXiv:1905.07648 (2019), Remark 2.1.1.
+
+[6] J. E. Olson. \emph{A combinatorial problem on finite Abelian groups, I}. J. Number Theory 1 (1969), 8--10.
+
+[7] C. Deng. \emph{Davenport constant for commutative rings}. J. Number Theory 172 (2017), 321--342.
+arXiv:1602.03445.
+
+[8] F. Chen and S. Savchev. \emph{Long minimal zero-sum sequences in the groups $C_2^{r-1}\oplus C_{2k}$}. Integers 14 (2014), \#A23.
+
+[9] G. Wang. \emph{Erd\H{o}s--Burgess constant of commutative semigroups}. Comm.\ Algebra 50 (2022), 3794--3802. Read as arXiv:1802.08791v8.
+
+[10] G. Wang. \emph{Weighted Erd\H{o}s--Burgess and Davenport constant in commutative rings}. arXiv:2202.11887 (2022).
+
+AI-generated research. No human or peer review. Lean checks the formal statements named in Section 5.
+\end{document}

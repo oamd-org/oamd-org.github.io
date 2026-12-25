@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "One distance that settles several conjectures on rational recurrences"
+abstract: "In 2008 Amleh, Camouzis and Ladas studied recurrences in which each new number is a fraction built from the last two. They conjectured for many of them that all solutions settle down to a limit. We give an order condition on the coefficients under which a simple logarithmic distance between any two positive solutions never grows. It proves three of the conjectures for all parameters, with no earlier proof found, and gives a new short proof of two others that a 2016 paper apparently settled."
+version: "OAMD-2026-0086-v1"
+date-released: "2026-12-25"
+keywords:
+  - "difference-equations"
+  - "rational-recurrences"
+  - "global-stability"
+  - "contraction"
+  - "open-conjectures"
+url: "https://oamd-org.github.io/research/OAMD-2026-0086/"

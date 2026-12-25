@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The set-tuple inequality of O&#x27;Neill and Verstraëte is not tight beyond t = 2 · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The set-tuple inequality of O&#x27;Neill and Verstraëte is not tight beyond t = 2”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0071/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: The set-tuple inequality of O&#x27;Neill and Verstraëte is not tight beyond t = 2"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The set-tuple inequality of O&#x27;Neill and Verstraëte is not tight beyond t = 2”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0071/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0071/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: The set-tuple inequality of O&#x27;Neill and Verstraëte is not tight beyond t = 2"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0071</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">Can a 2021 limit on sets be reached?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bollobás (k,t)-tuple of size m (Section 1)</td>
+<td><a href="lean.html#L394">OAMD.SetTuples.IsBollobasTuple</a> (line 394)</td>
+</tr>
+<tr>
+<td>The sets A_{j,i}(φ), the blocks D_j, the reciprocal multinomial coefficient, the sum Σ (Section 1)</td>
+<td><a href="lean.html#L398">OAMD.SetTuples.merged</a> (line 398), <a href="lean.html#L172">OAMD.SetTuples.block</a> (line 172), <a href="lean.html#L176">OAMD.SetTuples.invMultinomial</a> (line 176), <a href="lean.html#L179">OAMD.SetTuples.weight</a> (line 179), <a href="lean.html#L404">OAMD.SetTuples.tupleSum</a> (line 404)</td>
+</tr>
+<tr>
+<td><strong>Theorem A</strong>, first inequality in (2)</td>
+<td><a href="lean.html#L662">OAMD.SetTuples.tupleSum_le</a> (line 662)</td>
+</tr>
+<tr>
+<td><strong>Theorem A</strong>, the bound 1/2</td>
+<td><a href="lean.html#L690">OAMD.SetTuples.tupleSum_le_half</a> (line 690)</td>
+</tr>
+<tr>
+<td>Σ &lt; 1/2 for m ≥ 4</td>
+<td><a href="lean.html#L699">OAMD.SetTuples.tupleSum_lt_half</a> (line 699)</td>
+</tr>
+<tr>
+<td><strong>Theorem B</strong>, part: Σ = 1/2 forces t = m = 3</td>
+<td><a href="lean.html#L708">OAMD.SetTuples.eq_half_only</a> (line 708)</td>
+</tr>
+<tr>
+<td><strong>Theorem B</strong>, part: the six permutations form a Bollobás (3,3)-tuple with Σ = 1/2 (Section 3)</td>
+<td><a href="lean.html#L724">OAMD.SetTuples.perms_tuple</a> (line 724), <a href="lean.html#L726">OAMD.SetTuples.perms_sum</a> (line 726)</td>
+</tr>
+<tr>
+<td>Theorem A restated without the definitions of this study</td>
+<td><a href="audit.html#L10">audit_bound</a> (line 10)</td>
+</tr>
+<tr>
+<td>m/((m−1)²+2) ≤ 1/2 for m ≥ 3</td>
+<td><a href="audit.html#L46">audit_half</a> (line 46)</td>
+</tr>
+<tr>
+<td>There is a Bollobás (3,3)-tuple on six points with Σ = 1/2, restated without the definitions of this study</td>
+<td><a href="audit.html#L52">audit_example</a> (line 52)</td>
+</tr>
+<tr>
+<td>LYM inequality and Sperner’s bound (start of Section 4)</td>
+<td><a href="lean.html#L37">OAMD.SetTuples.lym</a> (line 37), <a href="lean.html#L118">OAMD.SetTuples.sperner</a> (line 118)</td>
+</tr>
+<tr>
+<td>Step 0, facts (i) and (ii)</td>
+<td><a href="lean.html#L422">OAMD.SetTuples.not_mem_of_ne</a> (line 422), <a href="lean.html#L408">OAMD.SetTuples.extend_inj</a> (line 408), <a href="lean.html#L440">OAMD.SetTuples.full_disjoint</a> (line 440)</td>
+</tr>
+<tr>
+<td>Step 1, the product of binomial coefficients and estimate (3)</td>
+<td><a href="lean.html#L200">OAMD.SetTuples.invMultinomial_succ</a> (line 200), <a href="lean.html#L187">OAMD.SetTuples.block_succ</a> (line 187), <a href="lean.html#L218">OAMD.SetTuples.card_le_blocks</a> (line 218), <a href="lean.html#L233">OAMD.SetTuples.weight_succ_le</a> (line 233)</td>
+</tr>
+<tr>
+<td>Step 2, the antichains and the repeated use of LYM</td>
+<td><a href="lean.html#L455">OAMD.SetTuples.chain_full</a> (line 455), <a href="lean.html#L290">OAMD.SetTuples.iterated_lym</a> (line 290)</td>
+</tr>
+<tr>
+<td>Step 3, the antichain in P and estimate (5)</td>
+<td><a href="lean.html#L537">OAMD.SetTuples.separates_first</a> (line 537), <a href="lean.html#L139">OAMD.SetTuples.central</a> (line 139), <a href="lean.html#L156">OAMD.SetTuples.two_sided</a> (line 156)</td>
+</tr>
+<tr>
+<td>Conclusion for k = t</td>
+<td><a href="lean.html#L564">OAMD.SetTuples.tupleSum_bound</a> (line 564)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>The number <code>t</code> is written <code>n + 2</code> with <code>1 ≤ n</code>, so <code>t ≥ 3</code>. The hypothesis <code>n + 2 ≤ m</code> is <code>m ≥ t</code>. The map <code>φ</code> is assumed to be surjective, as in the source. Then <code>k ≥ t</code> follows.</li>
+<li>Indices start at 0. The indices <code>0, …, t - 1</code> stand for <code>1, …, t</code> in the paper.</li>
+<li>The ground set is a finite type. The source works with finite sets, so this is no restriction.</li>
+<li>“At least <code>t</code> of the indices are distinct” is written as: the set of values of the sequence has at least <code>t</code> elements.</li>
+<li>A sequence <code>σ</code> is an injective map <code>s</code> on <code>t - 1</code> places. <code>Fin.snoc s (s 0)</code> adds <code>σ(1)</code> again as the last entry.</li>
+<li>A point is in the <code>j</code>-th block when it lies in the <code>j</code>-th set and in no earlier set <code>A_{h,σ(h)}(φ)</code>. The source subtracts the earlier blocks instead of the earlier sets. Both have the same union, so the blocks are the same.</li>
+<li>The reciprocal of the multinomial coefficient is written with factorials, as a rational number. The blocks are disjoint, so the sum of their sizes is the size of their union, as in the source.</li>
+<li>The two proofs about the six permutations are finite computations that the Lean kernel carries out (<code>decide +kernel</code>). They use no extra axiom.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>The rest of Theorem B</strong>: that k = 3 when Σ = 1/2, and that the six permutations are the only example with this value. This has a <strong>written proof only</strong> (Section 5).</li>
+<li>The values 13/30, 2/35035 and 1/1401400 in Section 3. The program <code>tests/check.<wbr>py</code> computes them with exact fractions.</li>
+<li>The short argument at the end of Section 4 that equality fails. Its conclusion Σ &lt; 1 also follows from Theorem A, which Lean checks.</li>
+<li>That (5) is strict for m ≥ 4, the maximum for k = t = m (both in Section 8), and that Σ tends to 0. These follow from the written text in a few lines.</li>
+<li>That the formal definitions match the wording of the source. AI systems compared them with the source. No human has.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

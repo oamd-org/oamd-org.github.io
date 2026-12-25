@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0075",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces",
+  "field": "Functional analysis",
+  "one_line": "The circular Dunkl–Williams constant is the same, about 2.0998, for the ℓ₁-sum of any two nonzero complex Hilbert spaces.",
+  "summary": "In a complex normed space, take a circle whose centre has length 1 and let its radius grow from r to t. By what factor can its farthest distance from the origin grow? For the ℓ₁-sum of two nonzero complex Hilbert spaces we give the exact largest factor for all 0 < r < t. It does not depend on the two spaces. So the circular Dunkl–Williams constant of Li, Zhao and Li is the same for all of them, about 2.0998. For three nonzero summands it is larger.",
+  "topics": [
+    "banach-spaces",
+    "hilbert-spaces",
+    "geometric-constants",
+    "norm-inequalities",
+    "sharp-constants"
+  ],
+  "targets": [
+    "OAMD.TwoRadii.exists_unique_p",
+    "OAMD.TwoRadii.two_radii",
+    "OAMD.TwoRadii.one_and_r",
+    "OAMD.TwoRadii.dwc_sum",
+    "OAMD.TwoRadii.dwc_sum_eq",
+    "OAMD.TwoRadii.circMax_attained"
+  ],
+  "origin": {
+    "text": "A follow-up to the companion study OAMD-2026-0017. The constant is from Li, Zhao and Li, arXiv:2612.38658v1, formula (1)",
+    "url": "https://arxiv.org/abs/2612.38658v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "630b4f8bd56e6f0f"
+}

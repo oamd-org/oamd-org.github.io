@@ -372,7 +372,7 @@
   },
   {
     "id": "OAMD-2026-0021",
-    "version": 2,
+    "version": 3,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -390,7 +390,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0021/",
-    "sha256sums": "0a883cdf138bdd395622b33c841616c2ac3aabb380c4324e2d6d806608fc4c16"
+    "sha256sums": "e3ad38e5814573f9a6ecc0a9dafb8f2609bb77f70bb76aad2dab5b992174c05d"
   },
   {
     "id": "OAMD-2026-0022",
@@ -901,7 +901,7 @@
   },
   {
     "id": "OAMD-2026-0050",
-    "version": 1,
+    "version": 2,
     "date": "2026-12-25",
     "status": "published",
     "kind": "discovery",
@@ -919,7 +919,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0050/",
-    "sha256sums": "a5c771130440d20e22c38338cebce89e1139b3119dbbac785ed0710591ef1254"
+    "sha256sums": "0b018db914d2ba0856128c92a98b578650943a89ee6869f0877a1ee2e28a92b3"
   },
   {
     "id": "OAMD-2026-0052",
@@ -1030,6 +1030,28 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0056/",
     "sha256sums": "b5dcf1dd61439971465e556f432cd8712a90b2fa56da2987d288c14fe8419ccf"
+  },
+  {
+    "id": "OAMD-2026-0058",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Further cases of the Hao–Wang–Zhang conjecture, from n = 60 on: a Davenport bound for Erdős–Burgess constants",
+    "field": "Combinatorial number theory and finite rings",
+    "one_line": "Bounding Erdős–Burgess constants of finite commutative rings by Davenport constants proves the Hao–Wang–Zhang conjecture for n = 60, 84 and 12q, q ≥ 5 prime.",
+    "topics": [
+      "erdos-burgess-constant",
+      "davenport-constant",
+      "zero-sum-theory",
+      "finite-rings",
+      "idempotents"
+    ],
+    "lean_theorems": 26,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0058/",
+    "sha256sums": "8bcafcf203b5f436839cd545dd5b2beec4064fff3f7a853438fdf9a915404690"
   },
   {
     "id": "OAMD-2026-0059",
@@ -1251,6 +1273,228 @@
     "sha256sums": "c1d497f1a399b5eba390502181a1bb97464da6b63008722e91a530399be5ea9d"
   },
   {
+    "id": "OAMD-2026-0071",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The set-tuple inequality of O'Neill and Verstraëte is not tight beyond t = 2",
+    "field": "Extremal combinatorics",
+    "one_line": "In O'Neill and Verstraëte's set-tuple inequality with t ≥ 3, the sum is at most 1/2, not only 1, and six permutations attain 1/2.",
+    "topics": [
+      "bollobas-set-pairs",
+      "set-tuples",
+      "extremal-set-theory",
+      "lym-inequality",
+      "sharp-constants"
+    ],
+    "lean_theorems": 26,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0071/",
+    "sha256sums": "685d793a5e91747170a14cd8a8691e152921afef6fca4f193589c0e4bf270b2c"
+  },
+  {
+    "id": "OAMD-2026-0072",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Circular means of any exponent in the complex ℓₚ plane",
+    "field": "Functional analysis",
+    "one_line": "On the complex ℓₚ plane with ‖x‖²+‖y‖² fixed, one of two explicit pairs gives the largest (p≥2) or smallest (p≤2) mean of ‖x+eⁱᵗy‖^q, q>0.",
+    "topics": [
+      "banach-spaces",
+      "geometric-constants",
+      "norm-inequalities",
+      "functional-analysis",
+      "sharp-constants"
+    ],
+    "lean_theorems": 54,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0072/",
+    "sha256sums": "d27390df9e2e55d909560d34a2fdcbe5d4359cb783b9ab282c0f9d815dd306ea"
+  },
+  {
+    "id": "OAMD-2026-0075",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces",
+    "field": "Functional analysis",
+    "one_line": "The circular Dunkl–Williams constant is the same, about 2.0998, for the ℓ₁-sum of any two nonzero complex Hilbert spaces.",
+    "topics": [
+      "banach-spaces",
+      "hilbert-spaces",
+      "geometric-constants",
+      "norm-inequalities",
+      "sharp-constants"
+    ],
+    "lean_theorems": 38,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0075/",
+    "sha256sums": "e59865b54f3e9bdfb070c2ffce98d523ae08711ed3a47fb926e53b5d93893fca"
+  },
+  {
+    "id": "OAMD-2026-0077",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Voting rules that see only who wins each duel",
+    "field": "Social choice theory",
+    "one_line": "With m ≥ 3 candidates, the best lottery rule seeing only majority duels has median and total distortion exactly 4−3/m unless 4 divides m.",
+    "topics": [
+      "voting",
+      "metric-distortion",
+      "tournaments",
+      "majority-relation",
+      "sharp-constants"
+    ],
+    "lean_theorems": 121,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0077/",
+    "sha256sums": "bd233097f70fb3486942668945b2bb194a84955148519ddc1fa2001946be4eb7"
+  },
+  {
+    "id": "OAMD-2026-0078",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "An old answer to a question about bisectors in normed planes",
+    "field": "Geometry of normed spaces",
+    "one_line": "Every normed plane has bisector constant c_B at least 1/2, with equality exactly for parallelogram unit circles; the bound already follows from James (1945).",
+    "topics": [
+      "normed-planes",
+      "isosceles-orthogonality",
+      "bisectors",
+      "geometric-constants",
+      "sharp-inequalities"
+    ],
+    "lean_theorems": 29,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0078/",
+    "sha256sums": "fc7ca123ab54832b1d2eb316a5d0a89a79feced33e4d9282a8f2ea650aa46561"
+  },
+  {
+    "id": "OAMD-2026-0079",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "The exact worst-case regret of follow the leader",
+    "field": "Online learning",
+    "one_line": "Over all convex sets of diameter D and convex M-Lipschitz losses, follow the leader's largest n-round regret is MD times a sum of simplex heights.",
+    "topics": [
+      "online-learning",
+      "regret",
+      "follow-the-leader",
+      "worst-case-analysis",
+      "convex-optimisation",
+      "regular-simplex"
+    ],
+    "lean_theorems": 20,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0079/",
+    "sha256sums": "dc0ca834621cbb00ff3644a2728bb877b2ce90d01b9c5d01bdea8215d7985797"
+  },
+  {
+    "id": "OAMD-2026-0080",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "Weak Hardy quasi-arithmetic means are Hardy means near zero",
+    "field": "Real analysis",
+    "one_line": "We prove a 2020 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
+    "topics": [
+      "means",
+      "hardy-inequality",
+      "quasi-arithmetic-means",
+      "sequences",
+      "inequalities"
+    ],
+    "lean_theorems": 19,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0080/",
+    "sha256sums": "3f99b660a1eab6d02e0b2d365be760ac472d75bea59b3aaa8a415bb03f3be682"
+  },
+  {
+    "id": "OAMD-2026-0082",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Hermitian Toeplitz determinants of convex functions, for matrices of every size",
+    "field": "Complex analysis",
+    "one_line": "A 2020 conjecture that certain determinants for convex functions lie between 0 and 1 holds for every size, as a quick consequence of known theorems.",
+    "topics": [
+      "geometric-function-theory",
+      "convex-functions",
+      "starlike-functions",
+      "toeplitz-determinants",
+      "sharp-constants"
+    ],
+    "lean_theorems": 35,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0082/",
+    "sha256sums": "3cd59672f7e35bd6e53f079598f5a2ff525ac80a2faddbf46177b5dd111f41e4"
+  },
+  {
+    "id": "OAMD-2026-0083",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "When can the entropy of a sum exceed the entropy of a difference?",
+    "field": "Information theory",
+    "one_line": "In every abelian group, except when all elements are their own inverses or there are exactly three, i.i.d. sums can have more entropy than differences.",
+    "topics": [
+      "entropy",
+      "information-theory",
+      "sumsets",
+      "abelian-groups",
+      "sums-and-differences"
+    ],
+    "lean_theorems": 39,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0083/",
+    "sha256sums": "48fd47a9902f4bd21c6044883f9fa29b4d92964db37f40b96166eefa718ad05f"
+  },
+  {
+    "id": "OAMD-2026-0084",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "Linhart's conjecture on the variance of the width of zonotopes",
+    "field": "Convex geometry",
+    "one_line": "Among zonotopes from n segments with equal mean width, regular ones vary least in width, as Linhart conjectured in 1988; a 2024 theorem implies it.",
+    "topics": [
+      "zonotopes",
+      "width",
+      "convex-geometry",
+      "energy-minimization",
+      "equiangular-lines",
+      "tight-frames"
+    ],
+    "lean_theorems": 43,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0084/",
+    "sha256sums": "b5b59553f2fe06751403a69eb10e58b82656cee1e1289be3a1d39dcd944e84b0"
+  },
+  {
     "id": "OAMD-2026-0085",
     "version": 1,
     "date": "2026-12-25",
@@ -1271,5 +1515,49 @@
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0085/",
     "sha256sums": "e3d5f2fa54c22281e5a622f748b6fe1271133bd714575ee6050b1a02863befdb"
+  },
+  {
+    "id": "OAMD-2026-0086",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "discovery",
+    "title": "One distance that settles several conjectures on rational recurrences",
+    "field": "Difference equations",
+    "one_line": "Three convergence conjectures from 2008 on rational recurrences are true: for these equations, one distance between any two positive solutions never grows.",
+    "topics": [
+      "difference-equations",
+      "rational-recurrences",
+      "global-stability",
+      "contraction",
+      "open-conjectures"
+    ],
+    "lean_theorems": 34,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0086/",
+    "sha256sums": "96546a34cd0172af535f5aed13d22883dc2a2bee10aa22d7e4d66118776572e6"
+  },
+  {
+    "id": "OAMD-2026-0090",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "The Kreiss constant of a 2×2 matrix and its largest transient growth",
+    "field": "Control theory",
+    "one_line": "For stable linear systems with two variables, the largest temporary growth is always less than twice the Kreiss constant, and 2 is the best factor.",
+    "topics": [
+      "kreiss-matrix-theorem",
+      "transient-growth",
+      "matrix-exponential",
+      "resolvent",
+      "non-normal-matrices"
+    ],
+    "lean_theorems": 56,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0090/",
+    "sha256sums": "cd5c76078ab528c9bb7c1adb8bf94b785e5e1ccbcc296a9561a371e108014307"
   }
 ]

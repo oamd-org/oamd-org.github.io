@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0084",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "Linhart's conjecture on the variance of the width of zonotopes",
+  "field": "Convex geometry",
+  "one_line": "Among zonotopes from n segments with equal mean width, regular ones vary least in width, as Linhart conjectured in 1988; a 2024 theorem implies it.",
+  "summary": "A zonotope is a sum of n segments in d-dimensional space, d≥2. Its width depends on the direction. In 1988 J. Linhart conjectured that regular zonotopes, where they exist, have the smallest variance of the width among all with the same n and mean width. This follows from a 2024 theorem by S. Borodachov and five co-authors on energies of weighted point sets, which does not mention the question. This note makes the link and gives a short proof with uniqueness, checked in Lean.",
+  "topics": [
+    "zonotopes",
+    "width",
+    "convex-geometry",
+    "energy-minimization",
+    "equiangular-lines",
+    "tight-frames"
+  ],
+  "targets": [
+    "OAMD.Linhart.linhart_mean_width",
+    "OAMD.Linhart.linhart",
+    "OAMD.Linhart.mean_square_bound",
+    "OAMD.Linhart.exists_uniform"
+  ],
+  "origin": {
+    "text": "J. Linhart, Über die Varianz der Breite von Zonotopen, Beiträge zur Algebra und Geometrie 27 (1988), conjecture on p. 61",
+    "url": "https://gdz.sub.uni-goettingen.de/id/PPN301416052_0027"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "aba486cfb18faaba"
+}

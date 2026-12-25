@@ -1,0 +1,39 @@
+{
+  "id": "OAMD-2026-0079",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "The exact worst-case regret of follow the leader",
+  "field": "Online learning",
+  "one_line": "Over all convex sets of diameter D and convex M-Lipschitz losses, follow the leader's largest n-round regret is MD times a sum of simplex heights.",
+  "summary": "Follow the leader plays, in each round, a point that would have been best so far. Its regret, the loss compared with the best fixed point, can grow linearly. The library PEPit computes the worst case numerically, without a formula. We prove the exact value for every number of rounds, for convex Lipschitz losses on convex sets of bounded diameter, taken over all dimensions; n rounds need n dimensions. The worst game uses the corners of a regular simplex. No paper that we know asks for this value.",
+  "topics": [
+    "online-learning",
+    "regret",
+    "follow-the-leader",
+    "worst-case-analysis",
+    "convex-optimisation",
+    "regular-simplex"
+  ],
+  "targets": [
+    "OAMD.FTL.regret_le",
+    "OAMD.FTL.exact_regret",
+    "OAMD.FTL.unique_leaders",
+    "OAMD.FTL.V_bounds"
+  ],
+  "origin": {
+    "text": "PEPit, a Python library for worst-case analysis: its example for follow the leader prints a numerical worst case and says that it is not compared with any guarantee. No paper asks the question in words.",
+    "url": "https://github.com/PerformanceEstimation/PEPit/blob/master/PEPit/examples/online_learning/online_follow_leader.py"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "6ad21fd68c75f5fb"
+}

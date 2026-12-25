@@ -297,10 +297,8 @@ We found no earlier proof of part (a) for all $\kappa\ge9+4\sqrt5$. Novelty is n
   cycle in [2] is attracting, and failure is reported there for all starts from rest between $3.07$ and $3.46$. At $\kappa=100$ a whole interval of
   starts from rest fails [6]. For every $\kappa\ge100$ the same follows from the cycle in [4, Theorem D] by a short argument: make the slope of $f'$ equal to $\mu$ near the
   points of the cycle, a step that [4, Section D.1] describes for other cycles. That step also gives attracting three-point cycles for every
-  $\kappa>9+4\sqrt5$, but we do not know whether runs from rest reach them. So we do not know whether a whole interval of starts from rest can fail for every
-  $\kappa\ge9+4\sqrt5$.
-- The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. We do not know
-  whether this can happen in one dimension.
+  $\kappa>9+4\sqrt5$, but we do not know whether runs from rest reach them. So we do not know whether a whole interval of starts from rest can fail for every $\kappa\ge9+4\sqrt5$. The later study OAMD-2026-0061 answers this: it can.
+- The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. We do not know whether this can happen in one dimension. The later study OAMD-2026-0061 finds unbounded runs in one dimension for every $\kappa>73.01$.
 - Only Polyak's parameters are treated. The other open questions in [4], such as the best rate of the method in one dimension over
   all constant parameters, are not touched.
 

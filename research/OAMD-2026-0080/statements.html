@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Weak Hardy quasi-arithmetic means are Hardy means near zero · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Weak Hardy quasi-arithmetic means are Hardy means near zero”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0080/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Weak Hardy quasi-arithmetic means are Hardy means near zero"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Weak Hardy quasi-arithmetic means are Hardy means near zero”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0080/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0080/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Weak Hardy quasi-arithmetic means are Hardy means near zero"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0080</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">If every sum stays finite, is there one limit?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Symmetric, nondecreasing, repetition-invariant mean on I (Sections 1 and 2)</td>
+<td><a href="lean.html#L36">OAMD.WeakHardy.RegularMean</a> (line 36)</td>
+</tr>
+<tr>
+<td>Weak Hardy mean (Section 1)</td>
+<td><a href="lean.html#L47">OAMD.WeakHardy.IsWeakHardyOn</a> (line 47)</td>
+</tr>
+<tr>
+<td>Hardy mean (Section 1)</td>
+<td><a href="lean.html#L51">OAMD.WeakHardy.IsHardyOn</a> (line 51)</td>
+</tr>
+<tr>
+<td>Quasi-arithmetic mean (Section 1), with its defining property</td>
+<td><a href="lean.html#L427">OAMD.WeakHardy.qam</a> (line 427), <a href="lean.html#L430">OAMD.WeakHardy.qam_spec</a> (line 430)</td>
+</tr>
+<tr>
+<td>Quasi-arithmetic means are symmetric, nondecreasing and repetition invariant, for increasing f (Section 2)</td>
+<td><a href="lean.html#L442">OAMD.WeakHardy.regularMean_qam</a> (line 442)</td>
+</tr>
+<tr>
+<td>f and −f generate the same mean (Section 5)</td>
+<td><a href="lean.html#L531">OAMD.WeakHardy.qam_neg</a> (line 531)</td>
+</tr>
+<tr>
+<td>Step 1, comparison</td>
+<td><a href="lean.html#L71">OAMD.WeakHardy.dilate</a> (line 71)</td>
+</tr>
+<tr>
+<td>Step 2, repeating every term p times</td>
+<td><a href="lean.html#L78">OAMD.WeakHardy.repeat_sum</a> (line 78)</td>
+</tr>
+<tr>
+<td>Step 3, second inequality, in the form of a sum over the block from L to L + RL − 1</td>
+<td><a href="lean.html#L91">OAMD.WeakHardy.thin_sum</a> (line 91)</td>
+</tr>
+<tr>
+<td>Steps 2 and 3 combined, multiplied by L</td>
+<td><a href="lean.html#L120">OAMD.WeakHardy.rescale</a> (line 120)</td>
+</tr>
+<tr>
+<td>Step 4, sorting</td>
+<td><a href="lean.html#L174">OAMD.WeakHardy.exists_sort</a> (line 174), <a href="lean.html#L191">OAMD.WeakHardy.sort_dominates</a> (line 191), <a href="lean.html#L222">OAMD.WeakHardy.rearrange</a> (line 222)</td>
+</tr>
+<tr>
+<td>Step 5, bad sequences with a small sum</td>
+<td><a href="lean.html#L286">OAMD.WeakHardy.exists_bad</a> (line 286)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong> (Step 6)</td>
+<td><a href="lean.html#L348">OAMD.WeakHardy.exists_isHardyOn</a> (line 348)</td>
+</tr>
+<tr>
+<td>Corollary 2 for intervals of positive numbers</td>
+<td><a href="lean.html#L544">OAMD.WeakHardy.quasiArithmetic_isWeakHardyOn_iff</a> (line 544)</td>
+</tr>
+<tr>
+<td>The known direction (Theorem 3.1 of the source), for increasing f and positive intervals</td>
+<td><a href="lean.html#L479">OAMD.WeakHardy.isWeakHardyOn_of_isHardyOn</a> (line 479)</td>
+</tr>
+<tr>
+<td><strong>Corollary 2</strong>, the conjecture, with 0 ∈ I allowed</td>
+<td><a href="lean.html#L576">OAMD.WeakHardy.conjecture</a> (line 576)</td>
+</tr>
+<tr>
+<td><strong>Corollary 3</strong>, homogeneous means</td>
+<td><a href="lean.html#L395">OAMD.WeakHardy.isHardyOn_iff_of_homogeneous</a> (line 395)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A sequence is a function from the natural numbers to the real numbers, with indices from 0. <code>M a n</code> is the mean of the
+first n terms. Nothing is assumed about <code>M a 0</code>, and the sums run over <code>M a (n + 1)</code>.</li>
+<li><code>I.<wbr>OrdConnected</code> says that I is an interval. In <code>conjecture</code>, the hypotheses say that all numbers in I are at least 0 and
+that I contains arbitrarily small positive numbers. This is “an interval with infimum 0 that contains positive numbers”.</li>
+<li><code>Summable</code> is convergence of a series. For terms that are at least 0 it means that the sum is finite.</li>
+<li><code>IsHardyOn J M</code> asks for one real constant C such that, for every sequence in J with a finite sum, the sum of the means is finite
+and at most C times the sum of the sequence. In <code>conjecture</code> the set J is the open interval from 0 to ε, with ε in I and ε &gt; 0.</li>
+<li><code>RegularMean</code> has four conditions: the value lies between any two bounds from I of the arguments, and the mean is nondecreasing, symmetric and
+repetition invariant. The repetition is written with the sequence <code>a (i / m)</code>, where <code>/</code> rounds down.</li>
+<li><code>qam</code> uses the inverse function of f on I that Mathlib provides. <code>qam_<wbr>spec</code> shows that it has the right property.</li>
+<li><code>lean/Audit.<wbr>lean</code> states the results again without the definitions of this study: <code>audit_<wbr>conjecture</code>, <code>audit_<wbr>general</code> and
+<code>audit_<wbr>homogeneous</code>. There the quasi-arithmetic mean is any function A with values in I for which f(A) is the average of the values of f.
+<code>audit_<wbr>exists</code> shows that there is one. <code>audit_<wbr>arithmetic</code> shows that the arithmetic mean on the positive numbers is not
+a weak Hardy mean, so the weak Hardy property is not automatic.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match the wording of the source. AI systems compared them. No human has.</li>
+<li>The direct argument at the end of Section 6, the two examples in Section 3, Carleman’s inequality, the remark that uses Mulholland’s theorem in Section 8, and the example of a symmetric mean in Section 9. The program
+<code>tests/check.<wbr>py</code> recomputes the numbers of Section 3 and tests Steps 2 to 4 on 600 random lists.</li>
+<li>That a Hardy mean exists. This is classical, for example Carleman’s inequality for the geometric mean.</li>
+<li>The statements about what was known, the credit, novelty, and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

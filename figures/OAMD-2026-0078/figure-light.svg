@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0078-figure-light" role="img" aria-label="Left, a square unit circle with vectors x and w and a slanted line through w that touches a smaller square of size 5/9 at its corner; right, a rising curve that starts at one half, passes through 5/9 at r = 0.2 and reaches 0.828 at r = 1." font-family="Inter, system-ui, sans-serif">
+<path d="M75 102L395 102L395 422L75 422Z" fill="#eef0f3" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146.11 173.11L323.89 173.11L323.89 350.89L146.11 350.89Z" fill="#f47230" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" fill-opacity="0.14"/>
+<line x1="174.2" y1="53.36" x2="462.2" y2="283.76" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="235" y1="262" x2="384.07" y2="381.25" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M395 390L379.87 386.5L388.27 376.01Z" fill="#14181d"/>
+<line x1="235" y1="262" x2="235" y2="116" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M235 102L241.72 116L228.28 116Z" fill="#14181d"/>
+<circle cx="323.89" cy="173.11" r="9" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235" cy="262" r="6" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407" y="396" font-size="24" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<text x="245" y="90" font-size="24" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve"><tspan font-style="italic">w</tspan></text>
+<text x="337.89" y="165.11" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">5/9</text>
+<text x="235" y="456" font-size="18" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">unit circle: a square</text>
+<line x1="560" y1="420" x2="920" y2="420" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="560" y1="420" x2="560" y2="132" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="560" y1="132" x2="920" y2="132" fill="none" stroke="#d5d9de" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="760" y1="420" x2="760" y2="214.35" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M560 372L562 370.79L564 369.58L566 368.35L568 367.1L570 365.85L572 364.58L574 363.3L576 362L578 360.69L580 359.37L582 358.03L584 356.68L586 355.32L588 353.94L590 352.54L592 351.13L594 349.7L596 348.26L598 346.81L600 345.33L602 343.84L604 342.34L606 340.81L608 339.27L610 337.71L612 336.14L614 334.54L616 332.93L618 331.3L620 329.65L622 327.98L624 326.29L626 324.57L628 322.84L630 321.09L632 319.32L634 317.52L636 315.7L638 313.86L640 312L642 310.11L644 308.2L646 306.27L648 304.31L650 302.32L652 300.31L654 298.27L656 296.21L658 294.12L660 292L662 289.85L664 287.68L666 285.47L668 283.23L670 280.97L672 278.67L674 276.34L676 273.97L678 271.58L680 269.26L682 267.01L684 264.83L686 262.72L688 260.68L690 258.7L692 256.78L694 254.92L696 253.11L698 251.36L700 249.65L702 247.99L704 246.38L706 244.82L708 243.29L710 241.81L712 240.36L714 238.95L716 237.58L718 236.25L720 234.94L722 233.67L724 232.43L726 231.22L728 230.04L730 228.89L732 227.76L734 226.66L736 225.59L738 224.53L740 223.51L742 222.5L744 221.52L746 220.55L748 219.61L750 218.69L752 217.79L754 216.9L756 216.04L758 215.19L760 214.35L762 213.54L764 212.74L766 211.96L768 211.19L770 210.43L772 209.69L774 208.97L776 208.25L778 207.56L780 206.87L782 206.19L784 205.53L786 204.88L788 204.24L790 203.61L792 203L794 202.39L796 201.79L798 201.21L800 200.63L802 200.06L804 199.5L806 198.96L808 198.42L810 197.88L812 197.36L814 196.85L816 196.34L818 195.84L820 195.35L822 194.87L824 194.39L826 193.92L828 193.46L830 193L832 192.56L834 192.11L836 191.68L838 191.25L840 190.82L842 190.41L844 190L846 189.59L848 189.19L850 188.8L852 188.41L854 188.02L856 187.65L858 187.27L860 186.9L862 186.54L864 186.18L866 185.83L868 185.48L870 185.13L872 184.79L874 184.46L876 184.12L878 183.8L880 183.47L882 183.15L884 182.84L886 182.52L888 182.22L890 181.91L892 181.61L894 181.31L896 181.02L898 180.73L900 180.44L902 180.16L904 179.88L906 179.6L908 179.33L910 179.06" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="600" cy="345.33" r="9" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="372" r="6" fill="#ffffff" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="548" y="379" font-size="20" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve">1/2</text>
+<text x="548" y="139" font-size="20" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve">1</text>
+<text x="614" y="363.33" font-size="20" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">5/9</text>
+<circle cx="760" cy="214.35" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="770" y="242.35" font-size="20" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">0.828</text>
+<text x="600" y="444" font-size="18" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">0.2</text>
+<text x="760" y="444" font-size="18" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">1</text>
+<text x="735" y="482" font-size="18" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">length <tspan font-style="italic">r</tspan> of <tspan font-style="italic">z</tspan></text>
+<text x="520" y="102" font-size="18" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">smallest possible <tspan font-style="italic">s</tspan>(<tspan font-style="italic">w</tspan>, <tspan font-style="italic">x</tspan>)</text>
+</svg>

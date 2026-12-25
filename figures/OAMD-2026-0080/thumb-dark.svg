@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0080-thumb-dark" role="img" aria-label="Two bar charts. Left: bars of height 4, 2, 1 with dots for the running means 4, 3 and 7/3. Right: bars 4, 4, 2, 2, 1, 1 with dots that fall slowly from 4 to 7/3. The sum of the terms doubles from 7 to 14 and the sum of the means grows from 9.33 to 19.27." font-family="Inter, system-ui, sans-serif">
+<line x1="70" y1="310" x2="570" y2="310" fill="none" stroke="#69727d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="85" y="70" width="70" height="240" rx="4" fill="#338ced"/>
+<rect x="165" y="70" width="70" height="240" rx="4" fill="#338ced"/>
+<rect x="245" y="190" width="70" height="120" rx="4" fill="#338ced"/>
+<rect x="325" y="190" width="70" height="120" rx="4" fill="#338ced"/>
+<rect x="405" y="250" width="70" height="60" rx="4" fill="#338ced"/>
+<rect x="485" y="250" width="70" height="60" rx="4" fill="#338ced"/>
+<path d="M120 70L200 70L280 110L360 130L440 154L520 170" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="70" r="15" fill="#e76624" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="70" r="15" fill="#e76624" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="280" cy="110" r="15" fill="#e76624" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="130" r="15" fill="#e76624" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="154" r="15" fill="#e76624" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="170" r="15" fill="#e76624" stroke="#101317" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

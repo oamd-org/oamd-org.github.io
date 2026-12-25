@@ -1,0 +1,38 @@
+{
+  "id": "OAMD-2026-0080",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "Weak Hardy quasi-arithmetic means are Hardy means near zero",
+  "field": "Real analysis",
+  "one_line": "We prove a 2020 conjecture: a quasi-arithmetic mean is weak Hardy exactly when it satisfies Hardy's inequality with one constant for small terms.",
+  "summary": "Replace each term of a positive sequence by a mean of the terms up to it. A mean is weak Hardy if every convergent series stays convergent. It is Hardy if the new sum is at most a fixed constant times the old one. For quasi-arithmetic means the two properties differ. Pasteczka conjectured in 2020 that such a mean is weak Hardy exactly when it is Hardy for terms below some positive bound. One direction was known. We prove the other, for all symmetric, monotone, repetition-invariant means.",
+  "topics": [
+    "means",
+    "hardy-inequality",
+    "quasi-arithmetic-means",
+    "sequences",
+    "inequalities"
+  ],
+  "targets": [
+    "OAMD.WeakHardy.conjecture",
+    "OAMD.WeakHardy.exists_isHardyOn",
+    "OAMD.WeakHardy.quasiArithmetic_isWeakHardyOn_iff",
+    "OAMD.WeakHardy.isHardyOn_iff_of_homogeneous"
+  ],
+  "origin": {
+    "text": "Paweł Pasteczka, Weakening of the Hardy property for means, Bulletin of the Australian Mathematical Society 101 (2020), page 123; preprint arXiv:1812.00358v1, page 6",
+    "url": "https://doi.org/10.1017/S0004972719000686"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "4e6a52ceacdec10d"
+}

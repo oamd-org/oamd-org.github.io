@@ -1,0 +1,12 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

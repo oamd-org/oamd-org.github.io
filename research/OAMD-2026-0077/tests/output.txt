@@ -1,0 +1,5 @@
+1. six candidates: the lottery and the weights both give 7/2
+2. all averages are 4 - 3/m for m <= 22 not divisible by four
+3. four candidates: the lottery and the weights both give 29/9
+4. elections checked, pairs (tournament, best candidate) for each number of candidates: {3: 24, 4: 256, 5: 400, 6: 360, 7: 315}
+all checks passed

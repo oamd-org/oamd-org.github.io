@@ -1,0 +1,188 @@
+{
+ "id": "OAMD-2026-0058",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "dcba39d8b28829539598bb0089bf27cf62b7a72fc345bc3a87a33108d95aa893",
+  "Audit.lean": "ee7d5d98a41d19f797c6153decb7b4b9e9307db4c0e7ca71c4ff49340e61d906"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 26,
+ "checked": 33,
+ "axioms": {
+  "EBLift.pow_le_of_prod_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.corollaryB": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.isIdempotentElem_of_prod_lift_eq_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.lift.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.finite_maximalSpectrum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.ind_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.unitPart.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.exists_free_seq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.exists_idem_pow": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.zmod_hasIdemSub": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.gUnit.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.eq_zero_of_mem_pow_all": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.instNeZeroNatIndAsIdeal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.coord_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.ind.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.ind_spec": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.exists_family": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.ind_min": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.exists_sep": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.idem_idemExp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.zmod_prime_pow_hk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.exists_pow_eq_pow_succ": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.exists_family'": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.gUnit_sub_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.pow_add_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.ring_hasIdemSub_ind": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.coord_zero_or_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.idemExp_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.hasOneSub_of_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.mem_pow_of_mul_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.hasIdemSub_of_hasOneSub": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.ring_hasIdemSub": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "EBLift.liftR.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 1.8,
+  "audit": 0.7,
+  "axioms": 0.9,
+  "replay": 180.2
+ }
+}

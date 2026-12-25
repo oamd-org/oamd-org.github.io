@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "Hermitian Toeplitz determinants of convex functions, for matrices of every size"
+abstract: "A conjecture of 2020 says that a determinant built from the first q coefficients of a convex function on the unit disk always lies between 0 and 1. Papers settled it for q up to 4, one order at a time. This note proves it for every q. The proof follows quickly from known theorems, and no discovery is claimed. We found no earlier proof for all q. The note also gives sharp lower bounds for functions of order α, with a written proof that Lean does not check."
+version: "OAMD-2026-0082-v1"
+date-released: "2026-12-25"
+keywords:
+  - "geometric-function-theory"
+  - "convex-functions"
+  - "starlike-functions"
+  - "toeplitz-determinants"
+  - "sharp-constants"
+url: "https://oamd-org.github.io/research/OAMD-2026-0082/"

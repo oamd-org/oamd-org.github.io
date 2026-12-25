@@ -48,23 +48,29 @@ if (filters) {
   let kind = start.get("kind") || "";
   query.value = start.get("q") || "";
   if ([...area.options].some((o) => o.value === start.get("area"))) area.value = start.get("area");
+  const more = $("button.all"), narrow = matchMedia("(max-width: 640px)");
+  let all = false;
   const apply = (event) => {
     const words = fold(query.value).split(/\s+/).filter(Boolean);
+    const short = narrow.matches && !all && !kind && !area.value && !words.length && rows.length > 16;
     let shown = 0;
     for (const { node, text } of rows) {
       const keep = (!kind || node.dataset.kind === kind) && (!area.value || node.dataset.area === area.value)
         && words.every((word) => text.includes(word));
-      node.hidden = !keep;
+      node.hidden = !keep || (short && shown >= 12);
       shown += keep;
     }
     for (const button of kinds) button.setAttribute("aria-pressed", String(button.dataset.kind === kind));
     count.textContent = shown === rows.length ? "" : `${shown} of ${rows.length} studies`;
     none.hidden = shown > 0;
+    more.hidden = !short;
     if (event) {
       const state = new URLSearchParams(Object.entries({ q: query.value.trim(), kind, area: area.value }).filter(([, v]) => v));
       history.replaceState(null, "", `${location.pathname}${state.size ? `?${state}` : ""}${location.hash}`);
     }
   };
+  more.addEventListener("click", () => { all = true; apply(); $("h3 a", rows[12].node).focus({ preventScroll: true }); });
+  narrow.addEventListener("change", () => apply());
   query.addEventListener("input", apply);
   area.addEventListener("change", apply);
   for (const button of kinds) button.addEventListener("click", (event) => { kind = button.dataset.kind; apply(event); });

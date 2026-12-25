@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: An old answer to a question about bisectors in normed planes · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “An old answer to a question about bisectors in normed planes”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0078/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: An old answer to a question about bisectors in normed planes"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “An old answer to a question about bisectors in normed planes”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0078/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0078/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: An old answer to a question about bisectors in normed planes"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0078</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">A 2016 question with an answer from 1945</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The function φ (Section 2)</td>
+<td><a href="lean.html#L118">OAMD.IsoscelesSine.phi</a> (line 118)</td>
+</tr>
+<tr>
+<td>s(w, x), P_I(x) and c_B as an iterated infimum, as in the source (Section 1)</td>
+<td><a href="lean.html#L272">OAMD.IsoscelesSine.sine</a> (line 272), <a href="lean.html#L276">OAMD.IsoscelesSine.innerProjection</a> (line 276), <a href="lean.html#L282">OAMD.IsoscelesSine.cBSource</a> (line 282)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, lower bound, in every real normed space</td>
+<td><a href="lean.html#L124">OAMD.IsoscelesSine.profile_lower</a> (line 124)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>, equality in ℝ² with the maximum norm, for every r &gt; 0</td>
+<td><a href="lean.html#L214">OAMD.IsoscelesSine.profile_sharp</a> (line 214)</td>
+</tr>
+<tr>
+<td>Theorem 1, in the form “φ(r) is the least value over all normed planes”</td>
+<td><a href="lean.html#L256">OAMD.IsoscelesSine.profile_isLeast</a> (line 256)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: ½ is the least value of c_B over all normed planes</td>
+<td><a href="lean.html#L629">OAMD.IsoscelesSine.cB_isLeast</a> (line 629)</td>
+</tr>
+<tr>
+<td><strong>Theorem 2</strong>: equality exactly for parallelograms</td>
+<td><a href="lean.html#L611">OAMD.IsoscelesSine.cB_eq_half_iff</a> (line 611)</td>
+</tr>
+<tr>
+<td>Each single value s(w, x) is larger than ½</td>
+<td><a href="lean.html#L313">OAMD.IsoscelesSine.half_lt_of_mem</a> (line 313)</td>
+</tr>
+<tr>
+<td><strong>Corollary 3</strong>, first bound</td>
+<td><a href="lean.html#L202">OAMD.IsoscelesSine.dunkl_williams_linear</a> (line 202)</td>
+</tr>
+<tr>
+<td><strong>Corollary 3</strong>, second bound</td>
+<td><a href="lean.html#L192">OAMD.IsoscelesSine.dunkl_williams_phi</a> (line 192)</td>
+</tr>
+<tr>
+<td>Step 1: the inequalities (a), (b), (c) and the case t ≥ 1</td>
+<td><a href="lean.html#L32">OAMD.IsoscelesSine.basic_ineq</a> (line 32)</td>
+</tr>
+<tr>
+<td>Steps 2 and 3: the two branches, for t ≥ 0</td>
+<td><a href="lean.html#L71">OAMD.IsoscelesSine.unit_lower</a> (line 71), <a href="lean.html#L88">OAMD.IsoscelesSine.unit_lower_small</a> (line 88)</td>
+</tr>
+<tr>
+<td>φ(r) &gt; r/2 for r &gt; 0</td>
+<td><a href="lean.html#L294">OAMD.IsoscelesSine.half_lt_phi_div</a> (line 294)</td>
+</tr>
+<tr>
+<td>The bounds without normalisation (end of Section 5)</td>
+<td><a href="lean.html#L164">OAMD.IsoscelesSine.iso_lower_phi</a> (line 164), <a href="lean.html#L139">OAMD.IsoscelesSine.iso_lower</a> (line 139)</td>
+</tr>
+<tr>
+<td>P_I(x) is not empty (Section 6)</td>
+<td><a href="lean.html#L319">OAMD.IsoscelesSine.exists_isosceles</a> (line 319)</td>
+</tr>
+<tr>
+<td>The iterated infimum equals one infimum over pairs</td>
+<td><a href="lean.html#L381">OAMD.IsoscelesSine.cBSource_eq</a> (line 381)</td>
+</tr>
+<tr>
+<td>c_B ≥ ½, and c_B ≤ ½ for parallelograms (Section 6)</td>
+<td><a href="lean.html#L401">OAMD.IsoscelesSine.half_le_cB</a> (line 401), <a href="lean.html#L405">OAMD.IsoscelesSine.cB_le_of_isometry</a> (line 405)</td>
+</tr>
+<tr>
+<td>Equality case: the estimates with ε, the limit, the norm in the limit</td>
+<td><a href="lean.html#L448">OAMD.IsoscelesSine.near_half</a> (line 448), <a href="lean.html#L560">OAMD.IsoscelesSine.exists_limit</a> (line 560), <a href="lean.html#L522">OAMD.IsoscelesSine.norm_of_limit</a> (line 522)</td>
+</tr>
+<tr>
+<td>The identity in Section 7</td>
+<td><a href="lean.html#L179">OAMD.IsoscelesSine.angular_identity</a> (line 179)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A normed plane is a real normed space E with <code>Module.finrank ℝ E = 2</code>. In <code>profile_<wbr>isLeast</code> and <code>cB_<wbr>isLeast</code> the planes range over the types in Lean’s lowest universe. The lower bounds <code>profile_<wbr>lower</code> and <code>half_<wbr>le_<wbr>cB</code> have no such restriction.</li>
+<li><code>cBSource</code> is an infimum over unit vectors x of an infimum over the set P_I(x). In Lean the infimum of an empty set of real numbers is 0. This does not matter here, because <code>exists_<wbr>isosceles</code> shows that the sets are not empty in a plane.</li>
+<li><code>Nonempty (E ≃ₗᵢ[ℝ] ℝ × ℝ)</code> says that there is a linear isometry from E onto ℝ × ℝ. The norm of ℝ × ℝ in Mathlib is the maximum norm. This is our formal version of “the unit circle is a parallelogram”.</li>
+<li><code>IsLeast</code> includes that the value is attained, so the statements are not vacuous.</li>
+<li><code>phi</code> is defined with “if r ≤ 2 - √2”. At r = 2 - √2 both formulas agree. For r ≥ 0 no division by zero occurs. In <code>dunkl_<wbr>williams_<wbr>phi</code> the hypothesis u + v ≠ 0 makes the quotient meaningful.</li>
+<li><code>lean/Audit.<wbr>lean</code> restates Theorems 1 and 2 and Corollary 3 without the definitions of this study and derives them from the declarations above.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Section 3: that the answer follows from the results of James and Mizuguchi, and the comparison of Theorem 1 with the inequalities of James and of Ji and Wu.</li>
+<li>That a plane is linearly isometric to ℝ² with the maximum norm exactly when its unit circle is a parallelogram.</li>
+<li>That Corollary 3 is stronger than the Dunkl–Williams inequality for u ≠ ±v, and that it is best possible.</li>
+<li>The hexagonal norm in Section 8, and the numbers in the example of Section 4. The first is tested numerically in <code>tests/check.<wbr>py</code>.</li>
+<li>That the formal definitions match the wording of the source. An AI system compared them with the source. No human has.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

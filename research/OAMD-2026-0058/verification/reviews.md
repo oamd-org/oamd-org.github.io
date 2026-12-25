@@ -1,0 +1,17 @@
+# AI reviews
+
+Three separate AI sessions examined this study. None of them wrote it.
+The review of the mathematics ran mostly on Claude Opus 5.5, and The independent proof ran on Claude Opus 5.5, and the other review ran on Claude Opus 5.6.
+This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
+
+## Mathematics and Lean statement
+
+This session re-derived every step, counted the open cases again and restated the bound in Lean. It found a false remark about the smallest case of one family, a value used without a proof, and places that did not say exactly what Lean checks. All are corrected; the theorems are not affected.
+
+## Earlier work
+
+This session found no earlier proof of these cases. It asked for 35 corrections, among them missing credits, a false statement about an earlier paper, a wrong author name and a better source for a known constant. It also judged that this is a note and not a discovery. All are made.
+
+## Independent re-derivation
+
+This session was given only the claims and proved them again in its own way, using known values of Davenport constants. It warned that two of the families need such a value for a group of rank four, which the usual theorems do not give. The study cites sources for it and says that it did not prove it again.

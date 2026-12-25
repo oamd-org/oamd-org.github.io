@@ -1,0 +1,80 @@
+$ lean -o Main.olean Main.lean
+Main.lean:109:19: warning: Variable name `z` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:511:25: warning: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+Main.lean:513:12: warning: `isCompact_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.compactSpace` instead
+Note: The updated constant has a different type:
+  ∀ (R : Type u_1) (M : Type u_2) [inst : Ring R] [inst_1 : TopologicalSpace R] [IsTopologicalRing R]
+    [inst_3 : PartialOrder R] [inst_4 : IsStrictOrderedRing R] [CompactIccSpace R] [OrderClosedTopology R] [Finite M],
+    CompactSpace (Convexity.StdSimplex R M)
+instead of
+  ∀ (𝕜 : Type u_1) (ι : Type u_2) [inst : Fintype ι] [inst_1 : TopologicalSpace 𝕜] [inst_2 : Semiring 𝕜]
+    [inst_3 : PartialOrder 𝕜] [OrderClosedTopology 𝕜] [ContinuousAdd 𝕜] [CompactIccSpace 𝕜] [IsOrderedAddMonoid 𝕜],
+    IsCompact (stdSimplex 𝕜 ι)
+Main.lean:520:12: warning: `convex_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.instConvexSpace` instead
+Note: The updated constant has a different type:
+  {R : Type u_1} →
+    {I : Type u_5} →
+      [inst : PartialOrder R] →
+        [inst_1 : Semiring R] → [inst_2 : IsStrictOrderedRing R] → Convexity.ConvexSpace R (Convexity.StdSimplex R I)
+instead of
+  ∀ (𝕜 : Type u_2) (ι : Type u_1) [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜] [inst_2 : Fintype ι] [IsOrderedRing 𝕜],
+    Convex 𝕜 (stdSimplex 𝕜 ι)
+Main.lean:566:44: warning: `single_mem_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.single` instead
+Note: The updated constant has a different type:
+  {X : Type u_2} →
+    {R : Type u} →
+      [inst : PartialOrder R] → [inst_1 : Semiring R] → [IsStrictOrderedRing R] → X → Convexity.StdSimplex R X
+instead of
+  ∀ (𝕜 : Type u_2) {ι : Type u_1} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜] [inst_2 : Fintype ι]
+    [inst_3 : DecidableEq ι] [ZeroLEOneClass 𝕜] (i : ι), Pi.single i 1 ∈ stdSimplex 𝕜 ι
+Main.lean:585:54: warning: `single_mem_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.single` instead
+Note: The updated constant has a different type:
+  {X : Type u_2} →
+    {R : Type u} →
+      [inst : PartialOrder R] → [inst_1 : Semiring R] → [IsStrictOrderedRing R] → X → Convexity.StdSimplex R X
+instead of
+  ∀ (𝕜 : Type u_2) {ι : Type u_1} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜] [inst_2 : Fintype ι]
+    [inst_3 : DecidableEq ι] [ZeroLEOneClass 𝕜] (i : ι), Pi.single i 1 ∈ stdSimplex 𝕜 ι
+Main.lean:586:9: warning: `single_mem_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.single` instead
+Note: The updated constant has a different type:
+  {X : Type u_2} →
+    {R : Type u} →
+      [inst : PartialOrder R] → [inst_1 : Semiring R] → [IsStrictOrderedRing R] → X → Convexity.StdSimplex R X
+instead of
+  ∀ (𝕜 : Type u_2) {ι : Type u_1} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜] [inst_2 : Fintype ι]
+    [inst_3 : DecidableEq ι] [ZeroLEOneClass 𝕜] (i : ι), Pi.single i 1 ∈ stdSimplex 𝕜 ι
+Main.lean:663:5: warning: Variable name `h1` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:663:33: warning: Variable name `h0` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Main.lean:2270:0: warning: automatically included section variable(s) unused in theorem `OAMD.MajorityOnly.reach_walk`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+exit 0
+
+$ lean Audit.lean
+'OAMD.MajorityOnly.median_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MajorityOnly.total_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MajorityOnly.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.MajorityOnly.optimal_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

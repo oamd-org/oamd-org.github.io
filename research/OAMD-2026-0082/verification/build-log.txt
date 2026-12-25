@@ -1,0 +1,69 @@
+$ lean -o Main.olean Main.lean
+Main.lean:81:16: warning: This simp argument is unused:
+  ← hP
+Hint: Omit it from the simp argument list.
+  [apply] simp
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:186:61: warning: This simp argument is unused:
+  hK
+Hint: Omit it from the simp argument list.
+  [apply] simp
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:209:17: warning: This simp argument is unused:
+  id
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_ball_zero_iff, norm_mul]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:627:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:641:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Main.lean:719:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Main.lean:719:31: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:721:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:721:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Main.lean:766:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:775:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:779:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Main.lean:816:13: warning: This simp argument is unused:
+  Pi.pow_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_sub_cancel]
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main.lean:871:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Main.lean:873:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+exit 0
+
+$ lean Audit.lean
+'audit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0086-thumb-dark" role="img" aria-label="Left, a dotted zigzag of numbers that starts at 1 and 8 and settles around a dashed line at 2. Right, the same numbers as points on nested hexagons that become smaller around a common centre." font-family="Inter, system-ui, sans-serif">
+<path d="M489.13 180L320 10.87L150.87 10.87L150.87 180L320 349.13L489.13 349.13Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M418.93 180L320 81.07L221.07 81.07L221.07 180L320 278.93L418.93 278.93Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M378.86 180L320 121.14L261.14 121.14L261.14 180L320 238.86L378.86 238.86Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M360.97 180L320 139.03L279.03 139.03L279.03 180L320 220.97L360.97 220.97Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M344.65 180L320 155.35L295.35 155.35L295.35 180L320 204.65L344.65 204.65Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M339.2 180L320 160.8L300.8 160.8L300.8 180L320 199.2L339.2 199.2Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M331.72 180L320 168.28L308.28 168.28L308.28 180L320 191.72L331.72 191.72Z" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.07"/>
+<path d="M235.44 10.87L489.13 264.56L235.44 194.37L305.63 121.14L378.86 219.54L280.46 181.43L318.57 155.35L344.65 199.2L300.8 179.04L320.96 169.24" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<circle cx="235.44" cy="10.87" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="489.13" cy="264.56" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235.44" cy="194.37" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="305.63" cy="121.14" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="378.86" cy="219.54" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="280.46" cy="181.43" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="318.57" cy="155.35" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="344.65" cy="199.2" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="300.8" cy="179.04" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320.96" cy="169.24" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

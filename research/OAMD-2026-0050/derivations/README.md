@@ -215,7 +215,7 @@ $1/e$. Then $\varphi_M\to\varphi_{1/e}>0$ uniformly on bounded intervals, so $z\
 nonincreasing, so $\varphi(z-M)\le1/z$. Hence $m(M)=\int_{z-M}^{z}\varphi\le M/z\to0$.
 
 **$m$ is nondecreasing.** Let $M<M'$, and let $z,z'$ be the zeros of $\varphi=\varphi_M$ and $\psi=\varphi_{M'}$. If $z=\infty$, then $m(M)=0$ and nothing is to be shown. Let $z<\infty$. As long as
-$t\le z'+M'$, $\psi$ is nonincreasing up to $t$, so $\psi'(t)=-\psi(t-M')\le-\psi(t-M)$. So $\delta=\varphi-\psi$ satisfies $\delta'(t)=-\delta(t-M)+f(t)$ with $f\ge0$ and $\delta=0$ for $t\le0$. The solution is
+$t\le z'+M'$, $\psi$ is nonincreasing up to $t$, so $\psi'(t)=-\psi(t-M')\le-\psi(t-M)$. So $\delta=\varphi-\psi$ satisfies $\delta'(t)=-\delta(t-M)+f(t)$ with $f\ge0$ and $\delta=0$ for $t\le0$. For $u\ge0$ the function $\varphi(u-M)$ solves $X'(u)=-X(u-M)$ with $X(0)=1$ and $X=0$ before $0$. So the solution is
 $\delta(t)=\int_0^t\varphi(t-s-M)f(s)\,ds$, which is nonnegative for $t\le\min(z+M,z'+M')$. So $\psi\le\varphi$ there. If $z<z'$, then $\psi(z)\le\varphi(z)=0$, a contradiction. So $z'\le z$. Now apply Proposition 3
 to $x=\varphi_M$ with $n=1$, with the bound $M'$ in place of $M$, and with $t_1=0$, $T=z$, $\xi=z+M$. Here $\varepsilon=0$ because $z\ge z'$. We get $m(M)\le m(M')$.
 
@@ -272,7 +272,7 @@ is made continuously, in this order. The old term hands its activity over to ter
 from $t$ to its place in the construction. Then the activity passes to the new term. At any moment at most one term has an integral in $Q$ that is not of order $\epsilon$, so $Q\le M+O(\epsilon)$. Shortly before the end of the cycle all $h_j$ move to $t$. All $h_j$ still stay after the start of the
 cycle, so $x(P)$ is a multiple $-q'$ of $x(0)$. The equations differ only on a set of times of length $O(\epsilon)$, so $q'\to q$ as $\epsilon\to0$. For small $\epsilon$ we get $q'>1$ and $Q\le M'$, with $\sum_ja_j=1$ throughout. This proves part 2 of Theorem 1. $\square$
 
-**On the border.** For $n\le3$ the construction with $M=C_n$ itself gives $q=1$. The solution is periodic and does not decay, and $Q\le C_n$ for all times. (The coefficients jump here.) So for $n\le3$ the strict inequality in part 1 cannot be replaced by $\limsup Q\le C_n$. For $n\ge4$ we do not settle
+**On the border.** For $n\le3$ the construction with $M=C_n$ itself gives $q=1$. The solution is periodic and does not decay, and $Q\le C_n$ for all times. (Some coefficients or delays jump here.) So for $n\le3$ the strict inequality in part 1 cannot be replaced by $\limsup Q\le C_n$. For $n\ge4$ we do not settle
 the case $\limsup Q=C_n$.
 
 ## 9. Prior work and credit

@@ -1,0 +1,11 @@
+six permutations: t=3 m=3 points=6 sum=1/2 = 0.5, bound 1/2
+six permutations and a point only in A_{1,1}: t=3 m=3 points=7 sum=13/30 = 0.433333, bound 1/2
+one point per sequence: t=3 m=4 points=24 sum=2/35035 = 5.70858e-05, bound 4/11
+one point per sequence: t=4 m=4 points=24 sum=1/1401400 = 7.13572e-07, bound 4/11
+one further point, 174 kinds: always below 1/2
+six permutations: 360 of 720 orderings are covered, none twice
+random: t=3 m=3 runs=20 largest sum 0.5, bound 0.5
+random: t=3 m=4 runs=300 largest sum 0.007468, bound 0.3636
+random: t=3 m=5 runs=200 largest sum 5.049e-06, bound 0.2778
+random: t=4 m=4 runs=5 largest sum 7.136e-07, bound 0.3636
+random: t=4 m=5 runs=30 largest sum 2.053e-25, bound 0.2778

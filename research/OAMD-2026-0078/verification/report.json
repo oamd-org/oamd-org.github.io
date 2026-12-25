@@ -1,0 +1,173 @@
+{
+ "id": "OAMD-2026-0078",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "7f53479e82da413d9d177727298a7d3dc225f4e5a7daf87ff59d4fa70603bd28",
+  "Audit.lean": "a5898d1b2e0a07a32fd3f52cdbd7e1d03c98cddebd6629e3b83ff1f2de501a1f"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 29,
+ "checked": 30,
+ "axioms": {
+  "OAMD.IsoscelesSine.norm_of_limit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.bddBelow_cBValues": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.phi_div_le_sine": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.exists_isosceles": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.basic_ineq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.dunkl_williams_linear": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.unit_lower": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.near_half": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.cBValues_nonempty": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.cB_isLeast": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.cB_le_of_isometry": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.dunkl_williams_phi": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.half_le_cB": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.sine_nonneg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.unit_lower_small": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.half_lt_of_mem": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.half_lt_phi_div": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.profile_sharp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.cB_eq_half_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.iso_lower_phi": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.exists_unit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.sqrt_two_facts": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.exists_limit": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.profile_lower": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.cBSource_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.angular_identity": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.finrank_max_plane": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.profile_isLeast": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.iso_lower": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.IsoscelesSine.phi.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "seconds": {
+  "compile": 6.1,
+  "audit": 1.6,
+  "axioms": 1.4,
+  "replay": 259.4
+ }
+}

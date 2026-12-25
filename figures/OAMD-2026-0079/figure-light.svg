@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0079-figure-light" role="img" aria-label="A regular tetrahedron with corners x1, x2, x3 and u. Three marked lines run from x1 to the centre of the opposite face, from x2 to the middle of the edge between x3 and u, and from x3 to u. On the right their true lengths 0.816, 0.866 and 1.000 are shown as bars, with the sum 2.683." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Three rounds on a tetrahedron</text>
+<path d="M89.48 456.42L428.73 419.86L177.79 323.73Z" fill="#eef0f3"/>
+<line x1="232" y1="135.28" x2="177.79" y2="323.73" fill="none" stroke="#a9b0b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<line x1="89.48" y1="456.42" x2="177.79" y2="323.73" fill="none" stroke="#a9b0b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<line x1="232" y1="135.28" x2="89.48" y2="456.42" fill="none" stroke="#a9b0b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="232" y1="135.28" x2="428.73" y2="419.86" fill="none" stroke="#a9b0b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="89.48" y1="456.42" x2="428.73" y2="419.86" fill="none" stroke="#a9b0b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="428.73" y1="419.86" x2="177.79" y2="323.73" fill="none" stroke="#00b894" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+<line x1="89.48" y1="456.42" x2="303.26" y2="371.79" fill="none" stroke="#f47230" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 7"/>
+<line x1="232" y1="135.28" x2="232" y2="400" fill="none" stroke="#257de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="400" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="303.26" cy="371.79" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="135.28" r="9" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="89.48" cy="456.42" r="9" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="428.73" cy="419.86" r="9" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="177.79" cy="323.73" r="9" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250" y="139.28" font-size="27" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan font-size="18.36" dy="6.48">1</tspan></text>
+<text x="77.48" y="490.42" font-size="27" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan font-size="18.36" dy="6.48">2</tspan></text>
+<text x="434.73" y="457.86" font-size="27" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan font-size="18.36" dy="6.48">3</tspan></text>
+<text x="192.79" y="313.73" font-size="27" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<text x="560" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Extra loss in each round</text>
+<text x="560" y="130" font-size="23" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">round 1</text>
+<line x1="560" y1="152" x2="804.95" y2="152" fill="none" stroke="#257de0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="938" y="160" font-size="24" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve">0.816</text>
+<text x="560" y="222" font-size="23" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">round 2</text>
+<line x1="560" y1="244" x2="819.81" y2="244" fill="none" stroke="#f47230" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 7"/>
+<text x="938" y="252" font-size="24" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve">0.866</text>
+<text x="560" y="314" font-size="23" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">round 3</text>
+<line x1="560" y1="336" x2="860" y2="336" fill="none" stroke="#00b894" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+<text x="938" y="344" font-size="24" font-weight="400" text-anchor="end" fill="#14181d" xml:space="preserve">1.000</text>
+<line x1="560" y1="398" x2="938" y2="398" fill="none" stroke="#d5d9de" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="438" font-size="24" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">worst regret</text>
+<text x="938" y="438" font-size="26" font-weight="600" text-anchor="end" fill="#14181d" xml:space="preserve">2.683</text>
+</svg>

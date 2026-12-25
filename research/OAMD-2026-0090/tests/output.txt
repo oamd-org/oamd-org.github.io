@@ -1,0 +1,20 @@
+1. Section 3
+   extremal system, h = 2: |exp(pi/2 A)| = 2.000000, Kr by search = 1.250000
+   c      Kr by Theorem 3   M on a grid   h
+   3      1.0016            1.0119        1.0573
+   5      1.1549            1.3836        1.7327
+   10     1.8654            2.5635        3.4400
+   20     3.5064            5.0314        6.8672
+   100    17.1723           25.0063       34.3154
+2. and 3. 150 random matrices
+   largest value of formula - search: 1.1e-14, of search - formula: 3.9e-12
+   largest value of |exp(tA)| / (K + sqrt(K^2 - 1)): 1.000000000000
+4. Lemma and factorisation, 20000 random points
+   largest violation of the inequality: 0.0e+00
+   largest relative error of the equality: 7.2e-15, of the factorisation: 3.1e-15
+5. Ratio M / Kr for the damped extremal matrices
+   h = 2    ratio 1.29214, lower bound 2 - 6/(h^2 + 1) = 0.80000
+   h = 5    ratio 1.87527, lower bound 2 - 6/(h^2 + 1) = 1.76923
+   h = 20   ratio 1.99215, lower bound 2 - 6/(h^2 + 1) = 1.98504
+   h = 100  ratio 1.99969, lower bound 2 - 6/(h^2 + 1) = 1.99940
+all checks passed

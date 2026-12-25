@@ -1,0 +1,26 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+'OAMD.RatioOrder.global_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.global_stability_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.unique_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.exists_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation11_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.RatioOrder.equation30' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

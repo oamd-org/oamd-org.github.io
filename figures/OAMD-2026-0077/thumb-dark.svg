@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0077-thumb-dark" role="img" aria-label="Left: three circles, each with a candidate u that beats a candidate a, joined by three arrows in a circle. Right: the numbers 3 to 14; the multiples of four, 4, 8 and 12, have a dashed ring for no, and all others have a filled ring for yes." font-family="Inter, system-ui, sans-serif">
+<line x1="353" y1="150.16" x2="374.49" y2="187.39" fill="none" stroke="#338ced" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M383.99 203.84L366.6 191.95L382.39 182.83Z" fill="#338ced"/>
+<line x1="350.99" y1="261" x2="308.01" y2="261" fill="none" stroke="#338ced" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289.01 261L308.01 251.88L308.01 270.12Z" fill="#338ced"/>
+<line x1="256.01" y1="203.84" x2="277.5" y2="166.61" fill="none" stroke="#338ced" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M287 150.16L285.4 171.17L269.6 162.05Z" fill="#338ced"/>
+<circle cx="320" cy="93" r="58" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<line x1="307" y1="93" x2="322.5" y2="93" fill="none" stroke="#eceef0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M333 93L322.5 98.04L322.5 87.96Z" fill="#eceef0"/>
+<circle cx="291" cy="93" r="13" fill="#eceef0"/>
+<circle cx="349" cy="93" r="13" fill="#101317" stroke="#eceef0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="416.99" cy="261" r="58" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<line x1="403.99" y1="261" x2="419.49" y2="261" fill="none" stroke="#eceef0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M429.99 261L419.49 266.04L419.49 255.96Z" fill="#eceef0"/>
+<circle cx="387.99" cy="261" r="13" fill="#eceef0"/>
+<circle cx="445.99" cy="261" r="13" fill="#101317" stroke="#eceef0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="223.01" cy="261" r="58" fill="#338ced" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<line x1="210.01" y1="261" x2="225.51" y2="261" fill="none" stroke="#eceef0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236.01 261L225.51 266.04L225.51 255.96Z" fill="#eceef0"/>
+<circle cx="194.01" cy="261" r="13" fill="#eceef0"/>
+<circle cx="252.01" cy="261" r="13" fill="#101317" stroke="#eceef0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

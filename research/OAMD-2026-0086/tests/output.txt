@@ -1,0 +1,9 @@
+1, 2: 20000 random admissible cases hold, 19864 of them with a strict decrease in two steps
+3: order condition violated: the distance grew in 7731 of 20000 random cases
+4: terms ['1.0000', '8.0000', '1.0000', '1.7778', '3.2400', '1.4464', '1.9766', '2.4479', '1.7088']
+   M_n   ['4.0000', '4.0000', '2.2500', '1.6200', '1.6200', '1.3991', '1.2239', '1.2239']
+5: #1: 100 random runs settle to ten digits, the slowest after 349 steps
+5: #7: 100 random runs settle to ten digits, the slowest after 916 steps
+5: #11: 100 random runs settle to ten digits, the slowest after 109 steps
+5: #14: 100 random runs settle to ten digits, the slowest after 516 steps
+5: #22: 100 random runs settle to ten digits, the slowest after 289 steps

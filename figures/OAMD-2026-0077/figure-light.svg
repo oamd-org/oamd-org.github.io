@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0077-figure-light" role="img" aria-label="Left: three circles, each with a candidate u that beats a candidate a, joined by three arrows in a circle. Right: the numbers 3 to 14; the multiples of four, 4, 8 and 12, have a dashed ring for no, and all others have a filled ring for yes." font-family="Inter, system-ui, sans-serif">
+<text x="40" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Six candidates in three pairs</text>
+<line x1="275" y1="223.28" x2="308.98" y2="282.13" fill="none" stroke="#257de0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317.98 297.72L301.49 286.45L316.46 277.81Z" fill="#257de0"/>
+<line x1="277.98" y1="367" x2="210.02" y2="367" fill="none" stroke="#257de0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M192.02 367L210.02 358.36L210.02 375.64Z" fill="#257de0"/>
+<line x1="152.02" y1="297.72" x2="186" y2="238.87" fill="none" stroke="#257de0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 223.28L193.48 243.19L178.52 234.55Z" fill="#257de0"/>
+<circle cx="235" cy="154" r="72" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<line x1="221" y1="154" x2="239.25" y2="154" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249 154L239.25 158.68L239.25 149.32Z" fill="#14181d"/>
+<circle cx="199" cy="154" r="19" fill="#14181d"/>
+<circle cx="271" cy="154" r="19" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="199" y="162" font-size="23" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<text x="271" y="161" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+<circle cx="357.98" cy="367" r="72" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<line x1="343.98" y1="367" x2="362.23" y2="367" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M371.98 367L362.23 371.68L362.23 362.32Z" fill="#14181d"/>
+<circle cx="321.98" cy="367" r="19" fill="#14181d"/>
+<circle cx="393.98" cy="367" r="19" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="321.98" y="375" font-size="23" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<text x="393.98" y="374" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+<circle cx="112.02" cy="367" r="72" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<line x1="98.02" y1="367" x2="116.27" y2="367" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126.02 367L116.27 371.68L116.27 362.32Z" fill="#14181d"/>
+<circle cx="76.02" cy="367" r="19" fill="#14181d"/>
+<circle cx="148.02" cy="367" r="19" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76.02" y="375" font-size="23" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<text x="148.02" y="374" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+<text x="40" y="506" font-size="21" font-weight="400" text-anchor="start" fill="#5b6470" xml:space="preserve">Arrow: wins the duel</text>
+<text x="520" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Is 4 − 3/<tspan font-style="italic">m</tspan> the best guarantee?</text>
+<circle cx="565" cy="140" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="565" y="149" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
+<circle cx="669" cy="140" r="32" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="669" y="149" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">4</text>
+<circle cx="773" cy="140" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="773" y="149" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">5</text>
+<circle cx="877" cy="140" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="877" y="149" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">6</text>
+<circle cx="565" cy="240" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="565" y="249" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">7</text>
+<circle cx="669" cy="240" r="32" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="669" y="249" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">8</text>
+<circle cx="773" cy="240" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="773" y="249" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">9</text>
+<circle cx="877" cy="240" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="877" y="249" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">10</text>
+<circle cx="565" cy="340" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="565" y="349" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">11</text>
+<circle cx="669" cy="340" r="32" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="669" y="349" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">12</text>
+<circle cx="773" cy="340" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="773" y="349" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">13</text>
+<circle cx="877" cy="340" r="32" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="877" y="349" font-size="26" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">14</text>
+<circle cx="545" cy="446" r="12" fill="#257de0" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16"/>
+<text x="570" y="454" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">yes</text>
+<circle cx="545" cy="490" r="12" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="570" y="498" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">no, a lottery does better</text>
+</svg>

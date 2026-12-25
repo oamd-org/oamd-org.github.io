@@ -1,0 +1,9 @@
+b = 4 2 1  means: 4 3 7/3  total: 28/3
+d = 4 4 2 2 1 1  means: 4 4 10/3 3 13/5 7/3  total: 289/15
+p = 1, N = 10: total 2.9290, H_N = 2.9290
+p = 10, N = 100: total 5.5565, H_N = 5.1874
+p = 100, N = 100: total 5.6002, H_N = 5.1874
+Example 3.4, N = 10: total of the first N means / (N^2 pi^2/6) = 2.255
+Example 3.4, N = 100: total of the first N means / (N^2 pi^2/6) = 4.463
+Example 3.4, N = 1000: total of the first N means / (N^2 pi^2/6) = 6.755
+random cases passed: 600

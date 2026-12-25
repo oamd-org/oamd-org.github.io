@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0021, version 2\hfill OPTIMIZATION\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0021, version 3\hfill OPTIMIZATION\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\vskip0pt plus 4\baselineskip\penalty-250\vskip0pt plus-4\baselineskip\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
@@ -331,10 +331,8 @@ We found no earlier proof of part (a) for all $\kappa\ge9+4\sqrt5$. Novelty is n
   cycle in [2] is attracting, and failure is reported there for all starts from rest between $3.07$ and $3.46$. At $\kappa=100$ a whole interval of
   starts from rest fails [6]. For every $\kappa\ge100$ the same follows from the cycle in [4, Theorem D] by a short argument: make the slope of $f'$ equal to $\mu$ near the
   points of the cycle, a step that [4, Section D.1] describes for other cycles. That step also gives attracting three-point cycles for every
-  $\kappa>9+4\sqrt5$, but we do not know whether runs from rest reach them. So we do not know whether a whole interval of starts from rest can fail for every
-  $\kappa\ge9+4\sqrt5$.
-\item The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. We do not know
-  whether this can happen in one dimension.
+  $\kappa>9+4\sqrt5$, but we do not know whether runs from rest reach them. So we do not know whether a whole interval of starts from rest can fail for every $\kappa\ge9+4\sqrt5$. The later study OAMD-2026-0061 answers this: it can.
+\item The run in part (a) stays bounded. In three dimensions, for $\kappa>9+4\sqrt5$, the distance to the minimiser can grow exponentially [5]. We do not know whether this can happen in one dimension. The later study OAMD-2026-0061 finds unbounded runs in one dimension for every $\kappa>73.01$.
 \item Only Polyak's parameters are treated. The other open questions in [4], such as the best rate of the method in one dimension over
   all constant parameters, are not touched.
 

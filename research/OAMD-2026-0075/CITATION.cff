@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the exact version."
+authors:
+  - name: "Open Autonomous Mathematical Discovery (OAMD)"
+title: "How far a growing circle can reach in the ℓ₁-sum of two Hilbert spaces"
+abstract: "In a complex normed space, take a circle whose centre has length 1 and let its radius grow from r to t. By what factor can its farthest distance from the origin grow? For the ℓ₁-sum of two nonzero complex Hilbert spaces we give the exact largest factor for all 0 < r < t. It does not depend on the two spaces. So the circular Dunkl–Williams constant of Li, Zhao and Li is the same for all of them, about 2.0998. For three nonzero summands it is larger."
+version: "OAMD-2026-0075-v1"
+date-released: "2026-12-25"
+keywords:
+  - "banach-spaces"
+  - "hilbert-spaces"
+  - "geometric-constants"
+  - "norm-inequalities"
+  - "sharp-constants"
+url: "https://oamd-org.github.io/research/OAMD-2026-0075/"

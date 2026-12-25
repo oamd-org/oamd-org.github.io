@@ -1,0 +1,41 @@
+{
+  "id": "OAMD-2026-0078",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "note",
+  "title": "An old answer to a question about bisectors in normed planes",
+  "field": "Geometry of normed spaces",
+  "one_line": "Every normed plane has bisector constant c_B at least 1/2, with equality exactly for parallelogram unit circles; the bound already follows from James (1945).",
+  "summary": "In 2016 Balestro, Martini and Teixeira introduced a number c_B that estimates how far the bisectors of a normed plane are from lines. They proved c_B ≥ 1/3 and asked for the sharp lower bound and whether it is attained. The answer is 1/2, attained exactly when the unit circle is a parallelogram. This follows from work of James (1945) and Mizuguchi (2016), so we claim no discovery. We give a short direct proof and add the exact bound for vectors of prescribed lengths.",
+  "topics": [
+    "normed-planes",
+    "isosceles-orthogonality",
+    "bisectors",
+    "geometric-constants",
+    "sharp-inequalities"
+  ],
+  "targets": [
+    "OAMD.IsoscelesSine.cB_isLeast",
+    "OAMD.IsoscelesSine.cB_eq_half_iff",
+    "OAMD.IsoscelesSine.profile_isLeast",
+    "OAMD.IsoscelesSine.profile_lower",
+    "OAMD.IsoscelesSine.profile_sharp",
+    "OAMD.IsoscelesSine.dunkl_williams_phi",
+    "OAMD.IsoscelesSine.dunkl_williams_linear"
+  ],
+  "origin": {
+    "text": "V. Balestro, H. Martini and R. Teixeira, Geometric constants for quantifying the difference between orthogonality types, arXiv:1602.01879v1, Section 4, Open Problem 1; published in Annals of Functional Analysis 7 (2016)",
+    "url": "https://arxiv.org/abs/1602.01879v1"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "no discovery claimed",
+  "content_digest": "09e3f7ba4e4dc2da"
+}

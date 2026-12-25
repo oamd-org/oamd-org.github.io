@@ -1,0 +1,26 @@
+$ lean -o Main.olean Main.lean
+exit 0
+
+$ lean Audit.lean
+Audit.lean:86:135: warning: this tactic is never executed
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Audit.lean:86:73: warning: Unused tactic linter: `<;>` can be removed.
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:86:103: warning: Unused tactic linter: `<;>` can be removed.
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit.lean:86:135: warning: Unused tactic linter: `(right; nlinarith)` is never executed.
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'audit_linhart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_mean_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_exists_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'audit_hexagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

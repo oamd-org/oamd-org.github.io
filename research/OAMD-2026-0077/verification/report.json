@@ -1,0 +1,714 @@
+{
+ "id": "OAMD-2026-0077",
+ "ok": true,
+ "lean": "leanprover/lean4:v4.37.0",
+ "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+ "source_sha256": {
+  "Main.lean": "463a2120634f40e77cfacc6a306b4e3fac36d6359e66697a09d63ff7c64ce28f",
+  "Audit.lean": "198819cd3db31e1318d452e0b4a01ca1a4ae4f1a8aaeda9d5131a7bc781e6362"
+ },
+ "placeholders": [],
+ "missing_targets": [],
+ "unexpected_axioms": {},
+ "theorems": 121,
+ "checked": 162,
+ "axioms": {
+  "OAMD.MajorityOnly.pos_self": [
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.check.match_1.congr_eq_1": [],
+  "OAMD.MajorityOnly.pair": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.minimax": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.card_out": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.arc_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pl_step": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.r2.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.lex": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cov.trans": [],
+  "OAMD.MajorityOnly.tsol_winner": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.fld.match_1.congr_eq_3": [],
+  "OAMD.MajorityOnly.fld.match_1.congr_eq_2": [],
+  "OAMD.MajorityOnly.Special.pp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.brk_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.triple": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S_anti": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.peel": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Half.meet": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.exists_reply": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.sum_pos": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.r1_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.tree_sound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.votes_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.median_iff_total": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.n.injEq": [
+   "propext"
+  ],
+  "OAMD.MajorityOnly.gain_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.optimal_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pl.eq_1": [],
+  "OAMD.MajorityOnly.near_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Walk.one": [],
+  "OAMD.MajorityOnly.fld.eq_2": [],
+  "OAMD.MajorityOnly.dst_walk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.not_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.vote_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Walk.mono": [],
+  "OAMD.MajorityOnly.median_of_tsol": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.sg.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.special_of_tight": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pair_votes": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.sg_same": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.tt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.star": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.all_strict": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.tp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cov.irrefl": [],
+  "OAMD.MajorityOnly.Cert.l.sizeOf_spec": [],
+  "OAMD.MajorityOnly.lower_model": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.check.match_1.congr_eq_2": [],
+  "OAMD.MajorityOnly.Cert.n.inj": [],
+  "OAMD.MajorityOnly.Cert.check.eq_def": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.r2_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.big_two": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cut_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.r1.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.lower_avg": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.vote_med": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cl_step": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.achievable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pairT_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.lower_odd": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.T4_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cost_gain": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.reach_walk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.walk_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.starS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.base_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos_ne": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.fib": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.tsol_top": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.IsTournament.ne": [],
+  "OAMD.MajorityOnly.list_sum_eq": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.median_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.sum_cl": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.exists_unc_cover": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.total_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.le_near": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos_inj_right": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S_le_gain": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.dst_le": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.TSol.mono": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.colOK.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.IsTournament.total": [],
+  "OAMD.MajorityOnly.peelS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cycT_tournament": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.IsTournament.irrefl": [],
+  "OAMD.MajorityOnly.lower_pairs": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.exists_groupS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cut_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos_anti": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Walk.three": [],
+  "OAMD.MajorityOnly.Cert.brecOn.eq": [],
+  "OAMD.MajorityOnly.minimax_strict": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.lower_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Tight.congr_simp": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.exists_group": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.fld.eq_1": [],
+  "OAMD.MajorityOnly.cost_walk": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.pne": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos_add": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.big_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.nr_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.reply_weak": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.d4.eq_1": [
+   "propext"
+  ],
+  "OAMD.MajorityOnly.reach_of_adm": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S_col": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.vote_maj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.l.inj": [],
+  "OAMD.MajorityOnly.sg_out": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pairS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.big_card": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.total.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.walk_cost": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.reply_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.sg_in": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S_self": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Walk.two": [],
+  "OAMD.MajorityOnly.S_ge": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Tight.eq_1": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.vote_tot": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.nr_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.check.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos.eq_1": [],
+  "OAMD.MajorityOnly.payoff_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.arc.eq_1": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.fld.match_1.congr_eq_1": [],
+  "OAMD.MajorityOnly.big_one": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.exists_medianCost": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.fld.eq_3": [],
+  "OAMD.MajorityOnly.key_lottery": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.check.eq_2": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.brk_half": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cross": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.optimal_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.l.injEq": [
+   "propext"
+  ],
+  "OAMD.MajorityOnly.vote_inj": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.bal": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.tsol_of_layers": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S_ge3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pair_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.total_of_tsol": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.IsTournament.asymm": [],
+  "OAMD.MajorityOnly.base_lt": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.tsol_strict": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.S_beats": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cycT.ne": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cl.eq_1": [],
+  "OAMD.MajorityOnly.tripleS": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.mod": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.pos_inj_left": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.tsol_upper": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.leaf": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.layer_metric": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.base_top": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.reply_full": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Special.cov": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.step_sum": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.cert4_ok": [
+   "Classical.choice",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.upper_four": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "OAMD.MajorityOnly.Cert.n.sizeOf_spec": []
+ },
+ "seconds": {
+  "compile": 31.8,
+  "audit": 1.4,
+  "axioms": 1.7,
+  "replay": 300.0
+ }
+}

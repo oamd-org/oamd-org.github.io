@@ -1,0 +1,47 @@
+{
+  "id": "OAMD-2026-0086",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "One distance that settles several conjectures on rational recurrences",
+  "field": "Difference equations",
+  "one_line": "Three convergence conjectures from 2008 on rational recurrences are true: for these equations, one distance between any two positive solutions never grows.",
+  "summary": "In 2008 Amleh, Camouzis and Ladas studied recurrences in which each new number is a fraction built from the last two. They conjectured for many of them that all solutions settle down to a limit. We give an order condition on the coefficients under which a simple logarithmic distance between any two positive solutions never grows. It proves three of the conjectures for all parameters, with no earlier proof found, and gives a new short proof of two others that a 2016 paper apparently settled.",
+  "topics": [
+    "difference-equations",
+    "rational-recurrences",
+    "global-stability",
+    "contraction",
+    "open-conjectures"
+  ],
+  "targets": [
+    "OAMD.RatioOrder.contraction",
+    "OAMD.RatioOrder.global_stability",
+    "OAMD.RatioOrder.global_stability_nonneg",
+    "OAMD.RatioOrder.unique_equilibrium",
+    "OAMD.RatioOrder.exists_eq",
+    "OAMD.RatioOrder.equation11_stable",
+    "OAMD.RatioOrder.equation14",
+    "OAMD.RatioOrder.equation22",
+    "OAMD.RatioOrder.equation1",
+    "OAMD.RatioOrder.equation7",
+    "OAMD.RatioOrder.equation25",
+    "OAMD.RatioOrder.equation27",
+    "OAMD.RatioOrder.equation30"
+  ],
+  "origin": {
+    "text": "Amleh, Camouzis and Ladas, On the dynamics of a rational difference equation, Parts 1 and 2, International Journal of Difference Equations 3 (2008): Conjectures 12.1, 3.7 and 11.1 (also 2.2, 8.1, 14.1, 16.1, 19.1)",
+    "url": "http://campus.mst.edu/ijde/contents/v3n2p1.pdf"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "1645e6590005ba17"
+}

@@ -1,0 +1,8 @@
+Step 2: largest error of Delta = -4 t F_t(b) on 20000 random points: 4.0e-13
+Smallest value of F_t(b) on a grid, 0 < t <= 1, 0 <= b < 20: 0.0e+00
+Step 3: F_t(b) does not increase with t on a grid with b <= 2
+Step 4: 0.01877 > 0.018 and 0.10963 > 0.1
+Step 5: (8/9)(2 - log 6) = 0.185103 > 0.1851
+  g(1/2) = 0.2796878, slope 0.2796878; g(0.15) = 0.1431856, slope 0.5816453
+  Sigma_10 = 0.839003, (Sigma_10 + 1/2)/sqrt(10) = 0.423430 < 0.4235, 0.4235^2 = 0.17935
+all checks passed

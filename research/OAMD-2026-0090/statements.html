@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: The Kreiss constant of a 2×2 matrix and its largest transient growth · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The Kreiss constant of a 2×2 matrix and its largest transient growth”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0090/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: The Kreiss constant of a 2×2 matrix and its largest transient growth"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “The Kreiss constant of a 2×2 matrix and its largest transient growth”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0090/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0090/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: The Kreiss constant of a 2×2 matrix and its largest transient growth"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0090</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">How large can a temporary surge become?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The condition Kr(A) ≤ K (Section 1), with invertibility of z − A</td>
+<td><a href="lean.html#L813">OAMD.KreissTwo.KreissBounded</a> (line 813)</td>
+</tr>
+<tr>
+<td>Kr(A) and M(A) as least upper bounds (Section 1)</td>
+<td><a href="lean.html#L1052">OAMD.KreissTwo.IsKr</a> (line 1052), <a href="lean.html#L1054">OAMD.KreissTwo.IsM</a> (line 1054)</td>
+</tr>
+<tr>
+<td>Stable matrices (Section 1)</td>
+<td><a href="lean.html#L992">OAMD.KreissTwo.Stable</a> (line 992)</td>
+</tr>
+<tr>
+<td>Step 0, from the norm bound to the determinant inequality and back</td>
+<td><a href="lean.html#L317">OAMD.KreissTwo.lower_of_det</a> (line 317), <a href="lean.html#L333">OAMD.KreissTwo.upper_of_det</a> (line 333)</td>
+</tr>
+<tr>
+<td>Steps 1 and 2, the point z at which equality holds</td>
+<td><a href="lean.html#L94">OAMD.KreissTwo.best_point</a> (line 94)</td>
+</tr>
+<tr>
+<td>Steps 1 and 2, the bound for c from the resolvent at that point</td>
+<td><a href="lean.html#L563">OAMD.KreissTwo.c2_bound</a> (line 563)</td>
+</tr>
+<tr>
+<td>Step 3, inequality (3) for the exponential</td>
+<td><a href="lean.html#L260">OAMD.KreissTwo.sp_exp</a> (line 260)</td>
+</tr>
+<tr>
+<td>Step 3, the exponential as a combination of 1 and A</td>
+<td><a href="lean.html#L472">OAMD.KreissTwo.exp_two</a> (line 472)</td>
+</tr>
+<tr>
+<td>Step 4, the factorisation and inequality (4)</td>
+<td><a href="lean.html#L103">OAMD.KreissTwo.final_scalar</a> (line 103), <a href="lean.html#L355">OAMD.KreissTwo.final_real</a> (line 355)</td>
+</tr>
+<tr>
+<td>Step 4, the upper bound when both eigenvalues have negative real part</td>
+<td><a href="lean.html#L634">OAMD.KreissTwo.core</a> (line 634)</td>
+</tr>
+<tr>
+<td>Step 5, the upper bound of Theorem 1 for all A</td>
+<td><a href="lean.html#L757">OAMD.KreissTwo.upper</a> (line 757)</td>
+</tr>
+<tr>
+<td>Step 6, the extremal matrix has Kr(A) ≤ K</td>
+<td><a href="lean.html#L830">OAMD.KreissTwo.Aex</a> (line 830), <a href="lean.html#L847">OAMD.KreissTwo.Aex_kreiss</a> (line 847)</td>
+</tr>
+<tr>
+<td>Step 6, its exponential at π/2 and its norm (at least h)</td>
+<td><a href="lean.html#L924">OAMD.KreissTwo.Aex_exp</a> (line 924), <a href="lean.html#L957">OAMD.KreissTwo.Aex_norm</a> (line 957)</td>
+</tr>
+<tr>
+<td><strong>Theorem 1</strong>: the largest value of the norm is K + √(K² − 1)</td>
+<td><a href="lean.html#L970">OAMD.KreissTwo.sharp_kreiss_two</a> (line 970)</td>
+</tr>
+<tr>
+<td>Step 6, Kr(A) ≥ 1</td>
+<td><a href="lean.html#L995">OAMD.KreissTwo.one_le_of_kreiss</a> (line 995)</td>
+</tr>
+<tr>
+<td>Step 6, the damped extremal matrix</td>
+<td><a href="lean.html#L1028">OAMD.KreissTwo.Ash</a> (line 1028), <a href="lean.html#L1035">OAMD.KreissTwo.Ash_mem</a> (line 1035), <a href="lean.html#L1044">OAMD.KreissTwo.Ash_exp</a> (line 1044)</td>
+</tr>
+<tr>
+<td><strong>Corollary 2</strong> for complex matrices: the supremum is 2 and is not attained</td>
+<td><a href="lean.html#L1064">OAMD.KreissTwo.ratio_two</a> (line 1064)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>A matrix is a continuous linear map from ℂ² to itself, where ℂ² is <code>EuclideanSpace ℂ (Fin 2)</code>. The norm is the operator norm for the Euclidean length. Coordinates are numbered 0 and 1.</li>
+<li><code>KreissBounded K A</code> says: for every z with positive real part, z − A is invertible and Re z · ‖(z − A)⁻¹‖ ≤ K. The invertibility has to be stated, because Mathlib gives the resolvent the value 0 where the inverse does not exist.</li>
+<li><code>sharp_<wbr>kreiss_<wbr>two</code> says that K + √(K² − 1) is the greatest element of the set of all ‖exp(tA)‖ with <code>KreissBounded K A</code> and t ≥ 0. So it contains the upper bound and the fact that it is attained, for every K ≥ 1.</li>
+<li><code>IsKr A K</code> and <code>IsM A M</code> say that K and M are the least upper bounds of the two sets in the definitions of Kr(A) and M(A). <code>ratio_<wbr>two</code> speaks about all quotients M/K of such numbers for stable A. <code>Stable A</code> says that every point of the spectrum has negative real part, so z − A is invertible for Re z &gt; 0.</li>
+<li>The first part of <code>ratio_<wbr>two</code> says that 2 is the least upper bound of these quotients. This would be false if there were no quotients, so the statement is not empty. The second part says that every quotient is smaller than 2.</li>
+<li><code>lean/Audit.<wbr>lean</code> states Theorem 1 and both parts of Corollary 2 again with Mathlib notions only, and derives them from the declarations above.</li>
+<li>In Lean the eigenvalues are two numbers with the right sum and product. The quantity c² of the paper is expressed by the entries of the matrix. Step 3 is proved with inequalities for real exponentials and the cosine instead of an integral.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Theorem 3, the closed formula for Kr(A). It has a written proof only.</li>
+<li>Theorem 4 on general holomorphic functions. It has a written proof only.</li>
+<li>The inequality in the Lemma of Step 2 for general matrices. It is needed for Theorem 3. For the extremal matrix Lean proves the bound directly.</li>
+<li>That Kr(A) is equal to K for the extremal matrix. Lean has Kr(A) ≤ K, and equality follows from the upper bound.</li>
+<li>That real matrices suffice in Corollary 2. The matrices in Step 6 are real, but the Lean statement does not say so.</li>
+<li>The worked examples and the table in Section 3. The program <code>tests/check.<wbr>py</code> computes them with floating-point numbers.</li>
+<li>Section 5 on Lyapunov certificates.</li>
+<li>The two short arguments in Section 7: the bound that follows from the theorem on powers, and the equality for one Möbius map.</li>
+<li>That the formal definitions match the wording of the source. An AI system compared them by reading both.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "id": "OAMD-2026-0083",
+  "version": 1,
+  "date": "2026-12-25",
+  "status": "published",
+  "kind": "discovery",
+  "title": "When can the entropy of a sum exceed the entropy of a difference?",
+  "field": "Information theory",
+  "one_line": "In every abelian group, except when all elements are their own inverses or there are exactly three, i.i.d. sums can have more entropy than differences.",
+  "summary": "Roll the same die twice. Is the sum less predictable than the difference? Measured by entropy, it sometimes is. Abbe, Li and Madiman asked for the smallest modulus with such an example. We show that it is 4, and we determine all abelian groups that have an example. For whole numbers we lower the known number of values from 8 to 5. A written proof, not checked by Lean, shows that three values are not enough. Whether four are enough stays open.",
+  "topics": [
+    "entropy",
+    "information-theory",
+    "sumsets",
+    "abelian-groups",
+    "sums-and-differences"
+  ],
+  "targets": [
+    "OAMD.SumDiff.sumCanExceed_iff",
+    "OAMD.SumDiff.zmod_iff",
+    "OAMD.SumDiff.int_five",
+    "OAMD.SumDiff.three_le_support",
+    "OAMD.SumDiff.z4_three",
+    "OAMD.SumDiff.not_of_card_three"
+  ],
+  "origin": {
+    "text": "E. Abbe, J. Li and M. Madiman, Entropies of weighted sums in cyclic groups and an application to polar codes, Entropy 19 (2017), article 235, arXiv:1512.00135v4, Remarks 2 and 3 on page 5 of the preprint",
+    "url": "https://arxiv.org/abs/1512.00135v4"
+  },
+  "lead_models": [
+    "Claude Opus 5.6"
+  ],
+  "ai_generated": true,
+  "lean_checked": true,
+  "ai_reviewed": true,
+  "human_reviewed": false,
+  "peer_reviewed": false,
+  "novelty": "not established",
+  "content_digest": "3492ffe9e00ccdbe"
+}

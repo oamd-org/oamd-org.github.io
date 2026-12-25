@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What Lean checks: Voting rules that see only who wins each duel · OAMD</title>
+<meta name="description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Voting rules that see only who wins each duel”.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0077/statements.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="What Lean checks: Voting rules that see only who wins each duel"><meta property="og:description" content="Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone. Study: “Voting rules that see only who wins each duel”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0077/statements.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0077/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="What Lean checks: Voting rules that see only who wins each duel"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
+<script type="module" src="../../site.js"></script>
+</head>
+<body class="part statements">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
+<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
+<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
+</div></header>
+<p class="notice"><span class="wrap">Made by AI. Lean, a program that verifies proofs, checks the main theorems, in some studies only in part. No human or peer review. We have not established that any result is new. <a href="../../methodology.html">How we check</a></span></p>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0077</a><a href="evidence.html">How we know</a><span>What Lean checks</span></nav><p class="part-of"><a href="index.html">What if only the duel winners are known?</a></p><h1>What Lean checks</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">Lean checks formal statements, not sentences. This page links the claims of the study to the Lean theorems behind them. What Lean does not check rests on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Claim in the paper</th>
+<th>Lean declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lottery, consistent metric, median cost, tournament (Section 1)</td>
+<td><a href="lean.html#L41">OAMD.MajorityOnly.IsLottery</a> (line 41), <a href="lean.html#L45">OAMD.MajorityOnly.IsConsistentMetric</a> (line 45), <a href="lean.html#L51">OAMD.MajorityOnly.IsMedianCost</a> (line 51), <a href="lean.html#L85">OAMD.MajorityOnly.IsTournament</a> (line 85)</td>
+</tr>
+<tr>
+<td>Majority relation (Section 1)</td>
+<td><a href="lean.html#L1585">OAMD.MajorityOnly.SMaj</a> (line 1585)</td>
+</tr>
+<tr>
+<td>Some majority rule has median, or total, distortion at most D (Section 1)</td>
+<td><a href="lean.html#L1589">OAMD.MajorityOnly.MedianAchievable</a> (line 1589), <a href="lean.html#L1596">OAMD.MajorityOnly.TotalAchievable</a> (line 1596)</td>
+</tr>
+<tr>
+<td>Paths and distances in a tournament (Section 1)</td>
+<td><a href="lean.html#L1115">OAMD.MajorityOnly.Walk</a> (line 1115), <a href="lean.html#L1132">OAMD.MajorityOnly.dst</a> (line 1132)</td>
+</tr>
+<tr>
+<td>The condition in part (c) for one tournament (Theorem 1)</td>
+<td><a href="lean.html#L1603">OAMD.MajorityOnly.TSol</a> (line 1603)</td>
+</tr>
+<tr>
+<td>(a) if and only if (c) (Theorem 1)</td>
+<td><a href="lean.html#L2161">OAMD.MajorityOnly.median_iff</a> (line 2161)</td>
+</tr>
+<tr>
+<td>(b) if and only if (c) (Theorem 1)</td>
+<td><a href="lean.html#L2187">OAMD.MajorityOnly.total_iff</a> (line 2187)</td>
+</tr>
+<tr>
+<td>(a) if and only if (b) (Theorem 1)</td>
+<td><a href="lean.html#L2809">OAMD.MajorityOnly.median_iff_total</a> (line 2809)</td>
+</tr>
+<tr>
+<td>4 − 3/m can be guaranteed for every m ≥ 3, both costs (Theorem 2)</td>
+<td><a href="lean.html#L2813">OAMD.MajorityOnly.achievable</a> (line 2813)</td>
+</tr>
+<tr>
+<td>4 − 3/m is the least such number if and only if 4 does not divide m ≥ 3, both costs (Theorem 2)</td>
+<td><a href="lean.html#L2819">OAMD.MajorityOnly.optimal_iff</a> (line 2819)</td>
+</tr>
+<tr>
+<td>V(4) = 29/9, both costs (Theorem 2)</td>
+<td><a href="lean.html#L2843">OAMD.MajorityOnly.optimal_four</a> (line 2843)</td>
+</tr>
+<tr>
+<td>A tournament that contains the majority relation, ties broken by numbers (Section 4.1)</td>
+<td><a href="lean.html#L1686">OAMD.MajorityOnly.brk</a> (line 1686), <a href="lean.html#L1700">OAMD.MajorityOnly.brk_tournament</a> (line 1700), <a href="lean.html#L1720">OAMD.MajorityOnly.brk_half</a> (line 1720)</td>
+</tr>
+<tr>
+<td>Path bounds for the median (Section 4.1)</td>
+<td><a href="lean.html#L1526">OAMD.MajorityOnly.walk_cost</a> (line 1526), <a href="lean.html#L1630">OAMD.MajorityOnly.median_of_tsol</a> (line 1630)</td>
+</tr>
+<tr>
+<td>Path bounds for the total distance (Section 4.1)</td>
+<td><a href="lean.html#L1542">OAMD.MajorityOnly.step_sum</a> (line 1542), <a href="lean.html#L1660">OAMD.MajorityOnly.walk_sum</a> (line 1660), <a href="lean.html#L1670">OAMD.MajorityOnly.total_of_tsol</a> (line 1670)</td>
+</tr>
+<tr>
+<td>Near arrows, the base ranking and the pairs of voters (Section 4.2)</td>
+<td><a href="lean.html#L1786">OAMD.MajorityOnly.Near</a> (line 1786), <a href="lean.html#L1753">OAMD.MajorityOnly.base</a> (line 1753), <a href="lean.html#L1790">OAMD.MajorityOnly.r1</a> (line 1790), <a href="lean.html#L1797">OAMD.MajorityOnly.r2</a> (line 1797), <a href="lean.html#L1837">OAMD.MajorityOnly.pair_votes</a> (line 1837)</td>
+</tr>
+<tr>
+<td>The majority relation of the elections is T (Sections 4.3 and 4.4)</td>
+<td><a href="lean.html#L1878">OAMD.MajorityOnly.vote</a> (line 1878), <a href="lean.html#L1896">OAMD.MajorityOnly.vote_maj</a> (line 1896)</td>
+</tr>
+<tr>
+<td>The metric for the median, and its median costs (Section 4.3)</td>
+<td><a href="lean.html#L661">OAMD.MajorityOnly.layer_metric</a> (line 661), <a href="lean.html#L1925">OAMD.MajorityOnly.vote_med</a> (line 1925)</td>
+</tr>
+<tr>
+<td>The two groups of voters and the metric for the total distance (Section 4.4)</td>
+<td><a href="lean.html#L1986">OAMD.MajorityOnly.big</a> (line 1986), <a href="lean.html#L2041">OAMD.MajorityOnly.fld</a> (line 2041), <a href="lean.html#L2046">OAMD.MajorityOnly.vote_tot</a> (line 2046)</td>
+</tr>
+<tr>
+<td>From the inequalities for all layers to part (c) (Sections 4.3 and 4.4)</td>
+<td><a href="lean.html#L2105">OAMD.MajorityOnly.tsol_of_layers</a> (line 2105)</td>
+</tr>
+<tr>
+<td>Covering, the payoff S and reaching candidates (Section 5.1)</td>
+<td><a href="lean.html#L90">OAMD.MajorityOnly.Cov</a> (line 90), <a href="lean.html#L97">OAMD.MajorityOnly.S</a> (line 97), <a href="lean.html#L438">OAMD.MajorityOnly.Reach</a> (line 438), <a href="lean.html#L1153">OAMD.MajorityOnly.S_le_gain</a> (line 1153)</td>
+</tr>
+<tr>
+<td>Facts (i) and (ii) (Section 5.1)</td>
+<td><a href="lean.html#L144">OAMD.MajorityOnly.S_col</a> (line 144), <a href="lean.html#L158">OAMD.MajorityOnly.S_anti</a> (line 158)</td>
+</tr>
+<tr>
+<td>Key lemma (Section 5.1)</td>
+<td><a href="lean.html#L441">OAMD.MajorityOnly.exists_reply</a> (line 441)</td>
+</tr>
+<tr>
+<td>The minimax theorem in the two forms used</td>
+<td><a href="lean.html#L506">OAMD.MajorityOnly.minimax</a> (line 506), <a href="lean.html#L1175">OAMD.MajorityOnly.minimax_strict</a> (line 1175)</td>
+</tr>
+<tr>
+<td>The bound 4 − 3/m for every tournament (Section 5.1)</td>
+<td><a href="lean.html#L2288">OAMD.MajorityOnly.key_lottery</a> (line 2288), <a href="lean.html#L2305">OAMD.MajorityOnly.tsol_upper</a> (line 2305)</td>
+</tr>
+<tr>
+<td>The tool for lower bounds (Section 5.2)</td>
+<td><a href="lean.html#L2238">OAMD.MajorityOnly.lower_avg</a> (line 2238), <a href="lean.html#L2492">OAMD.MajorityOnly.lower_model</a> (line 2492)</td>
+</tr>
+<tr>
+<td>Odd numbers of candidates (Section 5.3)</td>
+<td><a href="lean.html#L2517">OAMD.MajorityOnly.cycT</a> (line 2517), <a href="lean.html#L2531">OAMD.MajorityOnly.cl</a> (line 2531), <a href="lean.html#L2558">OAMD.MajorityOnly.lower_odd</a> (line 2558)</td>
+</tr>
+<tr>
+<td>Six, ten, fourteen, … candidates (Section 5.4)</td>
+<td><a href="lean.html#L2572">OAMD.MajorityOnly.pairT</a> (line 2572), <a href="lean.html#L2595">OAMD.MajorityOnly.pl</a> (line 2595), <a href="lean.html#L2625">OAMD.MajorityOnly.lower_pairs</a> (line 2625)</td>
+</tr>
+<tr>
+<td>Four candidates (Section 5.5)</td>
+<td><a href="lean.html#L2769">OAMD.MajorityOnly.cert4</a> (line 2769), <a href="lean.html#L2781">OAMD.MajorityOnly.cert4_ok</a> (line 2781), <a href="lean.html#L2783">OAMD.MajorityOnly.upper_four</a> (line 2783), <a href="lean.html#L2788">OAMD.MajorityOnly.T4</a> (line 2788), <a href="lean.html#L2795">OAMD.MajorityOnly.d4</a> (line 2795), <a href="lean.html#L2797">OAMD.MajorityOnly.lower_four</a> (line 2797)</td>
+</tr>
+<tr>
+<td>A tournament in which some candidate cannot reach another (Section 6, Step A)</td>
+<td><a href="lean.html#L2337">OAMD.MajorityOnly.tsol_top</a> (line 2337)</td>
+</tr>
+<tr>
+<td>The second player needs all candidates (Section 6, Step B)</td>
+<td><a href="lean.html#L1213">OAMD.MajorityOnly.reply_zero</a> (line 1213)</td>
+</tr>
+<tr>
+<td>Equality in the key lemma (Section 6, Step C)</td>
+<td><a href="lean.html#L765">OAMD.MajorityOnly.starS</a> (line 765), <a href="lean.html#L815">OAMD.MajorityOnly.pairS</a> (line 815), <a href="lean.html#L891">OAMD.MajorityOnly.tripleS</a> (line 891), <a href="lean.html#L984">OAMD.MajorityOnly.peelS</a> (line 984)</td>
+</tr>
+<tr>
+<td>Balanced pairs, and the contradiction if 4 divides m (Section 6, Step D)</td>
+<td><a href="lean.html#L1269">OAMD.MajorityOnly.Special</a> (line 1269), <a href="lean.html#L1312">OAMD.MajorityOnly.special_of_tight</a> (line 1312), <a href="lean.html#L1443">OAMD.MajorityOnly.reply_full</a> (line 1443), <a href="lean.html#L1493">OAMD.MajorityOnly.Special.card_out</a> (line 1493), <a href="lean.html#L2419">OAMD.MajorityOnly.Special.not_four</a> (line 2419)</td>
+</tr>
+<tr>
+<td>One bound below 4 − 3/m for each tournament, and for all of them (Section 6)</td>
+<td><a href="lean.html#L2436">OAMD.MajorityOnly.tsol_strict</a> (line 2436), <a href="lean.html#L2473">OAMD.MajorityOnly.all_strict</a> (line 2473)</td>
+</tr>
+<tr>
+<td>Every assignment of distances to a nonempty finite set of voters has median costs (check of the definitions)</td>
+<td><a href="lean.html#L2849">OAMD.MajorityOnly.exists_medianCost</a> (line 2849)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-formal-statements">How to read the formal statements<a class="anchor" href="#how-to-read-the-formal-statements" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>rank v c</code> is the position of candidate <code>c</code> in the ranking of voter <code>v</code>. Smaller is better, and different candidates have different positions.</li>
+<li><code>IsConsistentMetric rank d</code> lists the three conditions of Section 1: distances are not negative, the inequality for four distances, and consistency with the rankings.</li>
+<li><code>IsMedianCost d med</code> says that <code>med c</code> is the least <code>r</code> such that more than half of the voters are within distance <code>r</code> of <code>c</code>.</li>
+<li><code>SMaj rank a b</code> says that strictly more voters rank <code>a</code> above <code>b</code> than <code>b</code> above <code>a</code>.</li>
+<li><code>MedianAchievable C D</code> and <code>TotalAchievable C D</code> are the statements (a) and (b). The rule <code>f</code> is chosen first. It assigns a lottery to every relation on <code>C</code>. The bound must hold for every nonempty finite set of voters, all rankings, all consistent metrics and every candidate <code>o</code>.</li>
+<li><code>Walk T k a b</code> means that there is a path of <code>k</code> arrows from <code>a</code> to <code>b</code>. <code>dst T a b</code> is the length of a shortest path. If there is no path it is set to 0, so <code>TSol</code> also demands a path to every <code>o</code> from every candidate with positive probability.</li>
+<li><code>optimal_<wbr>iff</code> says for a finite set with <code>m ≥ 3</code> candidates: the number <code>4 - 3/m</code> is the least achievable <code>D</code> if and only if <code>4</code> does not divide <code>m</code>. With <code>achievable</code> this gives a smaller achievable <code>D</code> if <code>4</code> divides <code>m</code>. No formula is given for it.</li>
+<li><code>optimal_<wbr>four</code> says that <code>29/9</code> is the least achievable <code>D</code> for four candidates, for both costs.</li>
+<li><code>gain T a b</code> is 3 minus twice the length of a shortest path. <code>Special T τ π</code> describes a tournament of balanced pairs: <code>π</code> exchanges the two members of a pair, and <code>τ</code> sends both to the head.</li>
+<li><code>lean/Audit.<wbr>lean</code> states Theorem 1, Theorem 2 and the existence of median costs in basic terms, without the definitions of this study, and derives them from the declarations above. There part (c) is stated with explicit lists of candidates as paths.</li>
+</ul>
+<h2 id="where-the-lean-proof-differs-from-the-text">Where the Lean proof differs from the text<a class="anchor" href="#where-the-lean-proof-differs-from-the-text" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Section 4.2 uses two voters for each near arrow. The Lean proof uses two voters for every ordered pair of candidates. If the pair is not a near arrow, they have the base ranking and its reverse, which cancel.</li>
+<li>In Section 4.4 the distance of the voters in E is M = 2 + 2 max h. The Lean proof uses 2 plus twice the sum of all layers.</li>
+<li>In Section 4.2 all candidates that do not reach o are in one layer H. The Lean proof uses a number that is larger than all finite distances together.</li>
+<li>Section 5.4 needs g ≥ 3. The Lean lemma <code>lower_<wbr>pairs</code> also covers g = 1, where it gives the true but weak bound 5/2 for two candidates.</li>
+<li>For the upper bound with four candidates the Lean proof uses a decision tree over the arrows, checked by the kernel, and not the three cases of Section 5.5.</li>
+<li>Section 6 argues by contradiction with an optimal strategy of the second player. The Lean proof shows that every mixed strategy of the second player has a reply with payoff larger than 3/m, and then uses a strict form of the minimax theorem. In Step D it counts the candidates whom a head beats outside its pair. Their number is even, because they come in pairs.</li>
+</ul>
+<h2 id="what-lean-does-not-check">What Lean does not check<a class="anchor" href="#what-lean-does-not-check" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>That the formal definitions match the wording of the cited papers. The AI system that prepared this edition compared them.</li>
+<li>That the inequality for <code>d</code> is equivalent to the existence of a metric on all voters and candidates. The paper arXiv:2612.20914v1 states this.</li>
+<li>These statements have a written argument only: the existence of the least number V(m) for m = 1, 2 and for multiples of 4 other than 4; the values V(1) = 1 and V(2) = 3; that one rule is good for both costs at once; the comparison of V(m) with the best guarantee D(m) of rules that see complete rankings; and the bound L(m) ≤ V(m) for the total distance.</li>
+<li>The value V(8) = 3.6190… is computed only. It is taken from OAMD-2026-0065.</li>
+<li>The example of Section 3. The program <code>tests/check.<wbr>py</code> checks it in exact arithmetic. It also checks the numbers of Sections 5.3 to 5.5 for m ≤ 22, and the elections of Sections 4.3 and 4.4 for all tournaments with three and four candidates and for some random ones with five to seven.</li>
+<li>Novelty, credit and the text itself.</li>
+</ul>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
+<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
+</div></footer>
+</body>
+</html>
