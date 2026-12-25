@@ -1,0 +1,16 @@
+all labelled graphs with 2 to 5 vertices and an edge: 4296 pairs (graph, s)
+one graph from each of the 155 classes with 6 vertices and an edge
+with random graphs up to 12 vertices: 6346 pairs in total
+radius <= full bound <= local bound <= common-neighbour bound <= earlier bound: always
+full bound strictly below the local bound in 1211 pairs
+complete graphs with 2 to 8 vertices: local bound equals the radius for every s
+example: radius 3.3234
+  all cliques counted   3.3539
+  local bound, s = 3    3.3579
+  one label 4 for all   3.3676
+  local bound, s = 2    3.4157
+  earlier bound, s = 3  3.5043
+local bound with s = 3 against the earlier bound with s = 4:
+  the example above                   3.3579  3.3652
+  two vertices, six common neighbours 4.2434  4.2420
+all checks passed

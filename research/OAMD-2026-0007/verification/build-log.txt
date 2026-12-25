@@ -1,0 +1,42 @@
+$ lean -o Main.olean Main.lean
+'OAMD.Local.splitIncident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.splitElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.incidentSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.flowStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.incidentMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.correlated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.cliqueBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.sharesEnough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.polyAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.slackAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.cliqueMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.costAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.polyOnClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.weightedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.eigenFeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.maxControls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.localEigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.localSpectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.fullRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.fullEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.localSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Audit.lean
+'OAMD.Local.localSpectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.localEigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.weightedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAMD.Local.localSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+$ lean Names.lean
+
+exit 0
+
+$ leanchecker --fresh Main
+exit 0

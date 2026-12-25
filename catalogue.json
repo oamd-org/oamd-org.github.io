@@ -65,6 +65,27 @@
     "sha256sums": "956977d27fe7a1e3ec0230dd1ce215e95ef382f8281f94eb6fab428f1c020bb2"
   },
   {
+    "id": "OAMD-2026-0007",
+    "version": 1,
+    "date": "2026-12-25",
+    "status": "published",
+    "kind": "note",
+    "title": "A local clique bound for the spectral radius",
+    "field": "Spectral graph theory",
+    "one_line": "A spectral-radius bound for graphs from clique counts up to size s, weighting each s-clique by how far it extends. Each weight is best possible.",
+    "topics": [
+      "graph-theory",
+      "spectral-radius",
+      "cliques",
+      "sharp-constants"
+    ],
+    "lean_theorems": 40,
+    "human_reviewed": false,
+    "peer_reviewed": false,
+    "url": "https://oamd-org.github.io/research/OAMD-2026-0007/",
+    "sha256sums": "77ee412eb733eedb902409649d333d2d9dc6628c9b73867839506455bd5d0c8a"
+  },
+  {
     "id": "OAMD-2026-0008",
     "version": 1,
     "date": "2026-12-25",
