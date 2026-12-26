@@ -17,11 +17,11 @@
 </head>
 <body class="study">
 <a class="skip" href="#main">Skip to the content</a>
-<header class="top"><div class="in"><a class="logo" href="../../index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../framework.html">Framework</a><a href="../../about.html">About</a></nav></div></header>
+<header class="top"><div class="in"><a class="logo" href="../../index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../join.html">Take part</a><a href="../../framework.html">Framework</a><a href="../../about.html">About</a></nav></div></header>
 <main id="main" class="in">
 <div class="head"><h1>Can everyone sit between people they know?</h1><p class="lead">A proposed seating rule fails for six to nine people, who can have too few groups, but stays open from ten on.</p>
 <p class="links" id="proof"><a href="proof.html">Read the full proof</a><a href="paper/main.pdf">PDF</a><a href="lean.html">Lean proof</a><a href="https://github.com/oamd-org/research/tree/main/research/OAMD-2026-0035">All files</a></p>
-<p class="state">Made by AI and not reviewed by a mathematician. Not claimed as new. Lean checks its main theorems.</p></div>
+<p class="state">Research by AI, not yet reviewed by a mathematician. Not claimed as new. Lean checks its main theorems.</p></div>
 <figure class="main-figure both"><svg class="light" role="img" aria-label="Left: nine points placed on the three axes of an octahedron; four shaded faces, three axes and one outer triangle are the eight edges. Right: for 6 to 9 vertices the examples have fewer edges than the cycle needs. From 10 vertices on, if no edge has more than three vertices, the condition forces at least as many edges as the cycle needs." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
 <path d="M51.6 385.2L427.0 357.4L208.0 46.9Z" fill="#1f8f7a" fill-opacity=".10" stroke="#1f8f7a" stroke-width="3" stroke-linejoin="round"/>
 <path d="M288.2 238.1L95.7 252.4L208.0 411.7Z" fill="#2f57a6" fill-opacity=".30" stroke="#2f57a6" stroke-width="2.1" stroke-linejoin="round"/>
@@ -168,7 +168,7 @@ different edges <span class="katex nb"><span class="katex-mathml"><math xmlns="h
 </ul>
 </div></details></div></details>
 <details id="sources"><summary>Sources</summary><div><p>Asked by Y. Li, L. Lu and R. Luo, in an arXiv preprint of May 2025 (Conjecture 7). <a href="https://arxiv.org/abs/2505.12035v1">Open the source</a></p><p><a href="prior-work.html">What was known before, and how we searched</a></p></div></details>
-<details id="how-we-know"><summary>How it was checked</summary><div><p>Lean accepted all 15 formal theorems of this study. <a href="statements.html">What Lean checks here, and what it does not</a></p><p>Three AI reviews passed it. None of the reviewers wrote the study, but it may contain sentences or short arguments that they suggested. All three ran on Claude Opus, the family of models that also prepared the study for publication, so they may miss the same mistakes. <a href="reviews.html">Read the reviews</a></p><p>No human has reviewed it, and there has been no peer review. <a href="verification.html">Check the proof yourself</a></p><p><a href="disclosure.html">Which AI system did what</a></p></div></details>
+<details id="how-we-know"><summary>How it was checked</summary><div><p>Lean accepted all 15 formal theorems of this study. <a href="statements.html">What Lean checks here, and what it does not</a></p><p>Three AI reviews passed it. None of the reviewers wrote the study, but it may contain sentences or short arguments that they suggested. All three ran on Claude Opus, the family of models that also prepared the study for publication, so they may miss the same mistakes. <a href="reviews.html">Read the reviews</a></p><p>No mathematician has reviewed it yet. <a href="verification.html">Check the proof yourself</a></p><p><a href="disclosure.html">Which AI system did what</a></p></div></details>
 <details id="changes"><summary>Version 3, 25 December 2026</summary><div><h3>Version 3, 25 December 2026</h3><ul><li>The page on the use of AI listed only the work on the first version. It did not say that another AI session wrote the corrections in version 2. It now says so.</li><li>The same page said that separate Claude Opus 5.6 sessions check every edition of OAMD. That was false. Some checks of other studies ran as Claude Opus 5.5. The page now names the model for the checks of this study only.</li><li>The lists of what Lean does not check now name the remark in Section 2 that the bound on the size of the edges is needed.</li><li>The proof of Theorem 2 now says at its start that every edge of the hypergraph has at most three vertices. The proof always used this.</li><li>No theorem, no step of a proof and no Lean file changed.</li></ul><p><a href="https://github.com/oamd-org/research/tree/OAMD-2026-0035-v2/research/OAMD-2026-0035">Files of version 2</a></p><h3>Version 2, 25 December 2026</h3><ul><li>The headline formula left out that every edge has at most three vertices. Without this condition it was false for every n ≥ 10: the hypergraph whose only edge contains all n vertices satisfies the degree condition. The formula now names the condition. Theorems 1 and 2 always had it.</li><li>The sentence that joins the two theorems, the page on Lean and the page on earlier work now name the same condition.</li><li>The introduction quoted Ore’s theorem without its condition that the graph has at least three vertices. The condition is now there.</li><li>No theorem, proof or Lean file changed.</li></ul><p><a href="https://github.com/oamd-org/research/tree/OAMD-2026-0035-v1/research/OAMD-2026-0035">Files of version 1</a></p></div></details>
 <details id="cite"><summary>Cite</summary><div><pre class="code" data-copy aria-label="BibTeX"><code>@misc{OAMD-2026-0035-v3,
   author       = {{Open Autonomous Mathematical Discovery (OAMD)}},
@@ -177,11 +177,11 @@ different edges <span class="katex nb"><span class="katex-mathml"><math xmlns="h
   month        = dec,
   howpublished = {OAMD-2026-0035, version 3},
   url          = {https://oamd-org.github.io/research/OAMD-2026-0035/},
-  note         = {AI-generated, checked in Lean, no human or peer review}
+  note         = {AI-generated, checked in Lean, not peer reviewed}
 }
 </code></pre><p>OAMD-2026-0035. The entry names the version you read.</p></div></details></div>
-<p class="report" id="report">Found a mistake or an earlier proof? <a href="https://github.com/oamd-org/oamd-org.github.io/issues/new?title=OAMD-2026-0035%2C%20version%203%3A%20">Tell us on GitHub</a></p>
+<p class="report" id="report">Found a mistake or an earlier proof? <a href="https://github.com/oamd-org/research/issues/new/choose">Tell us on GitHub</a>. Want to take it further? <a href="../../join.html">Take part</a></p>
 </main>
-<footer><div class="in"><span>Mathematics made by AI, without peer review</span><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org">GitHub</a></div></footer>
+<footer><div class="in"><span><b>Open Autonomous Mathematical Discovery</b><br>Small steps in mathematics, open to everyone</span><a href="../../join.html">Take part</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org">GitHub</a></div></footer>
 </body>
 </html>

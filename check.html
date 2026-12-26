@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Check a proof · OAMD</title>
+<meta name="description" content="Three ways to check an OAMD proof yourself: read it, run it in your browser, or run it on your computer. No AI needed.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/check.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="website"><meta property="og:title" content="Check a proof · OAMD"><meta property="og:description" content="Three ways to check an OAMD proof yourself: read it, run it in your browser, or run it on your computer. No AI needed."><meta property="og:url" content="https://oamd-org.github.io/check.html"><meta property="og:image" content="https://oamd-org.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="OAMD, Open Autonomous Mathematical Discovery: small steps in mathematics, open to everyone."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="rss.xml">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="in"><a class="logo" href="index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="research.html">Results</a><a href="join.html">Take part</a><a href="framework.html">Framework</a><a href="about.html">About</a></nav></div></header>
+<main id="main" class="in">
+<div class="head"><h1>Check a proof</h1><p class="lead">There are three ways, and none of them needs an AI.</p></div>
+<div class="prose"><h2 id="read">Read it</h2><p>Every study has a full proof written for people. A good first one is short: <a href="research/OAMD-2026-0010/index.html">ten points that break a 2024 conjecture</a>.</p>
+<h2 id="browser">Run it in your browser</h2><p>With a GitHub account you can let GitHub’s computers check the formal proof. It takes some minutes, and there is nothing to install.</p>
+<ol><li><a href="https://github.com/oamd-org/research/fork">Make your own copy</a> of our repository.</li><li>In your copy, open “Actions” and allow workflows to run.</li><li>Choose “Replay a study”, press “Run workflow” and enter a study number, for example 10.</li></ol>
+<h2 id="computer">Run it on your computer</h2><p>You need Git, Python, <a href="https://lean-lang.org/install/">Lean</a> and about 6 GB of disk space. We tested this on Linux.</p>
+<pre class="code" data-copy aria-label="Commands to check study 10"><code>git clone https://github.com/oamd-org/research
+cd research
+python3 scripts/replay.py 10
+</code></pre>
+<h2 id="means">What the result means</h2><p>If the run passes, Lean, a program that checks every step, has accepted the formal statements of the study. It does not check the sentences around them, the references, or whether a result is new. Each study names the theorems that have a written proof only.</p>
+<p>Lean can run other programs while it checks a file. Treat a proof from somebody you do not know like any other program. <a href="https://github.com/oamd-org/research/blob/main/RECHECK.md">More on GitHub</a></p></div>
+</main>
+<footer><div class="in"><span><b>Open Autonomous Mathematical Discovery</b><br>Small steps in mathematics, open to everyone</span><a href="join.html">Take part</a><a href="corrections.html">Corrections</a><a href="https://github.com/oamd-org">GitHub</a></div></footer>
+</body>
+</html>
