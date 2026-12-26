@@ -96,12 +96,12 @@ const STARTS = [
 // ---- page elements ----------------------------------------------------------------------------
 const CSS = `
 :host { display: block; container-type: inline-size; }
-.box { --ink: #14181d; --grey: #5b6470; --rule: #cfd5dc; --page: #ffffff; --blue: #257de0;
-  --orange: #f47230; --accent: #1f5fd0; color: var(--ink); max-width: 720px;
+.box { --ink: #14181d; --grey: #5b6470; --rule: #cfd5dc; --page: #ffffff; --blue: #2f57a6;
+  --orange: #d2703a; --accent: #24468f; color: var(--ink); max-width: 720px;
   font: 400 1rem/1.5 Inter, system-ui, sans-serif; }
 @media (prefers-color-scheme: dark) {
-  .box { --ink: #eceef0; --grey: #a3abb5; --rule: #3a424c; --page: #101317; --blue: #338ced;
-    --orange: #e76624; --accent: #7db0ff; } }
+  .box { --ink: #eceef0; --grey: #a3abb5; --rule: #3a424c; --page: #111317; --blue: #5f8ce0;
+    --orange: #d9783f; --accent: #9db8f0; } }
 svg { display: block; width: 100%; height: auto; }
 svg text { font-size: 16px; fill: var(--grey); }
 @container (min-width: 560px) { svg text { font-size: 12px; } }

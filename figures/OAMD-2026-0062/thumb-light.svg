@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="oamd0062-thumb-light-title" font-family="Inter, system-ui, sans-serif"><title id="oamd0062-thumb-light-title">A chart with the number of stages from 1 to 6 across and the SSP coefficient upwards: the shaded region above the line r = 2s is empty, repeated midpoint steps lie on the line, and a two-step method and explicit Runge-Kutta methods lie below it.</title>
-<path d="M60 326L593 20.5L60 20.5Z" fill="#f47230" fill-opacity="0.13"/>
+<path d="M60 326L593 20.5L60 20.5Z" fill="#d2703a" fill-opacity="0.13"/>
 <path d="M60 326L609.4 326" fill="none" stroke="#5b6470" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M60 326L60 20.5" fill="none" stroke="#5b6470" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M60 326L593 20.5" fill="none" stroke="#14181d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M142 287.6L156.8 302.5L142 317.4L127.2 302.5Z" fill="#00b894" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M224 264.1L238.8 279L224 293.9L209.2 279Z" fill="#00b894" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M306 240.7L320.9 255.5L306 270.4L291.1 255.5Z" fill="#00b894" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M388 217.2L402.9 232L388 246.8L373.1 232Z" fill="#00b894" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M470 193.7L484.9 208.5L470 223.3L455.1 208.5Z" fill="#00b894" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M552 170.2L566.9 185L552 199.8L537.1 185Z" fill="#00b894" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="142" cy="279" r="11" fill="#257de0" stroke="#ffffff" stroke-width="4"/>
-<circle cx="224" cy="232" r="11" fill="#257de0" stroke="#ffffff" stroke-width="4"/>
-<circle cx="306" cy="185" r="11" fill="#257de0" stroke="#ffffff" stroke-width="4"/>
-<circle cx="388" cy="138" r="11" fill="#257de0" stroke="#ffffff" stroke-width="4"/>
-<circle cx="470" cy="91" r="11" fill="#257de0" stroke="#ffffff" stroke-width="4"/>
-<circle cx="552" cy="44" r="11" fill="#257de0" stroke="#ffffff" stroke-width="4"/>
+<path d="M142 287.6L156.8 302.5L142 317.4L127.2 302.5Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 264.1L238.8 279L224 293.9L209.2 279Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M306 240.7L320.9 255.5L306 270.4L291.1 255.5Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388 217.2L402.9 232L388 246.8L373.1 232Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 193.7L484.9 208.5L470 223.3L455.1 208.5Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M552 170.2L566.9 185L552 199.8L537.1 185Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="142" cy="279" r="11" fill="#2f57a6" stroke="#ffffff" stroke-width="4"/>
+<circle cx="224" cy="232" r="11" fill="#2f57a6" stroke="#ffffff" stroke-width="4"/>
+<circle cx="306" cy="185" r="11" fill="#2f57a6" stroke="#ffffff" stroke-width="4"/>
+<circle cx="388" cy="138" r="11" fill="#2f57a6" stroke="#ffffff" stroke-width="4"/>
+<circle cx="470" cy="91" r="11" fill="#2f57a6" stroke="#ffffff" stroke-width="4"/>
+<circle cx="552" cy="44" r="11" fill="#2f57a6" stroke="#ffffff" stroke-width="4"/>
 </svg>

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0054-figure-light" role="img" aria-label="Left: four points in the plane with the two diagonals, two dashed sides and two thick sides marked. Right: many curves of the quotient against the power a between 0 and 1, all of which stay below the level 2." font-family="Inter, system-ui, sans-serif">
 <text x="40" y="46" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Four points, six distances</text>
-<line x1="62.88" y1="135.4" x2="400.8" y2="340" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="150" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="62.88" y1="135.4" x2="429.84" y2="201.4" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-<line x1="150" y1="340" x2="400.8" y2="340" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-<line x1="62.88" y1="135.4" x2="150" y2="340" fill="none" stroke="#00b894" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="400.8" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#00b894" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="62.88" y1="135.4" x2="400.8" y2="340" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="62.88" y1="135.4" x2="429.84" y2="201.4" fill="none" stroke="#d2703a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+<line x1="150" y1="340" x2="400.8" y2="340" fill="none" stroke="#d2703a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+<line x1="62.88" y1="135.4" x2="150" y2="340" fill="none" stroke="#1f8f7a" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400.8" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#1f8f7a" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="62.88" cy="135.4" r="10.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="150" cy="340" r="10.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="400.8" cy="340" r="10.5" fill="#14181d" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

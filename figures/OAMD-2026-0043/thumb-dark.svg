@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0043-thumb-dark" role="img" aria-label="Left: a ring of seven discs in three colours, five large and two small, with an arc over three neighbours that have three different colours. Right: dots for the worst error with equal strengths fall towards the dashed line at 0.50 as the number of readings grows, but stay above it." font-family="Inter, system-ui, sans-serif">
 <circle cx="320" cy="180" r="116" fill="none" stroke="#333940" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M212.53 136.33A116 116 0 0 1 427.47 136.33" fill="none" stroke="#a3abb5" stroke-width="92.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
-<circle cx="229.31" cy="107.68" r="32" fill="#338ced" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="320" cy="64" r="32" fill="#e76624" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="410.69" cy="107.68" r="32" fill="#00a888" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="433.09" cy="205.81" r="32" fill="#338ced" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="370.33" cy="284.51" r="32" fill="#e76624" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="269.67" cy="284.51" r="22.63" fill="#00a888" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="206.91" cy="205.81" r="22.63" fill="#00a888" stroke="#101317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="229.31" cy="107.68" r="32" fill="#5f8ce0" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="64" r="32" fill="#d9783f" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="410.69" cy="107.68" r="32" fill="#35a08c" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="433.09" cy="205.81" r="32" fill="#5f8ce0" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="370.33" cy="284.51" r="32" fill="#d9783f" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="269.67" cy="284.51" r="22.63" fill="#35a08c" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="206.91" cy="205.81" r="22.63" fill="#35a08c" stroke="#111317" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

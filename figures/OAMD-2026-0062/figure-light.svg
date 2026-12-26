@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="oamd0062-figure-light-title" font-family="Inter, system-ui, sans-serif"><title id="oamd0062-figure-light-title">A chart with the number of stages from 1 to 6 across and the SSP coefficient upwards: the shaded region above the line r = 2s is empty, repeated midpoint steps lie on the line, and a two-step method and explicit Runge-Kutta methods lie below it.</title>
-<path d="M96 462L694 59L96 59Z" fill="#f47230" fill-opacity="0.13"/>
+<path d="M96 462L694 59L96 59Z" fill="#d2703a" fill-opacity="0.13"/>
 <path d="M96 462L694 462" fill="none" stroke="#5b6470" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M96 462L96 59" fill="none" stroke="#5b6470" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M96 462L694 59" fill="none" stroke="#14181d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
@@ -8,18 +8,18 @@
 <rect x="456.4" y="361.4" width="15.3" height="15.3" fill="#5b6470" stroke="#ffffff" stroke-width="2.1"/>
 <rect x="548.4" y="330.4" width="15.3" height="15.3" fill="#5b6470" stroke="#ffffff" stroke-width="2.1"/>
 <rect x="640.4" y="299.4" width="15.3" height="15.3" fill="#5b6470" stroke="#ffffff" stroke-width="2.1"/>
-<path d="M188 418.9L200.2 431L188 443.1L175.8 431Z" fill="#00b894" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M280 387.9L292.1 400L280 412.1L267.9 400Z" fill="#00b894" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M372 356.9L384.1 369L372 381.1L359.9 369Z" fill="#00b894" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M464 325.9L476.1 338L464 350.1L451.9 338Z" fill="#00b894" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M556 294.9L568.1 307L556 319.1L543.9 307Z" fill="#00b894" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M648 263.9L660.1 276L648 288.1L635.9 276Z" fill="#00b894" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="188" cy="400" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2.4"/>
-<circle cx="280" cy="338" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2.4"/>
-<circle cx="372" cy="276" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2.4"/>
-<circle cx="464" cy="214" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2.4"/>
-<circle cx="556" cy="152" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2.4"/>
-<circle cx="648" cy="90" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2.4"/>
+<path d="M188 418.9L200.2 431L188 443.1L175.8 431Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 387.9L292.1 400L280 412.1L267.9 400Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372 356.9L384.1 369L372 381.1L359.9 369Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M464 325.9L476.1 338L464 350.1L451.9 338Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 294.9L568.1 307L556 319.1L543.9 307Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M648 263.9L660.1 276L648 288.1L635.9 276Z" fill="#1f8f7a" stroke="#ffffff" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="188" cy="400" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="280" cy="338" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="372" cy="276" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="464" cy="214" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="556" cy="152" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2.4"/>
+<circle cx="648" cy="90" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2.4"/>
 <text x="188" y="490" font-size="20" fill="#5b6470" text-anchor="middle">1</text>
 <text x="280" y="490" font-size="20" fill="#5b6470" text-anchor="middle">2</text>
 <text x="372" y="490" font-size="20" fill="#5b6470" text-anchor="middle">3</text>

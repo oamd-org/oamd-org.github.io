@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0065-thumb-dark" role="img" aria-label="Left: four candidates joined by arrows; A, B and C beat each other in a circle, and the shadow A′, drawn with dashes, loses to A and C and beats B. Right: a chart over 3 to 12 candidates with dots at zero for odd numbers and bars of falling height for 4, 6, 8 and 10; the bar for 12 is only an outline." font-family="Inter, system-ui, sans-serif">
-<line x1="254.68" y1="95.63" x2="367.51" y2="79" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
-<path d="M385.32 76.37L368.77 87.55L366.25 70.45Z" fill="#e76624"/>
+<line x1="254.68" y1="95.63" x2="367.51" y2="79" fill="none" stroke="#d9783f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M385.32 76.37L368.77 87.55L366.25 70.45Z" fill="#d9783f"/>
 <line x1="246.21" y1="121.21" x2="381.06" y2="256.06" fill="none" stroke="#eceef0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M393.79 268.79L374.95 262.17L387.17 249.95Z" fill="#eceef0"/>
-<line x1="415" y1="102" x2="415" y2="242" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
-<path d="M415 260L406.36 242L423.64 242Z" fill="#e76624"/>
+<line x1="415" y1="102" x2="415" y2="242" fill="none" stroke="#d9783f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M415 260L406.36 242L423.64 242Z" fill="#d9783f"/>
 <line x1="385" y1="290" x2="218" y2="290" fill="none" stroke="#eceef0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M200 290L218 281.36L218 298.64Z" fill="#eceef0"/>
 <line x1="178.34" y1="261.18" x2="211.65" y2="146.11" fill="none" stroke="#eceef0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M216.66 128.82L219.95 148.51L203.35 143.7Z" fill="#eceef0"/>
-<line x1="192.41" y1="270.06" x2="379.14" y2="103.91" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
-<path d="M392.59 91.94L384.88 110.36L373.4 97.45Z" fill="#e76624"/>
+<line x1="192.41" y1="270.06" x2="379.14" y2="103.91" fill="none" stroke="#d9783f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M392.59 91.94L384.88 110.36L373.4 97.45Z" fill="#d9783f"/>
 <circle cx="225" cy="100" r="24" fill="#eceef0"/>
-<circle cx="415" cy="72" r="24" fill="#101317" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<circle cx="415" cy="72" r="24" fill="#111317" stroke="#d9783f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
 <circle cx="415" cy="290" r="24" fill="#eceef0"/>
 <circle cx="170" cy="290" r="24" fill="#eceef0"/>
 </svg>

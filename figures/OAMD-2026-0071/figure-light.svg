@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0071-figure-light" role="img" aria-label="Six cards with the orders of 1, 2, 3, two marked blue, one orange and one green, above a scale from 0 to 1 on which the six cards stand at one half, other examples lie below one half, and the earlier bound stands at 1." font-family="Inter, system-ui, sans-serif">
-<rect x="40" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#257de0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="97" cy="78" r="25.16" fill="#257de0"/>
-<text x="97" y="89.9" font-size="34" font-weight="700" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
+<rect x="40" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="97" cy="78" r="25.16" fill="#2f57a6"/>
+<text x="97" y="89.9" font-size="34" font-weight="700" text-anchor="middle" fill="#ffffff" xml:space="preserve">1</text>
 <text x="97" y="155.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">2</text>
 <text x="97" y="221.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<rect x="193.2" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#257de0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="250.2" cy="78" r="25.16" fill="#257de0"/>
-<text x="250.2" y="89.9" font-size="34" font-weight="700" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
+<rect x="193.2" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="250.2" cy="78" r="25.16" fill="#2f57a6"/>
+<text x="250.2" y="89.9" font-size="34" font-weight="700" text-anchor="middle" fill="#ffffff" xml:space="preserve">1</text>
 <text x="250.2" y="155.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
 <text x="250.2" y="221.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">2</text>
-<rect x="346.4" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="346.4" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="403.4" y="89.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<circle cx="403.4" cy="144" r="25.16" fill="#f47230"/>
+<circle cx="403.4" cy="144" r="25.16" fill="#d2703a"/>
 <text x="403.4" y="155.9" font-size="34" font-weight="700" text-anchor="middle" fill="#14181d" xml:space="preserve">2</text>
 <text x="403.4" y="221.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
-<rect x="499.6" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#00b894" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="499.6" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#1f8f7a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="556.6" y="89.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">2</text>
 <text x="556.6" y="155.9" font-size="34" font-weight="400" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<circle cx="556.6" cy="210" r="25.16" fill="#00b894"/>
+<circle cx="556.6" cy="210" r="25.16" fill="#1f8f7a"/>
 <text x="556.6" y="221.9" font-size="34" font-weight="700" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
 <rect x="652.8" y="34" width="114" height="220" rx="11.4" fill="#eef0f3" stroke="#d5d9de" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="709.8" y="89.9" font-size="34" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">2</text>
@@ -54,7 +54,7 @@
 <circle cx="284" cy="432" r="5.75" fill="#a9b0b8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="312" cy="432" r="5.75" fill="#a9b0b8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="340" cy="432" r="5.75" fill="#a9b0b8" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="480" cy="432" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="480" cy="432" r="12" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="900" cy="432" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
 <text x="480" y="402" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">the six cards: the most for <tspan font-style="italic">t</tspan> ≥ 3</text>
 <text x="920" y="510" font-size="22" font-weight="400" text-anchor="end" fill="#5b6470" xml:space="preserve">earlier bound, reached for <tspan font-style="italic">t</tspan> = 2</text>

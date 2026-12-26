@@ -58,10 +58,10 @@ const dots = AT.map(([x, y]) => `<circle class="dot" cx="${x.toFixed(1)}" cy="${
 
 const CSS = `
 :host { display: block; --page:#fff; --ink:#14181d; --grey:#5b6470; --open:#e6eaef; --line:#c9d0d8;
-  --accent:#1f5fd0; --on:#fff; --blue:#257de0; --orange:#f47230; color: var(--ink);
+  --accent:#24468f; --on:#fff; --blue:#2f57a6; --orange:#d2703a; color: var(--ink);
   font: 400 16px/1.5 Inter, system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { :host { --page:#101317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d;
-  --line:#3a434d; --accent:#7db0ff; --on:#101317; --blue:#338ced; --orange:#e76624; } }
+@media (prefers-color-scheme: dark) { :host { --page:#111317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d;
+  --line:#3a434d; --accent:#9db8f0; --on:#111317; --blue:#5f8ce0; --orange:#d9783f; } }
 * { box-sizing: border-box; }
 .wrap { max-width: 720px; margin: 0 auto; }
 .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 16px; }

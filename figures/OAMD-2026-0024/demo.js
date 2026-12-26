@@ -31,11 +31,11 @@ export function solve(start, k) {
 }
 
 const CSS = `
-:host { display: block; --page:#fff; --ink:#14181d; --grey:#5b6470; --open:#e6eaef; --line:#c9d0d8; --hot:#f47230;
-  --accent:#1f5fd0; --on:#fff; --r0:18,87,171; --r1:165,205,248; color: var(--ink);
+:host { display: block; --page:#fff; --ink:#14181d; --grey:#5b6470; --open:#e6eaef; --line:#c9d0d8; --hot:#d2703a;
+  --accent:#24468f; --on:#fff; --r0:29,58,120; --r1:174,190,220; color: var(--ink);
   font: 400 16px/1.5 Inter, system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { :host { --page:#101317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d;
-  --line:#3a434d; --hot:#e76624; --accent:#7db0ff; --on:#101317; --r0:125,188,250; --r1:29,71,118; } }
+@media (prefers-color-scheme: dark) { :host { --page:#111317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d;
+  --line:#3a434d; --hot:#d9783f; --accent:#9db8f0; --on:#111317; --r0:169,196,245; --r1:51,71,110; } }
 * { box-sizing: border-box; }
 .wrap { max-width: 720px; margin: 0 auto; }
 .bar { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; margin: 0 0 12px; }

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0030-figure-dark" role="img" aria-label="Left: a square with its inscribed and circumscribed circles; two matrices send the unit vectors to corners of the square. Right: the rates that ellipses can prove fall from √2 towards the true growth 1 as the path length grows, but never reach it." font-family="Inter, system-ui, sans-serif">
 <text x="40" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">The square maps into itself</text>
-<circle cx="236" cy="292" r="195.16" fill="#e76624" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
-<rect x="98" y="154" width="276" height="276" rx="0" fill="#101317"/>
-<rect x="98" y="154" width="276" height="276" rx="0" fill="#338ced" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.14"/>
-<circle cx="236" cy="292" r="138" fill="none" stroke="#e76624" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"/>
+<circle cx="236" cy="292" r="195.16" fill="#d9783f" stroke="#d9783f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+<rect x="98" y="154" width="276" height="276" rx="0" fill="#111317"/>
+<rect x="98" y="154" width="276" height="276" rx="0" fill="#5f8ce0" stroke="#5f8ce0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.14"/>
+<circle cx="236" cy="292" r="138" fill="none" stroke="#d9783f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"/>
 <line x1="236" y1="292" x2="361" y2="292" fill="none" stroke="#69727d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M374 292L361 298.24L361 285.76Z" fill="#69727d"/>
 <line x1="236" y1="292" x2="363.39" y2="164.61" fill="none" stroke="#eceef0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -17,28 +17,28 @@
 <text x="390" y="156" font-size="25" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve"><tspan font-style="italic">Xe</tspan><tspan font-size="17" dy="6">1</tspan></text>
 <text x="390" y="446" font-size="25" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve"><tspan font-style="italic">Ye</tspan><tspan font-size="17" dy="6">2</tspan></text>
 <text x="530" y="48" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Growth proved by ellipses</text>
-<line x1="586" y1="420" x2="916" y2="420" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="586" y1="420" x2="916" y2="420" fill="none" stroke="#5f8ce0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="916" y="452" font-size="23" font-weight="400" text-anchor="end" fill="#eceef0" xml:space="preserve">true growth 1</text>
 <line x1="610" y1="416" x2="610" y2="141.89" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="610" cy="141.89" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="610" cy="141.89" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="610" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
 <line x1="658.33" y1="416" x2="658.33" y2="292.96" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="658.33" cy="292.96" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="658.33" cy="292.96" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="658.33" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">1</text>
 <line x1="706.67" y1="416" x2="706.67" y2="337.78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="706.67" cy="337.78" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="706.67" cy="337.78" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="706.67" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">2</text>
 <line x1="755" y1="416" x2="755" y2="359.23" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="755" cy="359.23" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="755" cy="359.23" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="755" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">3</text>
 <line x1="803.33" y1="416" x2="803.33" y2="371.81" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="803.33" cy="371.81" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="803.33" cy="371.81" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="803.33" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">4</text>
 <line x1="851.67" y1="416" x2="851.67" y2="380.07" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="851.67" cy="380.07" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="851.67" cy="380.07" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="851.67" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">5</text>
 <line x1="900" y1="416" x2="900" y2="385.92" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="900" cy="385.92" r="10" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="385.92" r="10" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="900" y="486" font-size="22" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">6</text>
 <text x="755" y="520" font-size="23" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">path length <tspan font-style="italic">M</tspan></text>
 <text x="632" y="149.89" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">√2</text>

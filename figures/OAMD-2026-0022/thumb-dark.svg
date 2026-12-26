@@ -4,16 +4,16 @@
 <path d="M320 32L402.27 174.5L484.54 317" fill="none" stroke="#69727d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M402.27 174.5L320 222L155.46 317" fill="none" stroke="#69727d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M155.46 317L320 317L484.54 317" fill="none" stroke="#69727d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M320 32L237.73 174.5L155.46 317" fill="none" stroke="#e76624" stroke-width="50.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
-<path d="M320 32L237.73 174.5L155.46 317" fill="none" stroke="#e76624" stroke-width="4.02" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M237.73 174.5L320 222L484.54 317" fill="none" stroke="#338ced" stroke-width="50.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
-<path d="M237.73 174.5L320 222L484.54 317" fill="none" stroke="#338ced" stroke-width="4.02" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="320" cy="222" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="320" cy="317" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="237.73" cy="174.5" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="320" cy="32" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="402.27" cy="174.5" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="155.46" cy="317" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="484.54" cy="317" r="16.1" fill="#eceef0" stroke="#101317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 32L237.73 174.5L155.46 317" fill="none" stroke="#d9783f" stroke-width="50.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+<path d="M320 32L237.73 174.5L155.46 317" fill="none" stroke="#d9783f" stroke-width="4.02" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M237.73 174.5L320 222L484.54 317" fill="none" stroke="#5f8ce0" stroke-width="50.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+<path d="M237.73 174.5L320 222L484.54 317" fill="none" stroke="#5f8ce0" stroke-width="4.02" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="222" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="317" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="237.73" cy="174.5" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="32" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="402.27" cy="174.5" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="155.46" cy="317" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="484.54" cy="317" r="16.1" fill="#eceef0" stroke="#111317" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="237.73" cy="174.5" r="29.9" fill="none" stroke="#eceef0" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

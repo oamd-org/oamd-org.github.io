@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0078-thumb-light" role="img" aria-label="Left, a square unit circle with vectors x and w and a slanted line through w that touches a smaller square of size 5/9 at its corner; right, a rising curve that starts at one half, passes through 5/9 at r = 0.2 and reaches 0.828 at r = 1." font-family="Inter, system-ui, sans-serif">
 <path d="M185 45L455 45L455 315L185 315Z" fill="#eef0f3" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M245 105L395 105L395 255L245 255Z" fill="#f47230" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" fill-opacity="0.14"/>
-<line x1="268.7" y1="3.96" x2="511.7" y2="198.36" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M245 105L395 105L395 255L245 255Z" fill="#d2703a" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" fill-opacity="0.14"/>
+<line x1="268.7" y1="3.96" x2="511.7" y2="198.36" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="320" y1="180" x2="444.07" y2="279.25" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M455 288L439.87 284.5L448.27 274.01Z" fill="#14181d"/>
 <line x1="320" y1="180" x2="320" y2="59" fill="none" stroke="#14181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M320 45L326.72 59L313.28 59Z" fill="#14181d"/>
-<circle cx="395" cy="105" r="9" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="395" cy="105" r="9" fill="#d2703a" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="320" cy="180" r="6" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

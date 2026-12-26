@@ -28,10 +28,10 @@ const show = v => String(v).replace("-", "−");
 
 const CSS = `
 :host { display: block; color-scheme: light dark; --page:#fff; --ink:#14181d; --grey:#5b6470; --open:#e6eaef; --line:#c9d0d8; --bar:#aab3bd;
-  --accent:#1f5fd0; --on:#fff; --blue:#257de0; --wash:#f3f5f8; color: var(--ink);
+  --accent:#24468f; --on:#fff; --blue:#2f57a6; --wash:#f3f5f8; color: var(--ink);
   font: 400 16px/1.5 Inter, system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { :host { --page:#101317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d; --bar:#5a6570;
-  --line:#3a434d; --accent:#7db0ff; --on:#101317; --blue:#338ced; --wash:#1a1f25; } }
+@media (prefers-color-scheme: dark) { :host { --page:#111317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d; --bar:#5a6570;
+  --line:#3a434d; --accent:#9db8f0; --on:#111317; --blue:#5f8ce0; --wash:#1a1f25; } }
 * { box-sizing: border-box; }
 .wrap { max-width: 720px; margin: 0 auto; }
 .bar { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; margin: 0 0 16px; }
@@ -89,7 +89,7 @@ export function mount(element) {
     <h3>Four starting numbers</h3>
     <div class="start">${NAMES.map((name, i) => `<div role="group" aria-label="${name} number"><button type="button" data-i="${i}" data-by="-1" aria-label="${name} number down">−</button><output></output><button type="button" data-i="${i}" data-by="1" aria-label="${name} number up">+</button></div>`).join("")}</div>
     <p class="rule"></p>
-    <svg role="img"></svg>
+    <svg role="img" tabindex="-1"></svg>
     <input type="range" class="slide" min="0" step="1" aria-label="Position of the window">
     <div class="strip" aria-hidden="true"></div>
     <p class="status" role="status"></p>

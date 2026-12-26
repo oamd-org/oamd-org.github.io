@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0054-figure-dark" role="img" aria-label="Left: four points in the plane with the two diagonals, two dashed sides and two thick sides marked. Right: many curves of the quotient against the power a between 0 and 1, all of which stay below the level 2." font-family="Inter, system-ui, sans-serif">
 <text x="40" y="46" font-size="25" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">Four points, six distances</text>
-<line x1="62.88" y1="135.4" x2="400.8" y2="340" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="150" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="62.88" y1="135.4" x2="429.84" y2="201.4" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-<line x1="150" y1="340" x2="400.8" y2="340" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
-<line x1="62.88" y1="135.4" x2="150" y2="340" fill="none" stroke="#00a888" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="400.8" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#00a888" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="62.88" cy="135.4" r="10.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="150" cy="340" r="10.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="400.8" cy="340" r="10.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="429.84" cy="201.4" r="10.5" fill="#eceef0" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="62.88" y1="135.4" x2="400.8" y2="340" fill="none" stroke="#5f8ce0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#5f8ce0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="62.88" y1="135.4" x2="429.84" y2="201.4" fill="none" stroke="#d9783f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+<line x1="150" y1="340" x2="400.8" y2="340" fill="none" stroke="#d9783f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 9"/>
+<line x1="62.88" y1="135.4" x2="150" y2="340" fill="none" stroke="#35a08c" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400.8" y1="340" x2="429.84" y2="201.4" fill="none" stroke="#35a08c" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="62.88" cy="135.4" r="10.5" fill="#eceef0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="150" cy="340" r="10.5" fill="#eceef0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="400.8" cy="340" r="10.5" fill="#eceef0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="429.84" cy="201.4" r="10.5" fill="#eceef0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="38.88" y="135.4" font-size="27" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
 <text x="128" y="362" font-size="27" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve"><tspan font-style="italic">z</tspan></text>
 <text x="422.8" y="362" font-size="27" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve"><tspan font-style="italic">q</tspan></text>

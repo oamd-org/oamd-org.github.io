@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0013-thumb-light" role="img" aria-label="Five small arrow diagrams above five bars. Two opposite arrows give growth 1, a triangle 0.8, two arrows in a row 0.74, a single arrow 0.71 and no arrow 0.5." font-family="Inter, system-ui, sans-serif">
-<path d="M63.1 65.1Q80.0 49.2 88.2 56.9" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M96.92 65.11L84.22 61.1L92.1 52.7Z" fill="#f47230"/>
-<path d="M96.9 82.9Q80.0 98.8 71.8 91.1" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M63.08 82.89L75.78 86.9L67.9 95.3Z" fill="#f47230"/>
+<path d="M63.1 65.1Q80.0 49.2 88.2 56.9" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96.92 65.11L84.22 61.1L92.1 52.7Z" fill="#d2703a"/>
+<path d="M96.9 82.9Q80.0 98.8 71.8 91.1" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M63.08 82.89L75.78 86.9L67.9 95.3Z" fill="#d2703a"/>
 <circle cx="53.6" cy="74" r="8" fill="#14181d"/>
 <circle cx="106.4" cy="74" r="8" fill="#14181d"/>
-<path d="M67.0 336V151.0q0 -5 5 -5h16q5 0 5 5V336Z" fill="#257de0"/>
-<line x1="177.92" y1="79.24" x2="187.5" y2="62.65" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M193.5 52.26L192.49 65.53L182.51 59.77Z" fill="#f47230"/>
-<line x1="206.5" y1="52.26" x2="216.08" y2="68.85" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M222.08 79.24L211.09 71.73L221.07 65.97Z" fill="#f47230"/>
-<line x1="215.58" y1="90.5" x2="196.42" y2="90.5" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M184.42 90.5L196.42 84.74L196.42 96.26Z" fill="#f47230"/>
+<path d="M67.0 336V151.0q0 -5 5 -5h16q5 0 5 5V336Z" fill="#2f57a6"/>
+<line x1="177.92" y1="79.24" x2="187.5" y2="62.65" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.5 52.26L192.49 65.53L182.51 59.77Z" fill="#d2703a"/>
+<line x1="206.5" y1="52.26" x2="216.08" y2="68.85" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.08 79.24L211.09 71.73L221.07 65.97Z" fill="#d2703a"/>
+<line x1="215.58" y1="90.5" x2="196.42" y2="90.5" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184.42 90.5L196.42 84.74L196.42 96.26Z" fill="#d2703a"/>
 <circle cx="171.42" cy="90.5" r="8" fill="#14181d"/>
 <circle cx="200" cy="41" r="8" fill="#14181d"/>
 <circle cx="228.58" cy="90.5" r="8" fill="#14181d"/>
-<path d="M187.0 336V189.0q0 -5 5 -5h16q5 0 5 5V336Z" fill="#257de0"/>
-<line x1="297.92" y1="79.24" x2="307.5" y2="62.65" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M313.5 52.26L312.49 65.53L302.51 59.77Z" fill="#f47230"/>
-<line x1="326.5" y1="52.26" x2="336.08" y2="68.85" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M342.08 79.24L331.09 71.73L341.07 65.97Z" fill="#f47230"/>
+<path d="M187.0 336V189.0q0 -5 5 -5h16q5 0 5 5V336Z" fill="#2f57a6"/>
+<line x1="297.92" y1="79.24" x2="307.5" y2="62.65" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M313.5 52.26L312.49 65.53L302.51 59.77Z" fill="#d2703a"/>
+<line x1="326.5" y1="52.26" x2="336.08" y2="68.85" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342.08 79.24L331.09 71.73L341.07 65.97Z" fill="#d2703a"/>
 <circle cx="291.42" cy="90.5" r="8" fill="#14181d"/>
 <circle cx="320" cy="41" r="8" fill="#14181d"/>
 <circle cx="348.58" cy="90.5" r="8" fill="#14181d"/>
-<path d="M307.0 336V200.4q0 -5 5 -5h16q5 0 5 5V336Z" fill="#257de0"/>
-<line x1="426.6" y1="74" x2="441.4" y2="74" fill="none" stroke="#f47230" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M453.4 74L441.4 79.76L441.4 68.24Z" fill="#f47230"/>
+<path d="M307.0 336V200.4q0 -5 5 -5h16q5 0 5 5V336Z" fill="#2f57a6"/>
+<line x1="426.6" y1="74" x2="441.4" y2="74" fill="none" stroke="#d2703a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M453.4 74L441.4 79.76L441.4 68.24Z" fill="#d2703a"/>
 <circle cx="413.6" cy="74" r="8" fill="#14181d"/>
 <circle cx="466.4" cy="74" r="8" fill="#14181d"/>
-<path d="M427.0 336V206.6q0 -5 5 -5h16q5 0 5 5V336Z" fill="#257de0"/>
+<path d="M427.0 336V206.6q0 -5 5 -5h16q5 0 5 5V336Z" fill="#2f57a6"/>
 <circle cx="533.6" cy="74" r="8" fill="#14181d"/>
 <circle cx="586.4" cy="74" r="8" fill="#14181d"/>
-<path d="M547.0 336V246.0q0 -5 5 -5h16q5 0 5 5V336Z" fill="#257de0"/>
+<path d="M547.0 336V246.0q0 -5 5 -5h16q5 0 5 5V336Z" fill="#2f57a6"/>
 <line x1="20" y1="336" x2="620" y2="336" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

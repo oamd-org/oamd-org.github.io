@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0063-thumb-light" role="img" aria-label="Two horizontal bars over a scale of exponents from 0 to 1. In the upper bar, labelled before, the part where the bound holds ends at one half and the part where it fails starts at four fifths. In the lower bar, labelled now, the part where it holds reaches three quarters, so only a narrow open gap remains." font-family="Inter, system-ui, sans-serif">
-<rect x="50" y="78" width="270" height="74" rx="0" fill="#257de0"/>
+<rect x="50" y="78" width="270" height="74" rx="0" fill="#2f57a6"/>
 <rect x="320" y="78" width="162" height="74" rx="0" fill="#eef0f3" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<rect x="482" y="78" width="108" height="74" rx="0" fill="#f47230"/>
+<rect x="482" y="78" width="108" height="74" rx="0" fill="#d2703a"/>
 <line x1="320" y1="68" x2="320" y2="162" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="482" y1="68" x2="482" y2="162" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="50" y="208" width="405" height="74" rx="0" fill="#257de0"/>
+<rect x="50" y="208" width="405" height="74" rx="0" fill="#2f57a6"/>
 <rect x="455" y="208" width="27" height="74" rx="0" fill="#eef0f3" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<rect x="482" y="208" width="108" height="74" rx="0" fill="#f47230"/>
+<rect x="482" y="208" width="108" height="74" rx="0" fill="#d2703a"/>
 <line x1="455" y1="198" x2="455" y2="292" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="482" y1="198" x2="482" y2="292" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

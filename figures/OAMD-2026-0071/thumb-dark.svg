@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0071-thumb-dark" role="img" aria-label="Six cards with the orders of 1, 2, 3, two marked blue, one orange and one green, above a scale from 0 to 1 on which the six cards stand at one half, other examples lie below one half, and the earlier bound stands at 1." font-family="Inter, system-ui, sans-serif">
-<rect x="32" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="74" cy="114" r="25.16" fill="#338ced"/>
+<rect x="32" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#5f8ce0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="74" cy="114" r="25.16" fill="#5f8ce0"/>
 <circle cx="74" cy="180" r="8.84" fill="#69727d"/>
 <circle cx="74" cy="246" r="8.84" fill="#69727d"/>
-<rect x="130" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#338ced" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="172" cy="114" r="25.16" fill="#338ced"/>
+<rect x="130" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#5f8ce0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="172" cy="114" r="25.16" fill="#5f8ce0"/>
 <circle cx="172" cy="180" r="8.84" fill="#69727d"/>
 <circle cx="172" cy="246" r="8.84" fill="#69727d"/>
-<rect x="228" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#e76624" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#d9783f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="270" cy="114" r="8.84" fill="#69727d"/>
-<circle cx="270" cy="180" r="25.16" fill="#e76624"/>
+<circle cx="270" cy="180" r="25.16" fill="#d9783f"/>
 <circle cx="270" cy="246" r="8.84" fill="#69727d"/>
-<rect x="326" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#00a888" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="326" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#35a08c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="368" cy="114" r="8.84" fill="#69727d"/>
 <circle cx="368" cy="180" r="8.84" fill="#69727d"/>
-<circle cx="368" cy="246" r="25.16" fill="#00a888"/>
+<circle cx="368" cy="246" r="25.16" fill="#35a08c"/>
 <rect x="424" y="70" width="84" height="220" rx="8.4" fill="#1d2228" stroke="#333940" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="466" cy="114" r="8.84" fill="#69727d"/>
 <circle cx="466" cy="180" r="8.84" fill="#69727d"/>

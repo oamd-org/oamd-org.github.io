@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0038"><title id="t0038">A square plot of two overlaps. The possible values fill the region under a curve that bends inward between two corners; the midpoint of the straight line between the corners lies outside. Small drawings show the four states of each corner and of the impossible midpoint.</title>
-<path d="M180.0 38.0Q325.0 328.0 470.0 328.0L180.0 328.0Z" fill="#338ced" fill-opacity=".2"/>
+<path d="M180.0 38.0Q325.0 328.0 470.0 328.0L180.0 328.0Z" fill="#5f8ce0" fill-opacity=".2"/>
 <path d="M180.0 14.8V328H493.2" fill="none" stroke="#3a434d" stroke-width="1.5"/>
-<path d="M180.0 38.0Q325.0 328.0 470.0 328.0" fill="none" stroke="#338ced" stroke-width="4"/>
+<path d="M180.0 38.0Q325.0 328.0 470.0 328.0" fill="none" stroke="#5f8ce0" stroke-width="4"/>
 <path d="M180.0 38.0L470.0 328.0" stroke="#a3abb5" stroke-width="2.4" stroke-dasharray="7 5"/>
-<circle cx="180.0" cy="38.0" r="11" fill="#338ced" stroke="#101317" stroke-width="2"/>
-<circle cx="470.0" cy="328.0" r="11" fill="#338ced" stroke="#101317" stroke-width="2"/>
-<circle cx="325.0" cy="183.0" r="11" fill="#101317" stroke="#e76624" stroke-width="5.2"/>
+<circle cx="180.0" cy="38.0" r="11" fill="#5f8ce0" stroke="#111317" stroke-width="2"/>
+<circle cx="470.0" cy="328.0" r="11" fill="#5f8ce0" stroke="#111317" stroke-width="2"/>
+<circle cx="325.0" cy="183.0" r="11" fill="#111317" stroke="#d9783f" stroke-width="5.2"/>
 </svg>

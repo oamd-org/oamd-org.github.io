@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0035"><title id="t0035">Left: nine points placed on the three axes of an octahedron; four shaded faces, three axes and one outer triangle are the eight edges. Right: for 6 to 9 vertices the examples have fewer edges than the cycle needs. From 10 vertices on, if no edge has more than three vertices, the condition forces at least as many edges as the cycle needs.</title>
-<path d="M170.8 302.3L480.9 279.3L300.0 22.8Z" fill="#00b894" fill-opacity=".10" stroke="#00b894" stroke-width="3" stroke-linejoin="round"/>
-<path d="M366.2 180.8L207.2 192.6L300.0 324.1Z" fill="#257de0" fill-opacity=".30" stroke="#257de0" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M366.2 180.8L392.8 251.4L300.0 119.9Z" fill="#257de0" fill-opacity=".30" stroke="#257de0" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M233.8 263.2L207.2 192.6L300.0 119.9Z" fill="#257de0" fill-opacity=".30" stroke="#257de0" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M233.8 263.2L392.8 251.4L300.0 324.1Z" fill="#257de0" fill-opacity=".30" stroke="#257de0" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M170.8 302.3L366.2 180.8" stroke="#f47230" stroke-width="4.5" stroke-linecap="round"/>
-<path d="M480.9 279.3L207.2 192.6" stroke="#f47230" stroke-width="4.5" stroke-linecap="round"/>
-<path d="M300.0 22.8L300.0 324.1" stroke="#f47230" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M170.8 302.3L480.9 279.3L300.0 22.8Z" fill="#1f8f7a" fill-opacity=".10" stroke="#1f8f7a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M366.2 180.8L207.2 192.6L300.0 324.1Z" fill="#2f57a6" fill-opacity=".30" stroke="#2f57a6" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M366.2 180.8L392.8 251.4L300.0 119.9Z" fill="#2f57a6" fill-opacity=".30" stroke="#2f57a6" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M233.8 263.2L207.2 192.6L300.0 119.9Z" fill="#2f57a6" fill-opacity=".30" stroke="#2f57a6" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M233.8 263.2L392.8 251.4L300.0 324.1Z" fill="#2f57a6" fill-opacity=".30" stroke="#2f57a6" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M170.8 302.3L366.2 180.8" stroke="#d2703a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M480.9 279.3L207.2 192.6" stroke="#d2703a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M300.0 22.8L300.0 324.1" stroke="#d2703a" stroke-width="4.5" stroke-linecap="round"/>
 <circle cx="366.2" cy="180.8" r="11" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
 <circle cx="207.2" cy="192.6" r="11" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
 <circle cx="300.0" cy="324.1" r="11" fill="#14181d" stroke="#ffffff" stroke-width="2"/>

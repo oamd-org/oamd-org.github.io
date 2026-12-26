@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0081"><title id="t0081">Three drawings: five dots joined in all ten ways, one line dashed; a circle with two poles and one dot at its centre that stands for three mixed states; and a circle on which two arrows form a right angle and a third arrow does not fit.</title>
-<path d="M99.2 335.6L58.5 210.4" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M99.2 335.6L165.0 133.0" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M99.2 335.6L271.5 210.4" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M230.8 335.6L58.5 210.4" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M230.8 335.6L165.0 133.0" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M230.8 335.6L271.5 210.4" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M58.5 210.4L165.0 133.0" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M58.5 210.4L271.5 210.4" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M165.0 133.0L271.5 210.4" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
-<path d="M99.2 335.6L230.8 335.6" stroke="#f47230" stroke-width="4.55" stroke-linecap="round" stroke-dasharray="8.4 9.1"/>
+<path d="M99.2 335.6L58.5 210.4" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M99.2 335.6L165.0 133.0" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M99.2 335.6L271.5 210.4" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M230.8 335.6L58.5 210.4" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M230.8 335.6L165.0 133.0" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M230.8 335.6L271.5 210.4" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M58.5 210.4L165.0 133.0" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M58.5 210.4L271.5 210.4" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M165.0 133.0L271.5 210.4" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M99.2 335.6L230.8 335.6" stroke="#d2703a" stroke-width="4.55" stroke-linecap="round" stroke-dasharray="8.4 9.1"/>
 <circle cx="165.0" cy="133.0" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
 <circle cx="271.5" cy="210.4" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
 <circle cx="230.8" cy="335.6" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
@@ -19,32 +19,32 @@
 <text font-family="Inter, system-ui, sans-serif" x="243.998" y="361.732" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">2</text>
 <text font-family="Inter, system-ui, sans-serif" x="86.0017" y="361.732" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">1</text>
 <text font-family="Inter, system-ui, sans-serif" x="37.178" y="211.468" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">3</text>
-<circle cx="480" cy="245" r="105" fill="#257de0" fill-opacity=".1" stroke="#c9d0d8" stroke-width="2"/>
+<circle cx="480" cy="245" r="105" fill="#2f57a6" fill-opacity=".1" stroke="#c9d0d8" stroke-width="2"/>
 <ellipse cx="480" cy="245" rx="105" ry="29.4" fill="none" stroke="#c9d0d8" stroke-width="2"/>
 <path d="M480.0 140.0L480.0 350.0" stroke="#c9d0d8" stroke-width="2" stroke-linecap="round"/>
 <circle cx="480.0" cy="140.0" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
 <circle cx="480.0" cy="350.0" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
-<circle cx="480.0" cy="245.0" r="12" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="480.0" cy="245.0" r="12" fill="#2f57a6" stroke="#ffffff" stroke-width="2"/>
 <text font-family="Inter, system-ui, sans-serif" x="480" y="122" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">1</text>
 <text font-family="Inter, system-ui, sans-serif" x="480" y="382" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">2</text>
 <text font-family="Inter, system-ui, sans-serif" x="500" y="233" text-anchor="start" font-size="22" font-weight="500" fill="#14181d">3, 4, 5</text>
 <circle cx="795" cy="245" r="105" fill="none" stroke="#c9d0d8" stroke-width="2"/>
 <path d="M815 245V225H795" fill="none" stroke="#5b6470" stroke-width="2"/>
-<path d="M795.0 245.0L900.0 245.0" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
-<path d="M795.0 245.0L795.0 140.0" stroke="#257de0" stroke-width="4" stroke-linecap="round"/>
-<path d="M795.0 245.0L720.8 319.2" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 9"/>
+<path d="M795.0 245.0L900.0 245.0" stroke="#2f57a6" stroke-width="4" stroke-linecap="round"/>
+<path d="M795.0 245.0L795.0 140.0" stroke="#2f57a6" stroke-width="4" stroke-linecap="round"/>
+<path d="M795.0 245.0L720.8 319.2" stroke="#d2703a" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 9"/>
 <circle cx="900.0" cy="245.0" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
 <circle cx="795.0" cy="140.0" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2"/>
-<circle cx="720.8" cy="319.2" r="9" fill="#ffffff" stroke="#f47230" stroke-width="3"/>
+<circle cx="720.8" cy="319.2" r="9" fill="#ffffff" stroke="#d2703a" stroke-width="3"/>
 <text font-family="Inter, system-ui, sans-serif" x="920" y="253" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">3</text>
 <text font-family="Inter, system-ui, sans-serif" x="795" y="122" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">4</text>
 <text font-family="Inter, system-ui, sans-serif" x="706.754" y="347.246" text-anchor="middle" font-size="22" font-weight="500" fill="#14181d">5 ?</text>
 <text font-family="Inter, system-ui, sans-serif" x="165" y="60" text-anchor="middle" font-size="22" font-weight="600" fill="#14181d">wanted overlaps</text>
 <text font-family="Inter, system-ui, sans-serif" x="480" y="60" text-anchor="middle" font-size="22" font-weight="600" fill="#14181d">mixed: possible</text>
 <text font-family="Inter, system-ui, sans-serif" x="795" y="60" text-anchor="middle" font-size="22" font-weight="600" fill="#14181d">pure: impossible</text>
-<path d="M62.0 442.0L102.0 442.0" stroke="#257de0" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M62.0 442.0L102.0 442.0" stroke="#2f57a6" stroke-width="3.5" stroke-linecap="round"/>
 <text font-family="Inter, system-ui, sans-serif" x="114" y="449" text-anchor="start" font-size="20" font-weight="400" fill="#5b6470">overlap ½</text>
-<path d="M62.0 480.0L102.0 480.0" stroke="#f47230" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8.4 9.1"/>
+<path d="M62.0 480.0L102.0 480.0" stroke="#d2703a" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8.4 9.1"/>
 <text font-family="Inter, system-ui, sans-serif" x="114" y="487" text-anchor="start" font-size="20" font-weight="400" fill="#5b6470">overlap 0</text>
 <text font-family="Inter, system-ui, sans-serif" x="480" y="449" text-anchor="middle" font-size="20" font-weight="400" fill="#5b6470">right angle = overlap ½</text>
 <text font-family="Inter, system-ui, sans-serif" x="795" y="449" text-anchor="middle" font-size="20" font-weight="400" fill="#5b6470">3, 4, 5 on the equator</text>

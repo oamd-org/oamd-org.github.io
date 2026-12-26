@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0078-thumb-dark" role="img" aria-label="Left, a square unit circle with vectors x and w and a slanted line through w that touches a smaller square of size 5/9 at its corner; right, a rising curve that starts at one half, passes through 5/9 at r = 0.2 and reaches 0.828 at r = 1." font-family="Inter, system-ui, sans-serif">
 <path d="M185 45L455 45L455 315L185 315Z" fill="#1d2228" stroke="#eceef0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M245 105L395 105L395 255L245 255Z" fill="#e76624" stroke="#e76624" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" fill-opacity="0.14"/>
-<line x1="268.7" y1="3.96" x2="511.7" y2="198.36" fill="none" stroke="#338ced" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M245 105L395 105L395 255L245 255Z" fill="#d9783f" stroke="#d9783f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" fill-opacity="0.14"/>
+<line x1="268.7" y1="3.96" x2="511.7" y2="198.36" fill="none" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="320" y1="180" x2="444.07" y2="279.25" fill="none" stroke="#eceef0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M455 288L439.87 284.5L448.27 274.01Z" fill="#eceef0"/>
 <line x1="320" y1="180" x2="320" y2="59" fill="none" stroke="#eceef0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M320 45L326.72 59L313.28 59Z" fill="#eceef0"/>
-<circle cx="395" cy="105" r="9" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="320" cy="180" r="6" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="395" cy="105" r="9" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="180" r="6" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

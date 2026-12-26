@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0085-thumb-light" role="img" aria-label="Three pictures of the same five points, four in a square and one in the middle; each picture shows two clubs of three points, one blue and one orange, that share only the middle point." font-family="Inter, system-ui, sans-serif">
-<path d="M62 120L122 180L182 120Z" fill="#257de0" stroke="#257de0" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
-<path d="M182 240L122 180L62 240Z" fill="#f47230" stroke="#f47230" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M62 120L122 180L182 120Z" fill="#2f57a6" stroke="#2f57a6" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M182 240L122 180L62 240Z" fill="#d2703a" stroke="#d2703a" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
 <circle cx="62" cy="120" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="182" cy="120" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="182" cy="240" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="62" cy="240" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="122" cy="180" r="10" fill="#14181d" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M260 120L320 180L380 240Z" fill="#257de0" stroke="#257de0" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
-<path d="M380 120L320 180L260 240Z" fill="#f47230" stroke="#f47230" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M260 120L320 180L380 240Z" fill="#2f57a6" stroke="#2f57a6" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M380 120L320 180L260 240Z" fill="#d2703a" stroke="#d2703a" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
 <circle cx="260" cy="120" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="380" cy="120" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="380" cy="240" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="260" cy="240" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="320" cy="180" r="10" fill="#14181d" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M458 120L518 180L458 240Z" fill="#257de0" stroke="#257de0" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
-<path d="M578 120L518 180L578 240Z" fill="#f47230" stroke="#f47230" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M458 120L518 180L458 240Z" fill="#2f57a6" stroke="#2f57a6" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+<path d="M578 120L518 180L578 240Z" fill="#d2703a" stroke="#d2703a" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
 <circle cx="458" cy="120" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="578" cy="120" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="578" cy="240" r="10" fill="#ffffff" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>

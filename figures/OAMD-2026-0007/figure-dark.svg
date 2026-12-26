@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0007"><title id="t0007">Left: four vertices all joined to each other and a fifth joined to two of them; the four triangles of the group carry weight nine quarters, the fifth triangle weight two. Right: on a common scale the spectral radius 3.323, the local bound 3.358 and the bound without weights 3.504.</title>
-<path d="M270.8 88L270.8 344L40.4 216Z" fill="#338ced" fill-opacity="0.17"/>
-<path d="M270.8 88L270.8 344L194 216Z" fill="#338ced" fill-opacity="0.17"/>
-<path d="M270.8 88L270.8 344L411.6 216Z" fill="#e76624" fill-opacity="0.3"/>
-<path d="M270.8 88L40.4 216L194 216Z" fill="#338ced" fill-opacity="0.17"/>
-<path d="M270.8 344L40.4 216L194 216Z" fill="#338ced" fill-opacity="0.17"/>
-<path d="M270.8 88L270.8 344" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
-<path d="M270.8 88L40.4 216" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
-<path d="M270.8 88L194 216" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
-<path d="M270.8 88L411.6 216" stroke="#e76624" stroke-width="3" stroke-linecap="round"/>
-<path d="M270.8 344L40.4 216" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
-<path d="M270.8 344L194 216" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
-<path d="M270.8 344L411.6 216" stroke="#e76624" stroke-width="3" stroke-linecap="round"/>
-<path d="M40.4 216L194 216" stroke="#338ced" stroke-width="3" stroke-linecap="round"/>
-<circle cx="270.8" cy="88" r="10" fill="#eceef0" stroke="#101317" stroke-width="2"/>
-<circle cx="270.8" cy="344" r="10" fill="#eceef0" stroke="#101317" stroke-width="2"/>
-<circle cx="40.4" cy="216" r="10" fill="#eceef0" stroke="#101317" stroke-width="2"/>
-<circle cx="194" cy="216" r="10" fill="#eceef0" stroke="#101317" stroke-width="2"/>
-<circle cx="411.6" cy="216" r="10" fill="#eceef0" stroke="#101317" stroke-width="2"/>
-<rect x="44" y="412" width="20" height="20" rx="4" fill="#338ced"/>
+<path d="M270.8 88L270.8 344L40.4 216Z" fill="#5f8ce0" fill-opacity="0.17"/>
+<path d="M270.8 88L270.8 344L194 216Z" fill="#5f8ce0" fill-opacity="0.17"/>
+<path d="M270.8 88L270.8 344L411.6 216Z" fill="#d9783f" fill-opacity="0.3"/>
+<path d="M270.8 88L40.4 216L194 216Z" fill="#5f8ce0" fill-opacity="0.17"/>
+<path d="M270.8 344L40.4 216L194 216Z" fill="#5f8ce0" fill-opacity="0.17"/>
+<path d="M270.8 88L270.8 344" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round"/>
+<path d="M270.8 88L40.4 216" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round"/>
+<path d="M270.8 88L194 216" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round"/>
+<path d="M270.8 88L411.6 216" stroke="#d9783f" stroke-width="3" stroke-linecap="round"/>
+<path d="M270.8 344L40.4 216" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round"/>
+<path d="M270.8 344L194 216" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round"/>
+<path d="M270.8 344L411.6 216" stroke="#d9783f" stroke-width="3" stroke-linecap="round"/>
+<path d="M40.4 216L194 216" stroke="#5f8ce0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="270.8" cy="88" r="10" fill="#eceef0" stroke="#111317" stroke-width="2"/>
+<circle cx="270.8" cy="344" r="10" fill="#eceef0" stroke="#111317" stroke-width="2"/>
+<circle cx="40.4" cy="216" r="10" fill="#eceef0" stroke="#111317" stroke-width="2"/>
+<circle cx="194" cy="216" r="10" fill="#eceef0" stroke="#111317" stroke-width="2"/>
+<circle cx="411.6" cy="216" r="10" fill="#eceef0" stroke="#111317" stroke-width="2"/>
+<rect x="44" y="412" width="20" height="20" rx="4" fill="#5f8ce0"/>
 <text font-family="Inter, system-ui, sans-serif" x="78" y="430" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">4 triangles in K₄</text>
 <text font-family="Inter, system-ui, sans-serif" x="412" y="430" text-anchor="end" font-size="24" font-weight="600" fill="#eceef0">weight 9/4</text>
-<rect x="44" y="456" width="20" height="20" rx="4" fill="#e76624"/>
+<rect x="44" y="456" width="20" height="20" rx="4" fill="#d9783f"/>
 <text font-family="Inter, system-ui, sans-serif" x="78" y="474" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">1 triangle outside</text>
 <text font-family="Inter, system-ui, sans-serif" x="412" y="474" text-anchor="end" font-size="24" font-weight="600" fill="#eceef0">weight 2</text>
 <path d="M576.2 138V212" stroke="#a3abb5" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text font-family="Inter, system-ui, sans-serif" x="540" y="106" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">Spectral radius</text>
 <path d="M540 138H880" stroke="#333b44" stroke-width="1.5"/>
-<circle cx="576.2" cy="138" r="9" fill="#eceef0" stroke="#101317" stroke-width="2"/>
+<circle cx="576.2" cy="138" r="9" fill="#eceef0" stroke="#111317" stroke-width="2"/>
 <text font-family="Inter, system-ui, sans-serif" x="594.17" y="172" text-anchor="start" font-size="26" font-weight="600" fill="#eceef0">3.323</text>
 <path d="M576.2 270V344" stroke="#a3abb5" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text font-family="Inter, system-ui, sans-serif" x="540" y="242" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">This bound</text>
 <path d="M540 270H880" stroke="#333b44" stroke-width="1.5"/>
-<path d="M576.2 270H629.6" stroke="#338ced" stroke-width="6"/>
-<circle cx="629.6" cy="270" r="9" fill="#338ced" stroke="#101317" stroke-width="2"/>
+<path d="M576.2 270H629.6" stroke="#5f8ce0" stroke-width="6"/>
+<circle cx="629.6" cy="270" r="9" fill="#5f8ce0" stroke="#111317" stroke-width="2"/>
 <text font-family="Inter, system-ui, sans-serif" x="647.555" y="304" text-anchor="start" font-size="26" font-weight="600" fill="#eceef0">3.358</text>
 <path d="M576.2 402V436" stroke="#a3abb5" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text font-family="Inter, system-ui, sans-serif" x="540" y="374" text-anchor="start" font-size="24" font-weight="500" fill="#eceef0">Counting without weights</text>
 <path d="M540 402H880" stroke="#333b44" stroke-width="1.5"/>
 <path d="M576.2 402H855.8" stroke="#a3abb5" stroke-width="6"/>
-<circle cx="855.8" cy="402" r="9" fill="#a3abb5" stroke="#101317" stroke-width="2"/>
+<circle cx="855.8" cy="402" r="9" fill="#a3abb5" stroke="#111317" stroke-width="2"/>
 <text font-family="Inter, system-ui, sans-serif" x="873.8" y="436" text-anchor="middle" font-size="26" font-weight="600" fill="#eceef0">3.504</text>
 </svg>

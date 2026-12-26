@@ -2,20 +2,20 @@
 <text x="480" y="62" font-size="28" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">Triangle share ≤ constant × <tspan font-style="italic">κ</tspan><tspan font-size="19.04" dy="-10.08">α</tspan><tspan dy="10.08"> × edge share</tspan></text>
 <text x="480" y="100" font-size="22" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">for which exponents <tspan font-style="italic">α</tspan>?</text>
 <text x="70" y="152" font-size="22" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Before</text>
-<rect x="70" y="172" width="410" height="64" rx="0" fill="#257de0"/>
+<rect x="70" y="172" width="410" height="64" rx="0" fill="#2f57a6"/>
 <rect x="480" y="172" width="246" height="64" rx="0" fill="#eef0f3" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<rect x="726" y="172" width="164" height="64" rx="0" fill="#f47230"/>
+<rect x="726" y="172" width="164" height="64" rx="0" fill="#d2703a"/>
 <line x1="480" y1="162" x2="480" y2="246" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="726" y1="162" x2="726" y2="246" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="275" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">holds</text>
+<text x="275" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve">holds</text>
 <text x="808" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">fails</text>
 <text x="70" y="302" font-size="22" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Now</text>
-<rect x="70" y="322" width="615" height="64" rx="0" fill="#257de0"/>
+<rect x="70" y="322" width="615" height="64" rx="0" fill="#2f57a6"/>
 <rect x="685" y="322" width="41" height="64" rx="0" fill="#eef0f3" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<rect x="726" y="322" width="164" height="64" rx="0" fill="#f47230"/>
+<rect x="726" y="322" width="164" height="64" rx="0" fill="#d2703a"/>
 <line x1="685" y1="312" x2="685" y2="396" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="726" y1="312" x2="726" y2="396" fill="none" stroke="#14181d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="377.5" y="362" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">holds</text>
+<text x="377.5" y="362" font-size="24" font-weight="600" text-anchor="middle" fill="#ffffff" xml:space="preserve">holds</text>
 <text x="808" y="362" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">fails</text>
 <text x="603" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">open</text>
 <text x="671" y="312" font-size="20" font-weight="600" text-anchor="end" fill="#14181d" xml:space="preserve">open</text>

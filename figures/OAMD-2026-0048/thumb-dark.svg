@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0048-thumb-dark" role="img" aria-label="Five tetrahedra with different line widths on their edges, and below each a bar for the sum of its triangle products: 4 for equal weights, exactly at the dashed upper bound, and 3.27, 2.83, 2.63 and 0 for the unequal ones." font-family="Inter, system-ui, sans-serif">
-<line x1="72.7" y1="231.3" x2="287.3" y2="211" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="171.3" y1="71.8" x2="72.7" y2="231.3" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="171.3" y1="71.8" x2="287.3" y2="211" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="171.3" y1="71.8" x2="203.2" y2="286.4" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="72.7" y1="231.3" x2="203.2" y2="286.4" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="287.3" y1="211" x2="203.2" y2="286.4" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="171.3" cy="71.8" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="72.7" cy="231.3" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="287.3" cy="211" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="203.2" cy="286.4" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="352.7" y1="231.3" x2="567.3" y2="211" fill="none" stroke="#e76624" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="451.3" y1="71.8" x2="567.3" y2="211" fill="none" stroke="#e76624" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="451.3" y1="71.8" x2="483.2" y2="286.4" fill="none" stroke="#e76624" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="352.7" y1="231.3" x2="483.2" y2="286.4" fill="none" stroke="#e76624" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="567.3" y1="211" x2="483.2" y2="286.4" fill="none" stroke="#e76624" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="451.3" y1="71.8" x2="352.7" y2="231.3" fill="none" stroke="#e76624" stroke-width="16.33" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="451.3" cy="71.8" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="352.7" cy="231.3" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="567.3" cy="211" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="483.2" cy="286.4" r="14" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="72.7" y1="231.3" x2="287.3" y2="211" fill="none" stroke="#5f8ce0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="171.3" y1="71.8" x2="72.7" y2="231.3" fill="none" stroke="#5f8ce0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="171.3" y1="71.8" x2="287.3" y2="211" fill="none" stroke="#5f8ce0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="171.3" y1="71.8" x2="203.2" y2="286.4" fill="none" stroke="#5f8ce0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="72.7" y1="231.3" x2="203.2" y2="286.4" fill="none" stroke="#5f8ce0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="287.3" y1="211" x2="203.2" y2="286.4" fill="none" stroke="#5f8ce0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="171.3" cy="71.8" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="72.7" cy="231.3" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="287.3" cy="211" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="203.2" cy="286.4" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="352.7" y1="231.3" x2="567.3" y2="211" fill="none" stroke="#d9783f" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="451.3" y1="71.8" x2="567.3" y2="211" fill="none" stroke="#d9783f" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="451.3" y1="71.8" x2="483.2" y2="286.4" fill="none" stroke="#d9783f" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="352.7" y1="231.3" x2="483.2" y2="286.4" fill="none" stroke="#d9783f" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="567.3" y1="211" x2="483.2" y2="286.4" fill="none" stroke="#d9783f" stroke-width="8.16" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="451.3" y1="71.8" x2="352.7" y2="231.3" fill="none" stroke="#d9783f" stroke-width="16.33" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="451.3" cy="71.8" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="352.7" cy="231.3" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="567.3" cy="211" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="483.2" cy="286.4" r="14" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

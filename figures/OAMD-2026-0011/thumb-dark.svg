@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0011-thumb-dark" role="img" aria-label="Left: a zigzag path of a random process, with one fresh copy drawn beside each point. Right: dots for the factor 1 + √(1 − 1/n) climbing from 1 at n = 1 towards a dashed line at 2 that they never reach." font-family="Inter, system-ui, sans-serif">
 <line x1="50" y1="70" x2="590" y2="70" fill="none" stroke="#a3abb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 9"/>
 <line x1="90" y1="278" x2="90" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="90" cy="300" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="300" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="155.71" y1="115.37" x2="155.71" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="155.71" cy="137.37" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="155.71" cy="137.37" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="221.43" y1="90.21" x2="221.43" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="221.43" cy="112.21" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="221.43" cy="112.21" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="287.14" y1="78.81" x2="287.14" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="287.14" cy="100.81" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="287.14" cy="100.81" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="352.86" y1="72.28" x2="352.86" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="352.86" cy="94.28" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="352.86" cy="94.28" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="418.57" y1="68.04" x2="418.57" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="418.57" cy="90.04" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="418.57" cy="90.04" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="484.29" y1="65.06" x2="484.29" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="484.29" cy="87.06" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="484.29" cy="87.06" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="550" y1="62.85" x2="550" y2="78" fill="none" stroke="#333940" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="550" cy="84.85" r="15.5" fill="#338ced" stroke="#101317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="550" cy="84.85" r="15.5" fill="#5f8ce0" stroke="#111317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0068-thumb-light" role="img" aria-label="Top, a street with a dashed threshold, a drawn resident on its left and the facility on its right at equal distance. Bottom, a curve over the parameter that falls from 1.52 to 1.43, with an arrow from the old guarantee 1.4736 down to 1.4353." font-family="Inter, system-ui, sans-serif">
-<path d="M60 77.26L70 84.38L80 91.43L90 98.41L100 105.3L110 112.11L120 118.85L130 125.5L140 132.06L150 138.55L160 144.94L170 151.25L180 157.47L190 163.59L200 169.63L210 175.57L220 181.41L230 187.15L240 192.79L250 198.33L260 203.75L270 209.07L280 214.28L290 219.36L300 224.33L310 229.17L320 233.89L330 238.47L340 242.91L350 247.21L360 251.36L370 255.35L380 259.18L390 262.85L400 266.33L410 269.64L420 272.74L430 275.65L440 278.33L450 280.8L460 283.02L470 284.95L480 285.64L490 284.97L500 283.24L510 280.6L520 277.19L530 273.09L540 268.34L550 263L560 257.09" fill="none" stroke="#257de0" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="60" y1="286.59" x2="560" y2="286.59" fill="none" stroke="#00b894" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M60 77.26L70 84.38L80 91.43L90 98.41L100 105.3L110 112.11L120 118.85L130 125.5L140 132.06L150 138.55L160 144.94L170 151.25L180 157.47L190 163.59L200 169.63L210 175.57L220 181.41L230 187.15L240 192.79L250 198.33L260 203.75L270 209.07L280 214.28L290 219.36L300 224.33L310 229.17L320 233.89L330 238.47L340 242.91L350 247.21L360 251.36L370 255.35L380 259.18L390 262.85L400 266.33L410 269.64L420 272.74L430 275.65L440 278.33L450 280.8L460 283.02L470 284.95L480 285.64L490 284.97L500 283.24L510 280.6L520 277.19L530 273.09L540 268.34L550 263L560 257.09" fill="none" stroke="#2f57a6" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="60" y1="286.59" x2="560" y2="286.59" fill="none" stroke="#1f8f7a" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
 <line x1="525" y1="208.6" x2="525" y2="234.34" fill="none" stroke="#14181d" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M525 256.44L514.39 234.34L535.61 234.34Z" fill="#14181d"/>
-<rect x="513.1" y="176.3" width="23.8" height="23.8" rx="0" fill="#f47230"/>
-<circle cx="525" cy="275.14" r="12.9" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="480" cy="285.41" r="12.9" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="513.1" y="176.3" width="23.8" height="23.8" rx="0" fill="#d2703a"/>
+<circle cx="525" cy="275.14" r="12.9" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="480" cy="285.41" r="12.9" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

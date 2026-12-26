@@ -17,11 +17,11 @@
 <path d="M82 174L81.57 178.89L80.23 183.81L78.05 188.34L74.98 192.55L71.4 195.94L67.11 198.74L62.57 200.65L57.74 201.75L54 202" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M82 174L84.21 178.64L85.63 183.49L86.31 189.13L86.04 194.48L85 199.34L83.15 204.16L80.57 208.59L77.17 212.71L73.3 216.1L69.15 218.73L64.54 220.73L59.75 221.98L54.87 222.49L54.01 222.5" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M82 174L86.48 176.88L90.92 180.39L94.5 183.82L97.88 187.7L100.98 192.01L103.71 196.72L106.01 201.75L107.82 207.04L109.1 212.48L109.82 218L109.99 223.47L109.64 228.82L108.81 233.97L107.56 238.83L105.6 244.24L103.26 249.14L100.64 253.5L97.38 257.92L94.03 261.66L90.25 265.18L86.17 268.34L81.98 271.01L80.42 271.87" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="54" y1="76" x2="54" y2="272" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="54" y1="76" x2="54" y2="272" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="82" cy="174" r="5" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="138" y="304" font-size="22" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">half-plane</text>
 <line x1="138" y1="318" x2="60" y2="450" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
-<circle cx="60" cy="462" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="60" cy="462" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="60" y="502" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">0</text>
 <circle cx="366" cy="174" r="74.67" fill="#eef0f3"/>
 <path d="M344.67 174L343.82 169.17L341.36 164.88L337.58 161.7L332.98 160.01L328.07 159.98L323.45 161.62L319.63 164.76L317.13 169.01L316.22 173.86L317.03 178.72L319.43 183L323.15 186.21L327.77 187.97L332.72 188.04L337.4 186.41L341.21 183.29L343.74 179.05L344.67 174.16L344.67 174" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -39,11 +39,11 @@
 <path d="M328.67 174L328.45 178.92L327.76 184.05L326.58 189.14L324.98 193.99L322.87 198.8L320.43 203.23L317.55 207.48L314.41 211.33L310.98 214.84L307.25 218.04L306.27 218.8" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M328.67 174L331.01 178.45L333.19 183.56L334.82 188.48L336.1 193.8L336.88 198.72L337.28 203.76L337.29 208.73L336.89 213.85L336.12 218.77L334.95 223.72L333.43 228.46L331.55 233.06L329.34 237.46L328.67 238.66" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M328.67 174L333.04 176.66L337.22 179.47L341.18 182.39L345.5 185.91L349.49 189.49L353.14 193.09L356.9 197.18L360.24 201.17L363.52 205.5L366.35 209.61L369 213.87L371.42 218.15L373.7 222.65L375.83 227.39L377.64 231.95L379.26 236.63L380.68 241.39L381.88 246.15L382.05 246.91" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="366" cy="174" r="74.67" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="366" cy="174" r="74.67" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="328.67" cy="174" r="5" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="366" y="304" font-size="22" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">larger disk</text>
 <line x1="366" y1="318" x2="532.5" y2="450" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
-<circle cx="532.5" cy="462" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="532.5" cy="462" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="532.5" y="502" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">9/16</text>
 <rect x="496" y="130.02" width="196" height="87.96" rx="0" fill="#eef0f3"/>
 <path d="M608.3 174L607.37 169.13L604.74 164.93L600.82 161.94L596.12 160.43L591.19 160.55L586.56 162.28L582.81 165.45L580.41 169.73L579.71 174.59L580.85 179.4L583.65 183.47L587.66 186.3L592.39 187.63L597.31 187.35L601.85 185.47L605.5 182.16L607.75 177.78L608.3 174" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -61,12 +61,12 @@
 <path d="M594 174L594 178.91L594 184.02L594 189.06L594 194.27L594 199.21L594 204.34L594 209.27L594 214.23L594 217.98" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M594 174L596.45 178.27L598.96 182.77L601.33 187.35L603.44 191.84L605.31 196.47L606.89 201.19L608.09 205.95L608.93 210.88L609.34 215.78L609.38 217.98" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M594 174L598.27 176.48L602.77 179.18L607.35 182.11L611.36 184.96L615.25 188.06L618.84 191.4L622.25 195.18L625.15 199.19L627.57 203.57L629.37 208.18L630.49 213.01L630.87 217.89L630.87 217.98" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="496" y1="130.02" x2="692" y2="130.02" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="496" y1="217.98" x2="692" y2="217.98" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="496" y1="130.02" x2="692" y2="130.02" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="496" y1="217.98" x2="692" y2="217.98" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="594" cy="174" r="5" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="594" y="304" font-size="22" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">strip</text>
 <line x1="594" y1="318" x2="806.67" y2="450" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
-<circle cx="806.67" cy="462" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="806.67" cy="462" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="806.67" y="502" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">8/9</text>
 <circle cx="822" cy="174" r="56" fill="#eef0f3"/>
 <path d="M836 174L835.13 169.15L832.65 164.91L828.84 161.79L824.19 160.17L819.27 160.27L814.69 162.06L811.01 165.33L808.69 169.67L808.01 174.55L809.07 179.36L811.72 183.5L815.64 186.47L820.35 187.9L825.27 187.61L829.78 185.64L833.33 182.23L835.47 177.8L836 174" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -84,11 +84,11 @@
 <path d="M822 174L822 178.93L822 184.13L822 189.43L822 194.67L822 199.69L822 204.79L822 209.98L822 215.04L822 219.96L822 224.89L822 229.79L822 229.99" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M822 174L824.46 178.27L827.07 182.77L829.72 187.36L832.33 191.9L834.85 196.25L837.4 200.67L839.99 205.16L842.52 209.54L844.98 213.81L847.45 218.07L849.9 222.32L850 222.49" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M822 174L826.27 176.46L830.77 179.07L835.36 181.72L839.9 184.33L844.25 186.85L848.67 189.4L853.16 191.99L857.54 194.52L861.81 196.98L866.07 199.45L870.32 201.9L870.49 202" fill="none" stroke="#a9b0b8" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="822" cy="174" r="56" fill="none" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="822" cy="174" r="56" fill="none" stroke="#2f57a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="822" cy="174" r="5" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="822" y="304" font-size="22" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">unit disk</text>
 <line x1="822" y1="318" x2="900" y2="450" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
-<circle cx="900" cy="462" r="9" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="462" r="9" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="900" y="502" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">1</text>
 <text x="295.2" y="502" font-size="20" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">determinant, <tspan font-style="italic">q</tspan> = 3</text>
 </svg>

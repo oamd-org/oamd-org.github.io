@@ -2,8 +2,8 @@
 <path d="M134 440L134 384.35L156 382.97L178 381.61L200 380.26L222 378.92L244 377.59L266 376.28L288 374.98L310 373.7L332 372.43L354 371.17L376 369.93L398 368.7L420 367.48L442 366.28L464 365.09L486 363.92L508 362.76L530 361.62L552 360.49L574 359.37L596 358.27L618 357.19L640 356.12L640 440Z" fill="#1d2228"/>
 <line x1="90" y1="440" x2="640" y2="440" fill="none" stroke="#69727d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M134 384.35L156 382.97L178 381.61L200 380.26L222 378.92L244 377.59L266 376.28L288 374.98L310 373.7L332 372.43L354 371.17L376 369.93L398 368.7L420 367.48L442 366.28L464 365.09L486 363.92L508 362.76L530 361.62L552 360.49L574 359.37L596 358.27L618 357.19L640 356.12" fill="none" stroke="#69727d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M134 112.4L156 112.44L178 112.49L200 112.56L222 112.65L244 112.75L266 112.87L288 113L310 113.15L332 113.32L354 113.5L376 113.69L398 113.9L420 114.13L442 114.37L464 114.63L486 114.9L508 115.19L530 115.49L552 115.81L574 116.14L596 116.49L618 116.86L640 117.24" fill="none" stroke="#e76624" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
-<path d="M134 370.09L156 361.46L178 352.76L200 343.99L222 335.15L244 326.24L266 317.25L288 308.19L310 299.05L332 289.83L354 280.54L376 271.17L398 261.72L420 252.19L442 242.58L464 232.88L486 223.1L508 213.24L530 203.29L552 193.26L574 183.13L596 172.92L618 162.62L640 152.22" fill="none" stroke="#338ced" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 112.4L156 112.44L178 112.49L200 112.56L222 112.65L244 112.75L266 112.87L288 113L310 113.15L332 113.32L354 113.5L376 113.69L398 113.9L420 114.13L442 114.37L464 114.63L486 114.9L508 115.19L530 115.49L552 115.81L574 116.14L596 116.49L618 116.86L640 117.24" fill="none" stroke="#d9783f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<path d="M134 370.09L156 361.46L178 352.76L200 343.99L222 335.15L244 326.24L266 317.25L288 308.19L310 299.05L332 289.83L354 280.54L376 271.17L398 261.72L420 252.19L442 242.58L464 232.88L486 223.1L508 213.24L530 203.29L552 193.26L574 183.13L596 172.92L618 162.62L640 152.22" fill="none" stroke="#5f8ce0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="90" y1="440" x2="90" y2="447" fill="none" stroke="#69727d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="90" y="472" font-size="20" font-weight="400" text-anchor="middle" fill="#a3abb5" xml:space="preserve">0</text>
 <line x1="200" y1="440" x2="200" y2="447" fill="none" stroke="#69727d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -26,10 +26,10 @@
 <text x="74" y="77" font-size="20" font-weight="400" text-anchor="end" fill="#a3abb5" xml:space="preserve">1.3</text>
 <text x="365" y="512" font-size="22" font-weight="400" text-anchor="middle" fill="#eceef0" xml:space="preserve"><tspan font-style="italic">t</tspan>, for a row (1, <tspan font-style="italic">t</tspan>, <tspan font-style="italic">t</tspan>)</text>
 <text x="24" y="36" font-size="22" font-weight="400" text-anchor="start" fill="#eceef0" xml:space="preserve">Logarithm of the row's number, divided by <tspan font-style="italic">t</tspan><tspan font-size="15" dy="-7.92">2</tspan></text>
-<circle cx="640" cy="117.24" r="8" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="117.24" r="8" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="662" y="113.24" font-size="24" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">random-order rule</text>
-<circle cx="640" cy="152.22" r="8" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="152.22" r="8" fill="#5f8ce0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="662" y="174.22" font-size="24" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">new rule</text>
-<circle cx="640" cy="356.12" r="8" fill="#a3abb5" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="356.12" r="8" fill="#a3abb5" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="662" y="363.12" font-size="24" font-weight="600" text-anchor="start" fill="#eceef0" xml:space="preserve">no rule can be lower</text>
 </svg>

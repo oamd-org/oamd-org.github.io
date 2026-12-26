@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Framework · OAMD</title>
+<meta name="description" content="A free framework that gives your own AI coding agent a method for mathematical research and a way to check its proofs.">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://oamd-org.github.io/framework.html">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="website"><meta property="og:title" content="Framework · OAMD"><meta property="og:description" content="A free framework that gives your own AI coding agent a method for mathematical research and a way to check its proofs."><meta property="og:url" content="https://oamd-org.github.io/framework.html"><meta property="og:image" content="https://oamd-org.github.io/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="OAMD: Open questions, worked out in the open."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="OAMD research" href="rss.xml">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="in"><a class="logo" href="index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="research.html">Results</a><a href="framework.html" aria-current="page">Framework</a><a href="about.html">About</a></nav></div></header>
+<main id="main" class="in">
+<div class="head"><h1>Work on your own question</h1></div>
+<div class="prose"><p>The OAMD framework contains no AI. It gives a coding agent, such as Claude Code or Codex, a method to follow, a record of its work and a safe place to run Lean, a program that checks proofs. Open your agent in the folder and say what you want to investigate.</p>
+<pre class="code" data-copy aria-label="Commands to install the framework"><code>git clone https://github.com/oamd-org/oamd.git
+cd oamd
+bin/bootstrap
+</code></pre>
+<p>You need Linux with systemd, a few free tools, your own account with an agent, and about 12 GB of disk space. This is an early release, tested only on Ubuntu 26.04. <a href="https://github.com/oamd-org/oamd">Instructions on GitHub</a></p>
+<p>The framework never publishes your work, but your agent sends what it reads to its own provider. The built-in research pipeline covers only one kind of polynomial inequality in three variables. On other topics your agent does the work itself, with our method, record and proof checks.</p>
+<h2 id="check-a-proof">Check one of our proofs</h2><p>You need Git, Lean and about 6 GB of disk space for this. No AI is involved. Every study has the steps under “How it was checked”. <a href="research/OAMD-2026-0010/verification.html">Try it with ten points that break a conjecture</a></p></div>
+</main>
+<footer><div class="in"><span>Mathematics made by AI, without peer review</span><a href="corrections.html">Corrections</a><a href="https://github.com/oamd-org">GitHub</a></div></footer>
+</body>
+</html>

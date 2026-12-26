@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0080-figure-light" role="img" aria-label="Two bar charts. Left: bars of height 4, 2, 1 with dots for the running means 4, 3 and 7/3. Right: bars 4, 4, 2, 2, 1, 1 with dots that fall slowly from 4 to 7/3. The sum of the terms doubles from 7 to 14 and the sum of the means grows from 9.33 to 19.27." font-family="Inter, system-ui, sans-serif">
 <text x="60" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">A list: 4, 2, 1</text>
 <line x1="50" y1="390" x2="304" y2="390" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="65" y="118" width="68" height="272" rx="4" fill="#257de0"/>
-<rect x="143" y="254" width="68" height="136" rx="4" fill="#257de0"/>
-<rect x="221" y="322" width="68" height="68" rx="4" fill="#257de0"/>
-<path d="M99 118L177 186L255 231.33" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="99" cy="118" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="177" cy="186" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="255" cy="231.33" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65" y="118" width="68" height="272" rx="4" fill="#2f57a6"/>
+<rect x="143" y="254" width="68" height="136" rx="4" fill="#2f57a6"/>
+<rect x="221" y="322" width="68" height="68" rx="4" fill="#2f57a6"/>
+<path d="M99 118L177 186L255 231.33" fill="none" stroke="#d2703a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="99" cy="118" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="177" cy="186" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="255" cy="231.33" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="193" y="164" font-size="23" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">running mean</text>
 <text x="60" y="446" font-size="25" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">terms: sum 7</text>
 <text x="60" y="482" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">means: sum 9.33</text>
@@ -15,19 +15,19 @@
 <path d="M408 292L394 298.72L394 285.28Z" fill="#5b6470"/>
 <text x="432" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Every term twice</text>
 <line x1="422" y1="390" x2="910" y2="390" fill="none" stroke="#a9b0b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="437" y="118" width="68" height="272" rx="4" fill="#257de0"/>
-<rect x="515" y="118" width="68" height="272" rx="4" fill="#257de0"/>
-<rect x="593" y="254" width="68" height="136" rx="4" fill="#257de0"/>
-<rect x="671" y="254" width="68" height="136" rx="4" fill="#257de0"/>
-<rect x="749" y="322" width="68" height="68" rx="4" fill="#257de0"/>
-<rect x="827" y="322" width="68" height="68" rx="4" fill="#257de0"/>
-<path d="M471 118L549 118L627 163.33L705 186L783 213.2L861 231.33" fill="none" stroke="#f47230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="471" cy="118" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="549" cy="118" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="627" cy="163.33" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="705" cy="186" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="783" cy="213.2" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="861" cy="231.33" r="13" fill="#f47230" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="437" y="118" width="68" height="272" rx="4" fill="#2f57a6"/>
+<rect x="515" y="118" width="68" height="272" rx="4" fill="#2f57a6"/>
+<rect x="593" y="254" width="68" height="136" rx="4" fill="#2f57a6"/>
+<rect x="671" y="254" width="68" height="136" rx="4" fill="#2f57a6"/>
+<rect x="749" y="322" width="68" height="68" rx="4" fill="#2f57a6"/>
+<rect x="827" y="322" width="68" height="68" rx="4" fill="#2f57a6"/>
+<path d="M471 118L549 118L627 163.33L705 186L783 213.2L861 231.33" fill="none" stroke="#d2703a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="471" cy="118" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="549" cy="118" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="627" cy="163.33" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="705" cy="186" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="783" cy="213.2" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="861" cy="231.33" r="13" fill="#d2703a" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="432" y="446" font-size="25" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">terms: sum 14, exactly double</text>
 <text x="432" y="482" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">means: sum 19.27, more than double</text>
 </svg>

@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0089-figure-light" role="img" aria-label="Bar chart with five pairs of bars for n = 4, 34, 334, 3334 and 33334. The blue bars, digit sums of 3n, all have height 3. The orange bars, digit sums of 4n, have heights 7, 10, 13, 16 and 19." font-family="Inter, system-ui, sans-serif">
 <text x="40" y="52" font-size="28" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Digit sums of 3n and 4n</text>
-<rect x="600" y="30" width="24" height="24" rx="4" fill="#257de0"/>
+<rect x="600" y="30" width="24" height="24" rx="4" fill="#2f57a6"/>
 <text x="634" y="50" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">3n</text>
-<rect x="700" y="30" width="24" height="24" rx="4" fill="#f47230"/>
+<rect x="700" y="30" width="24" height="24" rx="4" fill="#d2703a"/>
 <text x="734" y="50" font-size="22" font-weight="400" text-anchor="start" fill="#14181d" xml:space="preserve">4n</text>
 <line x1="60" y1="471" x2="920" y2="471" fill="none" stroke="#5b6470" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="90" y="413" width="52" height="57" rx="4" fill="#257de0"/>
+<rect x="90" y="413" width="52" height="57" rx="4" fill="#2f57a6"/>
 <text x="116" y="403" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<rect x="148" y="337" width="52" height="133" rx="4" fill="#f47230"/>
+<rect x="148" y="337" width="52" height="133" rx="4" fill="#d2703a"/>
 <text x="174" y="327" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">7</text>
 <text x="145" y="506" font-size="20" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">n = 4</text>
-<rect x="258" y="413" width="52" height="57" rx="4" fill="#257de0"/>
+<rect x="258" y="413" width="52" height="57" rx="4" fill="#2f57a6"/>
 <text x="284" y="403" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<rect x="316" y="280" width="52" height="190" rx="4" fill="#f47230"/>
+<rect x="316" y="280" width="52" height="190" rx="4" fill="#d2703a"/>
 <text x="342" y="270" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">10</text>
 <text x="313" y="506" font-size="20" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">n = 34</text>
-<rect x="426" y="413" width="52" height="57" rx="4" fill="#257de0"/>
+<rect x="426" y="413" width="52" height="57" rx="4" fill="#2f57a6"/>
 <text x="452" y="403" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<rect x="484" y="223" width="52" height="247" rx="4" fill="#f47230"/>
+<rect x="484" y="223" width="52" height="247" rx="4" fill="#d2703a"/>
 <text x="510" y="213" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">13</text>
 <text x="481" y="506" font-size="20" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">n = 334</text>
-<rect x="594" y="413" width="52" height="57" rx="4" fill="#257de0"/>
+<rect x="594" y="413" width="52" height="57" rx="4" fill="#2f57a6"/>
 <text x="620" y="403" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<rect x="652" y="166" width="52" height="304" rx="4" fill="#f47230"/>
+<rect x="652" y="166" width="52" height="304" rx="4" fill="#d2703a"/>
 <text x="678" y="156" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">16</text>
 <text x="649" y="506" font-size="20" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">n = 3334</text>
-<rect x="762" y="413" width="52" height="57" rx="4" fill="#257de0"/>
+<rect x="762" y="413" width="52" height="57" rx="4" fill="#2f57a6"/>
 <text x="788" y="403" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3</text>
-<rect x="820" y="109" width="52" height="361" rx="4" fill="#f47230"/>
+<rect x="820" y="109" width="52" height="361" rx="4" fill="#d2703a"/>
 <text x="846" y="99" font-size="22" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">19</text>
 <text x="817" y="506" font-size="20" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">n = 33334</text>
 </svg>

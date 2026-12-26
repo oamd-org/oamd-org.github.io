@@ -8,33 +8,33 @@
 <text x="84" y="307.2" font-size="22" font-weight="400" text-anchor="end" fill="#5b6470" xml:space="preserve">0.4</text>
 <line x1="98" y1="224.8" x2="920" y2="224.8" fill="none" stroke="#d5d9de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="84" y="232.8" font-size="22" font-weight="400" text-anchor="end" fill="#5b6470" xml:space="preserve">0.6</text>
-<path d="M116.89 97.9L133.63 114.1L150.37 97.9L167.11 114.1" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M116.89 97.9L133.63 114.1L150.37 97.9L167.11 114.1" fill="none" stroke="#d2703a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="116.89" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="133.63" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="150.37" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="167.11" cy="114.1" r="3.8" fill="#14181d"/>
-<circle cx="131" cy="200" r="10" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="131" cy="200" r="10" fill="#d2703a" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="142" y="480" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">4</text>
-<path d="M217 79L242.68 97.66L232.87 127.84L201.13 127.84L191.32 97.66Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M217 79L242.68 97.66L232.87 127.84L201.13 127.84L191.32 97.66Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="217" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="242.68" cy="97.66" r="3.8" fill="#14181d"/>
 <circle cx="232.87" cy="127.84" r="3.8" fill="#14181d"/>
 <circle cx="201.13" cy="127.84" r="3.8" fill="#14181d"/>
 <circle cx="191.32" cy="97.66" r="3.8" fill="#14181d"/>
-<circle cx="206" cy="238.75" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="228" cy="331.75" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="206" cy="238.75" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="228" cy="331.75" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="217" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">5</text>
-<path d="M260.95 97.9L273.37 114.1L285.79 97.9L298.21 114.1L310.63 97.9L323.05 114.1" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260.95 97.9L273.37 114.1L285.79 97.9L298.21 114.1L310.63 97.9L323.05 114.1" fill="none" stroke="#d2703a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="260.95" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="273.37" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="285.79" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="298.21" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="310.63" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="323.05" cy="114.1" r="3.8" fill="#14181d"/>
-<circle cx="281" cy="269.44" r="10" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="303" cy="169" r="6" fill="#ffffff" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="281" cy="269.44" r="10" fill="#d2703a" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="303" cy="169" r="6" fill="#ffffff" stroke="#2f57a6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="292" y="480" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">6</text>
-<path d="M367 79L388.11 89.17L393.32 112.01L378.71 130.33L355.29 130.33L340.68 112.01L345.89 89.17Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M367 79L388.11 89.17L393.32 112.01L378.71 130.33L355.29 130.33L340.68 112.01L345.89 89.17Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="367" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="388.11" cy="89.17" r="3.8" fill="#14181d"/>
 <circle cx="393.32" cy="112.01" r="3.8" fill="#14181d"/>
@@ -42,10 +42,10 @@
 <circle cx="355.29" cy="130.33" r="3.8" fill="#14181d"/>
 <circle cx="340.68" cy="112.01" r="3.8" fill="#14181d"/>
 <circle cx="345.89" cy="89.17" r="3.8" fill="#14181d"/>
-<circle cx="356" cy="293" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="378" cy="375.67" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="356" cy="293" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="378" cy="375.67" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="367" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">7</text>
-<path d="M410.95 97.9L419.82 114.1L428.69 97.9L437.56 114.1L446.44 97.9L455.31 114.1L464.18 97.9L473.05 114.1" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410.95 97.9L419.82 114.1L428.69 97.9L437.56 114.1L446.44 97.9L455.31 114.1L464.18 97.9L473.05 114.1" fill="none" stroke="#d2703a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="410.95" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="419.82" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="428.69" cy="97.9" r="3.8" fill="#14181d"/>
@@ -54,10 +54,10 @@
 <circle cx="455.31" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="464.18" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="473.05" cy="114.1" r="3.8" fill="#14181d"/>
-<circle cx="431" cy="311.35" r="10" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="453" cy="282.67" r="6" fill="#ffffff" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="431" cy="311.35" r="10" fill="#d2703a" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="453" cy="282.67" r="6" fill="#ffffff" stroke="#2f57a6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="442" y="480" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">8</text>
-<path d="M517 79L534.36 85.32L543.59 101.31L540.38 119.5L526.23 131.37L507.77 131.37L493.62 119.5L490.41 101.31L499.64 85.32Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M517 79L534.36 85.32L543.59 101.31L540.38 119.5L526.23 131.37L507.77 131.37L493.62 119.5L490.41 101.31L499.64 85.32Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="517" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="534.36" cy="85.32" r="3.8" fill="#14181d"/>
 <circle cx="543.59" cy="101.31" r="3.8" fill="#14181d"/>
@@ -67,10 +67,10 @@
 <circle cx="493.62" cy="119.5" r="3.8" fill="#14181d"/>
 <circle cx="490.41" cy="101.31" r="3.8" fill="#14181d"/>
 <circle cx="499.64" cy="85.32" r="3.8" fill="#14181d"/>
-<circle cx="506" cy="325.94" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="528" cy="395.69" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="506" cy="325.94" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="528" cy="395.69" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="517" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">9</text>
-<path d="M560.95 97.9L567.85 114.1L574.75 97.9L581.65 114.1L588.55 97.9L595.45 114.1L602.35 97.9L609.25 114.1L616.15 97.9L623.05 114.1" fill="none" stroke="#f47230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.95 97.9L567.85 114.1L574.75 97.9L581.65 114.1L588.55 97.9L595.45 114.1L602.35 97.9L609.25 114.1L616.15 97.9L623.05 114.1" fill="none" stroke="#d2703a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="560.95" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="567.85" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="574.75" cy="97.9" r="3.8" fill="#14181d"/>
@@ -81,10 +81,10 @@
 <circle cx="609.25" cy="114.1" r="3.8" fill="#14181d"/>
 <circle cx="616.15" cy="97.9" r="3.8" fill="#14181d"/>
 <circle cx="623.05" cy="114.1" r="3.8" fill="#14181d"/>
-<circle cx="581" cy="337.78" r="10" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="603" cy="331.75" r="6" fill="#ffffff" stroke="#257de0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="581" cy="337.78" r="10" fill="#d2703a" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="603" cy="331.75" r="6" fill="#ffffff" stroke="#2f57a6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="592" y="480" font-size="23" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">10</text>
-<path d="M667 79L681.6 83.29L691.56 94.78L693.73 109.84L687.41 123.68L674.61 131.91L659.39 131.91L646.59 123.68L640.27 109.84L642.44 94.78L652.4 83.29Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M667 79L681.6 83.29L691.56 94.78L693.73 109.84L687.41 123.68L674.61 131.91L659.39 131.91L646.59 123.68L640.27 109.84L642.44 94.78L652.4 83.29Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="667" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="681.6" cy="83.29" r="3.8" fill="#14181d"/>
 <circle cx="691.56" cy="94.78" r="3.8" fill="#14181d"/>
@@ -96,10 +96,10 @@
 <circle cx="640.27" cy="109.84" r="3.8" fill="#14181d"/>
 <circle cx="642.44" cy="94.78" r="3.8" fill="#14181d"/>
 <circle cx="652.4" cy="83.29" r="3.8" fill="#14181d"/>
-<circle cx="656" cy="347.56" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="678" cy="407.08" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="656" cy="347.56" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="678" cy="407.08" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="667" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">11</text>
-<path d="M742 79L755.5 82.62L765.38 92.5L769 106L765.38 119.5L755.5 129.38L742 133L728.5 129.38L718.62 119.5L715 106L718.62 92.5L728.5 82.62Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M742 79L755.5 82.62L765.38 92.5L769 106L765.38 119.5L755.5 129.38L742 133L728.5 129.38L718.62 119.5L715 106L718.62 92.5L728.5 82.62Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="742" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="755.5" cy="82.62" r="3.8" fill="#14181d"/>
 <circle cx="765.38" cy="92.5" r="3.8" fill="#14181d"/>
@@ -112,10 +112,10 @@
 <circle cx="715" cy="106" r="3.8" fill="#14181d"/>
 <circle cx="718.62" cy="92.5" r="3.8" fill="#14181d"/>
 <circle cx="728.5" cy="82.62" r="3.8" fill="#14181d"/>
-<circle cx="731" cy="355.77" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="753" cy="358.72" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="731" cy="355.77" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="753" cy="358.72" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="742" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">12</text>
-<path d="M817 79L829.55 82.09L839.22 90.66L843.8 102.75L842.25 115.57L834.9 126.21L823.46 132.22L810.54 132.22L799.1 126.21L791.75 115.57L790.2 102.75L794.78 90.66L804.45 82.09Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M817 79L829.55 82.09L839.22 90.66L843.8 102.75L842.25 115.57L834.9 126.21L823.46 132.22L810.54 132.22L799.1 126.21L791.75 115.57L790.2 102.75L794.78 90.66L804.45 82.09Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="817" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="829.55" cy="82.09" r="3.8" fill="#14181d"/>
 <circle cx="839.22" cy="90.66" r="3.8" fill="#14181d"/>
@@ -129,10 +129,10 @@
 <circle cx="790.2" cy="102.75" r="3.8" fill="#14181d"/>
 <circle cx="794.78" cy="90.66" r="3.8" fill="#14181d"/>
 <circle cx="804.45" cy="82.09" r="3.8" fill="#14181d"/>
-<circle cx="806" cy="362.75" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="828" cy="414.42" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="806" cy="362.75" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="828" cy="414.42" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="817" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">13</text>
-<path d="M892 79L903.71 81.67L913.11 89.17L918.32 99.99L918.32 112.01L913.11 122.83L903.71 130.33L892 133L880.29 130.33L870.89 122.83L865.68 112.01L865.68 99.99L870.89 89.17L880.29 81.67Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M892 79L903.71 81.67L913.11 89.17L918.32 99.99L918.32 112.01L913.11 122.83L903.71 130.33L892 133L880.29 130.33L870.89 122.83L865.68 112.01L865.68 99.99L870.89 89.17L880.29 81.67Z" fill="none" stroke="#2f57a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="892" cy="79" r="3.8" fill="#14181d"/>
 <circle cx="903.71" cy="81.67" r="3.8" fill="#14181d"/>
 <circle cx="913.11" cy="89.17" r="3.8" fill="#14181d"/>
@@ -147,12 +147,12 @@
 <circle cx="865.68" cy="99.99" r="3.8" fill="#14181d"/>
 <circle cx="870.89" cy="89.17" r="3.8" fill="#14181d"/>
 <circle cx="880.29" cy="81.67" r="3.8" fill="#14181d"/>
-<circle cx="881" cy="368.76" r="6" fill="#ffffff" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="903" cy="375.67" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="881" cy="368.76" r="6" fill="#ffffff" stroke="#d2703a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="903" cy="375.67" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="892" y="480" font-size="23" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">14</text>
 <text x="517" y="514" font-size="22" font-weight="400" text-anchor="middle" fill="#5b6470" xml:space="preserve">nodes <tspan font-style="italic">n</tspan></text>
-<circle cx="560" cy="172" r="10" fill="#f47230" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="172" r="10" fill="#d2703a" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="582" y="180" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">path: best for 4, 6, 8, 10</text>
-<circle cx="560" cy="205" r="10" fill="#257de0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="560" cy="205" r="10" fill="#2f57a6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="582" y="213" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">ring: best for all others</text>
 </svg>

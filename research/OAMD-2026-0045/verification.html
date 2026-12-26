@@ -4,28 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Check it yourself: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond · OAMD</title>
+<title>Check the proof yourself: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond · OAMD</title>
 <meta name="description" content="How to check the proof with Lean on your own computer. Study: “A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond”.">
-<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#101317" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://oamd-org.github.io/research/OAMD-2026-0045/verification.html">
-<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="Check it yourself: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond"><meta property="og:description" content="How to check the proof with Lean on your own computer. Study: “A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0045/verification.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0045/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Check it yourself: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="OAMD"><meta property="og:type" content="article"><meta property="og:title" content="Check the proof yourself: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond"><meta property="og:description" content="How to check the proof with Lean on your own computer. Study: “A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond”."><meta property="og:url" content="https://oamd-org.github.io/research/OAMD-2026-0045/verification.html"><meta property="og:image" content="https://oamd-org.github.io/figures/OAMD-2026-0045/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Check the proof yourself: A trust-region step with one line search: the exact guarantee for 3 to 15 convex quadratic constraints, and a lower bound beyond"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon.png">
-<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/inter-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../katex/katex.min.css"><link rel="stylesheet" href="../../style.css">
 <link rel="alternate" type="application/rss+xml" title="OAMD research" href="../../rss.xml">
 <script type="module" src="../../site.js"></script>
 </head>
-<body class="part">
+<body class="part verification">
 <a class="skip" href="#main">Skip to the content</a>
-<header class="top"><div class="wrap">
-<a class="brand" href="../../index.html" aria-label="OAMD home"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></a>
-<nav class="menu" aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
-<a class="find" href="../../research.html#results"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Search</span><kbd>/</kbd></a>
-<details class="drawer"><summary aria-label="Menu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></summary><nav aria-label="Main, small screens"><a href="../../research.html" aria-current="page">Results</a><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav></details>
-</div></header>
-<p class="notice"><span class="wrap"><span class="long">Made by AI. No human or peer review. Lean, a proof checker, covers the main theorems of 26 studies fully, of 57 in part. We have not established that any result is new.</span><span class="brief">Made by AI, partly checked by Lean. No human review. Newness not established.</span> <a href="../../methodology.html">How we check</a></span></p>
-<main id="main" class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../../research.html">Results</a><a href="index.html">OAMD-2026-0045</a><a href="evidence.html">How we know</a><span>Check it yourself</span></nav><p class="part-of"><a href="index.html">How good is a quick method at worst?</a></p><h1>Check it yourself</h1><nav class="tabs" aria-label="Parts of this study"><a href="index.html">The result</a><a href="evidence.html" aria-current="page">How we know</a><a href="lean.html">Lean proof</a><a href="prior-work.html">Earlier work</a></nav><p class="intro">You do not have to take our word for it, or an AI’s.</p><article class="paper"><h2 id="how-to-do-it">How to do it<a class="anchor" href="#how-to-do-it" aria-label="Link to this section">#</a></h2>
+<header class="top"><div class="in"><a class="logo" href="../../index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../framework.html">Framework</a><a href="../../about.html">About</a></nav></div></header>
+<main id="main" class="in">
+<div class="head"><p class="back"><a href="index.html">How good is a quick method at worst?</a></p><h1>Check the proof yourself</h1></div><p class="intro">No AI is involved, and you do not have to trust this website.</p><article class="paper"><h2 id="how-to-do-it">How to do it<a class="anchor" href="#how-to-do-it" aria-label="Link to this section">#</a></h2>
 <p>Install <a href="https://lean-lang.org/install/">Lean</a> and allow about 6 GB of disk space for Mathlib, its library of mathematics. Then run:</p>
 <pre class="code" data-copy><code>git clone https://github.com/oamd-org/research
 cd research/research/OAMD-2026-0045/lean
@@ -34,6 +28,8 @@ lake env lean -o Main.olean Main.lean
 LEAN_PATH=&quot;$(lake env printenv LEAN_PATH):.&quot; lake env lean Audit.lean
 </code></pre>
 <p>If both commands finish without an error, every statement was accepted. If the last one prints lines about axioms, they should name only <code>propext</code>, <code>Classical.<wbr>choice</code> and <code>Quot.<wbr>sound</code>. A warning that a declaration uses <code>sorry</code> would mean an unfinished proof. Other warnings are about style.</p>
+<p>Lean can run other programs while it checks a file, so treat a proof from somebody you do not know like any other program. You can also
+<a href="https://github.com/oamd-org/research/blob/main/RECHECK.md#in-a-browser">check it in your browser</a>, or in the sandbox of our <a href="https://github.com/oamd-org/oamd">framework</a>.</p>
 <h2 id="what-we-ran">What we ran<a class="anchor" href="#what-we-ran" aria-label="Link to this section">#</a></h2>
 <p>Lean 4.37.0 accepted all 57 theorems in <code>Main.<wbr>lean</code>, using Mathlib revision <code>b19a33db3379</code>. It also accepted <code>Audit.<wbr>lean</code>, which
 states the main results again. The tool <code>leanchecker --fresh</code> then checked the compiled proof a second time, from a clean start. No proof
@@ -43,11 +39,6 @@ is left unfinished, and nothing is assumed beyond Lean’s standard axioms: <cod
 cannot tell whether a result is new or important.</p>
 <p><a href="verification/report.json">Report (JSON)</a> · <a href="verification/build-log.txt">What Lean printed</a> · <a href="SHA256SUMS">Checksums of all files</a></p></article>
 </main>
-<footer class="foot"><div class="wrap">
-<div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
-<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">Main results</a><a href="../../research.html#results">More results</a><a href="../../domains.html">By subject</a><a href="../../open.html">Open questions</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
-<nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
-<nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
-</div></footer>
+<footer><div class="in"><span>Mathematics made by AI, without peer review</span><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org">GitHub</a></div></footer>
 </body>
 </html>

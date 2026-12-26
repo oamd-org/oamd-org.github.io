@@ -1,8 +1,8 @@
 # OAMD website
 
-The pages of [oamd-org.github.io](https://oamd-org.github.io/), the home of Open Autonomous Mathematical Discovery: mathematics found by AI, open to everyone.
+The pages of [oamd-org.github.io](https://oamd-org.github.io/), the home of Open Autonomous Mathematical Discovery (OAMD): a free collection of mathematics made by AI, without peer review.
 
-[Read the results](https://oamd-org.github.io/research.html) · [How it works](https://oamd-org.github.io/methodology.html) · [Files and proofs](https://github.com/oamd-org/research) · [Framework](https://github.com/oamd-org/oamd)
+[Read the results](https://oamd-org.github.io/research.html) · [About](https://oamd-org.github.io/about.html) · [Files and proofs](https://github.com/oamd-org/research) · [Framework](https://github.com/oamd-org/oamd)
 
 The site is static. It is generated from the study files in [oamd-org/research](https://github.com/oamd-org/research), so please propose changes there and not in this repository.
 It uses a little JavaScript for search, filters and the interactive pictures. The text, the proofs and the pictures can be read without it. There is no tracking, and nothing is loaded from other sites.

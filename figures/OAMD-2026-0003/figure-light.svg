@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0003"><title id="t0003">Left: three rows of eight points, joined by one edge shaped like a staircase that takes one, two and four points. Right: the six ways to separate the blocks split the seven points of that edge as 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1.</title>
-<rect x="42" y="140" width="400" height="64" rx="32" fill="#257de0" fill-opacity="0.18" stroke="#257de0" stroke-opacity=".55" stroke-width="1.7999999999999998"/>
-<rect x="42" y="238" width="400" height="64" rx="32" fill="#257de0" fill-opacity="0.18" stroke="#257de0" stroke-opacity=".55" stroke-width="1.7999999999999998"/>
-<rect x="42" y="336" width="400" height="64" rx="32" fill="#257de0" fill-opacity="0.18" stroke="#257de0" stroke-opacity=".55" stroke-width="1.7999999999999998"/>
-<path d="M50 165.28Q50 148 67.28 148L80.72 148Q98 148 98 165.28L98 203.72Q98 221 115.28 221L128.72 221Q146 221 146 238.28L146 301.72Q146 319 163.28 319L224.72 319Q242 319 242 336.28L242 374.72Q242 392 224.72 392L67.28 392Q50 392 50 374.72Z" fill="#f47230" fill-opacity=".2" stroke="#f47230" stroke-width="3"/>
+<rect x="42" y="140" width="400" height="64" rx="32" fill="#2f57a6" fill-opacity="0.18" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.7999999999999998"/>
+<rect x="42" y="238" width="400" height="64" rx="32" fill="#2f57a6" fill-opacity="0.18" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.7999999999999998"/>
+<rect x="42" y="336" width="400" height="64" rx="32" fill="#2f57a6" fill-opacity="0.18" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.7999999999999998"/>
+<path d="M50 165.28Q50 148 67.28 148L80.72 148Q98 148 98 165.28L98 203.72Q98 221 115.28 221L128.72 221Q146 221 146 238.28L146 301.72Q146 319 163.28 319L224.72 319Q242 319 242 336.28L242 374.72Q242 392 224.72 392L67.28 392Q50 392 50 374.72Z" fill="#d2703a" fill-opacity=".2" stroke="#d2703a" stroke-width="3"/>
 <circle cx="74" cy="172" r="8" fill="#14181d"/>
 <circle cx="122" cy="172" r="8" fill="#14181d"/>
 <circle cx="170" cy="172" r="8" fill="#14181d"/>
@@ -32,8 +32,8 @@
 <text font-family="Inter, system-ui, sans-serif" x="42" y="478" text-anchor="start" font-size="24" font-weight="600" fill="#14181d">24 points: the fewest possible</text>
 <text font-family="Inter, system-ui, sans-serif" x="545" y="76" text-anchor="start" font-size="24" font-weight="500" fill="#14181d">Separating the blocks splits</text>
 <text font-family="Inter, system-ui, sans-serif" x="545" y="108" text-anchor="start" font-size="24" font-weight="500" fill="#14181d">this edge in every way</text>
-<rect x="545" y="157" width="30" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="560" cy="172" r="7" fill="#257de0"/>
+<rect x="545" y="157" width="30" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="560" cy="172" r="7" fill="#2f57a6"/>
 <rect x="589" y="157" width="60" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="604" cy="172" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="634" cy="172" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
@@ -45,20 +45,20 @@
 <text font-family="Inter, system-ui, sans-serif" x="824" y="181" text-anchor="start" font-size="26" font-weight="600" fill="#14181d">1 | 6</text>
 <rect x="545" y="217.4" width="30" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="560" cy="232.4" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
-<rect x="589" y="217.4" width="60" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="604" cy="232.4" r="7" fill="#257de0"/>
-<circle cx="634" cy="232.4" r="7" fill="#257de0"/>
+<rect x="589" y="217.4" width="60" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="604" cy="232.4" r="7" fill="#2f57a6"/>
+<circle cx="634" cy="232.4" r="7" fill="#2f57a6"/>
 <rect x="663" y="217.4" width="120" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="678" cy="232.4" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="708" cy="232.4" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="738" cy="232.4" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="768" cy="232.4" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <text font-family="Inter, system-ui, sans-serif" x="824" y="241.4" text-anchor="start" font-size="26" font-weight="600" fill="#14181d">2 | 5</text>
-<rect x="545" y="277.8" width="30" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="560" cy="292.8" r="7" fill="#257de0"/>
-<rect x="589" y="277.8" width="60" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="604" cy="292.8" r="7" fill="#257de0"/>
-<circle cx="634" cy="292.8" r="7" fill="#257de0"/>
+<rect x="545" y="277.8" width="30" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="560" cy="292.8" r="7" fill="#2f57a6"/>
+<rect x="589" y="277.8" width="60" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="604" cy="292.8" r="7" fill="#2f57a6"/>
+<circle cx="634" cy="292.8" r="7" fill="#2f57a6"/>
 <rect x="663" y="277.8" width="120" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="678" cy="292.8" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="708" cy="292.8" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
@@ -70,32 +70,32 @@
 <rect x="589" y="338.2" width="60" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="604" cy="353.2" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="634" cy="353.2" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
-<rect x="663" y="338.2" width="120" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="678" cy="353.2" r="7" fill="#257de0"/>
-<circle cx="708" cy="353.2" r="7" fill="#257de0"/>
-<circle cx="738" cy="353.2" r="7" fill="#257de0"/>
-<circle cx="768" cy="353.2" r="7" fill="#257de0"/>
+<rect x="663" y="338.2" width="120" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="678" cy="353.2" r="7" fill="#2f57a6"/>
+<circle cx="708" cy="353.2" r="7" fill="#2f57a6"/>
+<circle cx="738" cy="353.2" r="7" fill="#2f57a6"/>
+<circle cx="768" cy="353.2" r="7" fill="#2f57a6"/>
 <text font-family="Inter, system-ui, sans-serif" x="824" y="362.2" text-anchor="start" font-size="26" font-weight="600" fill="#14181d">4 | 3</text>
-<rect x="545" y="398.6" width="30" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="560" cy="413.6" r="7" fill="#257de0"/>
+<rect x="545" y="398.6" width="30" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="560" cy="413.6" r="7" fill="#2f57a6"/>
 <rect x="589" y="398.6" width="60" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="604" cy="413.6" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
 <circle cx="634" cy="413.6" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
-<rect x="663" y="398.6" width="120" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="678" cy="413.6" r="7" fill="#257de0"/>
-<circle cx="708" cy="413.6" r="7" fill="#257de0"/>
-<circle cx="738" cy="413.6" r="7" fill="#257de0"/>
-<circle cx="768" cy="413.6" r="7" fill="#257de0"/>
+<rect x="663" y="398.6" width="120" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="678" cy="413.6" r="7" fill="#2f57a6"/>
+<circle cx="708" cy="413.6" r="7" fill="#2f57a6"/>
+<circle cx="738" cy="413.6" r="7" fill="#2f57a6"/>
+<circle cx="768" cy="413.6" r="7" fill="#2f57a6"/>
 <text font-family="Inter, system-ui, sans-serif" x="824" y="422.6" text-anchor="start" font-size="26" font-weight="600" fill="#14181d">5 | 2</text>
 <rect x="545" y="459" width="30" height="30" rx="15" fill="#8a95a1" fill-opacity="0.08" stroke="#8a95a1" stroke-opacity=".55" stroke-width="1.5"/>
 <circle cx="560" cy="474" r="5.5" fill="#ffffff" stroke="#8a95a1" stroke-width="2"/>
-<rect x="589" y="459" width="60" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="604" cy="474" r="7" fill="#257de0"/>
-<circle cx="634" cy="474" r="7" fill="#257de0"/>
-<rect x="663" y="459" width="120" height="30" rx="15" fill="#257de0" fill-opacity="0.2" stroke="#257de0" stroke-opacity=".55" stroke-width="1.5"/>
-<circle cx="678" cy="474" r="7" fill="#257de0"/>
-<circle cx="708" cy="474" r="7" fill="#257de0"/>
-<circle cx="738" cy="474" r="7" fill="#257de0"/>
-<circle cx="768" cy="474" r="7" fill="#257de0"/>
+<rect x="589" y="459" width="60" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="604" cy="474" r="7" fill="#2f57a6"/>
+<circle cx="634" cy="474" r="7" fill="#2f57a6"/>
+<rect x="663" y="459" width="120" height="30" rx="15" fill="#2f57a6" fill-opacity="0.2" stroke="#2f57a6" stroke-opacity=".55" stroke-width="1.5"/>
+<circle cx="678" cy="474" r="7" fill="#2f57a6"/>
+<circle cx="708" cy="474" r="7" fill="#2f57a6"/>
+<circle cx="738" cy="474" r="7" fill="#2f57a6"/>
+<circle cx="768" cy="474" r="7" fill="#2f57a6"/>
 <text font-family="Inter, system-ui, sans-serif" x="824" y="483" text-anchor="start" font-size="26" font-weight="600" fill="#14181d">6 | 1</text>
 </svg>

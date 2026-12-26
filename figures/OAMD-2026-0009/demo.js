@@ -6,9 +6,9 @@ const SVG = "http://www.w3.org/2000/svg";
 const CSS = `
 :host { display: block; font: 400 16px/1.45 Inter, system-ui, sans-serif;
   --page: #ffffff; --ink: #14181d; --grey: #5b6470; --rule: #d5d9de; --mute: #a9b0b8;
-  --blue: #257de0; --orange: #f47230; --accent: #1f5fd0; color: var(--ink); }
-@media (prefers-color-scheme: dark) { :host { --page: #101317; --ink: #eceef0; --grey: #a3abb5;
-  --rule: #333940; --mute: #69727d; --blue: #338ced; --orange: #e76624; --accent: #7db0ff; } }
+  --blue: #2f57a6; --orange: #d2703a; --accent: #24468f; color: var(--ink); }
+@media (prefers-color-scheme: dark) { :host { --page: #111317; --ink: #eceef0; --grey: #a3abb5;
+  --rule: #333940; --mute: #69727d; --blue: #5f8ce0; --orange: #d9783f; --accent: #9db8f0; } }
 * { box-sizing: border-box; }
 .controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; margin-bottom: 16px; }
 label, .group { display: grid; gap: 4px; font-size: 14px; color: var(--grey); }
@@ -173,7 +173,7 @@ export function mount(target) {
       element(svg, "text", { x, y: base + 20, "text-anchor": "middle", class: here ? "" : "quiet",
         "font-weight": here ? 700 : 400 }, String(j + 1));
       const hit = element(svg, "rect", { x: x - slot / 2, y: top, width: slot, height: base - top + 26,
-        fill: "transparent", class: "hit" });
+        fill: "transparent", class: "hit", tabindex: "-1" });   // the slider "start" does the same by keyboard
       hit.addEventListener("click", () => { state.start = j; draw(); });
     });
     element(svg, "line", { x1: left, x2: right, y1: y(best), y2: y(best), stroke: "var(--ink)",

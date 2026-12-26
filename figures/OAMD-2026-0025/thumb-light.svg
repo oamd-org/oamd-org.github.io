@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t0025"><title id="t0025">Left: a four by four board with plus and minus signs on the corners of a small square, and an outline around the nine squares at distance two from the top left corner, which contain a single plus. Right: the sixteen eigenvalues as dots, six at minus 6, nine at 2 and one at 18, with nothing in the band from minus 2 to 0.</title>
-<rect x="167" y="27" width="71" height="71" rx="10.7" fill="#257de0"/>
+<rect x="167" y="27" width="71" height="71" rx="10.7" fill="#2f57a6"/>
 <path d="M188.3 62.5H216.7M202.5 48.3V76.7" stroke="#ffffff" stroke-width="6.0" stroke-linecap="round"/>
-<rect x="245" y="27" width="71" height="71" rx="10.7" fill="#f47230"/>
+<rect x="245" y="27" width="71" height="71" rx="10.7" fill="#d2703a"/>
 <path d="M266.3 62.5H294.7" stroke="#ffffff" stroke-width="6.0" stroke-linecap="round"/>
 <rect x="323" y="27" width="71" height="71" rx="10.7" fill="#e6eaef"/>
 <rect x="401" y="27" width="71" height="71" rx="10.7" fill="#e6eaef"/>
-<rect x="167" y="105" width="71" height="71" rx="10.7" fill="#f47230"/>
+<rect x="167" y="105" width="71" height="71" rx="10.7" fill="#d2703a"/>
 <path d="M188.3 140.5H216.7" stroke="#ffffff" stroke-width="6.0" stroke-linecap="round"/>
-<rect x="245" y="105" width="71" height="71" rx="10.7" fill="#257de0"/>
+<rect x="245" y="105" width="71" height="71" rx="10.7" fill="#2f57a6"/>
 <path d="M266.3 140.5H294.7M280.5 126.3V154.7" stroke="#ffffff" stroke-width="6.0" stroke-linecap="round"/>
 <rect x="323" y="105" width="71" height="71" rx="10.7" fill="#e6eaef"/>
 <rect x="401" y="105" width="71" height="71" rx="10.7" fill="#e6eaef"/>

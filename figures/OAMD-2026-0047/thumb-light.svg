@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0047-thumb-light" role="img" aria-label="For each number of nodes from 4 to 14 the network with the smallest variance is drawn above its value: the path for 4, 6, 8 and 10 nodes and the ring for all others. The smallest values go down in a zigzag, lower for odd numbers of nodes, from 0.67 for 4 nodes to 0.09 for 13 nodes." font-family="Inter, system-ui, sans-serif">
-<path d="M61 150L93.86 210L126.71 150L159.57 210L192.43 150L225.29 210L258.14 150L291 210" fill="none" stroke="#f47230" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61 150L93.86 210L126.71 150L159.57 210L192.43 150L225.29 210L258.14 150L291 210" fill="none" stroke="#d2703a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="61" cy="150" r="14" fill="#14181d"/>
 <circle cx="93.86" cy="210" r="14" fill="#14181d"/>
 <circle cx="126.71" cy="150" r="14" fill="#14181d"/>
@@ -8,7 +8,7 @@
 <circle cx="225.29" cy="210" r="14" fill="#14181d"/>
 <circle cx="258.14" cy="150" r="14" fill="#14181d"/>
 <circle cx="291" cy="210" r="14" fill="#14181d"/>
-<path d="M460 76L526.85 100.33L562.42 161.94L550.07 232L495.57 277.73L424.43 277.73L369.93 232L357.58 161.94L393.15 100.33Z" fill="none" stroke="#257de0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460 76L526.85 100.33L562.42 161.94L550.07 232L495.57 277.73L424.43 277.73L369.93 232L357.58 161.94L393.15 100.33Z" fill="none" stroke="#2f57a6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="460" cy="76" r="14" fill="#14181d"/>
 <circle cx="526.85" cy="100.33" r="14" fill="#14181d"/>
 <circle cx="562.42" cy="161.94" r="14" fill="#14181d"/>

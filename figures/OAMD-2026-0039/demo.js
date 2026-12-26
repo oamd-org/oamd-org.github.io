@@ -7,10 +7,10 @@ const WIDTH = 480, HEIGHT = 340, NAMES = ["a", "b", "c"], LIMIT = 3;
 const CSS = `
 :host { display: block; font: 400 16px/1.45 Inter, system-ui, sans-serif;
   --page: #ffffff; --ink: #14181d; --grey: #5b6470; --rule: #d5d9de; --mute: #a9b0b8;
-  --soft: #f6f7f9; --blue: #257de0; --orange: #f47230; --accent: #1f5fd0; color: var(--ink); }
-@media (prefers-color-scheme: dark) { :host { --page: #101317; --ink: #eceef0; --grey: #a3abb5;
-  --rule: #333940; --mute: #69727d; --soft: #161a1f; --blue: #338ced; --orange: #e76624;
-  --accent: #7db0ff; } }
+  --soft: #f6f7f9; --blue: #2f57a6; --orange: #d2703a; --accent: #24468f; color: var(--ink); }
+@media (prefers-color-scheme: dark) { :host { --page: #111317; --ink: #eceef0; --grey: #a3abb5;
+  --rule: #333940; --mute: #69727d; --soft: #161a1f; --blue: #5f8ce0; --orange: #d9783f;
+  --accent: #9db8f0; } }
 * { box-sizing: border-box; }
 .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 button { font: inherit; min-height: 40px; padding: 6px 14px; color: var(--ink); cursor: pointer;

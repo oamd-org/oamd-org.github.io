@@ -1,59 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" id="f0048-figure-light" role="img" aria-label="Five tetrahedra with different line widths on their edges, and below each a bar for the sum of its triangle products: 4 for equal weights, exactly at the dashed upper bound, and 3.27, 2.83, 2.63 and 0 for the unequal ones." font-family="Inter, system-ui, sans-serif">
 <text x="40" y="46" font-size="25" font-weight="600" text-anchor="start" fill="#14181d" xml:space="preserve">Six edge weights, squares adding up to 6</text>
-<line x1="53.18" y1="183.62" x2="190.82" y2="170.6" fill="none" stroke="#257de0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="116.42" y1="81.32" x2="53.18" y2="183.62" fill="none" stroke="#257de0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="116.42" y1="81.32" x2="190.82" y2="170.6" fill="none" stroke="#257de0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="116.42" y1="81.32" x2="136.88" y2="218.96" fill="none" stroke="#257de0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="53.18" y1="183.62" x2="136.88" y2="218.96" fill="none" stroke="#257de0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="190.82" y1="170.6" x2="136.88" y2="218.96" fill="none" stroke="#257de0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="53.18" y1="183.62" x2="190.82" y2="170.6" fill="none" stroke="#2f57a6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="116.42" y1="81.32" x2="53.18" y2="183.62" fill="none" stroke="#2f57a6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="116.42" y1="81.32" x2="190.82" y2="170.6" fill="none" stroke="#2f57a6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="116.42" y1="81.32" x2="136.88" y2="218.96" fill="none" stroke="#2f57a6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="53.18" y1="183.62" x2="136.88" y2="218.96" fill="none" stroke="#2f57a6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190.82" y1="170.6" x2="136.88" y2="218.96" fill="none" stroke="#2f57a6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="116.42" cy="81.32" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="53.18" cy="183.62" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="190.82" cy="170.6" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="136.88" cy="218.96" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M110 500V288.00q0 -4 4 -4h16q4 0 4 4V500Z" fill="#257de0"/>
+<path d="M110 500V288.00q0 -4 4 -4h16q4 0 4 4V500Z" fill="#2f57a6"/>
 <text x="122" y="270" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">4</text>
-<line x1="225.18" y1="183.62" x2="362.82" y2="170.6" fill="none" stroke="#f47230" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="288.42" y1="81.32" x2="362.82" y2="170.6" fill="none" stroke="#f47230" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="288.42" y1="81.32" x2="308.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="225.18" y1="183.62" x2="308.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="362.82" y1="170.6" x2="308.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="288.42" y1="81.32" x2="225.18" y2="183.62" fill="none" stroke="#f47230" stroke-width="8.98" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.18" y1="183.62" x2="362.82" y2="170.6" fill="none" stroke="#d2703a" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="288.42" y1="81.32" x2="362.82" y2="170.6" fill="none" stroke="#d2703a" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="288.42" y1="81.32" x2="308.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225.18" y1="183.62" x2="308.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="362.82" y1="170.6" x2="308.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="4.49" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="288.42" y1="81.32" x2="225.18" y2="183.62" fill="none" stroke="#d2703a" stroke-width="8.98" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="288.42" cy="81.32" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="225.18" cy="183.62" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="362.82" cy="170.6" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="308.88" cy="218.96" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M282 500V327.64q0 -4 4 -4h16q4 0 4 4V500Z" fill="#f47230"/>
+<path d="M282 500V327.64q0 -4 4 -4h16q4 0 4 4V500Z" fill="#d2703a"/>
 <text x="294" y="309.64" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">3.27</text>
 <line x1="397.18" y1="183.62" x2="534.82" y2="170.6" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
 <line x1="460.42" y1="81.32" x2="534.82" y2="170.6" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
 <line x1="534.82" y1="170.6" x2="480.88" y2="218.96" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
-<line x1="460.42" y1="81.32" x2="397.18" y2="183.62" fill="none" stroke="#f47230" stroke-width="7.78" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="460.42" y1="81.32" x2="480.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="7.78" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="397.18" y1="183.62" x2="480.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="7.78" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="460.42" y1="81.32" x2="397.18" y2="183.62" fill="none" stroke="#d2703a" stroke-width="7.78" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="460.42" y1="81.32" x2="480.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="7.78" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="397.18" y1="183.62" x2="480.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="7.78" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="460.42" cy="81.32" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="397.18" cy="183.62" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="534.82" cy="170.6" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="480.88" cy="218.96" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M454 500V351.26q0 -4 4 -4h16q4 0 4 4V500Z" fill="#f47230"/>
+<path d="M454 500V351.26q0 -4 4 -4h16q4 0 4 4V500Z" fill="#d2703a"/>
 <text x="466" y="333.26" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">2.83</text>
 <line x1="569.18" y1="183.62" x2="706.82" y2="170.6" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
-<line x1="632.42" y1="81.32" x2="569.18" y2="183.62" fill="none" stroke="#f47230" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="632.42" y1="81.32" x2="706.82" y2="170.6" fill="none" stroke="#f47230" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="632.42" y1="81.32" x2="652.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="569.18" y1="183.62" x2="652.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="706.82" y1="170.6" x2="652.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="632.42" y1="81.32" x2="569.18" y2="183.62" fill="none" stroke="#d2703a" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="632.42" y1="81.32" x2="706.82" y2="170.6" fill="none" stroke="#d2703a" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="632.42" y1="81.32" x2="652.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="569.18" y1="183.62" x2="652.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="706.82" y1="170.6" x2="652.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="6.02" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="632.42" cy="81.32" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="569.18" cy="183.62" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="706.82" cy="170.6" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="652.88" cy="218.96" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M626 500V362.03q0 -4 4 -4h16q4 0 4 4V500Z" fill="#f47230"/>
+<path d="M626 500V362.03q0 -4 4 -4h16q4 0 4 4V500Z" fill="#d2703a"/>
 <text x="638" y="344.03" font-size="25" font-weight="600" text-anchor="middle" fill="#14181d" xml:space="preserve">2.63</text>
 <line x1="741.18" y1="183.62" x2="878.82" y2="170.6" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
 <line x1="804.42" y1="81.32" x2="741.18" y2="183.62" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
 <line x1="804.42" y1="81.32" x2="824.88" y2="218.96" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
 <line x1="878.82" y1="170.6" x2="824.88" y2="218.96" fill="none" stroke="#a9b0b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
-<line x1="804.42" y1="81.32" x2="878.82" y2="170.6" fill="none" stroke="#f47230" stroke-width="9.53" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="741.18" y1="183.62" x2="824.88" y2="218.96" fill="none" stroke="#f47230" stroke-width="9.53" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="804.42" y1="81.32" x2="878.82" y2="170.6" fill="none" stroke="#d2703a" stroke-width="9.53" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="741.18" y1="183.62" x2="824.88" y2="218.96" fill="none" stroke="#d2703a" stroke-width="9.53" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="804.42" cy="81.32" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="741.18" cy="183.62" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="878.82" cy="170.6" r="8" fill="#14181d" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>

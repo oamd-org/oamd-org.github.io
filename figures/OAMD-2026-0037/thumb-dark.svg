@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" id="f0037-thumb-dark" role="img" aria-label="Left: two families of three 2 by 2 matrices that differ only in the last one, which is multiplied by 2. Right: a table for matrix size n and field size q with the answers yes for q = 2 and n = 2 or 3, scaled for n = 2 and q at least 4, and no everywhere else." font-family="Inter, system-ui, sans-serif">
-<rect x="87" y="49" width="110" height="81" rx="8" fill="#338ced"/>
+<rect x="87" y="49" width="110" height="81" rx="8" fill="#5f8ce0"/>
 <rect x="206" y="49" width="110" height="81" rx="8" fill="#1d2228"/>
-<rect x="325" y="49" width="110" height="81" rx="8" fill="#338ced" fill-opacity="0.35"/>
-<rect x="444" y="49" width="110" height="81" rx="8" fill="#338ced" fill-opacity="0.35"/>
-<rect x="87" y="139" width="110" height="81" rx="8" fill="#338ced"/>
+<rect x="325" y="49" width="110" height="81" rx="8" fill="#5f8ce0" fill-opacity="0.35"/>
+<rect x="444" y="49" width="110" height="81" rx="8" fill="#5f8ce0" fill-opacity="0.35"/>
+<rect x="87" y="139" width="110" height="81" rx="8" fill="#5f8ce0"/>
 <rect x="206" y="139" width="110" height="81" rx="8" fill="#1d2228"/>
 <rect x="325" y="139" width="110" height="81" rx="8" fill="#1d2228"/>
 <rect x="444" y="139" width="110" height="81" rx="8" fill="#1d2228"/>

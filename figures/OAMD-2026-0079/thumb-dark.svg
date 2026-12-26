@@ -5,13 +5,13 @@
 <line x1="304" y1="59.4" x2="184.15" y2="329.44" fill="none" stroke="#69727d" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="304" y1="59.4" x2="469.43" y2="298.7" fill="none" stroke="#69727d" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="184.15" y1="329.44" x2="469.43" y2="298.7" fill="none" stroke="#69727d" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="469.43" y1="298.7" x2="258.42" y2="217.86" fill="none" stroke="#00a888" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
-<line x1="184.15" y1="329.44" x2="363.92" y2="258.28" fill="none" stroke="#e76624" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 7"/>
-<line x1="304" y1="59.4" x2="304" y2="282" fill="none" stroke="#338ced" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="304" cy="282" r="8.5" fill="#338ced" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="363.92" cy="258.28" r="8.5" fill="#e76624" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="304" cy="59.4" r="11" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="184.15" cy="329.44" r="11" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="469.43" cy="298.7" r="11" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="258.42" cy="217.86" r="11" fill="#eceef0" stroke="#101317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="469.43" y1="298.7" x2="258.42" y2="217.86" fill="none" stroke="#35a08c" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 8"/>
+<line x1="184.15" y1="329.44" x2="363.92" y2="258.28" fill="none" stroke="#d9783f" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 7"/>
+<line x1="304" y1="59.4" x2="304" y2="282" fill="none" stroke="#5f8ce0" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="304" cy="282" r="8.5" fill="#5f8ce0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="363.92" cy="258.28" r="8.5" fill="#d9783f" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="304" cy="59.4" r="11" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="184.15" cy="329.44" r="11" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="469.43" cy="298.7" r="11" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="258.42" cy="217.86" r="11" fill="#eceef0" stroke="#111317" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

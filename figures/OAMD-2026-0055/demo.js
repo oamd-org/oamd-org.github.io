@@ -30,10 +30,10 @@ export const WORST = street([0, L], [0, L], [0, L], [0, S], [10, L], [10, S]);  
 
 const CSS = `
 :host { display: block; --page:#fff; --ink:#14181d; --grey:#5b6470; --open:#e6eaef; --line:#c9d0d8;
-  --accent:#1f5fd0; --on:#fff; --blue:#257de0; --orange:#f47230; color: var(--ink);
+  --accent:#24468f; --on:#fff; --blue:#2f57a6; --orange:#d2703a; color: var(--ink);
   font: 400 16px/1.5 Inter, system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { :host { --page:#101317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d;
-  --line:#3a434d; --accent:#7db0ff; --on:#101317; --blue:#338ced; --orange:#e76624; } }
+@media (prefers-color-scheme: dark) { :host { --page:#111317; --ink:#eceef0; --grey:#a3abb5; --open:#20262d;
+  --line:#3a434d; --accent:#9db8f0; --on:#111317; --blue:#5f8ce0; --orange:#d9783f; } }
 * { box-sizing: border-box; }
 .wrap { max-width: 720px; margin: 0 auto; --token: 48px; --tail: 44px; }
 .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 16px; }
@@ -61,7 +61,7 @@ const CSS = `
 .pill i { border-radius: 7px 2px 2px 7px; } .pill i + i { border-radius: 2px 7px 7px 2px; }
 .person:hover .pill { box-shadow: 0 0 0 2px var(--ink); }
 .person:focus-visible .pill { box-shadow: 0 0 0 2px var(--page), 0 0 0 5px var(--accent); }
-.pill .l, .key .l { background: var(--blue); color: #0a0d11; } .pill .s, .key .s { background: var(--orange); color: #0a0d11; }
+.pill .l, .key .l { background: var(--blue); color: var(--page); } .pill .s, .key .s { background: var(--orange); color: #0a0d11; }
 .sum { display: flex; align-items: center; height: 46px; }
 .sum i { height: 20px; flex: none; width: calc(var(--w) * (100% - var(--tail))); transition: width .18s; }
 .sum .l { background: var(--blue); } .sum .s { background: var(--orange); }

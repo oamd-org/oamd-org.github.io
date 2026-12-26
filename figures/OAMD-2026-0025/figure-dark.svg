@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t0025"><title id="t0025">Left: a four by four board with plus and minus signs on the corners of a small square, and an outline around the nine squares at distance two from the top left corner, which contain a single plus. Right: the sixteen eigenvalues as dots, six at minus 6, nine at 2 and one at 18, with nothing in the band from minus 2 to 0.</title>
-<rect x="62" y="62" width="84" height="84" rx="12.6" fill="#338ced"/>
+<rect x="62" y="62" width="84" height="84" rx="12.6" fill="#5f8ce0"/>
 <path d="M87.2 104.0H120.8M104.0 87.2V120.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
-<rect x="154" y="62" width="84" height="84" rx="12.6" fill="#e76624"/>
+<rect x="154" y="62" width="84" height="84" rx="12.6" fill="#d9783f"/>
 <path d="M179.2 104.0H212.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
 <rect x="246" y="62" width="84" height="84" rx="12.6" fill="#20262d"/>
 <rect x="338" y="62" width="84" height="84" rx="12.6" fill="#20262d"/>
-<rect x="62" y="154" width="84" height="84" rx="12.6" fill="#e76624"/>
+<rect x="62" y="154" width="84" height="84" rx="12.6" fill="#d9783f"/>
 <path d="M87.2 196.0H120.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
-<rect x="154" y="154" width="84" height="84" rx="12.6" fill="#338ced"/>
+<rect x="154" y="154" width="84" height="84" rx="12.6" fill="#5f8ce0"/>
 <path d="M179.2 196.0H212.8M196.0 179.2V212.8" stroke="#ffffff" stroke-width="7.1" stroke-linecap="round"/>
 <rect x="246" y="154" width="84" height="84" rx="12.6" fill="#20262d"/>
 <rect x="338" y="154" width="84" height="84" rx="12.6" fill="#20262d"/>
@@ -31,15 +31,15 @@
 <circle cx="559" cy="258" r="13" fill="#a3abb5"/>
 <circle cx="559" cy="225" r="13" fill="#a3abb5"/>
 <text font-family="Inter, system-ui, sans-serif" x="559" y="442" text-anchor="middle" font-size="24" font-weight="400" fill="#a3abb5">−6</text>
-<circle cx="667" cy="390" r="13" fill="#338ced"/>
-<circle cx="667" cy="357" r="13" fill="#338ced"/>
-<circle cx="667" cy="324" r="13" fill="#338ced"/>
-<circle cx="667" cy="291" r="13" fill="#338ced"/>
-<circle cx="667" cy="258" r="13" fill="#338ced"/>
-<circle cx="667" cy="225" r="13" fill="#338ced"/>
-<circle cx="667" cy="192" r="13" fill="#338ced"/>
-<circle cx="667" cy="159" r="13" fill="#338ced"/>
-<circle cx="667" cy="126" r="13" fill="#338ced"/>
+<circle cx="667" cy="390" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="357" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="324" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="291" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="258" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="225" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="192" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="159" r="13" fill="#5f8ce0"/>
+<circle cx="667" cy="126" r="13" fill="#5f8ce0"/>
 <text font-family="Inter, system-ui, sans-serif" x="667" y="442" text-anchor="middle" font-size="24" font-weight="600" fill="#eceef0">2</text>
 <circle cx="883" cy="390" r="13" fill="#a3abb5"/>
 <text font-family="Inter, system-ui, sans-serif" x="883" y="442" text-anchor="middle" font-size="24" font-weight="400" fill="#a3abb5">18</text>
