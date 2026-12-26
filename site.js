@@ -152,10 +152,6 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") for (const menu of menus) if (menu.open) { menu.open = false; $("summary", menu).focus(); }
 });
 
-// ---- the grid game on the home page ------------------------------------------------------------
-const game = $(".game");
-if (game) import("./game.js").then(({ play }) => play(game));
-
 // ---- interactive figures: loaded when they come near the screen -----------------------------
 const near = new IntersectionObserver((entries) => {
   for (const { target, isIntersecting } of entries) {
