@@ -190,9 +190,11 @@ Fix the reports of the other agents, and let agent $i$ consider a lie. Each agen
 
 This proves Proposition 3. It is a statement about single agents and expected utility.
 
-**Remark (groups of agents).** The source calls a rule *group-strategyproof* if no group of agents can lie together so that every member strictly gains, and *universally* so if it is a random choice among deterministic rules with this property. The proportional rule has this stronger property too. Draw the dictator $m$ and, independently, a uniform number $v$ in $[0,1)$. If $m$ approves both facilities, build facility $1$ when $v<n_1/(n_1+n_2)$ and facility $2$ otherwise. For fixed $m$ and $v$ this is a deterministic rule, and the random choice of $m$ and $v$ gives the proportional rule.
+**Remark (groups of agents).** The source calls a rule *group-strategyproof* if no group of agents can lie together so that every member strictly gains, and *universally* so if it is a random choice among deterministic rules with this property. The proportional rule is universally group-strategyproof in this sense. To prove it, we look at each draw separately. Draw the dictator $m$ and, independently, a uniform number $v$ in $[0,1)$. If $m$ approves both facilities, build facility $1$ when $v<n_1/(n_1+n_2)$ and facility $2$ otherwise. For fixed $m$ and $v$ this is a deterministic rule, and the random choice of $m$ and $v$ gives the proportional rule.
 
 Now fix $m$ and $v$ and suppose that every member of a group strictly gains by a joint lie. The dictator already has utility $1$ and is not a member. So the place stays $x_m$, and the lie must change the facility, from $j'$ to $j$ say. Then $m$ approves both, and every member truly approves only $j$, since the others do not gain. By lying, the group can only lower the number of supporters of $j$ and raise that of $j'$. This does not raise the share $n_j/(n_1+n_2)$, so for the same $v$ the facility cannot change to $j$. This is a contradiction. The property fails if members may join without gaining: a dictator who wants both loses nothing by naming only the facility that a friend wants.
+
+**A gain in expected utility is possible for a group.** The property above is about each single draw. It says that in every draw some member of the group does not gain, but this can be a different member in a different draw. So a joint lie can raise the expected utility of every member. Take two agents, $A$ at $0$ who wants only facility $1$, and $B$ at $\frac1{10}$ who wants both. If both tell the truth, a tie leads to facility $1$ with probability $\frac23$. The utilities of $A$ and $B$ are $1$ and $\frac9{10}$ if $A$ is drawn. If $B$ is drawn, their expected values are $\frac23\cdot\frac9{10}=\frac35$ and $1$. Over the whole draw this gives $\frac45$ and $\frac{19}{20}$. Now let both report the position $\frac1{10}$ and only facility $1$. Then facility $1$ is always built at $\frac1{10}$, and the utilities are $\frac9{10}$ and $1$. Both agents gain.
 
 ## 9. What Lean checks
 
@@ -225,7 +227,7 @@ We found no earlier proof. Novelty is not established.
 - **A correction that we have not read.** The journal published a correction to [4] in April 2026 ([doi:10.1007/s10458-026-09746-8](https://doi.org/10.1007/s10458-026-09746-8)). We could not open it: the publisher's site did not answer, and the other records that we found give only its title. So we do not know what it corrects. We checked the proof of Theorem 3.6 in the manuscript and found no error, so $\frac{24}{23}$ should remain a valid lower bound. We cannot exclude that the correction states a larger one. The theorems of this study use nothing from [4].
 - The theorems are about two facilities of which one is built, on an interval, with utility $1-|x_i-y|$. The source also discusses choosing $k$ of $m$ facilities. We do not.
 - Every agent must approve at least one facility.
-- Lean checks strategyproofness for single agents and in expectation. The remark on groups is proved in writing only.
+- Lean checks strategyproofness for single agents and in expectation. The remark on groups is proved in writing only. The proportional rule does not protect against groups in expectation: the two agents at the end of Section 8 both gain by lying together.
 
 ## References
 

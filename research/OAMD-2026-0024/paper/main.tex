@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0024, version 6\hfill GRAPH THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0024, version 7\hfill GRAPH THEORY\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\medskip\pagebreak[2]{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
@@ -186,12 +186,13 @@ polynomials in one variable by
 \[
 L_n\Bigl(\sum_i a_iy^i\Bigr)=\sum_{i<n}m_ia_i .
 \]
-It ignores all powers from $y^n$ on, so $L_n(y^nf)=0$ for every polynomial $f$. Define monic polynomials
-$q_0,q_1,\dots$ with $q_t$ of degree $t$ by the Gram-Schmidt rule
+It ignores all powers from $y^n$ on, so $L_n(y^nf)=0$ for every polynomial $f$. For $t=0,1,\dots,n$, one after
+the other, define a monic polynomial $q_t$ of degree $t$ by the Gram-Schmidt rule
 \[
 q_t=y^t-\sum_{s<t}\frac{L_n(y^tq_s)}{L_n(q_s^2)}\,q_s .
 \]
-We call the sequence \textbf{good for $n$} if the following two conditions hold.
+If one of the denominators $L_n(q_s^2)$ with $s<n$ is zero, the construction stops there, and the sequence is not good for $n$.
+Otherwise we call it \textbf{good for $n$} if the following two conditions hold.
 
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item (a) All coefficients of $q_t$ from $y^0$ to $y^t$ are nonzero, for $0\le t<n$.

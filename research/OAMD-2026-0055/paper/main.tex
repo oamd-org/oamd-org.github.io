@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0055, version 3\hfill ALGORITHMIC MECHANISM DESIGN\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0055, version 4\hfill ALGORITHMIC MECHANISM DESIGN\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak\csname @afterheading\endcsname}
 
@@ -207,9 +207,11 @@ Fix the reports of the other agents, and let agent $i$ consider a lie. Each agen
 
 This proves Proposition 3. It is a statement about single agents and expected utility.
 
-\textbf{Remark (groups of agents).} The source calls a rule \emph{group-strategyproof} if no group of agents can lie together so that every member strictly gains, and \emph{universally} so if it is a random choice among deterministic rules with this property. The proportional rule has this stronger property too. Draw the dictator $m$ and, independently, a uniform number $v$ in $[0,1)$. If $m$ approves both facilities, build facility $1$ when $v<n_1/(n_1+n_2)$ and facility $2$ otherwise. For fixed $m$ and $v$ this is a deterministic rule, and the random choice of $m$ and $v$ gives the proportional rule.
+\textbf{Remark (groups of agents).} The source calls a rule \emph{group-strategyproof} if no group of agents can lie together so that every member strictly gains, and \emph{universally} so if it is a random choice among deterministic rules with this property. The proportional rule is universally group-strategyproof in this sense. To prove it, we look at each draw separately. Draw the dictator $m$ and, independently, a uniform number $v$ in $[0,1)$. If $m$ approves both facilities, build facility $1$ when $v<n_1/(n_1+n_2)$ and facility $2$ otherwise. For fixed $m$ and $v$ this is a deterministic rule, and the random choice of $m$ and $v$ gives the proportional rule.
 
 Now fix $m$ and $v$ and suppose that every member of a group strictly gains by a joint lie. The dictator already has utility $1$ and is not a member. So the place stays $x_m$, and the lie must change the facility, from $j'$ to $j$ say. Then $m$ approves both, and every member truly approves only $j$, since the others do not gain. By lying, the group can only lower the number of supporters of $j$ and raise that of $j'$. This does not raise the share $n_j/(n_1+n_2)$, so for the same $v$ the facility cannot change to $j$. This is a contradiction. The property fails if members may join without gaining: a dictator who wants both loses nothing by naming only the facility that a friend wants.
+
+\textbf{A gain in expected utility is possible for a group.} The property above is about each single draw. It says that in every draw some member of the group does not gain, but this can be a different member in a different draw. So a joint lie can raise the expected utility of every member. Take two agents, $A$ at $0$ who wants only facility $1$, and $B$ at $\frac1{10}$ who wants both. If both tell the truth, a tie leads to facility $1$ with probability $\frac23$. The utilities of $A$ and $B$ are $1$ and $\frac9{10}$ if $A$ is drawn. If $B$ is drawn, their expected values are $\frac23\cdot\frac9{10}=\frac35$ and $1$. Over the whole draw this gives $\frac45$ and $\frac{19}{20}$. Now let both report the position $\frac1{10}$ and only facility $1$. Then facility $1$ is always built at $\frac1{10}$, and the utilities are $\frac9{10}$ and $1$. Both agents gain.
 
 \topic{9. What Lean checks}
 
@@ -251,7 +253,7 @@ We found no earlier proof. Novelty is not established.
 
 \quad$\bullet$ Every agent must approve at least one facility.
 
-\quad$\bullet$ Lean checks strategyproofness for single agents and in expectation. The remark on groups is proved in writing only.
+\quad$\bullet$ Lean checks strategyproofness for single agents and in expectation. The remark on groups is proved in writing only. The proportional rule does not protect against groups in expectation: the two agents at the end of Section 8 both gain by lying together.
 
 \topic{References}
 \small

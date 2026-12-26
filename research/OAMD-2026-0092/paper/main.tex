@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0092, version 4\hfill MATRIX ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0092, version 5\hfill MATRIX ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\pagebreak[2]\medskip{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -47,7 +47,7 @@ A \textbf{vertex} of $\Delta_n^s$ is a matrix in $\Delta_n^s$ that is not the mi
 
 For $n=3$ this is true by Theorem 3.7 of [1]. For $n=2$ it is clear, because all of $\Delta_2^s$ is the segment $[I_2,C_2]$.
 
-\textbf{What was known.} The conjecture is false. The refutations [2, 3, 4] use direct sums of smaller matrices. A symmetric matrix is \textbf{irreducible} if no renaming of the places turns it into a direct sum of two smaller matrices. In the language of walks, every place can be reached from every other place. Ma and Zhang [4] note that their examples do not decide it. For odd $n\ge5$ it was decided by He [5]: the abstract of that paper gives one irreducible matrix of trace $\frac1n$ that is DS. It is the case $t=\frac1n$ of Theorem 1(a) below.
+\textbf{What was known.} The conjecture is false. The refutations [2, 3, 4] use direct sums of smaller matrices. A symmetric matrix is \textbf{irreducible} if no renaming of the places turns it into a direct sum of two smaller matrices. In the language of walks, every place can be reached from every other place. Ma and Zhang [4] say that their examples do not decide whether the conjecture holds for irreducible matrices. For every odd $n\ge5$, He [5] announced an irreducible counterexample of trace $\frac1n$ in the abstract of a paper. It is the case $t=\frac1n$ of Theorem 1(a) below.
 
 \textbf{Graphs.} The same section of [1] asks a question about graphs. Graphs here are finite, without loops and multiple edges. The adjacency matrix $A(G)$ has entry $1$ for two adjacent vertices and $0$ otherwise. A graph $G$ is \textbf{DS} if every graph with the same spectrum is isomorphic to $G$. It is $k$-\textbf{regular} if every vertex has $k$ neighbours.
 If $k\ge1$, then $\frac1kA(G)$ is in $\Delta_n^s$. Open question (1) of [1] reads:
@@ -232,7 +232,7 @@ polynomials of the $z_j$. Then $e_1=0$ and $e_2=\frac12(e_1^2-\sum z_j^2)=0$. Si
 
 The program Lean, with its library Mathlib, has checked the following statements from the definitions on. All of them are restated from scratch in \texttt{lean/\allowbreak Audit.lean}.
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Theorem 1}, for all orders and all parameters $t$ and $\rho$ in it, with all its claims, and the two printed examples.
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}The matrices in \emph{Theorem 1(a) and (b)} are irreducible counterexamples for all the stated parameters. This includes the two printed matrices.
 
 \hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{The consequence:} for every $n\ge4$ there is an irreducible matrix in $\Delta_n^s$ with positive trace that is DS in $\Delta_n^s$ and on none of the segments.
 
@@ -244,15 +244,17 @@ The following have a \textbf{written proof only}: the last sentence of Theorem 2
 
 \topic{7. Prior work and credit}
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}The conjecture, the questions, the definitions, the case $n=3$ and the positive cases named above are due to Mourad and Abbas [1].
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}Mourad and Abbas [1] posed the conjecture and the questions, defined DS for matrices and settled the case $n=3$ in Theorem 3.7. On page 10 they list the positive cases of question (1) that we use, for complete graphs, the graphs $K_{r,r}$ and disjoint edges.
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Conjecture 5.1.} The earliest refutation we know is the one of M. J. Colbrook [2], dated 11 September 2026, with a matrix of order four. A Lean proof for a family of examples is recorded in [3], October and November 2026. Ma and Zhang [4], November 2026, treat equal blocks in detail. All these matrices are direct sums.
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Conjecture 5.1.} The earliest refutation we know is the one of M. J. Colbrook [2], dated 11 September 2026, with a matrix of order four. Issue [3] proposed a family of examples on 25 October 2026, and a proof in Lean was merged on 4 November. Ma and Zhang [4], November 2026, determine for a family with equal blocks exactly which members are DS. All these matrices are direct sums. The argument of our Step 5, with four entries, is also in Lemma 4 of [3] and in the proof of Corollary 6 of [4].
 
 \hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Irreducible matrices.} He [5] announced on 30 November 2026, for every odd $n\ge5$, that the matrix $\frac1n(J_n-ww^T)$ is irreducible and DS. This is Theorem 1(a) for $t=\frac1n$, and the idea of Step 3 is stated in that abstract. The record has since been removed from Zenodo. The abstract is kept by DataCite, and we know the paper only through it. Graham [7] also credits He with the uniqueness, and says that the matrix itself occurs in earlier work of Raeisi Sarkhoni, Momenaee Kermani and Rivaz. So the odd orders are not ours. For $0<t<\frac1n$ the matrix in Theorem 1(a) is the point $(1-nt)\,C_n+nt\cdot\frac1n(J_n-ww^T)$ on the segment from $C_n$ to that matrix, and the same argument shows that it is DS. We found no earlier source that states this case, and none for the even orders or for the order four.
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Question (1).} The first negative answer we know is the pull request [6], opened on 16 December 2026 and merged the next day, with a proof in Lean: the six-cycle is DS, but half its adjacency matrix is not DS in $\Delta_6^s$. Theorem 2 gives further examples and is not the first answer. We found no earlier source for the family $K_{m\times r}$, for the least number of vertices or for Theorem 4 as a whole. Special cases of the construction in Theorem 4 are in Reams [8]: the regular $n$-gon for $d=2$, and for even $n$ the points $1$ and $-1$, equally often, for $d=1$.
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Question (1).} The first negative answer we know is the pull request [6], opened on 16 December 2026 and merged the next day, with a proof in Lean: the six-cycle is DS, but half its adjacency matrix is not DS in $\Delta_6^s$. This also shows that Theorem 2.14 of the preprint [1], page 5, is not correct for blocks of size three. It says that all points of a certain line segment are DS in $\Delta_{2n}^s$. For $n=3$ one end of this segment is half the adjacency matrix of the six-cycle, up to the order of the places. The graph $K_{r,r}$ belongs to another point of the segment. That case is correct, and Section 5 proves it without the theorem. Our Theorem 2 gives further examples and is not the first answer. We found no earlier source for the family $K_{m\times r}$, for the least number of vertices or for Theorem 4 as a whole. Special cases of the construction in Theorem 4 are in Reams [8]: the regular $n$-gon for $d=2$, and for even $n$ the points $1$ and $-1$, equally often, for $d=1$.
 
-\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}That regular complete multipartite graphs are DS is well known. The link between projections with constant diagonal and spherical 2-designs is standard, also under the name ``equal-norm tight frames''.
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}That regular complete multipartite graphs are DS is known. Theorem 4.21 of [9] shows it for all Tur\'an graphs, and these graphs are among them. According to [9], that theorem is equivalent to one of Ma and Ren from 2010.
+
+\hangindent=5mm\hangafter=1\makebox[5mm][c]{$\bullet$}\emph{Spherical 2-designs.} In the language of frames, a spherical 2-design is a balanced unit norm tight frame in $\mathbf R^d$ [10, Proposition 3.5]. ``Balanced'' means that the vectors have sum $0$. By Propositions 2.5 and 4.4 of [10], its matrix of inner products, multiplied by $\frac dn$, is an orthogonal projection $E$ with $E\mathbf 1=0$. This is the projection in the proof of Theorem 4. Theorem 7.3 of [10] says that five such points on a circle are unique up to an orthogonal map and the order. We use this for the cycle of five vertices and give a short proof. The text after that theorem describes unions of rotated equilateral triangles, as in our example of the octahedron and the hexagon. The authors of [10] take the classification on the circle from a paper of Hong from 1982, which we know only through [10].
 
 Our search was short, and novelty is not established. We claim no discovery. An expert would find the arguments routine.
 
@@ -273,7 +275,7 @@ Our search was short, and novelty is not established. We claim no discovery. An 
 
 [2] M. J. Colbrook. \emph{Item IS-02} in the collection OpenProblemsInNLA, 11 September 2026.
 
-[3] \emph{Issue 21726} of the repository the-omega-institute/trureturing, opened on 25 October 2026.
+[3] \emph{Issue 21726} of the repository the-omega-institute/trureturing, opened on 25 October 2026. The proof in Lean is pull request 25988, merged on 4 November 2026.
 
 [4] H. Ma and W. Zhang. \emph{Equal-block extensions of Colbrook's refutation of the Mourad--Abbas spectral conjecture.} Zenodo 24446056, November 2026.
 
@@ -284,6 +286,10 @@ Our search was short, and novelty is not established. We claim no discovery. An 
 [7] P. Graham. \emph{Sharp trace thresholds for symmetric doubly stochastic matrices with one positive eigenvalue.} Repository page, December 2026.
 
 [8] R. Reams. \emph{Constructions of trace zero symmetric stochastic matrices for the inverse eigenvalue problem.} Electronic Journal of Linear Algebra 9 (2002), 270--275, doi:\allowbreak 10.13001/\allowbreak 1081-3810.1089, Theorem 2.2 and Remark 2.4.
+
+[9] I. Sason, N. Krupnik, S. Hamud and A. Berman. \emph{On spectral graph determination.} Mathematics 13 (2025), no.~4, 549, doi:\allowbreak 10.3390/\allowbreak math13040549. We read arXiv:2412.20775v6, and the number of the theorem is the one there.
+
+[10] S. B. Heineken, P. M. Morillas and P. Tarazaga. \emph{Balanced frames: a useful tool in signal processing with good properties.} Results in Mathematics 75 (2020), 152, doi:\allowbreak 10.1007/\allowbreak s00025-020-01280-7. We read arXiv:1904.00920v3, and the numbers are the ones there.
 
 \medskip
 AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 6 and nothing else.

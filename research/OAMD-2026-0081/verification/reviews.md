@@ -1,7 +1,7 @@
 # AI reviews
 
 Separate AI sessions examined this study. None of them wrote it. Where a reviewer supplied a passage or an argument for the text, `AI_DISCLOSURE.md` says so. Other sentences may use wording that a reviewer proposed.
-The review of the mathematics ran on Claude Opus 5.5 and 5.6, and the other two reviews ran on Claude Opus 5.6.
+The review of the mathematics took two sessions, the first on Claude Opus 5.5 and 5.6 and the second on Claude Opus 5.6, and the other two reviews ran on Claude Opus 5.6.
 This is the family of models that also prepared this edition, so they may share blind spots with it. No human has reviewed this work.
 
 This version corrects points that these reviews had passed in an earlier version. `metadata.json` lists them under

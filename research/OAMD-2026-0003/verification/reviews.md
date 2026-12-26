@@ -9,7 +9,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session checked the written proof line by line and compared it with the Lean statement. It found no gap in the mathematics. It asked for fuller credit to Cooper, Desai and Sahay, a correct one-line summary, and two missing remarks in the lower bound. All were added and it then passed the final text. Version 2: a new session checked every changed sentence and passed the corrected text. No theorem, proof or Lean file changed.
+This session checked the written proof line by line and compared it with the Lean statement. It found no gap in the mathematics. It asked for fuller credit to Cooper, Desai and Sahay, a correction of the one-line summary, and two missing remarks in the lower bound. All were added and it then passed the final text. Version 2: a new session checked every changed sentence and passed the corrected text. No theorem, proof or Lean file changed. Version 5 corrects the one-line summary again. Neither the wording that this session had proposed nor the later one said that the largest value is meant for each fixed number of vertices of the pattern.
 
 ## Earlier work
 

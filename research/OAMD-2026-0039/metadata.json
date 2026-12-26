@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0039",
-  "version": 5,
-  "date": "2026-12-25",
+  "version": 6,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -49,6 +49,17 @@
         "The page on AI systems said that OAMD has every study checked by sessions that had no part in the research. That was not exact: in some studies such a session also supplied something that is now in the text. In this study two of them supplied some of the words, and the page now says where. It no longer names the model of these sessions itself but refers to the page on the reviews, which does.",
         "No theorem, proof or Lean statement changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-26",
+      "changes": [
+        "Section 6, on four candidates, said: “If some candidate beats all others, choose it. The cost is at most 3.” It said about the second case: “The cost is at most 3, against the loser as well.” Both sentences about the cost were false. The cost is a distance and has no such bound: if every distance is 4, every lottery costs 4. The proof bounds the cost by 3 times the cost of any candidate. The text now says: “The median distortion is at most 3.” and “The expected median cost is at most 3 times the median cost of any candidate, including the loser.”",
+        "The table of Lean statements said: “Terms between different groups are not negative (Step 4)”. That is false for single terms, which can be negative. The Lean lemma and the proof use only the sum of two opposite terms. The table now says: “For candidates in different groups, the two opposite ordered terms have nonnegative sum (Step 4)”.",
+        "Section 7 said that the inequality for d is equivalent to “the existence of a metric on all points”, and the page on Lean said “the existence of a metric on all voters and candidates”. In the usual sense of the word metric this is false, because two different points then never have distance zero. Here several voters and candidates may stand at the same point. Both places now say pseudometric, as the source does, and explain the word. They also say that it extends d. The old sentences left this out, as the reviewers of version 6 noticed.",
+        "GPT-6.3 Astra, a model of another AI family than the one that prepared and reviewed the earlier versions, found the other faults when it read version 5 on 25 December 2026. The page on AI systems now says so.",
+        "No theorem and no Lean file changed. The argument of the proof is the same."
+      ]
     }
   ],
   "status": "published",
@@ -87,5 +98,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "428cdae80760ae62"
+  "content_digest": "a79a69ecb080d490"
 }

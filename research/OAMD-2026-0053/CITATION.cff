@@ -4,8 +4,8 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The best block coefficient for the quadratic mean of a sectorial matrix"
 abstract: "How far must the quadratic mean of |T| and |T*| (order p = 2) be enlarged to control a matrix T in block form? For matrices with numerical range in a sector of half-angle α, 0 < α < 90°, Alakhrass gave a coefficient and left optimality open. Smaller ones were known. We find the best one and a 2×2 matrix needing it. It tends to the square root of the golden ratio as α approaches 90°. For orders p other than 1 and 2 the best coefficient stays open."
-version: "OAMD-2026-0053-v4"
-date-released: "2026-12-25"
+version: "OAMD-2026-0053-v5"
+date-released: "2026-12-26"
 keywords:
   - "matrix-inequalities"
   - "numerical-range"

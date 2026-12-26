@@ -105,8 +105,10 @@
 <li>The equations are normalised: the coefficients are nonnegative and add up to 1 at every time. Coefficients and
 delays are measurable functions on the whole real line, and each delay lies between 0 and D.</li>
 <li><code>Admissible M D a h</code> asks for the bound M at all times, not only in the limit.</li>
+<li><code>IsSolution a h t₀ x</code> asks that x is Borel measurable, continuous from t₀ on, and satisfies the integrated equation from t₀ on. Before t₀
+it need not be continuous.</li>
 <li><code>UES n M</code> says: for every D there are constants K and ν &gt; 0 such that every solution of every such equation, from every
-starting time, satisfies the exponential bound. K and ν do not depend on the equation. If D is negative, no equation
+starting time t₀, satisfies the exponential bound |x(t)| ≤ K B exp(−ν(t−t₀)) for t ≥ t₀, if |x(t)| ≤ B for every t ≤ t₀. K and ν do not depend on the equation. If D is negative, no equation
 satisfies the conditions and nothing is claimed. <code>class_<wbr>nonempty</code> shows that for D ≥ 0 and M ≥ 0 there are such equations.</li>
 <li>The unbounded solutions are continuous and at most 1 in absolute value before time 0.</li>
 <li><code>lean/Audit.<wbr>lean</code> restates both directions for n ≥ 4, the statement for n ≥ 2, the worked example and the check that the
@@ -125,7 +127,7 @@ class is not empty. It writes them without the definitions of this study and der
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
-<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../open.html">Open questions</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
 <nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
 <nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
 </div></footer>

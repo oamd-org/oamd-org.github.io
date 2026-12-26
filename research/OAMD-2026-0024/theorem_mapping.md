@@ -35,6 +35,9 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The vertices are pairs (r, t) with r < b and t < l, both counted from 0. The letter l in Lean is ℓ in the text.
 - `Black` is the smallest set of vertices that contains the starting set and is closed under the move. The text describes the
   game move by move. For a finite graph the two descriptions agree.
+- Lean divides by zero without complaint, giving zero. So `gs` is defined for every degree t, while the text stops when a denominator
+  is zero. `Good` still means the same as in the text: the first zero denominator L_n(q_s²) with s < n violates condition (b) with j = 0
+  and both indices equal to s.
 - `zeroForcingNumber` is the smallest size of a finite starting set that turns everything black.
 - Theorem 2 is stated with subtraction of natural numbers. Under its hypotheses no subtraction is cut off at zero: k ≤ b+l−2 and
   b+l−1−k ≤ min(b, l) ≤ b·l.

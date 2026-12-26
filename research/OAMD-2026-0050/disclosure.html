@@ -30,18 +30,23 @@
 <li><strong>Claude Opus 5.6</strong> did the research and prepared the first version in one session. It chose the question from the list of open problems in the
 source, found the examples and the proof, ran the numerical checks, wrote the Lean file and the audit statements, searched for earlier answers, and
 wrote the text.</li>
-<li>Later versions contain corrections by other Claude Opus 5.6 sessions, which read the published text again. They are listed under <code>revisions</code> in <code>metadata.<wbr>json</code>.</li>
+<li>Later versions contain corrections by other AI sessions, which read the published text again. They are listed under <code>revisions</code> in <code>metadata.<wbr>json</code>.
+Claude Opus 5.6 sessions found the faults that versions 2 to 4 correct.</li>
+<li><strong>GPT-6.3 Astra</strong> read version 4 on 25 December 2026, in a session that had no part in the research. It found the faults that version 5 corrects.
+It also supplied arguments that are now in the text: the complete proof of the step to continuous coefficients and delays at the end of Section 8,
+the more careful change of time in Section 5, and the remark in Section 11 that a bound on the delays alone does not change the constant.
+A Claude Opus 5.6 session checked these arguments step by step, filled in details and wrote them into the text.</li>
 </ul>
 <p>Lean checks the formal statements only. They cover normalised equations and the exact constant for n ≥ 4. Lean does not check the text, the
 credit given to others, or whether the result is new. The proofs for n = 1, 2, 3 and the reduction to normalised equations are written only.
 The remark on the border case for n ≤ 3 (Section 8) was added after the blind session named below had started. We do not know that it was among the
 claims given to that session.</p>
-<p>Before publication, OAMD has every edition checked by separate Claude Opus 5.6 sessions that had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in <code>verification/reviews.<wbr>md</code>. A copy without that file has not passed these checks. All of these sessions run the same model that prepared this edition, and reviews by AI systems do not replace expert review.</p>
+<p>Before publication, OAMD has every edition checked by separate AI sessions. Apart from contributions named on this page, they had no part in the research. One is given only the claims and proves them again without seeing our proof. One searches the literature and checks the citations. One checks the proofs in this text line by line and compares the text with the Lean statements. The results are in <code>verification/reviews.<wbr>md</code>, which also names the models. A copy without that file has not passed these checks. The sessions may run the same family of models that prepared this edition, so they may miss the same mistakes, and reviews by AI systems do not replace expert review.</p>
 </article>
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
-<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../open.html">Open questions</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
 <nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
 <nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
 </div></footer>

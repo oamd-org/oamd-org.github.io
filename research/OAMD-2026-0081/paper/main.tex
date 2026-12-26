@@ -17,7 +17,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0081, version 4\hfill QUANTUM INFORMATION THEORY\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0081, version 5\hfill QUANTUM INFORMATION THEORY\qquad \thepage}
 \makeatother
 \renewcommand{\labelitemi}{$\bullet$}
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
@@ -173,7 +173,7 @@ Lemma 4 is a known theorem, and Theorem 3 is a quick consequence of it. We know 
 
 Lemma 6 and Theorem 7 of [6] show that pure states are optimal for linear functions on $Q(G)$. This does not contradict Theorem 1, as Section 6 explains.
 
-That no pure states realise the list of Theorem 1 also follows from a known bound. By Section 3 the five unit vectors would lie in a space of dimension $2$. For $j=3,4,5$ take $\psi_j$ together with a unit vector orthogonal to it in this space. With $\psi_1,\psi_2$ this gives four orthonormal bases, and any two vectors from different bases have overlap $\tfrac12$. Such bases are called mutually unbiased, and $\mathbf C^d$ has at most $d+1$ of them ([9], Theorem 3.5), so $\mathbf C^2$ has at most three. The list for five states is simple once one looks for it. We do not claim that it is new. We found no earlier answer to Conjecture 7.21 in the places that we could search. The search is described in the novelty assessment.
+That no pure states realise the list of Theorem 1 also follows from a known bound. By Section 3 the five unit vectors would lie in a space of dimension $2$. For $j=3,4,5$ take $\psi_j$ together with a unit vector orthogonal to it in this space. With $\psi_1,\psi_2$ this gives four orthonormal bases, and any two vectors from different bases have overlap $\tfrac12$. Such bases are called mutually unbiased. For $d\ge2$, $\mathbf C^d$ has at most $d+1$ of them ([9], Theorem 3.5), so $\mathbf C^2$ has at most three. The list for five states is simple once one looks for it. We do not claim that it is new. We found no earlier answer to Conjecture 7.21 in the places that we could search. The search is described in the novelty assessment.
 
 \topic{9. Limits}
 
@@ -206,5 +206,5 @@ That no pure states realise the list of Theorem 1 also follows from a known boun
 [9] S. Bandyopadhyay, P. O. Boykin, V. Roychowdhury and F. Vatan, \textit{A new proof for the existence of mutually unbiased bases}, Algorithmica 34 (2002), 512--528, arXiv:quant-ph/0103162. We read the statement and proof of Theorem 3.5 in the preprint.
 
 \medskip
-AI-generated research. No human or peer review. Lean checks the formal statements listed in Section 7 and nothing else.
+AI-generated research. No human or peer review. Section 7 summarises which results Lean checks.
 \end{document}

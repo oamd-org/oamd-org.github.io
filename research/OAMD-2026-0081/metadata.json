@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0081",
-  "version": 4,
-  "date": "2026-12-25",
+  "version": 5,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -28,6 +28,16 @@
         "The page on the reviews said about the review of the mathematics: “This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated the Lean theorems in basic terms.” That was wrong or not exact. It now says: “This session re-derived every step, including the topological argument in Lemma 4, compared the quotations and definitions with the thesis, and restated Theorem 1 in Lean in basic terms.”",
         "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact. The page now names more of the passages and arguments that came from them. For the models of these sessions the page now refers to the page on the reviews.",
         "No theorem, proof or Lean statement changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-26",
+      "changes": [
+        "Section 8 said about mutually unbiased bases: “Such bases are called mutually unbiased, and C^d has at most d+1 of them”. For d = 1 that is false if bases that differ only by a phase count as different, as the text allowed. The sentence now begins “For d ≥ 2”. The study uses the bound only for d = 2, where it is three.",
+        "The last line of the paper said: “Lean checks the formal statements listed in Section 7 and nothing else.” That was false. Lean also checks statements that Section 7 does not list, for example that every list realised by pure states belongs to the set of all possible lists. The table on the page on Lean lists this one. The line now says: “Section 7 summarises which results Lean checks.”",
+        "GPT-6.3 Astra found these two sentences when it read the study on 25 December 2026. The page on the AI systems now says so.",
+        "No theorem and no Lean file changed."
       ]
     }
   ],
@@ -63,5 +73,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "2e791db2a1e4089a"
+  "content_digest": "1e25f5c76fbb9fc0"
 }

@@ -21,7 +21,7 @@ Sections 1 to 3, and Section 6. The question does not repeat that the coefficien
   fails in a test for oscillation. That paper does not treat stability.
 - **Other integral tests for several terms.** Theorem 2.3 of the source (So, Yu and Chen, 1996) measures the sum of all coefficients over the longest
   delay, with constant 3/2. Theorem 3.1 of the source (Berezansky and Braverman, 2011) uses a weighted mean of integrals of this sum, with
-  constant 1 + 1/e. We read the first in the original (Corollary 2.4), and Lemma 7 of arXiv:0806.3234, the arXiv version of the paper behind the second. Neither measures each term by its own coefficient, as the question does.
+  constant 1 + 1/e. The mean is defined only where the sum is positive. We read the first in the original (Corollary 2.4), and Lemma 7 and the statement of Theorem 1 of arXiv:0806.3234, the arXiv version of the paper behind the second. Neither measures each term by its own coefficient, as the question does.
 - **One test equation for a whole family.** V. Malygina and K. Chudinov (Mathematics 11 (2023), article 4654, [doi:10.3390/math11224654](https://doi.org/10.3390/math11224654)) decide by the equation with the worst behaviour
   whether all equations of a family with several delays are stable. The total coefficient of each term is constant in time there. We read the statements, and the proofs only in part.
 - **The number 1/e** is the classical oscillation threshold for one constant delay.

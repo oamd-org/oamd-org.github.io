@@ -3,9 +3,9 @@ message: "Please cite the exact version."
 authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The circular Dunkl–Williams constant of the complex ℓ₁ plane"
-abstract: "In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r. Its farthest distance from the origin keeps at least the fraction (1+r)/C, and the smallest such C is the circular Dunkl–Williams constant. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger."
-version: "OAMD-2026-0017-v7"
-date-released: "2026-12-25"
+abstract: "In a nonzero complex Banach space, shrink a circle of radius 1 whose centre has length 1 to a radius r ≤ 1. The circular Dunkl–Williams constant is the smallest positive C such that the farthest distance from the origin always keeps at least the fraction (1+r)/C. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger."
+version: "OAMD-2026-0017-v8"
+date-released: "2026-12-26"
 keywords:
   - "banach-spaces"
   - "geometric-constants"

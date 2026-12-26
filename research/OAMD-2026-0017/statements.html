@@ -43,7 +43,7 @@
 <td><a href="lean.html#L432">OAMD.CircularDW.circMax_attained</a> (line 432)</td>
 </tr>
 <tr>
-<td>In every complex normed space the quotients are bounded above, so the supremum makes sense (the proof uses the bound 4)</td>
+<td>In every complex normed space the quotients are bounded above (the proof uses the bound 4)</td>
 <td><a href="lean.html#L648">OAMD.CircularDW.quotients_bdd</a> (line 648)</td>
 </tr>
 <tr>
@@ -112,6 +112,9 @@
 <ul>
 <li>The definition is stated for every complex normed space. The maximum over rotations is written as
 a supremum over the complex numbers of modulus one. The second row shows that it is attained.</li>
+<li>The comment above <code>quotients_<wbr>bdd</code> says that the supremum is a real supremum because all quotients are at most four. This holds
+only for nonzero spaces. There a unit vector u gives the quotient 2 (take v = u and r = 1), so the set of quotients is not empty.
+In the space that contains only zero the set is empty, and Lean gives the constant the value 0. The text does not use that value.</li>
 <li>Lean divides by zero without complaint, giving zero. This does not matter here, because M(r) is at
 least 1 for unit vectors (<code>one_<wbr>le_<wbr>circ</code>).</li>
 <li>Theorem 1 is stated with d written out as (√17 − 1)/4. <code>IsGreatest</code> says that the number belongs to
@@ -124,6 +127,7 @@ from the declarations above. It also prints the axioms used.</li>
 <li>That the formal definition matches formula (1) of the source. AI systems compared them by reading both. No human has.</li>
 <li>The closed form √((71+17√17)/32) and all decimals. The program <code>tests/check.<wbr>py</code> checks the closed form and most of the decimals numerically.</li>
 <li>The worked example with d = 3/4.</li>
+<li>That the set of quotients is not empty in every nonzero space.</li>
 <li>The consequence for L₁ spaces that contain three unit vectors with disjoint supports.</li>
 <li>The explanation of what the constant measures, and all results credited to others, except the lower
 bound for ℓ₁², which is proved again.</li>
@@ -133,7 +137,7 @@ bound for ℓ₁², which is proved again.</li>
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
-<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../open.html">Open questions</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
 <nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
 <nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
 </div></footer>

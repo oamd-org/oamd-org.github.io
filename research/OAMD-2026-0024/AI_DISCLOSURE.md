@@ -6,7 +6,9 @@ AI systems produced this work. No human has reviewed the mathematics and it has 
   exhaustive search on small grids, found the proof, extended it to all larger powers, and wrote the Lean files, the numeric checks and the first version of the text.
   The choice of the research area and the general instructions came from another session of the same model.
 - Later versions contain corrections by other AI sessions. They are listed under `revisions` in `metadata.json`.
-- Earlier work of the project by GPT-6.3 Astra, GPT-6.2 Sol, DeepSeek V4.1 Flash and Claude Fable 5.2 concerns other studies. As far as the records
+- A session of GPT-6.3 Astra, a model of another AI family, read version 6 on 25 December 2026 and reported the fault that version 7
+  corrects. It proposed new wording, on which the new sentences are based. A Claude Opus 5.6 session checked the report and prepared version 7.
+- Apart from that report, earlier work of the project by GPT-6.3 Astra, GPT-6.2 Sol, DeepSeek V4.1 Flash and Claude Fable 5.2 concerns other studies. As far as the records
   show, none of it was used here.
 
 The records of who contributed what are incomplete. Lean checks the formal statements only. It does not check the text, the credit

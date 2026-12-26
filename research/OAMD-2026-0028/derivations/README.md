@@ -148,8 +148,8 @@ and all others are $0$.
 
 **Step 2: associativity.** We check $(pq)r=p(qr)$.
 
-*At least two of the three are units.* The rules for $h$ define an action of $G$ from the left and one from the right, and the two commute. The only case in which
-both sides change an element is $h\cdot gs\cdot k=(hgk)s$.
+*At least two of the three are units.* The rules for $h$ define an action of $G$ from the left and one from the right, and the two commute. Three units associate by the group law.
+Among nonunits, only elements of type $s$ can be changed by both actions, and $h\cdot gs\cdot k=(hgk)s$.
 
 *Exactly one is a unit $h$.* We need $(hp)q=h(pq)$, $(ph)q=p(hq)$ and $(pq)h=p(qh)$ for nonunits $p,q$. Only two of the products of nonunits depend on
 the group elements in them. For $p=gx$, $q=ak$ the three equations read $(hgk)s=(hgk)s$, $(gk)s=(gk)s$ and $(gkh)s=(gkh)s$. For $p=ak$, $q=gx$ the first and the third hold because
@@ -220,7 +220,7 @@ kx=g^ix=xg^{ti}=xk^t,\qquad\text{so}\qquad k(xa)=x\,k^ta=xa .
 $$
 So the same unit $k$ fixes $xa$, and $xa\in I_\chi$. $\square$
 
-The proof uses that $G$ is cyclic only once: conjugating by $x$ turns a unit $k$ into a power of $k$. In the example of [2] this fails.
+Together with Step 1, cyclicity gives, for each $x\in M$, an integer $t$ such that $kx=xk^t$ for every $k\in G$. This fails in the example of [2].
 
 
 ## Proof of Proposition 3

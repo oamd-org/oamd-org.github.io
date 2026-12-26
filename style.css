@@ -248,7 +248,7 @@ main>.group{margin-top:0}main>.group:last-child{padding-bottom:0}main>.group:fir
 }
 
 /* secondary pages */
-.entry ul+.meta{margin-top:1.4rem}
+.entry ul+.meta{margin-top:1.4rem}.entry p.known{margin-top:.8rem}
 .group :is(p,li,dd){text-wrap:pretty}
 .group>div>p{max-width:44rem}.group>div>p+p,.group>div>p+.copybox,.group>div>.copybox+p,.group>div>dl+p,.group>div>ul+p,.group>div>blockquote+p{margin-top:1rem}
 .group>div>ul:not(.names){padding-left:1.2em;max-width:44rem}.group>div>p+ul{margin-top:.9rem}.group>div>ul:not(.names)>li+li{margin-top:.6rem}

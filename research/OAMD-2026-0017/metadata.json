@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0017",
-  "version": 7,
-  "date": "2026-12-25",
+  "version": 8,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -60,6 +60,19 @@
         "The page on the reviews said about the independent proof: “This session was given only the statements and the definitions, not our proof.” That was wrong or not exact. It now says: “This session saw the statements and our example in three dimensions, no proof.”",
         "No theorem, proof or Lean statement changed."
       ]
+    },
+    {
+      "version": 8,
+      "date": "2026-12-26",
+      "changes": [
+        "GPT-6.3 Astra, a model of the second AI family, read version 7 on 25 December 2026 and found the faults named in the next five entries.",
+        "The summary began: “In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r.” It then said that the constant is 2 exactly for Hilbert spaces. For all complex normed spaces this is false: an incomplete space with an inner product also has the constant 2, and it is not a Hilbert space. The summary now speaks of nonzero complex Banach spaces, which are complete. Section 1 now names these spaces in the definition too.",
+        "Section 1 said that the constant “is the smallest number C such that” an inequality holds. This was false, because every negative number C satisfies the inequality. The text now says “the smallest positive number C”.",
+        "Section 1 said: “The farthest distance drops from M(1) to M(r).” This was false in general, because the distance can stay the same. The text now says that M(r) can be smaller than M(1) or equal to it.",
+        "Section 7 said of the bound for the quotients: “This is only used to know that the supremum makes sense.” The page on Lean said that the quotients are bounded above in every complex normed space, “so the supremum makes sense”. This was false for the space that contains only zero, where there are no quotients. Both now say that the space must be nonzero, and that Lean does not state this part. A comment in the Lean file has the same gap. We did not change the file, and the page on Lean now points this out.",
+        "The page on the AI systems said of the session that proved the claims again: “One is given only the claims”. This was false for this study, because the session also saw our example in three dimensions. The page now says so. It also names the GPT session, and the sessions that supplied the derivation from the theorem of Davie, Haagerup and Tonge in Section 8.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -67,7 +80,7 @@
   "title": "The circular Dunkl–Williams constant of the complex ℓ₁ plane",
   "field": "Functional analysis",
   "one_line": "The circular Dunkl–Williams constant of the complex ℓ₁ plane is √((71+17√17)/32) ≈ 2.0998, so the lower bound of Li, Zhao and Li is sharp.",
-  "summary": "In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r. Its farthest distance from the origin keeps at least the fraction (1+r)/C, and the smallest such C is the circular Dunkl–Williams constant. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger.",
+  "summary": "In a nonzero complex Banach space, shrink a circle of radius 1 whose centre has length 1 to a radius r ≤ 1. The circular Dunkl–Williams constant is the smallest positive C such that the farthest distance from the origin always keeps at least the fraction (1+r)/C. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger.",
   "topics": [
     "banach-spaces",
     "geometric-constants",
@@ -94,5 +107,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "d02388a16cafa780"
+  "content_digest": "a747d717ea18e816"
 }

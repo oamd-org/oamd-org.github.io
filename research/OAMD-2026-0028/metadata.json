@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0028",
-  "version": 5,
-  "date": "2026-12-25",
+  "version": 6,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -42,6 +42,19 @@
         "The statement on the AI systems said that the sessions that checked the study had no part in the research. That was not exact: two of them proposed wording that the text uses. The statement now says where. For the models of these sessions it now refers to the page on the reviews.",
         "No theorem, proof or Lean statement changed."
       ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-26",
+      "changes": [
+        "The page on Lean said in its table: “Elements killed by all nonunits lie in one orbit”. That was false. The zero is killed by all nonunits too, and it is an orbit of its own. The condition that the algebra is Frobenius was missing as well. The row now says: “If the contracted algebra is Frobenius, any two nonzero elements killed on the right by all nonunits lie in the same right G-orbit”. The proof of Proposition 3 and the Lean statement had both conditions already.",
+        "Another row of this table said: “Left and right orbits agree”. Without conditions that is false, for example for the monoids of Theorem 1 if G has more than one element. The row now says: “If the contracted algebra is Frobenius and mG ⊆ Gm for every m, then Gm = mG for every m”. Theorem 2 and the Lean statement had these conditions already.",
+        "The page on Lean also said: “Part (d) is stated as: some m * g is different from h * m for all units h.” That was false for the group with one element. The sentence now says “if G is nontrivial”, which means that G has more than one element. Theorem 1(d) and the Lean statement had this condition already.",
+        "In the proof of Theorem 1, Step 2, the text said: “The only case in which both sides change an element is h·gs·k=(hgk)s.” That was false, because in a product of three units both sides can change the middle one too. The text now says that three units associate by the group law, and that among nonunits only elements of type s can be changed by both actions.",
+        "After the proof of Theorem 2 the text said: “The proof uses that G is cyclic only once: conjugating by x turns a unit k into a power of k.” That was wrong, because x need not have an inverse, and then one cannot conjugate by it. The text now says that, together with Step 1, cyclicity gives for each x in M an integer t such that kx = xk^t for every k in G.",
+        "GPT-6.3 Astra found four of these five sentences when it read the study on 25 December 2026. The session that reviewed the mathematics found the one on left and right orbits. The page on the AI systems now says so.",
+        "No theorem and no Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -73,5 +86,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "no discovery claimed",
-  "content_digest": "5675230571f7a15b"
+  "content_digest": "17bd41006c70b88b"
 }

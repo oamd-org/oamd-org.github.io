@@ -29,11 +29,11 @@ $$
 M(r)=\max_{|\zeta|=1}\|u+r\zeta v\|
 $$
 for the distance from the origin to the farthest point of this circle. Now shrink the circle from
-$r=1$ to a smaller $r$. The farthest distance drops from $M(1)$ to $M(r)$. The constant answers the question: how large can this drop be, compared with the factor $(1+r)/2$ that every Hilbert space guarantees? By definition (formula (1) of [1]),
+$r=1$ to a smaller $r$. The farthest distance $M(r)$ can be smaller than $M(1)$ or equal to it. The constant answers the question: how large can the drop from $M(1)$ to $M(r)$ be, compared with the factor $(1+r)/2$ that every Hilbert space guarantees? By definition (formula (1) of [1]), for every nonzero complex Banach space $X$,
 $$
 DW_C(X)=\sup_{\|u\|=\|v\|=1,\ 0\le r\le1}\ (1+r)\,\frac{M(1)}{M(r)} .
 $$
-In other words, $DW_C(X)$ is the smallest number $C$ such that
+In other words, $DW_C(X)$ is the smallest positive number $C$ such that
 $$
 M(r)\ \ge\ \frac{1+r}{C}\,M(1)\qquad\text{for all unit vectors }u,v\text{ and all }0\le r\le1.
 $$
@@ -239,7 +239,8 @@ The Lean 4 proof covers the following statements. The theorem table of this stud
 - Theorem 2 in full, with the explicit pair in $\ell_1^3$.
 - That the supremum over rotations in the formal definition is attained, so that it is the maximum in formula (1) of [1].
 - For every complex normed space, the set of quotients is bounded above. The proof uses the bound $4$, but the formal
-  statement does not name it. This is only used to know that the supremum makes sense.
+  statement does not name it. With this bound the supremum is a real number in every nonzero space, because a unit vector $u$
+  gives the quotient $2$ (take $v=u$ and $r=1$). Lean does not state this last remark.
 
 The following is written only: the closed form $\sqrt{(71+17\sqrt{17})/32}$, the decimals, the worked example with
 $d=\frac34$, the consequence for $L_1(\mu)$, the interpretation in Section 1, and every statement credited to [1] or [2]

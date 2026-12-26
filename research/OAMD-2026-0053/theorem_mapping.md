@@ -51,7 +51,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - That |T|₂ ≤ |T|ₚ for p ≥ 2, which is part of Proposition 2.3 of the source.
 - The inequalities √(1+sin²α) < d₂(α) < c₂(α) as separate statements.
 - The derivation from Drury's theorem in Section 9 that √(1+sin²α) is a valid coefficient.
-- The limit of μ as α tends to 90 degrees, and the remarks in Section 2 on fixed sizes n > 2, on size one and on α = 0.
+- The limit of μ as α tends to 90 degrees, the remarks in Section 2 on fixed sizes n > 2 and on size one, and the remarks on α = 0 in Sections 1, 2 and 7.
 - Section 7: the triangle inequality for sums, that the same coefficient is best there, and the remark on the trace norm.
 - The numbers in the table and the worked example. The program `tests/check.py` checks them.
 - The numerical remarks in Section 10.

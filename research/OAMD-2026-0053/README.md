@@ -1,6 +1,6 @@
 # The best block coefficient for the quadratic mean of a sectorial matrix
 
-**Candidate discovery** · Matrix analysis · OAMD-2026-0053 · version 4 · 2026-12-25
+**Candidate discovery** · Matrix analysis · OAMD-2026-0053 · version 5 · 2026-12-26
 
 How far must the quadratic mean of |T| and |T*| (order p = 2) be enlarged to control a matrix T in block form? For matrices with numerical range in a sector of half-angle α, 0 < α < 90°, Alakhrass gave a coefficient and left optimality open. Smaller ones were known. We find the best one and a 2×2 matrix needing it. It tends to the square root of the golden ratio as α approaches 90°. For orders p other than 1 and 2 the best coefficient stays open.
 
@@ -15,6 +15,15 @@ Motivated by: [M. Alakhrass, Triangle Inequalities for Sectorial Matrix Sums, ar
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 5, 2026-12-26**
+
+- Section 7 said about the inequality (7) for sums that “no smaller coefficient works in (7) for all finite sums of matrices of all sizes”. As it stood, this was false. The coefficient in (7) stands inside a norm, so its negative gives the same bound. The text now says that our constant is the least real factor in front of the norm. This is the same as the least coefficient at or above zero inside the norm. Section 10 and the page on earlier work now say it too, and so does the end of the proof in Section 7.
+- The construction in Section 7 needs an angle above zero, and the text did not say so. It now treats the angle zero first. There the least number is 1.
+- Section 1 said about the coefficient of the source: “It is not the least constant.” Section 10 said about our constant and large p: “For large p it is not”, that is, not the best one. For the angle zero both sentences were false. There all these constants are 1, and 1 is the least one for every order. The two sentences are now limited to angles above zero, and Section 1 gives the reason.
+- For the same reason it was false for the angle zero that the best coefficient is open for all orders other than 1 and 2. Sections 1 and 10 and the page on earlier work now say that this is about angles above zero. Section 9 and the page on earlier work also compared our constant with the one from Drury’s theorem, and said without this condition that ours is smaller for p = 2. At the angle zero both are 1. Section 10 also said without this condition that many matrices need less than our constant. Section 10 and the page on earlier work said that we do not know the best constant for a single matrix. At the angle zero every matrix needs exactly 1. The condition is there now.
+- GPT-6.3 Astra, a model of another AI family, found the first three points when it read version 4 on 25 December 2026. The page on AI systems now names it.
+- The theorem in Section 2, its proof and the Lean files did not change.
 
 **Version 4, 2026-12-25**
 
@@ -36,4 +45,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The statement on the AI systems named one model for the checks of all studies. It now names the model for the checks of this study only.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v3/research/OAMD-2026-0053), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v2/research/OAMD-2026-0053), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v1/research/OAMD-2026-0053)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v4/research/OAMD-2026-0053), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v3/research/OAMD-2026-0053), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v2/research/OAMD-2026-0053), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0053-v1/research/OAMD-2026-0053)

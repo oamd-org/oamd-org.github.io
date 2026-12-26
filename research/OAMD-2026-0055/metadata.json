@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0055",
-  "version": 3,
-  "date": "2026-12-25",
+  "version": 4,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -24,6 +24,16 @@
         "Section 2 said without an example that neither of two rules is always better, and it left out one kind of lie. It now has two small examples and covers that lie. Section 5 now gives the reason for both bounds on the number t.",
         "Three comments in the Lean files could be read as if the lower bound 3/2 were formally proved for every tie-breaking rule. The formal theorems cover the rules that use the same probability for every dictator, as Section 9 says. The comments now say so too.",
         "No theorem, proof or formal statement changed."
+      ]
+    },
+    {
+      "version": 4,
+      "date": "2026-12-26",
+      "changes": [
+        "Section 8 defined universally group-strategyproof rules and then said: “The proportional rule has this stronger property too.” This is true as defined there, for each single draw. But it could be read as a statement about expected utility, and that statement is false. Two agents can both raise their expected utility by lying together. Section 8 now says so and gives an example, in which the values rise from 4/5 and 19/20 to 9/10 and 1. Section 11 now names this limit.",
+        "GPT-6.3 Astra, a model of another AI family, found this and supplied the example when it read version 3 on 25 December 2026.",
+        "The page on AI systems now says this too. Its last paragraph said that all checking sessions run the same model that prepared the edition. It now refers to the page on the reviews for the models. The page also names the passages in Sections 9 and 10 and on the page on earlier work that two reviewing sessions wrote for version 1.",
+        "No theorem, proof or Lean file changed."
       ]
     }
   ],
@@ -60,5 +70,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "e69a84dd901b4ac4"
+  "content_digest": "92be7adac4ed17db"
 }

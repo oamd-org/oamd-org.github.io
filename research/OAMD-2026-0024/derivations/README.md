@@ -155,12 +155,13 @@ polynomials in one variable by
 $$
 L_n\Bigl(\sum_i a_iy^i\Bigr)=\sum_{i<n}m_ia_i .
 $$
-It ignores all powers from $y^n$ on, so $L_n(y^nf)=0$ for every polynomial $f$. Define monic polynomials
-$q_0,q_1,\dots$ with $q_t$ of degree $t$ by the Gram-Schmidt rule
+It ignores all powers from $y^n$ on, so $L_n(y^nf)=0$ for every polynomial $f$. For $t=0,1,\dots,n$, one after
+the other, define a monic polynomial $q_t$ of degree $t$ by the Gram-Schmidt rule
 $$
 q_t=y^t-\sum_{s<t}\frac{L_n(y^tq_s)}{L_n(q_s^2)}\,q_s .
 $$
-We call the sequence **good for $n$** if the following two conditions hold.
+If one of the denominators $L_n(q_s^2)$ with $s<n$ is zero, the construction stops there, and the sequence is not good for $n$.
+Otherwise we call it **good for $n$** if the following two conditions hold.
 
 - (a) All coefficients of $q_t$ from $y^0$ to $y^t$ are nonzero, for $0\le t<n$.
 - (b) $L_n(y^jq_sq_t)\ne0$ whenever $s,t,j<n$ and $|s-t|\le j$.

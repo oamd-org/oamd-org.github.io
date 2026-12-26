@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0050",
-  "version": 4,
-  "date": "2026-12-25",
+  "version": 5,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -32,6 +32,21 @@
         "We could not open a paper of Berezansky and Braverman of 2011 whose abstract announces open problems on related constants. The text now says so.",
         "The statement on the AI systems now says that later versions contain corrections by other sessions.",
         "No theorem and no proof changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-26",
+      "changes": [
+        "GPT-6.3 Astra, an AI model of another company than the one that prepared this study, read version 4 on 25 December 2026 and found the faults listed here. No theorem and no Lean file changed.",
+        "The last step of Section 8, from cycles with jumps to continuous coefficients and delays, was not proved as printed. Version 4 inserted short pauses into the cycle and said: \"The equations differ only on a set of times of length O(ε)\". For two and three terms this is false: the pauses shift the last phase, in which the look-back point moves with the time, so there the equations differ at times whose total length does not tend to zero. The statement that Q grows only a little also lacked a reason. The new text keeps the length of the cycle, changes the equation only in short intervals before each jump, and gives a complete proof with explicit bounds.",
+        "Below Proposition 3, version 4 said: \"In words: if x was at most 1 for a long time and then crosses zero, it falls below zero by at most (n-1)M+m(M).\" This was false: it left out the error term of the proposition, which only tends to zero. The new sentence includes it.",
+        "Section 5 said of the change of time that Q \"does not change\". This was false in general: Q can change at single moments of the new time, those that come from times at which all coefficients are zero. The text now defines the new coefficients and delays at every moment and shows that a bound on Q that holds from some time on is kept.",
+        "Section 7 said that x is nonincreasing \"from s+2D+W on\". This was false: it holds only up to the time t of the claim. The proof uses it only up to t.",
+        "Section 9 described a known test with the constant 1+1/e without saying that its quotients need a positive sum of the coefficients. It now says so.",
+        "Section 10 said that a solution \"may have any measurable history\" before its starting time in the stability statement. This was misleading: the history must also be bounded by B. The text now lists what the Lean statement asks for, and theorem_mapping.md does so too.",
+        "Section 11 said: \"We do not know the best constant when the delays are also bounded by a given number.\" This was misleading. Such a bound alone does not change the constant, because time can be sped up. Together with a condition on the size of the coefficients, for example that their sum is 1, it can matter. The text does not determine the best constant for that case and now says so.",
+        "AI_DISCLOSURE.md now names the contributions of GPT-6.3 Astra, and novelty_assessment.md says that we also read the statement of Theorem 1 in arXiv:0806.3234."
       ]
     }
   ],
@@ -70,5 +85,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "2cb9c196836ee419"
+  "content_digest": "10b26499cffb470a"
 }

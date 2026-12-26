@@ -146,10 +146,20 @@ otherwise the integral in (4) would be unbounded. Then (4) gives $\int_{-M}^{\in
 
 ## 5. The key estimate
 
-**Normalisation.** Let $A=\sum_ja_j$ and $F(t)=\int_0^tA$. We use $u=F(t)$ as a new time. Then (1) keeps its form, the new coefficients
-$a_j/A$ have sum $1$, and $Q$ does not change. The times with $A=0$ become a set of measure zero in $u$. There we put $a_1=1$, $a_j=0$ for $j\ge2$ and let all $h_j$ look at the present time. The new delays $F(t)-F(h_j(t))$ are bounded. Where $F$ is constant, $x$ is constant too, so after one
-maximal delay $x$ is a function of $u$. By assumption $F(t)-F(s)\ge\frac{\alpha}{w}(t-s)-\alpha$. So exponential decay in $u$
-gives exponential decay in $t$. On a bounded time interval, for example until $Q\le M$ holds, a solution grows at most by a fixed factor. Hence we may assume, for
+**Normalisation.** Let $A=\sum_ja_j$ and $F(t)=\int_0^tA$. We use $u=F(t)$ as a new time. Let $E$ be the set of all values $F(t)$ with $t\ge0$ and $A(t)=0$. It has measure zero,
+because $A$ has the integral $0$ over these times. On an interval on which $F$ is constant, $A=0$ at almost all times, so the value of $F$ there belongs to $E$. Hence for every $u>0$ outside $E$ there is exactly one
+$t\ge0$ with $F(t)=u$, and we put
+$$
+\tilde a_j(u)=\frac{a_j(t)}{A(t)},\qquad \tilde h_j(u)=F(h_j(t)).
+$$
+For $u$ in $E$ we put $\tilde a_1=1$, $\tilde a_j=0$ for $j\ge2$, and let all $\tilde h_j$ look at the present time. So the new coefficients have sum $1$ at all times.
+
+Let $x$ solve (1) from a time $t_0\ge0$ on. Where $F$ is constant after $t_0$, $x$ is constant too. So $x(t)=X(F(t))$ for $t\ge t_0$, with a continuous function $X$. As soon as all
+$h_j(t)\ge t_0$, the substitution $du=A(t)\,dt$ turns (1), in integrated form, into the same equation for $X$ with the new coefficients and look-back points. In the same way the new sum $\tilde Q$ satisfies
+$\tilde Q(F(t))=Q(t)$ whenever $F(t)$ is not in $E$, and $\tilde Q(u)=0$ for $u$ in $E$. So if $Q\le M$ from some time on, then $\tilde Q\le M$ from some time on. The new delays are at most $\sup A$ times the bound for the old ones.
+
+By assumption $F(t)-F(s)\ge\frac{\alpha}{w}(t-s)-\alpha$ for $0\le s\le t$. So exponential decay in $u$
+gives exponential decay in $t$. On a bounded time interval, for example until $Q\le M$ holds, a solution grows at most by a fixed factor. Hence we may write $t$, $x$, $a_j$, $h_j$, $Q$ again for the new quantities and assume, for
 the times that we consider,
 $$
 \sum_ja_j(t)=1,\qquad t-D\le h_j(t)\le t,\qquad Q(t)\le M. \qquad(6)
@@ -162,7 +172,7 @@ $$
 \varepsilon=\begin{cases}\varphi(T-t_1)&\text{if }T-t_1<z,\\0&\text{otherwise.}\end{cases}
 $$
 
-In words: if $x$ was at most $1$ for a long time and then crosses zero, it falls below zero by at most $(n-1)M+m(M)$.
+In words, for $B=1$: as long as $x$ stays at or below zero after $T$, it falls below zero by at most $(n-1)M+m(M)+\varepsilon$. The error $\varepsilon$ tends to $0$ as $T-t_1$ grows. If $z$ is finite, it is $0$ as soon as $T-t_1\ge z$.
 
 *Proof.* We may take $B=1$. Let $y(u)=1$ for $u<t_1$, let $y(u)$ be the maximum of $x$ on $[u,T]$ for $t_1\le u\le T$, and let $y(u)=0$ for $u>T$.
 Then $y$ is nonincreasing, $0\le y\le1$, $y(T)=0$, and $x\le y$ on $[t_1-D,\xi]$. Define the weight
@@ -239,7 +249,7 @@ $\theta=\theta_0+\varepsilon<1$ whenever $T-t_1=W$. Let $L=W+3D+1$ and $\rho=\ma
 **Claim.** If $x$ solves (1) from time $t_0\le s$ on, if $t\ge s+L$, and if $|x|\le B$ on $[s,t]$, then $|x(t)|\le\rho B$.
 
 *Proof.* We may assume $x(t)>0$, since $-x$ is a solution as well. Suppose first that $x$ has a zero in $[s+D+W,t]$, and let $T$ be the last one. Then $x>0$ on $(T,t]$. Proposition 3 for $-x$, with
-$t_1=T-W\ge s+D$ and $\xi=t$, gives $x(t)\le\theta B$. Suppose now that $x>0$ on $[s+D+W,t]$. For $u\ge s+2D+W$ all $h_j(u)$ lie in this interval, so $x'(u)\le0$ almost everywhere, and $x$ is nonincreasing from $s+2D+W$ on.
+$t_1=T-W\ge s+D$ and $\xi=t$, gives $x(t)\le\theta B$. Suppose now that $x>0$ on $[s+D+W,t]$. For $s+2D+W\le u\le t$ all $h_j(u)$ lie in this interval, so $x'(u)\le0$ almost everywhere on $[s+2D+W,t]$, and $x$ is nonincreasing there.
 For $u\in[t-1,t]$ all $h_j(u)$ lie after $s+2D+W$, so $x(h_j(u))\ge x(t)$. Integrating (1) over $[t-1,t]$ gives $x(t-1)-x(t)\ge x(t)$. So $x(t)\le\frac12x(t-1)\le\frac12B$. $\square$
 
 Let $|x|\le B$ up to and including $t_0$. On a time step of length $\frac12$ the maximum of $|x|$ at most doubles, because $|x'|$ is at most the maximum of $|x|$ so far. So $|x|\le B'=2^{N}B$ up to time $t_0+L$, where $N$ is an
@@ -267,10 +277,49 @@ $\int_{z-M}^{z}\varphi=m(M)$.
 
 At the end $x(P)=-(n-1)M-m(M)=-q$.
 
-**Continuous coefficients and delays.** Let $M'>C_n$ and take the construction for some $M$ between $C_n$ and $M'$. At each change from one active term to the next we insert a short pause of total length of order $\epsilon$, in which the change
-is made continuously, in this order. The old term hands its activity over to term 1, which looks at the present time, $h_1(t)=t$. If the old term is term 1 itself, $h_1$ moves to $t$. Then the look-back point of the old term moves to $t$. Then the look-back point of the new term moves
-from $t$ to its place in the construction. Then the activity passes to the new term. At any moment at most one term has an integral in $Q$ that is not of order $\epsilon$, so $Q\le M+O(\epsilon)$. Shortly before the end of the cycle all $h_j$ move to $t$. All $h_j$ still stay after the start of the
-cycle, so $x(P)$ is a multiple $-q'$ of $x(0)$. The equations differ only on a set of times of length $O(\epsilon)$, so $q'\to q$ as $\epsilon\to0$. For small $\epsilon$ we get $q'>1$ and $Q\le M'$, with $\sum_ja_j=1$ throughout. This proves part 2 of Theorem 1. $\square$
+**Continuous coefficients and delays.** In these cycles coefficients or look-back points jump when the activity passes from one term to another, and look-back points jump at the end of the cycle. We now replace every jump by a short continuous change
+just before it. The length $P$ of the cycle and all other times stay the same. Let $M'>C_n$. Fix a number $M$ with $C_n<M<M'$ and the cycle above for this $M$, with its coefficients $a_j$, look-back points $h_j$, sum $Q\le M$ and solution $x$. So $x(0)=1$ and $x(P)=-q$ with $q>1$.
+
+*The change.* Let $b$ be a time at which the activity passes from one term to another, or $b=P$. There are at most $n+1$ such times. (For $n=1$ there is only $b=P$, because $h_1(t)=\max(t-M,0)$ in the whole cycle.) We change the equation only in the intervals $[b-4\epsilon,b]$. Their total length
+is $\ell\le4(n+1)\epsilon$. Take $\epsilon$ so small that each of them is shorter than the phase that ends at $b$.
+
+Let term $k$ be active just before $b$ and, if $b<P$, term $m$ just after $b$. Let $c$ be the point to which term $m$ looks back right after $b$. So $c=0$ if $m\ge2$, and $c=\max(z-M,0)$ if $m=1$. In both cases $c<b$. Take $\epsilon$ so small that also $c\le b-4\epsilon$. We write $\tilde a_j$ and $\tilde h_j$ for the new coefficients and look-back points. The change
+has four steps. Each takes the time $\epsilon$, and in each a weight $\lambda$ grows linearly from $0$ to $1$.
+
+1. Term 1 takes over the activity and looks at the present: $\tilde a_k=1-\lambda$, $\tilde a_1=\lambda$, $\tilde h_1(t)=t$. The old term keeps its look-back point, $\tilde h_k(t)=h_k(t)$. If $k=1$, nothing changes in this step.
+2. The look-back point of the old term moves to the present: $\tilde h_k(t)=(1-\lambda)h_k(t)+\lambda t$.
+3. The look-back point of the new term moves from the present to $c$: $\tilde h_m(t)=(1-\lambda)t+\lambda c$.
+4. The new term takes over the activity and looks back to $c$: $\tilde a_1=1-\lambda$, $\tilde a_m=\lambda$, $\tilde h_m(t)=c$. If $m=1$, nothing changes in this step.
+
+From the end of step 1 to the start of step 4 term 1 has the coefficient $1$. All coefficients that are not mentioned are $0$, and all look-back points that are not mentioned are at the present. Before $b=P$ we make only the steps 1 and 2. After them term 1 stays active, and all terms look at the present until $P$.
+
+The functions $\tilde a_j$ and $\tilde h_j$ are continuous on $[0,P]$. At time $0$ and at time $P$ term 1 is active and all terms look at the present. So we can repeat the cycle again and again, and $\tilde a_j$ and $\tilde h_j$ stay continuous. Before time $0$ we let term 1 be active and all terms look at the present. We also have $\sum_j\tilde a_j=1$, and still no term
+looks back past the start of the cycle.
+
+*The sum $Q$ grows by at most $\ell$.* At each time $t$ of the cycle at most one term looks back to a point before $t$. Outside the changed intervals this is the active term, in the steps 1 and 2 it is the old term $k$, and in the steps 3 and 4 it is the new term $m$. Call it term $i$. (If there is none, the new sum is $0$.) The new sum is
+$\tilde Q(t)=\int_{\tilde h_i(t)}^{t}\tilde a_i(s)\,ds$. The values of $\tilde a_i$ and $a_i$ lie in $[0,1]$, and they are equal outside the changed intervals. Therefore
+$$
+\tilde Q(t)\le\ell+\int_{\tilde h_i(t)}^{t}a_i(s)\,ds .
+$$
+The integral on the right contains the old coefficient. It is at most $M$:
+
+- Outside the changed intervals and in the steps 1 and 2, term $i$ is the term that is active at time $t$ in the old cycle, and $\tilde h_i(t)\ge h_i(t)$. So the integral is at most $\int_{h_i(t)}^{t}a_i=Q(t)\le M$.
+- In the steps 3 and 4 we have $i=m$ and $c\le\tilde h_m(t)\le t\le b$. So the integral is at most $\int_c^{b}a_m$. This is the limit of the old sum $Q(t)$ when $t$ decreases to $b$, and so it is at most $M$.
+
+Hence $\tilde Q(t)\le M+\ell$ at all times.
+
+*The factor changes little.* Let $\tilde x$ be the solution of the new equation with $\tilde x(0)=1$, and put $q'=-\tilde x(P)$. No term looks back past the start of a cycle, so each further cycle repeats the first one with all values multiplied by $-q'$. In both equations the slope at time $t$ is in absolute value
+at most the largest absolute value of the solution on $[0,t]$. So Gronwall's inequality gives $|x(t)|\le e^{t}\le e^{P}$ and $|\tilde x(t)|\le e^{P}$ on $[0,P]$. Let $d(t)$ be the maximum of $|\tilde x-x|$ on $[0,t]$. Outside the changed intervals the two equations have the same coefficients and look-back points, so $|\tilde x'(t)-x'(t)|\le d(t)$.
+In the changed intervals $|\tilde x'(t)-x'(t)|\le2e^{P}$. With $\tilde x(0)=x(0)$ this gives
+$$
+d(t)\le2e^{P}\ell+\int_0^{t}d(s)\,ds\qquad(0\le t\le P),
+$$
+and Gronwall's inequality, used once more, gives
+$$
+|q'-q|\le d(P)\le2e^{2P}\ell .
+$$
+The numbers $P$ and $q$ do not depend on $\epsilon$, and $\ell\to0$ as $\epsilon\to0$. So for small $\epsilon$ we have $M+\ell\le M'$ and $q'>1$. The new equation then has continuous coefficients with sum $1$, continuous look-back points, delays at most $P$, and $\tilde Q\le M'$ at all times, and its solution $\tilde x$ is unbounded.
+This proves part 2 of Theorem 1. $\square$
 
 **On the border.** For $n\le3$ the construction with $M=C_n$ itself gives $q=1$. The solution is periodic and does not decay, and $Q\le C_n$ for all times. (Some coefficients or delays jump here.) So for $n\le3$ the strict inequality in part 1 cannot be replaced by $\limsup Q\le C_n$. For $n\ge4$ we do not settle
 the case $\limsup Q=C_n$.
@@ -284,7 +333,7 @@ the case $\limsup Q=C_n$.
   Theorem 2 of [4] holds for several terms too, but there the sum of all coefficients is measured, over the longest delay.
 - For several terms the review lists two integral tests of a different form. Both measure the sum $A=\sum_ja_j$ of all coefficients during a delay. With
   $\int_{h_1(t)}^{t}A$, where $h_1(t)$ is the earliest of the times $h_j(t)$, solutions of (1) converge if its limsup is below $3/2$ (Theorem 2.3 there, from So, Yu and Chen [6, Corollary 2.4]). With
-  $\sum_j\frac{a_j(t)}{A(t)}\int_{h_j(t)}^{t}A$, a limsup below $1+1/e$ gives uniform exponential stability under our second assumption (Theorem 3.1 there). In $Q$ each term is measured by its own coefficient only. This is why the constant can depend on $n$.
+  $\sum_j\frac{a_j(t)}{A(t)}\int_{h_j(t)}^{t}A$, for equations with $A(t)>0$ at almost all times, a limsup below $1+1/e$ gives uniform exponential stability under our second assumption (Theorem 3.1 there). The quotients need this condition on $A$. Theorem 3.1 does not mention it, but Theorem 1 of [arXiv:0806.3234](https://arxiv.org/abs/0806.3234), the arXiv version of the paper cited there, does. In $Q$ each term is measured by its own coefficient only. This is why the constant can depend on $n$.
 - The constant $1$ in the pointwise condition for several delays is due to Krisztin [2]. Example 3.1 there works like our unstable solutions for four or more terms: one term without delay brings $x$ close to $0$,
   then the second term acts alone and looks back to the old value, until it has accumulated a little more than $1$. In the measure $Q$ this example already excludes every $M>1$ for $n=2$. We let $n-1$ terms do the same in turn.
 - Malygina and Chudinov [8] decide by one test equation, the one with the worst behaviour, whether all equations of a family with several delays are stable. In their families the total coefficient of each term
@@ -300,8 +349,8 @@ examples in the style of Krisztin. The work is in the exact value. An expert wil
 
 ## 10. What Lean checks
 
-The Lean 4 file treats normalised equations: measurable $a_j\ge0$ with $\sum_ja_j(t)=1$, measurable $h_j$ with $t-D\le h_j(t)\le t$, and $Q(t)\le M$ for all $t$. A solution is a function that satisfies the integrated equation.
-It may have any measurable history before $t_0$ in the stability statement. Lean checks:
+The Lean 4 file treats normalised equations: measurable $a_j\ge0$ with $\sum_ja_j(t)=1$, measurable $h_j$ with $t-D\le h_j(t)\le t$, and $Q(t)\le M$ for all $t$. A solution is a Borel measurable function that is continuous
+on $[t_0,\infty)$ and satisfies the integrated equation there. The stability statement is about solutions with $|x(t)|\le B$ for every $t\le t_0$. Before $t_0$ they need not be continuous. Lean checks:
 
 - for every $n\ge4$ and $0\le M<1/(n-1)$, all these equations are uniformly exponentially stable, with constants that depend only on $n$, $M$ and $D$;
 - for every $n\ge4$ and $M>1/(n-1)$, one of these equations has an unbounded continuous solution with $|x|\le1$ before time $0$. So $1/(n-1)$ is the least upper bound of the stable values $M$;
@@ -318,7 +367,8 @@ border. The decimals of $C_2$ and $C_3$ were computed numerically. The program `
 - Nonnegative coefficients are essential for our proof. We say nothing about coefficients that change sign.
 - For $n\ge4$ the case $\limsup Q=1/(n-1)$ is open here.
 - The constant $C_n$ is best for the whole class. A particular equation with $Q$ above $C_n$ can still be stable, for example $x'(t)=-x(t-1)$, written with $n\ge2$ terms of which all but one are zero.
-- We assume that the delays are bounded, but the size of the bound does not enter $C_n$. Our unstable examples for $n\ge4$ need longer and longer delays as $M$ approaches $1/(n-1)$. We do not know the best constant when the delays are also bounded by a given number.
+- We assume that the delays are bounded, but the size of the bound does not enter $C_n$. A bound $d>0$ that is given in advance does not change $C_n$ either. Indeed, take an unstable example with delays at most $D$ and speed it up by a factor $c\ge D/d$. The coefficients $c\,a_j(ct)$ and the look-back points $h_j(ct)/c$ have the solution $x(ct)$, the same values of $Q$, and delays at most $d$. But the sum of the coefficients is multiplied by $c$.
+- If we ask for $\sum_ja_j=1$ and for delays at most $D$ at the same time, the bound $D$ can matter. For example, $Q\le D$ in this case, so all these equations are stable if $D<C_n$. We do not determine how the best constant depends on $D$. Our unstable examples with $\sum_ja_j=1$ for $n\ge4$ need longer and longer delays as $M$ approaches $1/(n-1)$.
 - We used version 1 of [1], the only version listed on arXiv on 25 December 2026.
 
 ## 12. References

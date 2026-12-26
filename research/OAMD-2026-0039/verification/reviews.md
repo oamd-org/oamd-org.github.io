@@ -9,7 +9,7 @@ re-derivation was done before the first version was published.
 
 ## Mathematics and Lean statement
 
-This session re-derived the key lemma, the lower bound for an odd number of candidates and the statement on the total distance, and compared them with the Lean statements. It also checked Part 4 and a new credit, both added later. No theorem had to change. Version 4 repairs the rule for ties in the proof.
+This session re-derived the key lemma, the lower bound for an odd number of candidates and the statement on the total distance, and compared them with the Lean statements. It also checked Part 4 and a new credit, both added later. No theorem had to change. It had passed the gap on ties that version 4 repairs and the faulty sentences that version 6 corrects.
 
 ## Earlier work
 

@@ -236,8 +236,8 @@ consistency still hold, and the new candidate has median cost $5>4-3/(m-1)$. (Fo
 $\mathrm{med}(a)=0<\mathrm{med}(b)$, so a rule with finite distortion must choose $a$ with certainty. This observation is in [1, footnote 2]. The distances $(3,3),(1,1),(3,1)$ to $(a,b)$ are also consistent with these rankings, and they give
 $\mathrm{med}(a)=3$ and $\mathrm{med}(b)=1$.
 
-**Four candidates: between $3$ and $29/9$.** If some candidate beats all others, choose it. The cost is at most $3$. If some candidate loses to all others and the other three form a cycle, draw one of these three
-with equal probabilities. The cost is at most $3$, against the loser as well. Otherwise the candidates can be named so that $0\to3$, $1\to0$, $2\to0$, $2\to1$, $3\to1$, $3\to2$. The
+**Four candidates: between $3$ and $29/9$.** If some candidate beats all others, choose it. The median distortion is at most $3$. If some candidate loses to all others and the other three form a cycle, draw one of these three
+with equal probabilities. The expected median cost is at most $3$ times the median cost of any candidate, including the loser. Otherwise the candidates can be named so that $0\to3$, $1\to0$, $2\to0$, $2\to1$, $3\to1$, $3\to2$. The
 lottery with probabilities $\frac29,\frac19,\frac39,\frac39$ costs at most $\frac{29}9$ times the optimum, whoever is best:
 
 | Best candidate | bounds for $0,1,2,3$ from Step 1 | expected bound |
@@ -261,7 +261,7 @@ The Lean 4 proof covers the following statements. The theorem table of this stud
 - The key lemma for every tournament, and the version of the minimax theorem that is used.
 - As a check of the definitions: every assignment of distances has median costs.
 
-The following is written only: that the inequality for $d$ is equivalent to the existence of a metric on all points (this is stated in [1]), the worked example, Section 6, the comparison with other papers, the remark that the
+The following is written only: that the inequality for $d$ is equivalent to the existence of a pseudometric that extends $d$ to all voters and candidates, that is, distances that obey the triangle inequality and may be zero between different points (this is stated in [1]), the worked example, Section 6, the comparison with other papers, the remark that the
 lottery depends only on the tournament, and the consequence after the theorem, which uses a lower bound from [4]. A small program checks the example, the six candidates of Section 3 and the tables of Section 6 in exact arithmetic.
 
 ## 8. Prior work and credit

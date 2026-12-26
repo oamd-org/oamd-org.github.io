@@ -16,7 +16,7 @@
 \definecolor{ink}{rgb}{0.05,0.28,0.27}
 \makeatletter
 \def\@oddhead{\small\sffamily\color{ink}\textbf{OAMD}\quad OPEN AUTONOMOUS MATHEMATICAL DISCOVERY\hfill AI RESEARCH}
-\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0053, version 4\hfill MATRIX ANALYSIS\qquad \thepage}
+\def\@oddfoot{\small\sffamily\color{ink}OAMD-2026-0053, version 5\hfill MATRIX ANALYSIS\qquad \thepage}
 \makeatother
 \newcommand{\topic}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
 \newcommand{\qed}{\hfill{\fboxsep=0pt\framebox[2.2mm]{\rule{0mm}{2mm}}}}
@@ -85,9 +85,10 @@ coefficient ``a separate question''. Section 7 of our note [3] gives a full writ
 For $p=1$ it cannot be lowered. That is shown in our verified note [3], which is not claimed as a discovery.
 
 \textbf{What this study adds.} For $p=2$ we find the best coefficient exactly. For every angle with $0<\alpha<\pi/2$ it is smaller than $c_2(\alpha)$, $d_2(\alpha)$ and
-$\sqrt{1+\sin^2\alpha}$. For $\alpha=0$ all these numbers are $1$. For every order $p$ other than $1$ and $2$ the best coefficient stays open.
+$\sqrt{1+\sin^2\alpha}$. For $\alpha=0$ all these numbers are $1$. For $0<\alpha<\pi/2$ and every order $p$ other than $1$ and $2$ the best coefficient stays open.
 
-\textbf{Notation.} In [1] and here, $c_p(\alpha)$ is the number $\min\{2^{1/p},1/\cos\alpha\}$. It is not the least constant. We write $\mu$ for the least
+\textbf{Notation.} In [1] and here, $c_p(\alpha)$ is the number $\min\{2^{1/p},1/\cos\alpha\}$. For $0<\alpha<\pi/2$ it is larger than the least constant. For $\alpha=0$ it is $1$, and this is the least constant for
+every $p\ge1$: here $T$ is positive definite, so $|T|_p=T$, and the $1\times1$ matrix $T=(1)$ needs the coefficient $1$. We write $\mu$ for the least
 constant at $p=2$.
 
 \topic{2. The theorem}
@@ -335,8 +336,10 @@ with $\mu(0)=1$, then for every unitarily invariant norm
 \Bigl\|\sum_kT_k\Bigr\|\le\Bigl\|\sum_k\mu(\alpha_k)\,|T_k|_2\Bigr\| .\qquad(7)
 \]
 
-\textbf{Is the coefficient best for sums?} This is a different question. Let all angles be equal to $\alpha$ and take the operator norm. Then no
-smaller coefficient works in (7) for all finite sums of matrices of all sizes. The argument is that of Section 6, Step 7 of our note [3], with $|T|_2$ in place of
+\textbf{Is the coefficient best for sums?} This is a different question. Let all angles be equal to $\alpha$ and take the operator norm. Then $\mu(\alpha)$ is the least real
+number $\gamma$ such that $\|\sum_kT_k\|\le\gamma\,\|\sum_k|T_k|_2\|$ for all finite sums of matrices of all sizes. In other words, it is the least
+coefficient $\gamma\ge0$ that can replace $\mu(\alpha)$ in (7). Without the condition $\gamma\ge0$ this would be false, because the coefficient in (7) stands inside the
+norm, and $-\mu(\alpha)$ gives the same right side. For $\alpha=0$ every $T_k$ is positive definite, so $|T_k|_2=T_k$ and the least number is $1$. From here on let $0<\alpha<\pi/2$. The argument is that of Section 6, Step 7 of our note [3], with $|T|_2$ in place of
 $|T|_1$. We repeat it. Let $T$ and $S=|T|_2$ be as in Section 6 and
 $M=S^{-1/2}TS^{-1/2}$. A multiple $\gamma S$ dominates $T$ exactly when $\|M\|\le\gamma$ (Proposition 2.1 of [1]), so $\|M\|=\mu$. Let
 $\rho=\|S^{-1}\|$, let $E\ge0$ satisfy $E^2=\rho I-S^{-1}$, and fix an integer $r\ge1$ with $r\ge\|ESE\|$. For $j=1,\dots,r$ and each sign let
@@ -352,7 +355,7 @@ block of $\rho\sum T_{j,\pm}$ is $2rM$, of norm $2r\mu$. Hence
 
 The matrices $T_{j,\pm}$ are singular, so they are not sectorial. Replace each by $T_{j,\pm}+\varepsilon(I-V_{j,\pm}V_{j,\pm}^*)$ with $\varepsilon>0$. This is
 unitarily similar to the block diagonal matrix with blocks $T$ and $\varepsilon I$, so it is sectorial of angle $\alpha$. Both norms change continuously,
-and $\varepsilon\to0$ shows that a coefficient $\gamma$ valid for all sums satisfies $\gamma\ge \mu$. The same holds for inequality (3) of [1], a bound for $|\sum_kT_k|$ that contains a geometric mean and is not our (3), because it implies
+and $\varepsilon\to0$ shows that every coefficient $\gamma\ge0$ valid for all sums satisfies $\gamma\ge \mu$. The same holds for inequality (3) of [1], a bound for $|\sum_kT_k|$ that contains a geometric mean and is not our (3), because it implies
 the operator norm bound.
 
 The proof uses $2r$ matrices of size $2(r+1)$, where $r$ depends on $\alpha$, for example 4 matrices of size 6 at $45^\circ$. So for each angle $\mu$ is also
@@ -396,7 +399,7 @@ $|\langle Tx,x\rangle|\le\langle|T|_1x,x\rangle\le\langle Sx,x\rangle$ gives $w(
 $\sqrt{1+\sin^2\alpha}$ is a valid coefficient for every $p\ge1$. The abstract of [6] says that Drury's bound already shows that $c_p(\alpha)$ is not
 optimal for $1\le p\le2$. The note [3] adds a matrix which shows that the number cannot be lowered for $p=1$.
 
-For $p=2$ this argument does not give the best value. The condition $w(Z)\le1$ corresponds to inequality (1) for test matrices of the form $xx^*$ only.
+For $p=2$ and $0<\alpha<\pi/2$ this argument does not give the best value. The condition $w(Z)\le1$ corresponds to inequality (1) for test matrices of the form $xx^*$ only.
 The full inequality (1) says more, and it gives the smaller number $\mu$. Reducing the problem to size two is also a step in [7], as [8] reports.
 
 \textbf{What is standard and what we add.} Inequality (1) is an instance of a known principle: a Hermitian matrix $Z$ for which the block matrix with
@@ -409,14 +412,16 @@ working on it.
 
 \topic{10. Limits}
 
+In this section $0<\alpha<\pi/2$.
+
 \begin{itemize}
 \item The exact value is known to us for $p=1$ and $p=2$ only. For all other orders the best coefficient is open. The matrices
   $\begin{pmatrix}x&it\\ it&1/x\end{pmatrix}$ with $t=\tan\alpha$ and $x\ge1$ give lower bounds for every order. For the orders $1.5$, $3$, $4$ and $8$ a
   numerical search over matrices of size two and three, at a few angles, found nothing larger than these lower bounds. This is no proof, and that search is not part of the files of
   this study. Our proof starts from $|T|_2^2=R^2+J^2$, and we know no replacement for this at other orders.
 \item ``Best'' refers to one number for the whole class of matrices of a given angle. Many matrices in the class need less.
-\item For sums, ``best'' means one coefficient for every number and every size of the matrices, in the operator norm. Section 7 covers every fixed number of matrices that is large enough for the angle. For a single matrix we do not know the best constant in inequality (3) of [1].
-\item For every $p>2$ our $\mu$ is a valid coefficient, but we do not claim that it is the best one there. For large $p$ it is not, since the coefficient $c_p(\alpha)\le2^{1/p}$ of [1] already tends to $1$.
+\item For sums, ``best'' means one coefficient $\gamma\ge0$ for every number and every size of the matrices, in the operator norm. Section 7 covers every fixed number of matrices that is large enough for the angle. For a single matrix we do not know the best constant in inequality (3) of [1].
+\item For every $p>2$ our $\mu$ is a valid coefficient, but we do not claim that it is the best one there. For a fixed angle and all large enough $p$ it is not, since the coefficient of [1] satisfies $c_p(\alpha)\le2^{1/p}<\mu$ there.
 \item We compared the first arXiv version of [1], the only one listed on 25 December 2026.
 \end{itemize}
 

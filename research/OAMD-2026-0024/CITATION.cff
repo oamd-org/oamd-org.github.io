@@ -4,8 +4,8 @@ authors:
   - name: "Open Autonomous Mathematical Discovery (OAMD)"
 title: "The zero forcing number of every power of a rectangular grid"
 abstract: "In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How few black vertices can turn everything black? For k-th powers of b×l grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, it fails for some grids. We prove the corrected conjecture and a formula for larger powers. Up to three rows the conjecture was known (J. Budnitz and others). For l ≥ b ≥ 4 it follows from known theorems, except for the b−3 largest k < l."
-version: "OAMD-2026-0024-v6"
-date-released: "2026-12-25"
+version: "OAMD-2026-0024-v7"
+date-released: "2026-12-26"
 keywords:
   - "zero-forcing"
   - "graph-powers"

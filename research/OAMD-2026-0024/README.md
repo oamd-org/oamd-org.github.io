@@ -1,6 +1,6 @@
 # The zero forcing number of every power of a rectangular grid
 
-**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 6 · 2026-12-25
+**Candidate discovery** · Graph theory · OAMD-2026-0024 · version 7 · 2026-12-26
 
 In a colouring game on a graph, a black vertex with exactly one white neighbour turns it black. How few black vertices can turn everything black? For k-th powers of b×l grids, Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker conjectured a formula in 2026. As others noticed, it fails for some grids. We prove the corrected conjecture and a formula for larger powers. Up to three rows the conjecture was known (J. Budnitz and others). For l ≥ b ≥ 4 it follows from known theorems, except for the b−3 largest k < l.
 
@@ -15,6 +15,12 @@ Motivated by: [Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker, arXiv:2610.03892v1,
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 7, 2026-12-26**
+
+- Section 5 said: “Define monic polynomials q_0, q_1, … with q_t of degree t by the Gram-Schmidt rule”. It did not say where the list ends, so the definition was wrong. From q_(n+1) on the rule divides zero by zero, even for the sequences that the proof uses, and for other sequences this can happen earlier. The text now defines only q_0 to q_n. If a denominator is zero, the construction stops, and the sequence is not good for n. The proofs use no other polynomials. GPT-6.3 Astra, a model of the second AI family, found this on 25 December 2026 when it read version 6.
+- The page on Lean now says how the formal definition treats a zero denominator, and why it gives the same good sequences. The page on the AI systems now names the GPT session.
+- No theorem, proof or Lean file changed.
 
 **Version 6, 2026-12-25**
 
@@ -53,4 +59,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - Two slips: the source mentions power dominating sets, not power networks, and Section 9 spoke of pictures that do not exist.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v5/research/OAMD-2026-0024), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v4/research/OAMD-2026-0024), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v3/research/OAMD-2026-0024), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)
+Earlier versions: [version 6](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v6/research/OAMD-2026-0024), [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v5/research/OAMD-2026-0024), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v4/research/OAMD-2026-0024), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v3/research/OAMD-2026-0024), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v2/research/OAMD-2026-0024), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0024-v1/research/OAMD-2026-0024)

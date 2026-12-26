@@ -3,7 +3,7 @@
 **Status.** Candidate discovery for the exact coefficient at p = 2. We found no earlier statement or proof of that
 value. Novelty is not established. The bare fact that the published coefficient is not optimal was public before
 this study and is not claimed. The case p = 1 is in our verified note OAMD-2026-0042, which is not
-claimed as a discovery. For every other order the best coefficient stays open.
+claimed as a discovery. For every other order and every angle above 0 the best coefficient stays open.
 
 ## The source
 
@@ -38,14 +38,14 @@ only version 1. We read Sections 1 and 2 in part and Section 5 up to Remark 5.2.
   [Linear Algebra Appl. 687 (2024), 108–116](https://doi.org/10.1016/j.laa.2024.01.019): ‖Z‖ ≤ √(1+sin²α) w(Z) for sectorial Z,
   where w is the numerical radius. We know it through C.-K. Li and K.-Z. Wang,
   [arXiv:2409.18135](https://arxiv.org/abs/2409.18135), eq. (1.2) and Theorem 2.1. Section 9 of the paper gives the short derivation.
-  The abstract of the Zenodo record says that Drury's bound already shows non-optimality for 1 ≤ p ≤ 2. The best value for p = 2 is
+  The abstract of the Zenodo record says that Drury's bound already shows non-optimality for 1 ≤ p ≤ 2. At every angle above 0 the best value for p = 2 is
   smaller, and this argument does not give it.
 
 ## What belongs to our verified note OAMD-2026-0042
 
 - A 2×2 matrix that needs √(1+sin²α) for p = 1. With Drury's bound this makes it the best coefficient there.
 - The construction that carries sharpness over to sums. Section 7 repeats it for p = 2.
-- The numerical remark that the best coefficient for p = 2 is smaller than √(1+sin²α). The session that wrote it had also
+- The numerical remark that the best coefficient for p = 2 is smaller than √(1+sin²α) at angles above 0. The session that wrote it had also
   guessed the formula for p = 2 from numerical data, without a proof of the upper bound.
 
 ## The candidate contribution
@@ -54,17 +54,17 @@ only version 1. We read Sections 1 and 2 in part and Section 5 up to Remark 5.2.
   Lemma 5.1 of the source, for every angle between 0 and 90 degrees.
 - The 2×2 matrix that needs this coefficient.
 - The reduction to size two through the inequality ½(T⊗T* + T*⊗T) ≤ |T|₂⊗|T|₂, and the sharp inequality in size two.
-- As a consequence, the same number is best in the operator norm triangle inequality, if the inequality must hold for all
+- As a consequence, the same number is the least coefficient γ ≥ 0 in the operator norm triangle inequality, if the inequality must hold for all
   finite sums of matrices of one angle, of every number and every size. The proof covers every fixed
-  number of matrices that is large enough for the angle. For a single matrix we do not know the best constant. This part is a written proof only.
+  number of matrices that is large enough for the angle. For a single matrix and an angle above 0 we do not know the best constant. This part is a written proof only.
 
 The inequality ½(T⊗T* + T*⊗T) ≤ |T|₂⊗|T|₂ follows quickly from the known extremal property of the geometric mean. We do not
 claim it as new.
 
 ## What stays open
 
-- The best coefficient for every order other than 1 and 2.
-- The best constant in inequality (3) of the source for a single matrix.
+- The best coefficient for every order other than 1 and 2, at every angle above 0. At angle 0 it is 1 for every order p ≥ 1.
+- The best constant in inequality (3) of the source for a single matrix, at angles above 0.
 
 ## The search and its limits
 

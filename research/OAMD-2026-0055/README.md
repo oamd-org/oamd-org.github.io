@@ -1,6 +1,6 @@
 # Drawing one resident at random: the exact loss when only one of two facilities can be built
 
-**Candidate discovery** · Algorithmic mechanism design · OAMD-2026-0055 · version 3 · 2026-12-25
+**Candidate discovery** · Algorithmic mechanism design · OAMD-2026-0055 · version 4 · 2026-12-26
 
 A street can get a library or a sports hall, not both. Residents have private positions and wishes. Random dictatorship draws one resident and builds something that resident wants, right there. Deligkas, Filos-Ratsikas and Voudouris conjectured that, with ties broken in proportion to support, the expected total benefit is always at least two thirds of the best possible. We prove this and find the exact ratio for every fixed tie-breaking probability. Among random dictatorships 3/2 is optimal. Whether other strategyproof rules do better is open.
 
@@ -15,6 +15,13 @@ Motivated by: [A. Deligkas, A. Filos-Ratsikas and A. A. Voudouris, arXiv:2105.02
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 4, 2026-12-26**
+
+- Section 8 defined universally group-strategyproof rules and then said: “The proportional rule has this stronger property too.” This is true as defined there, for each single draw. But it could be read as a statement about expected utility, and that statement is false. Two agents can both raise their expected utility by lying together. Section 8 now says so and gives an example, in which the values rise from 4/5 and 19/20 to 9/10 and 1. Section 11 now names this limit.
+- GPT-6.3 Astra, a model of another AI family, found this and supplied the example when it read version 3 on 25 December 2026.
+- The page on AI systems now says this too. Its last paragraph said that all checking sessions run the same model that prepared the edition. It now refers to the page on the reviews for the models. The page also names the passages in Sections 9 and 10 and on the page on earlier work that two reviewing sessions wrote for version 1.
+- No theorem, proof or Lean file changed.
 
 **Version 3, 2026-12-25**
 
@@ -32,4 +39,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean now says who compared the formal definitions with the source: AI systems, and no human.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v2/research/OAMD-2026-0055), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v1/research/OAMD-2026-0055)
+Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v3/research/OAMD-2026-0055), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v2/research/OAMD-2026-0055), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0055-v1/research/OAMD-2026-0055)

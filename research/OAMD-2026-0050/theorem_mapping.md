@@ -26,8 +26,10 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 - The equations are normalised: the coefficients are nonnegative and add up to 1 at every time. Coefficients and
   delays are measurable functions on the whole real line, and each delay lies between 0 and D.
 - `Admissible M D a h` asks for the bound M at all times, not only in the limit.
+- `IsSolution a h t₀ x` asks that x is Borel measurable, continuous from t₀ on, and satisfies the integrated equation from t₀ on. Before t₀
+  it need not be continuous.
 - `UES n M` says: for every D there are constants K and ν > 0 such that every solution of every such equation, from every
-  starting time, satisfies the exponential bound. K and ν do not depend on the equation. If D is negative, no equation
+  starting time t₀, satisfies the exponential bound |x(t)| ≤ K B exp(−ν(t−t₀)) for t ≥ t₀, if |x(t)| ≤ B for every t ≤ t₀. K and ν do not depend on the equation. If D is negative, no equation
   satisfies the conditions and nothing is claimed. `class_nonempty` shows that for D ≥ 0 and M ≥ 0 there are such equations.
 - The unbounded solutions are continuous and at most 1 in absolute value before time 0.
 - `lean/Audit.lean` restates both directions for n ≥ 4, the statement for n ≥ 2, the worked example and the check that the

@@ -15,16 +15,16 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | The linear function λ, its symmetry, and the solution of the equations (Step 4, part (b)) | [OAMD.FrobeniusMonoid.El.f](lean/Main.lean#L228) (line 228), [OAMD.FrobeniusMonoid.El.f_symm](lean/Main.lean#L245) (line 245), [OAMD.FrobeniusMonoid.El.nondeg](lean/Main.lean#L259) (line 259), [OAMD.FrobeniusMonoid.El.frobenius](lean/Main.lean#L290) (line 290) |
 | The orbit product is not well defined for more than one unit (Step 5, part (d)) | [OAMD.FrobeniusMonoid.El.not_wellDefined](lean/Main.lean#L358) (line 358) |
 | **Theorem 2** | [OAMD.FrobeniusMonoid.cyclic_ideal](lean/Main.lean#L525) (line 525) |
-| Left and right orbits agree (proof of Theorem 2, Step 1) | [OAMD.FrobeniusMonoid.orbits_eq](lean/Main.lean#L444) (line 444) |
+| If the contracted algebra is Frobenius and mG ⊆ Gm for every m, then Gm = mG for every m (proof of Theorem 2, Step 1) | [OAMD.FrobeniusMonoid.orbits_eq](lean/Main.lean#L444) (line 444) |
 | **Proposition 3** | [OAMD.FrobeniusMonoid.ideal_of_cube_zero](lean/Main.lean#L591) (line 591) |
-| Elements killed by all nonunits lie in one orbit (proof of Proposition 3, Step 1) | [OAMD.FrobeniusMonoid.annihilators](lean/Main.lean#L543) (line 543) |
+| If the contracted algebra is Frobenius, any two nonzero elements killed on the right by all nonunits lie in the same right G-orbit (proof of Proposition 3, Step 1) | [OAMD.FrobeniusMonoid.annihilators](lean/Main.lean#L543) (line 543) |
 | The Frobenius property written with a linear form on the full monoid algebra (used in the second file) | [OAMD.FrobeniusMonoid.isFrobenius_iff](lean/Main.lean#L119) (line 119) |
 
 ## How to read the formal statements
 
 - The group of units of `M` is `Mˣ`, and a nonunit is an element with `¬ IsUnit m`. Characters are homomorphisms `Mˣ →* ℂˣ`.
 - `every_group` holds for every finite group `G`. It gives a monoid `M` with `Mˣ ≃* G`, and the elements `a` and `x` are chosen
-  before the character `χ`. Part (d) is stated as: some `m * g` is different from `h * m` for all units `h`.
+  before the character `χ`. Part (d) says that if `G` is nontrivial, there exist `m : M` and a unit `g` such that `m * g` differs from `h * m` for every unit `h`.
 - In `cyclic_ideal` the assumption that the orbit product is well defined is written as: for every `m` and every unit `g` there is a unit `h` with
   `m * g = h * m`. That is mG ⊆ Gm. The conclusion covers multiplication from both sides.
 - In `ideal_of_cube_zero` the assumption is that `m * n * k = 0` for all nonunits `m`, `n`, `k`.

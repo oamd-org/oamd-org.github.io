@@ -44,13 +44,13 @@
   },
   {
     "id": "OAMD-2026-0003",
-    "version": 4,
-    "date": "2026-12-25",
+    "version": 5,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "Sharp orders for disconnected saturated hypergraphs",
     "field": "Graph theory and combinatorics",
-    "one_line": "For connected r-uniform patterns (r≥4) without degree-one vertices, we find the smallest order allowing a nonempty disconnected saturated host, and the largest minimum host order.",
+    "one_line": "For connected r-uniform h-vertex patterns (r≥4, degrees ≥2), we find which h allow disconnected saturated hosts with edges, and the largest finite minimum host order.",
     "topics": [
       "hypergraphs",
       "saturation",
@@ -61,7 +61,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0003/",
-    "sha256sums": "3096c7c1d793540d7b1f1a632936808f8b3edc58f0dedd9d63dc6368c9f7e7e3"
+    "sha256sums": "d660a65b7ffc8a06ed428a258cf279472ea476e87bda6c901ad0c2c8a01d0566"
   },
   {
     "id": "OAMD-2026-0004",
@@ -306,8 +306,8 @@
   },
   {
     "id": "OAMD-2026-0017",
-    "version": 7,
-    "date": "2026-12-25",
+    "version": 8,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "The circular Dunkl–Williams constant of the complex ℓ₁ plane",
@@ -324,7 +324,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0017/",
-    "sha256sums": "514c6ffd444d630913dfecde9e717cc1d7575d88b22d9a4c3a29503339760220"
+    "sha256sums": "1f6702d0ef8cd81347aff3f4554676b4245cf7d0162450d0e96e87a7e6a13ed7"
   },
   {
     "id": "OAMD-2026-0018",
@@ -438,8 +438,8 @@
   },
   {
     "id": "OAMD-2026-0024",
-    "version": 6,
-    "date": "2026-12-25",
+    "version": 7,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "The zero forcing number of every power of a rectangular grid",
@@ -456,7 +456,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0024/",
-    "sha256sums": "7962835d492be2d31787992633a0176454f4992b4dec449bceb2081f1ef73b4d"
+    "sha256sums": "ea60a485fa0693e9e932ddd8e5343e071622d36ef1d298c6da6f0f775b18a230"
   },
   {
     "id": "OAMD-2026-0025",
@@ -525,8 +525,8 @@
   },
   {
     "id": "OAMD-2026-0028",
-    "version": 5,
-    "date": "2026-12-25",
+    "version": 6,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "note",
     "title": "Frobenius monoid algebras whose character sets are not ideals",
@@ -542,7 +542,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0028/",
-    "sha256sums": "2ad5ba3461fdc182f62c5035e258356e73fbeb9ce2b435b9206d21c1942a6ad3"
+    "sha256sums": "e788b6c796dd9b49f5670290c1a9c24c7f7f58bc8d4cd6a4416a6b840bf460d7"
   },
   {
     "id": "OAMD-2026-0029",
@@ -722,8 +722,8 @@
   },
   {
     "id": "OAMD-2026-0039",
-    "version": 5,
-    "date": "2026-12-25",
+    "version": 6,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "The best randomized voting rule for the median voter",
@@ -740,7 +740,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0039/",
-    "sha256sums": "59ddd4c5b3b2a6102ab5278dbeb37ff149352cd5d238dc7a5b3b3c47dcc34f64"
+    "sha256sums": "e70fa4a93645b1496683b6760958c077e6285c8180c666d9b31e12a42047a7c0"
   },
   {
     "id": "OAMD-2026-0042",
@@ -901,8 +901,8 @@
   },
   {
     "id": "OAMD-2026-0050",
-    "version": 4,
-    "date": "2026-12-25",
+    "version": 5,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "The best constant in an integral stability test with several delays",
@@ -919,7 +919,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0050/",
-    "sha256sums": "ecef8e99a49b4a2b97fd00beb4015af6f7f75f71fb247a3c96671bb1b1e1a27e"
+    "sha256sums": "40c500097c803b8277a71612f499b86bc0713b21560c16982b1ca073bc8d99e0"
   },
   {
     "id": "OAMD-2026-0052",
@@ -945,8 +945,8 @@
   },
   {
     "id": "OAMD-2026-0053",
-    "version": 4,
-    "date": "2026-12-25",
+    "version": 5,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "The best block coefficient for the quadratic mean of a sectorial matrix",
@@ -963,7 +963,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0053/",
-    "sha256sums": "48439ce123df8eb7aab4879d819e4b6c038545959f319e87bebcba045024cb9e"
+    "sha256sums": "5955e33a344ae44138795f1206a8e943fbd41d079ffb5c134c81c28c93a23a82"
   },
   {
     "id": "OAMD-2026-0054",
@@ -989,8 +989,8 @@
   },
   {
     "id": "OAMD-2026-0055",
-    "version": 3,
-    "date": "2026-12-25",
+    "version": 4,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "discovery",
     "title": "Drawing one resident at random: the exact loss when only one of two facilities can be built",
@@ -1007,7 +1007,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0055/",
-    "sha256sums": "38a249233683ab2cf20fa707e80cde22c009cb8188c35b5a25a464f2b15b0a61"
+    "sha256sums": "a216119d69d44dfaa52ac5c013767ddadab1764b36e25b80e6d0ab7a590c9f33"
   },
   {
     "id": "OAMD-2026-0056",
@@ -1473,8 +1473,8 @@
   },
   {
     "id": "OAMD-2026-0081",
-    "version": 4,
-    "date": "2026-12-25",
+    "version": 5,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "note",
     "title": "Five quantum states whose overlaps no pure states have",
@@ -1491,7 +1491,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0081/",
-    "sha256sums": "c873088e982f1cf096b7f1c41226341ccbb7f7d8f15e58fb41058f75f2bd2824"
+    "sha256sums": "d7fe9fa466a5c367dfafaa590faec2c6f680536406a0c8026d8d1864340d4c0e"
   },
   {
     "id": "OAMD-2026-0082",
@@ -1672,8 +1672,8 @@
   },
   {
     "id": "OAMD-2026-0092",
-    "version": 4,
-    "date": "2026-12-25",
+    "version": 5,
+    "date": "2026-12-26",
     "status": "published",
     "kind": "note",
     "title": "Irreducible counterexamples to a conjecture on doubly stochastic matrices",
@@ -1690,7 +1690,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0092/",
-    "sha256sums": "b479f1c4a1eac93c1258ee3ba839230d95756a50092f0565da55d99bb2a55b24"
+    "sha256sums": "caae1ea2aec0068ca0490b80775c461ba931e3e516fb283520b391eec7def470"
   },
   {
     "id": "OAMD-2026-0095",

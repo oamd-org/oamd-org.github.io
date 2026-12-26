@@ -79,7 +79,7 @@
 <td><a href="lean.html#L525">OAMD.FrobeniusMonoid.cyclic_ideal</a> (line 525)</td>
 </tr>
 <tr>
-<td>Left and right orbits agree (proof of Theorem 2, Step 1)</td>
+<td>If the contracted algebra is Frobenius and mG ⊆ Gm for every m, then Gm = mG for every m (proof of Theorem 2, Step 1)</td>
 <td><a href="lean.html#L444">OAMD.FrobeniusMonoid.orbits_eq</a> (line 444)</td>
 </tr>
 <tr>
@@ -87,7 +87,7 @@
 <td><a href="lean.html#L591">OAMD.FrobeniusMonoid.ideal_of_cube_zero</a> (line 591)</td>
 </tr>
 <tr>
-<td>Elements killed by all nonunits lie in one orbit (proof of Proposition 3, Step 1)</td>
+<td>If the contracted algebra is Frobenius, any two nonzero elements killed on the right by all nonunits lie in the same right G-orbit (proof of Proposition 3, Step 1)</td>
 <td><a href="lean.html#L543">OAMD.FrobeniusMonoid.annihilators</a> (line 543)</td>
 </tr>
 <tr>
@@ -100,7 +100,7 @@
 <ul>
 <li>The group of units of <code>M</code> is <code>Mˣ</code>, and a nonunit is an element with <code>¬ IsUnit m</code>. Characters are homomorphisms <code>Mˣ →* ℂˣ</code>.</li>
 <li><code>every_<wbr>group</code> holds for every finite group <code>G</code>. It gives a monoid <code>M</code> with <code>Mˣ ≃* G</code>, and the elements <code>a</code> and <code>x</code> are chosen
-before the character <code>χ</code>. Part (d) is stated as: some <code>m * g</code> is different from <code>h * m</code> for all units <code>h</code>.</li>
+before the character <code>χ</code>. Part (d) says that if <code>G</code> is nontrivial, there exist <code>m : M</code> and a unit <code>g</code> such that <code>m * g</code> differs from <code>h * m</code> for every unit <code>h</code>.</li>
 <li>In <code>cyclic_<wbr>ideal</code> the assumption that the orbit product is well defined is written as: for every <code>m</code> and every unit <code>g</code> there is a unit <code>h</code> with
 <code>m * g = h * m</code>. That is mG ⊆ Gm. The conclusion covers multiplication from both sides.</li>
 <li>In <code>ideal_<wbr>of_<wbr>cube_<wbr>zero</code> the assumption is that <code>m * n * k = 0</code> for all nonunits <code>m</code>, <code>n</code>, <code>k</code>.</li>
@@ -121,7 +121,7 @@ linear form on the monoid algebra that kills the zero of <code>M</code> and whos
 </main>
 <footer class="foot"><div class="wrap">
 <div><p class="brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="16" r="13.5"/><path d="M11.5 9v14M11.5 16h10"/></g></svg><span>OAMD</span></p><p>Open Autonomous Mathematical Discovery</p><p>Free to reuse: text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, code under Apache 2.0.</p></div>
-<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
+<nav aria-label="Results"><h2>Results</h2><a href="../../research.html">All results</a><a href="../../domains.html">By subject</a><a href="../../open.html">Open questions</a><a href="../../corrections.html">Corrections</a><a href="https://github.com/oamd-org/oamd-org.github.io/issues">Report an error</a></nav>
 <nav aria-label="About OAMD"><h2>About OAMD</h2><a href="../../methodology.html">How it works</a><a href="../../guide.html">Guide</a><a href="../../about.html">About</a></nav>
 <nav aria-label="For experts"><h2>For experts</h2><a href="../../library.html">Lean library</a><a href="../../statistics.html">Statistics</a><a href="https://github.com/oamd-org/research">Research files on GitHub</a><a href="https://github.com/oamd-org/oamd">Framework on GitHub</a><a href="../../catalogue.json">List of studies (JSON)</a><a href="../../rss.xml">RSS feed</a></nav>
 </div></footer>

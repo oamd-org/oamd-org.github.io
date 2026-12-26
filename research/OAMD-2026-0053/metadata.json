@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0053",
-  "version": 4,
-  "date": "2026-12-25",
+  "version": 5,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -31,6 +31,18 @@
         "The page on the reviews said about the review of earlier work: “This session found that a theorem of Drury and a public note of December 2026 already give smaller factors than the source, and that a record by Z. He, now removed, had announced one too.” That was wrong or not exact. It now says: “This session confirmed that a theorem of Drury and a public note of December 2026 give smaller factors than the source, and that a record by Z. He, now removed, had announced one too.”",
         "The page on AI systems now says where the text has sentences from the session that checked the mathematics. It also says that the checking sessions had no other part in the research, and it refers to the page on the reviews for their models.",
         "No theorem, proof or Lean statement changed."
+      ]
+    },
+    {
+      "version": 5,
+      "date": "2026-12-26",
+      "changes": [
+        "Section 7 said about the inequality (7) for sums that “no smaller coefficient works in (7) for all finite sums of matrices of all sizes”. As it stood, this was false. The coefficient in (7) stands inside a norm, so its negative gives the same bound. The text now says that our constant is the least real factor in front of the norm. This is the same as the least coefficient at or above zero inside the norm. Section 10 and the page on earlier work now say it too, and so does the end of the proof in Section 7.",
+        "The construction in Section 7 needs an angle above zero, and the text did not say so. It now treats the angle zero first. There the least number is 1.",
+        "Section 1 said about the coefficient of the source: “It is not the least constant.” Section 10 said about our constant and large p: “For large p it is not”, that is, not the best one. For the angle zero both sentences were false. There all these constants are 1, and 1 is the least one for every order. The two sentences are now limited to angles above zero, and Section 1 gives the reason.",
+        "For the same reason it was false for the angle zero that the best coefficient is open for all orders other than 1 and 2. Sections 1 and 10 and the page on earlier work now say that this is about angles above zero. Section 9 and the page on earlier work also compared our constant with the one from Drury’s theorem, and said without this condition that ours is smaller for p = 2. At the angle zero both are 1. Section 10 also said without this condition that many matrices need less than our constant. Section 10 and the page on earlier work said that we do not know the best constant for a single matrix. At the angle zero every matrix needs exactly 1. The condition is there now.",
+        "GPT-6.3 Astra, a model of another AI family, found the first three points when it read version 4 on 25 December 2026. The page on AI systems now names it.",
+        "The theorem in Section 2, its proof and the Lean files did not change."
       ]
     }
   ],
@@ -68,5 +80,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "40316164d25c3da9"
+  "content_digest": "77d5af46123e45b0"
 }

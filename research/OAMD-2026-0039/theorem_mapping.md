@@ -17,7 +17,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 | The payoff S and reaching candidates (Step 2) | [OAMD.MedianDistortion.S](lean/Main.lean#L37) (line 37), [OAMD.MedianDistortion.Reach](lean/Main.lean#L378) (line 378) |
 | Facts (i) and (ii) about S (Step 3) | [OAMD.MedianDistortion.S_col](lean/Main.lean#L84) (line 84), [OAMD.MedianDistortion.S_anti](lean/Main.lean#L98) (line 98) |
 | The groups star, pair and triple; one of them always applies (Step 4) | [OAMD.MedianDistortion.star](lean/Main.lean#L131) (line 131), [OAMD.MedianDistortion.pair](lean/Main.lean#L177) (line 177), [OAMD.MedianDistortion.triple](lean/Main.lean#L217) (line 217), [OAMD.MedianDistortion.exists_group](lean/Main.lean#L256) (line 256) |
-| Terms between different groups are not negative (Step 4) | [OAMD.MedianDistortion.cross](lean/Main.lean#L106) (line 106) |
+| For candidates in different groups, the two opposite ordered terms have nonnegative sum (Step 4) | [OAMD.MedianDistortion.cross](lean/Main.lean#L106) (line 106) |
 | The map τ with properties (A) and (B) (Step 4) | [OAMD.MedianDistortion.Adm](lean/Main.lean#L121) (line 121), [OAMD.MedianDistortion.peel](lean/Main.lean#L307) (line 307) |
 | Key lemma (Step 4) | [OAMD.MedianDistortion.exists_reply](lean/Main.lean#L381) (line 381) |
 | The minimax theorem in the form used (Step 5) | [OAMD.MedianDistortion.minimax](lean/Main.lean#L446) (line 446) |
@@ -45,7 +45,7 @@ Each row gives a claim of the paper and the Lean declaration that states or prov
 ## What Lean does not check
 
 - That the formal definitions match the wording of the source. AI systems compared them by reading both. No human has.
-- That the inequality for `d` is equivalent to the existence of a metric on all voters and candidates. The source states this.
+- That the inequality for `d` is equivalent to the existence of a pseudometric that extends `d` to all voters and candidates, that is, distances that obey the triangle inequality and may be zero between different points. The source states this.
 - That the lottery depends only on the majority tournament and can be computed by a linear program. The proof shows it, but the formal statement does not mention it.
 - The consequence stated after the theorem. It combines `one_lottery` with a lower bound of Frank and Lederer that is not formalized here.
 - The worked example, the table in Section 2 and all of Section 6. The program `tests/check.py` checks the example, the tables of Section 6 and the six-candidate example of Section 3 in exact arithmetic.

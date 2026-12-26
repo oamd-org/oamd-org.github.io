@@ -1,6 +1,6 @@
 # The best randomized voting rule for the median voter
 
-**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 5 · 2026-12-25
+**Candidate discovery** · Social choice theory · OAMD-2026-0039 · version 6 · 2026-12-26
 
 Voters rank candidates by distance, but a voting rule sees only the rankings. How far from optimal can its choice be for the median voter? A December 2026 preprint placed the best guarantee of a randomized rule with m candidates between 4 − 3/m and 4 − 1/m for odd m, and asked to close the gap. Some lottery achieves 4 − 3/m for every m ≥ 3, the exact answer for odd m. For odd m ≤ 9 an earlier computer result implies this. OAMD-2026-0065 treats even m.
 
@@ -15,6 +15,14 @@ Motivated by: [Kizilkaya, Kalayci, Kempe and Micha, arXiv:2612.20914v1, Section 
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 6, 2026-12-26**
+
+- Section 6, on four candidates, said: “If some candidate beats all others, choose it. The cost is at most 3.” It said about the second case: “The cost is at most 3, against the loser as well.” Both sentences about the cost were false. The cost is a distance and has no such bound: if every distance is 4, every lottery costs 4. The proof bounds the cost by 3 times the cost of any candidate. The text now says: “The median distortion is at most 3.” and “The expected median cost is at most 3 times the median cost of any candidate, including the loser.”
+- The table of Lean statements said: “Terms between different groups are not negative (Step 4)”. That is false for single terms, which can be negative. The Lean lemma and the proof use only the sum of two opposite terms. The table now says: “For candidates in different groups, the two opposite ordered terms have nonnegative sum (Step 4)”.
+- Section 7 said that the inequality for d is equivalent to “the existence of a metric on all points”, and the page on Lean said “the existence of a metric on all voters and candidates”. In the usual sense of the word metric this is false, because two different points then never have distance zero. Here several voters and candidates may stand at the same point. Both places now say pseudometric, as the source does, and explain the word. They also say that it extends d. The old sentences left this out, as the reviewers of version 6 noticed.
+- GPT-6.3 Astra, a model of another AI family than the one that prepared and reviewed the earlier versions, found the other faults when it read version 5 on 25 December 2026. The page on AI systems now says so.
+- No theorem and no Lean file changed. The argument of the proof is the same.
 
 **Version 5, 2026-12-25**
 
@@ -50,4 +58,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that we compared the formal statements with the text or the source "by hand". A reader could think that a person did this. AI systems did it by reading both, and the page now says so.
 - No theorem and no Lean file changed. The argument of the proof is the same.
 
-Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v4/research/OAMD-2026-0039), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v3/research/OAMD-2026-0039), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)
+Earlier versions: [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v5/research/OAMD-2026-0039), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v4/research/OAMD-2026-0039), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v3/research/OAMD-2026-0039), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v2/research/OAMD-2026-0039), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0039-v1/research/OAMD-2026-0039)

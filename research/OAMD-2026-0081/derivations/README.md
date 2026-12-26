@@ -141,7 +141,7 @@ Lemma 4 is a known theorem, and Theorem 3 is a quick consequence of it. We know 
 
 Lemma 6 and Theorem 7 of [6] show that pure states are optimal for linear functions on $Q(G)$. This does not contradict Theorem 1, as Section 6 explains.
 
-That no pure states realise the list of Theorem 1 also follows from a known bound. By Section 3 the five unit vectors would lie in a space of dimension $2$. For $j=3,4,5$ take $\psi_j$ together with a unit vector orthogonal to it in this space. With $\psi_1,\psi_2$ this gives four orthonormal bases, and any two vectors from different bases have overlap $\tfrac12$. Such bases are called mutually unbiased, and $\mathbb C^d$ has at most $d+1$ of them ([9], Theorem 3.5), so $\mathbb C^2$ has at most three. The list for five states is simple once one looks for it. We do not claim that it is new. We found no earlier answer to Conjecture 7.21 in the places that we could search. The search is described in the novelty assessment.
+That no pure states realise the list of Theorem 1 also follows from a known bound. By Section 3 the five unit vectors would lie in a space of dimension $2$. For $j=3,4,5$ take $\psi_j$ together with a unit vector orthogonal to it in this space. With $\psi_1,\psi_2$ this gives four orthonormal bases, and any two vectors from different bases have overlap $\tfrac12$. Such bases are called mutually unbiased. For $d\ge2$, $\mathbb C^d$ has at most $d+1$ of them ([9], Theorem 3.5), so $\mathbb C^2$ has at most three. The list for five states is simple once one looks for it. We do not claim that it is new. We found no earlier answer to Conjecture 7.21 in the places that we could search. The search is described in the novelty assessment.
 
 ## 9. Limits
 

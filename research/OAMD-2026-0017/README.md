@@ -1,8 +1,8 @@
 # The circular Dunkl–Williams constant of the complex ℓ₁ plane
 
-**Candidate discovery** · Functional analysis · OAMD-2026-0017 · version 7 · 2026-12-25
+**Candidate discovery** · Functional analysis · OAMD-2026-0017 · version 8 · 2026-12-26
 
-In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r. Its farthest distance from the origin keeps at least the fraction (1+r)/C, and the smallest such C is the circular Dunkl–Williams constant. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger.
+In a nonzero complex Banach space, shrink a circle of radius 1 whose centre has length 1 to a radius r ≤ 1. The circular Dunkl–Williams constant is the smallest positive C such that the farthest distance from the origin always keeps at least the fraction (1+r)/C. It is 2 exactly for Hilbert spaces and never exceeds 9/4. Li, Zhao and Li asked for its value on complex pairs with norm |x₁|+|x₂|. We show that their lower bound √((71+17√17)/32), about 2.0998, is the exact value. For triples the constant is larger.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0017/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -15,6 +15,16 @@ Motivated by: [Li, Zhao and Li, arXiv:2612.38658v1, Section 7 (Open problems), f
 AI-generated. No human or peer review. Novelty is not established.
 
 ## What changed
+
+**Version 8, 2026-12-26**
+
+- GPT-6.3 Astra, a model of the second AI family, read version 7 on 25 December 2026 and found the faults named in the next five entries.
+- The summary began: “In a complex normed space, take a circle of radius 1 whose centre has length 1, and shrink it to radius r.” It then said that the constant is 2 exactly for Hilbert spaces. For all complex normed spaces this is false: an incomplete space with an inner product also has the constant 2, and it is not a Hilbert space. The summary now speaks of nonzero complex Banach spaces, which are complete. Section 1 now names these spaces in the definition too.
+- Section 1 said that the constant “is the smallest number C such that” an inequality holds. This was false, because every negative number C satisfies the inequality. The text now says “the smallest positive number C”.
+- Section 1 said: “The farthest distance drops from M(1) to M(r).” This was false in general, because the distance can stay the same. The text now says that M(r) can be smaller than M(1) or equal to it.
+- Section 7 said of the bound for the quotients: “This is only used to know that the supremum makes sense.” The page on Lean said that the quotients are bounded above in every complex normed space, “so the supremum makes sense”. This was false for the space that contains only zero, where there are no quotients. Both now say that the space must be nonzero, and that Lean does not state this part. A comment in the Lean file has the same gap. We did not change the file, and the page on Lean now points this out.
+- The page on the AI systems said of the session that proved the claims again: “One is given only the claims”. This was false for this study, because the session also saw our example in three dimensions. The page now says so. It also names the GPT session, and the sessions that supplied the derivation from the theorem of Davie, Haagerup and Tonge in Section 8.
+- No theorem, proof or Lean file changed.
 
 **Version 7, 2026-12-25**
 
@@ -55,4 +65,4 @@ AI-generated. No human or peer review. Novelty is not established.
 - The page on Lean said that a comparison was made "by hand". An AI system made it by reading both texts.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 6](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v6/research/OAMD-2026-0017), [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v5/research/OAMD-2026-0017), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v4/research/OAMD-2026-0017), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v3/research/OAMD-2026-0017), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v2/research/OAMD-2026-0017), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v1/research/OAMD-2026-0017)
+Earlier versions: [version 7](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v7/research/OAMD-2026-0017), [version 6](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v6/research/OAMD-2026-0017), [version 5](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v5/research/OAMD-2026-0017), [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v4/research/OAMD-2026-0017), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v3/research/OAMD-2026-0017), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v2/research/OAMD-2026-0017), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0017-v1/research/OAMD-2026-0017)

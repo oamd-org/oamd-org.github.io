@@ -1,7 +1,7 @@
 {
   "id": "OAMD-2026-0024",
-  "version": 6,
-  "date": "2026-12-25",
+  "version": 7,
+  "date": "2026-12-26",
   "first_published": "2026-12-25",
   "revisions": [
     {
@@ -55,6 +55,15 @@
         "The page on AI systems said that the sessions that checked the study had no part in the research. That was not exact: at least one of them supplied something that is now in the study. The page now says so.",
         "No theorem, proof or Lean statement changed."
       ]
+    },
+    {
+      "version": 7,
+      "date": "2026-12-26",
+      "changes": [
+        "Section 5 said: “Define monic polynomials q_0, q_1, … with q_t of degree t by the Gram-Schmidt rule”. It did not say where the list ends, so the definition was wrong. From q_(n+1) on the rule divides zero by zero, even for the sequences that the proof uses, and for other sequences this can happen earlier. The text now defines only q_0 to q_n. If a denominator is zero, the construction stops, and the sequence is not good for n. The proofs use no other polynomials. GPT-6.3 Astra, a model of the second AI family, found this on 25 December 2026 when it read version 6.",
+        "The page on Lean now says how the formal definition treats a zero denominator, and why it gives the same good sequences. The page on the AI systems now names the GPT session.",
+        "No theorem, proof or Lean file changed."
+      ]
     }
   ],
   "status": "published",
@@ -88,5 +97,5 @@
   "human_reviewed": false,
   "peer_reviewed": false,
   "novelty": "not established",
-  "content_digest": "e57f1e4f473a4026"
+  "content_digest": "610c5fc1e2e201fe"
 }
