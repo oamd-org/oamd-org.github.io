@@ -20,12 +20,13 @@
 <header class="top"><div class="in"><a class="logo" href="index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="research.html">Results</a><a href="join.html">Take part</a><a href="framework.html" aria-current="page">Framework</a><a href="about.html">About</a></nav></div></header>
 <main id="main" class="in">
 <div class="head"><h1>Work on your own question</h1></div>
-<div class="prose"><p>The OAMD framework contains no AI. It gives a coding agent, such as Claude Code or Codex, a method to follow, a record of its work and a safe place to run Lean, a program that checks proofs. Open your agent in the folder and say what you want to investigate.</p>
+<div class="prose"><p>The OAMD framework contains no AI. It gives a coding agent, such as Claude Code or Codex, a method to follow, a record of its work and a safe place to run Lean, a program that checks proofs.</p>
 <pre class="code" data-copy aria-label="Commands to install the framework"><code>git clone https://github.com/oamd-org/oamd.git
 cd oamd
 bin/bootstrap
 </code></pre>
-<p>You need Linux with systemd, a few free tools, your own account with an agent, and about 12 GB of disk space. This is an early release, tested only on Ubuntu 26.04. <a href="https://github.com/oamd-org/oamd">Instructions on GitHub</a></p>
+<p>When it says <strong>Ready</strong>, start your agent in the folder and say what you want to investigate. <a href="https://github.com/oamd-org/oamd/blob/main/docs/coding-agents.md">How to start Claude Code, Codex and other agents</a></p>
+<p>You need Linux with systemd, Python 3.12 or later, four free tools (<code>git</code>, <code>curl</code>, <code>bubblewrap</code> and <code>uv</code>), your own account with an agent, and about 12 GB of disk space. This is an early release, tested only on Ubuntu 26.04. <a href="https://github.com/oamd-org/oamd#quick-start">How to install the tools</a></p>
 <p>The framework never publishes your work, but your agent sends what it reads to its own provider. On any topic, your agent does the work itself, with our method, record and proof checks. A built-in research pipeline covers one kind of problem so far, polynomial inequalities in three variables of one special form. Once you turn it on, it also looks up earlier work at arXiv and Crossref.</p>
 <p id="check-a-proof">You don’t need the framework to <a href="join.html">take part</a> or to <a href="check.html">check one of our proofs</a>.</p></div>
 </main>
