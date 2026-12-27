@@ -1,4 +1,5 @@
 icosahedron: n=12 E=30 T=20 clique number 3, high-degree vertices 0, T / (w^(3/4) n^(1/4) E) = 0.1571
+three isolated vertices: n=3 E=0 T=0 clique number 1, high-degree vertices 0, T / (w^(3/4) n^(1/4) E) = undefined (no edges)
 icosahedron, every vertex replaced by 2 adjacent copies: n=24 E=132 T=280 clique number 6, high-degree vertices 0, T / (w^(3/4) n^(1/4) E) = 0.2500
 icosahedron, every vertex replaced by 5 adjacent copies: n=60 E=870 T=5620 clique number 15, high-degree vertices 0, T / (w^(3/4) n^(1/4) E) = 0.3045
 power 3 of the cycle on 13 vertices: n=13 E=39 T=39 clique number 4, high-degree vertices 0, T / (w^(3/4) n^(1/4) E) = 0.1862
@@ -8,4 +9,5 @@ complete graph: n=40 E=780 T=9880 clique number 40, high-degree vertices 0, T / 
 clique of 20 joined to 700 separate vertices: n=720 E=14190 T=134140 clique number 21, high-degree vertices 20, T / (w^(3/4) n^(1/4) E) = 0.1860
 graph of OAMD-2026-0015 with q = 3: n=729 E=6561 T=6561 clique number 3, high-degree vertices 0, T / (w^(3/4) n^(1/4) E) = 0.0844
 q = 11: Theorem 1 allows 1622.7 triangles on an average edge, the older bound 2407.9
+density comparison passed with no edges and on both sides of the threshold, including equality
 all checks passed

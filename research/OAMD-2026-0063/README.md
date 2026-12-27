@@ -1,8 +1,8 @@
 # Small cliques, no induced four-cycle: a better bound for triangles
 
-**Verified note** · Extremal graph theory · OAMD-2026-0063 · version 4 · 2026-12-25
+**Verified note** · Extremal graph theory · OAMD-2026-0063 · version 5 · 2026-12-27
 
-How many triangles can a graph have if every four-cycle has a diagonal and all cliques are small? An earlier study of ours left open the best exponent in one kind of bound, somewhere between 1/2 and 4/5. This note shows that it is at least 3/4. The result follows in a few lines from a theorem of Gyárfás, Hubenko and Solymosi of 2002. The note states it with an explicit constant and adds a proof checked in Lean. No discovery is claimed.
+How many triangles can a graph have if every four-cycle has a diagonal? For such graphs on at least three vertices, we bound the triangle density by a constant times the edge density times a power of the fraction of vertices in a largest clique. The supremum of possible exponents lies between 3/4 and 4/5, narrowing the interval from study OAMD-2026-0015. The lower bound follows from a 2002 theorem of Gyárfás, Hubenko and Solymosi. Lean checks the bound with exponent 3/4. We claim no discovery.
 
 [Read online](https://oamd-org.github.io/research/OAMD-2026-0063/) · [Full proof](derivations/README.md) · [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) · [Lean proof](lean/Main.lean)
 
@@ -10,11 +10,21 @@ How many triangles can a graph have if every four-cycle has a diagonal and all c
 - [Earlier work and what may be new](novelty_assessment.md)
 - [AI disclosure](AI_DISCLOSURE.md) · [licence](LICENSE) · [credits](NOTICE)
 
-Motivated by: [OAMD-2026-0015, Section 8, which left the best exponent open; and G. Fløystad and A. F. Holmsen, Clique number and triangle densities in C4-free graphs, arXiv:2608.19686, version 1, Section 6, which asks for the best bound on the triangle density in terms of edge density and clique number.](https://arxiv.org/abs/2608.19686v1).
+Motivated by: [OAMD-2026-0015, Section 8, asks which exponents work. G. Fløystad and A. F. Holmsen, Clique number and triangle densities in C4-free graphs, arXiv:2608.19686, version 1, Section 6, ask for the best bound on the triangle density in terms of edge density and relative clique size.](https://arxiv.org/abs/2608.19686v1).
 
 AI-generated. No human or peer review. No discovery is claimed.
 
 ## What changed
+
+**Version 5, 2026-12-27**
+
+- Section 2 said that for graphs of bounded clique number Theorem 1 “also follows from a theorem of Fox” and coauthors. The summary and Section 6 suggested the same. The cited bound gives the order of growth with an unspecified constant for each fixed bound on clique size. Section 6 now shows this by deleting vertices of least degree. The explicit bound for all clique sizes still follows from Gyárfás, Hubenko and Solymosi.
+- The summary spoke of “which powers” can occur. The interval from 3/4 to 4/5 locates the supremum. Smaller exponents, including 1/2, still work. We do not know whether the supremum itself works.
+- Section 2 said that Theorem 1 “is better than that one exactly when” the relative clique size is below a threshold. This was false for graphs without edges, where both bounds are zero. The strict comparison now requires at least one edge, and the tests include this case and equality at the threshold.
+- The one-line summary and a comment in Audit.lean now require at least one edge for the average over edges. We also make the requirement of at least three vertices explicit for densities.
+- The page on earlier work said “A proof of these statements in Lean.” This could include the upper limit 4/5. Lean here checks the count and density bounds and that 3/4 works. The exclusion of exponents above 4/5 comes from Corollary 3 of OAMD-2026-0015.
+- Section 6 now credits the clique cover in the proofs of Gyárfás, Hubenko and Solymosi and of Gyárfás and Sárközy. It gives the consequence of the edge bound of Loh and coauthors for bounded clique number. The page on earlier work said “PDF pages 26 and 27” for Fox and coauthors. These are the printed numbers, on PDF pages 27 and 28. We also clarify which search records were available.
+- The page on AI systems now credits contributions to the corrections and points to the review record for the models. The theorem statements and their proofs are unchanged. Only comments changed in the Lean files.
 
 **Version 4, 2026-12-25**
 
@@ -41,4 +51,4 @@ AI-generated. No human or peer review. No discovery is claimed.
 - Section 5 said that we do not know whether graphs of a certain kind exist. As worded this was wrong, because complete graphs are of that kind. The open case is the one in which the clique number is small compared with the number of vertices, and the text now says so.
 - No theorem, proof or Lean file changed.
 
-Earlier versions: [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v3/research/OAMD-2026-0063), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v2/research/OAMD-2026-0063), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v1/research/OAMD-2026-0063)
+Earlier versions: [version 4](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v4/research/OAMD-2026-0063), [version 3](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v3/research/OAMD-2026-0063), [version 2](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v2/research/OAMD-2026-0063), [version 1](https://github.com/oamd-org/research/tree/OAMD-2026-0063-v1/research/OAMD-2026-0063)

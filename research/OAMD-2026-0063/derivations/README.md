@@ -23,14 +23,13 @@ condition, and ask in Question 4 whether the condition can be dropped. For small
 roughly $\tau\le3\kappa\varepsilon$.
 
 Our earlier study OAMD-2026-0015 [5] showed that the condition cannot be dropped, and that no bound of the
-form $\tau\le C\kappa\varepsilon$ holds for all $C_4$-free graphs. This raises the question treated here:
+form $\tau\le C\kappa\varepsilon$ holds for all $C_4$-free graphs. Section 8 of that study asks about the best exponent. We put the question as follows.
 
-> For which exponents $\alpha$ is there a constant $C$ with $\tau\le C\kappa^{\alpha}\varepsilon$ for every
-> $C_4$-free graph?
+> For which real $\alpha$ is there a single constant $C$ with $\tau\le C\kappa^{\alpha}\varepsilon$ for every
+> $C_4$-free graph on $n\ge3$ vertices?
 
-We call such an $\alpha$ *admissible*. Since $\kappa\le1$, a larger exponent gives a stronger bound, and every
-exponent between $0$ and an admissible one is admissible. OAMD-2026-0015 proved that $\frac12$ is admissible and that
-no $\alpha>\frac45$ is. It said that the largest admissible exponent is not known.
+We call such an $\alpha$ *admissible*. Since $0<\kappa\le1$, every smaller exponent works with the same constant. OAMD-2026-0015 proved that $\frac12$ is admissible and that
+no $\alpha>\frac45$ is. It left the supremum open.
 
 ## 2. The result
 
@@ -41,7 +40,7 @@ $$
 T\ \le\ 9\,\omega^{3/4}\,n^{1/4}\,E .
 $$
 
-For $n\ge3$ this is the same as
+Equivalently, for $n\ge3$,
 
 $$
 \tau\ \le\ 27\,\kappa^{3/4}\,\varepsilon\cdot\frac{n}{n-2} .
@@ -55,14 +54,15 @@ average. Then $G$ has a clique with at least $t^{4/3}/(81\,n^{1/3})$ vertices.
 
 **What is new here and what is not.** This is a note, and we claim no discovery. Theorem 1, even with a
 constant below $3$ in place of $9$, follows in a few lines from a theorem of Gyárfás, Hubenko and Solymosi [2, Theorem 1] of 2002.
-For graphs of bounded clique number it also follows from a theorem of Fox, Roughgarden, Seshadhri, Wei and Wein
-[4, Theorem D.1 and the remarks after it]. Section 6 explains both. We found no place where the bound is stated. What this note adds is the
+For each fixed positive integer $r$, a theorem of Fox, Roughgarden, Seshadhri, Wei and Wein
+[4, Theorem D.1 and the remarks after it] gives $T=O_r(n^{1/4}E)$ when $\omega\le r$.
+The implied constant may depend on $r$. Section 6 explains both arguments. We found no earlier statement of Theorem 1. What this note adds is the
 statement, with an explicit constant, and a proof that Lean has checked.
 
-**When the bound says something.** An edge lies in at most $n-2$ triangles, so $\tau\le\varepsilon$ always holds.
+**When the bound says something.** For $n\ge3$, an edge lies in at most $n-2$ triangles, so $\tau\le\varepsilon$.
 Theorem 1 is better than this only if $27\kappa^{3/4}<1$, which means $\kappa<\frac1{81}$. OAMD-2026-0015 has the bound
-$\tau\le2\kappa^{1/2}\varepsilon\cdot\frac n{n-2}$. Theorem 1 is better than that one exactly when
-$\kappa<(\frac2{27})^4\approx3\cdot10^{-5}$. So the gain is for graphs whose cliques are very small compared
+$\tau\le2\kappa^{1/2}\varepsilon\cdot\frac n{n-2}$. Theorem 1 gives a strictly smaller upper bound exactly when
+$E>0$ and $\kappa<(\frac2{27})^4\approx3\cdot10^{-5}$. If $E=0$, both bounds are zero. So the gain is for graphs whose cliques are very small compared
 with the number of vertices. We did not try to find the best constant, and Section 6 mentions better ones.
 
 ## 3. A worked example
@@ -218,18 +218,19 @@ Step 4 balances vertices of small and of large degree. The critical case is a gr
 $\sqrt{\omega n}$ in which the neighbourhoods have about as many edges as Lemma 1 permits. We do not know whether such graphs exist with $\kappa$ tending to $0$, the case that matters for the exponent. Complete graphs have both properties, but for them $\kappa=1$. The graphs
 of OAMD-2026-0015 have $n=3q^5$ vertices, all of degree $2q^2$, which is of order $n^{2/5}$ and not $n^{1/2}$.
 
-Any larger admissible exponent would also improve a known bound. Fix a number $r$, and suppose that some $\alpha>\frac34$ is
+Any larger admissible exponent would also improve a known bound. Fix a positive integer $r$, and suppose that some $\alpha>\frac34$ is
 admissible. For $C_4$-free graphs with clique number at most $r$ this means $T\le C'n^{1-\alpha}E$, where $C'$ depends on $r$ and $\alpha$ only.
-With $E\le\frac32\sqrt r\,n^{3/2}$ from Lemma 1 we would get $T=O(n^{5/2-\alpha})$, which is of smaller order than $n^{7/4}$. For these graphs
-the best bound we know is the $O(n^{7/4})$ of Fox and coauthors [4, Theorem D.1 and the remarks after it].
+With $E\le\frac32\sqrt r\,n^{3/2}$ from Lemma 1 we would get $T=O(n^{5/2-\alpha})$, which is of smaller order than $n^{7/4}$. This would improve the $O_r(n^{7/4})$ bound of Fox and coauthors [4, Theorem D.1 and the remarks after it].
 
 ## 6. Prior work and credit
 
 - **The question.** The problem of the best function $f(\varepsilon,\kappa)$ and the bound for a special class are due to Fløystad and
   Holmsen [1].
 - **Step 1.** Gyárfás, Hubenko and Solymosi [2, Theorem 1] proved that a $C_4$-free graph with average degree $a$ has a clique with at
-  least $a^2/(10n)$ vertices. This is Lemma 1 with the constant $\frac12\sqrt{10}\approx1.58$ in place of $\frac32$. Their proof
-  also takes an independent set and counts common neighbours, and ours is a variant of it. Holmsen [3, Theorem 1.1] proved a sharper bound, which gives Lemma 1 with
+  least $a^2/(10n)$ vertices. This is Lemma 1 with the constant $\frac12\sqrt{10}\approx1.58$ in place of $\frac32$. Their proof [2, pp. 271–272] already uses the clique cover of Case B.
+  Gyárfás and Sárközy [6, proof of Theorem 2, p. 5] adapt it to minimum degree.
+  Both proofs count unordered pairs in a maximum independent set. In the notation of Case B they get
+  $m\le\binom{a+1}{2}\omega$ where we use $m\le a^2\omega$. See also [7, equation (7)]. Holmsen [3, Theorem 1.1] proved a sharper bound, which gives Lemma 1 with
   the constant $1$. With that constant in Steps 3 and 4 and the threshold $\frac94\sqrt{\omega n}$, the same proof gives $T\le5\,\omega^{3/4}n^{1/4}E$. We
   use the weaker Lemma 1 so that the whole proof is short and is checked in Lean.
 - **Steps 2 and 3.** Fox and coauthors [4, Theorem D.1 and the remarks after it] consider graphs in which any two non-adjacent vertices have fewer than $c$ common neighbours and
@@ -238,17 +239,20 @@ the best bound we know is the $O(n^{7/4})$ of Fox and coauthors [4, Theorem D.1 
   non-adjacent pairs inside neighbourhoods. Steps 2 and 3 are the same idea, with the dependence on $\omega$ written out.
 - **All clique numbers.** Theorem 1 follows from [2, Theorem 1] alone, with a smaller constant. Remove the vertices of $G$ one at a time, always one of least
   degree in the graph that is left, and let $d^+(v)$ be the number of neighbours that $v$ still has when it is removed. Just before $v$ is removed, the graph that is
-  left is $C_4$-free, has at most $n$ vertices and average degree at least $d^+(v)$, so the theorem gives $d^+(v)\le\sqrt{10\,\omega n}$. Applied to the graph formed by
-  these $d^+(v)$ neighbours, it gives at most $\frac12\sqrt{10\,\omega}\,d^+(v)^{3/2}$ edges between them. Every triangle is counted once in this way, at the first of its
+  left is $C_4$-free, has at most $n$ vertices and average degree at least $d^+(v)$, so the theorem gives $d^+(v)\le\sqrt{10\,\omega n}$. For $d^+(v)>0$, applying it to the remaining neighbours gives at most $\frac12\sqrt{10\,\omega}\,d^+(v)^{3/2}$ edges between them. This holds trivially for $d^+(v)=0$. Every triangle is counted once in this way, at the first of its
   vertices that is removed, and the numbers $d^+(v)$ add up to $E$. So $T\le\frac12\sqrt{10\,\omega}\,(10\,\omega n)^{1/4}E\le2.82\,\omega^{3/4}n^{1/4}E$. In the same
   way Holmsen's theorem gives the constant $\sqrt2$, and Lemma 1 gives $\frac32\sqrt3<2.6$ without Steps 2 to 4.
 - **Bounded clique number.** A $C_4$-free graph with clique number at most $r$ satisfies the hypotheses of Fox and coauthors with $c=r$ and $k=r+1$: two
-  non-adjacent vertices $x,y$ have at most $r-1$ common neighbours, because these together with $x$ form a clique. If we take their
-  two bounds in place of Lemmas 1 and 3, Step 4 gives $T=O(n^{1/4}E)$ for each fixed $r$. So in this case Theorem 1 is a short consequence of their
-  theorem. Their constants depend on $c$ and $k$ in a way that is not stated.
+  non-adjacent vertices $x,y$ have at most $r-1$ common neighbours, because these together with $x$ form a clique. The same holds in each induced subgraph.
+  For fixed $r$, part 1 of [4, Theorem D.1] thus gives $e(S)\le A_r |S|^{3/2}$ for some constant $A_r$.
+  In the deletion order above, $d^+(v)\le2A_r\sqrt n$ by the average degree bound. Each deletion counts at most
+  $A_r d^+(v)^{3/2}\le A_r\sqrt{2A_r}\,n^{1/4}d^+(v)$ triangles. Summing gives $T=O_r(n^{1/4}E)$.
+  The estimate of Fox and coauthors does not specify $A_r$, so it supplies no numerical coefficient for Theorem 1.
+  Loh, Tait, Timmons and Zhou [7, Theorem 1.1] also give the edge estimate on every induced subgraph.
+  Forbid a clique of size $r+1$ and an induced $K_{2,2}$. The same deletion argument then gives $T=O_r(n^{1/4}E)$.
 - **The exponent $\frac12$** and the upper limit $\frac45$ are from OAMD-2026-0015.
 
-Better constants are possible. A separate AI session, which checked Theorem 1 without seeing our proof, found a shorter self-contained argument with
+Better constants are possible. A separate AI session, which checked the triangle count in Theorem 1 without seeing our proof, found a shorter self-contained argument with
 $2^{3/4}<1.69$ in place of $9$. Another one, which re-examined OAMD-2026-0015, found an argument with $\sqrt2$ in place of $9$ for $\kappa\le2^{-18}$, using
 Holmsen's theorem. The remark on all clique numbers above shows that this restriction on $\kappa$ is not needed. Both arguments exist in writing only. They are not checked by Lean and we do not give them here. We keep the constant $9$, because the proof above and the Lean
 proof are written for it.
@@ -267,9 +271,9 @@ and the remarks in Section 6, including the constants $5$, $2^{3/4}$ and $\sqrt2
 
 ## 8. Limits
 
-- We do not know the largest admissible exponent, and not even whether a largest one exists. It could be anywhere from $\frac34$ to $\frac45$.
-- The constant $9$ is not optimised, and Theorem 1 says nothing when $\kappa\ge\frac1{81}$.
-- We compared our text with version 1 of [1] and with the arXiv versions of [3] and [4].
+- The supremum lies in $[\frac34,\frac45]$. We do not know its value or whether it is admissible.
+- We did not optimise the constant $9$. For $n\ge3$ and $\kappa\ge\frac1{81}$, Theorem 1 gives no improvement over $\tau\le\varepsilon$.
+- We compared our text with version 1 of [1] and with the arXiv versions of [3], [4], [6] and [7].
 
 ## 9. References
 
@@ -288,3 +292,9 @@ distribution-free model.* SIAM J. Comput. 49 (2020), 448–464. Theorem D.1 is i
 
 [5] OAMD. *Many triangles, small cliques, no induced four-cycle.* AI-generated, not peer reviewed, 2026.
 [OAMD-2026-0015](https://oamd-org.github.io/research/OAMD-2026-0015/).
+
+[6] A. Gyárfás and G. N. Sárközy. *Cliques in $C_4$-free graphs of large minimum degree.*
+[arXiv:1509.05857v1](https://arxiv.org/abs/1509.05857v1), 2015.
+
+[7] P.-S. Loh, M. Tait, C. Timmons and R. M. Zhou. *Induced Turán numbers.*
+[arXiv:1610.06521v4](https://arxiv.org/abs/1610.06521v4), 2017.

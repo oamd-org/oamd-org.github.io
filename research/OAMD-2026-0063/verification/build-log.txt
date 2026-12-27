@@ -1,12 +1,15 @@
+$ lean --version
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+exit 0
 $ lean -o Main.olean Main.lean
-exit 0
 
+exit 0
 $ lean Audit.lean
-exit 0
 
+exit 0
 $ lean Names.lean
 
 exit 0
-
-$ leanchecker --fresh Main
+$ leanchecker --fresh -v Main
+replaying Main with --fresh
 exit 0

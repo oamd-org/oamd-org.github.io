@@ -726,7 +726,7 @@ lemma choose_three (n : ℕ) (hn : 3 ≤ n) :
   push_cast
   linear_combination -h'' / 6
 
-/-- **Theorem 1 for densities.** -/
+/-- **Theorem 1 for densities.** Here `n ≥ 3`. -/
 theorem density_le [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
     (hn : 3 ≤ Fintype.card V) :
     tau G ≤ 27 * kap G ^ (3 / 4 : ℝ) * eps G
@@ -753,7 +753,7 @@ theorem density_le [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
   field_simp
   ring
 
-/-- the exponent `3/4` is admissible: `τ ≤ 81 κ^(3/4) ε` -/
+/-- For `n ≥ 3`, the exponent `3/4` is admissible: `τ ≤ 81 κ^(3/4) ε` -/
 theorem admissible [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
     (hn : 3 ≤ Fintype.card V) : tau G ≤ 81 * kap G ^ (3 / 4 : ℝ) * eps G := by
   refine (density_le G h4 hn).trans ?_

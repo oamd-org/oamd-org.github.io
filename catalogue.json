@@ -1121,13 +1121,13 @@
   },
   {
     "id": "OAMD-2026-0063",
-    "version": 4,
-    "date": "2026-12-25",
+    "version": 5,
+    "date": "2026-12-27",
     "status": "published",
     "kind": "note",
     "title": "Small cliques, no induced four-cycle: a better bound for triangles",
     "field": "Extremal graph theory",
-    "one_line": "In a graph without induced four-cycles, an edge lies in at most 27 ω^(3/4) n^(1/4) triangles on average (n vertices, largest clique ω).",
+    "one_line": "In n-vertex graphs with at least one edge and no induced four-cycles, triangles per edge average at most 27 ω^(3/4) n^(1/4) (clique number ω).",
     "topics": [
       "extremal-graph-theory",
       "triangle-density",
@@ -1138,7 +1138,7 @@
     "human_reviewed": false,
     "peer_reviewed": false,
     "url": "https://oamd-org.github.io/research/OAMD-2026-0063/",
-    "sha256sums": "cf023fae4d7918e073dd92102c7b0a3940b91ba6aacc51450474fef5abeac75e"
+    "sha256sums": "120712bbea4269055e61d35f65b3720c6e96269066760a046c52c77f68eba0a4"
   },
   {
     "id": "OAMD-2026-0064",

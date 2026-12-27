@@ -19,7 +19,7 @@
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top"><div class="in"><a class="logo" href="../../index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="../../research.html" aria-current="page">Results</a><a href="../../join.html">Take part</a><a href="../../framework.html">Framework</a><a href="../../about.html">About</a></nav></div></header>
 <main id="main" class="in">
-<div class="head"><p class="back"><a href="index.html">How many triangles fit if tight groups stay small?</a></p><h1>What Lean checks</h1></div><p class="intro">Which claims of the study Lean checks. The rest stands on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it.</p>
+<div class="head"><p class="back"><a href="index.html">How many triangles fit if tight groups stay small?</a></p><h1>What Lean checks</h1></div><p class="intro">Which claims of the study Lean checks. The rest stands on the written proof alone.</p><article class="paper"><p>Each row gives a claim of the paper and the Lean declaration that states or proves it. Throughout, G is a finite simple graph without induced four-cycles.</p>
 <div class="table"><table>
 <thead>
 <tr>
@@ -37,11 +37,11 @@
 <td><a href="lean.html#L92">OAMD.CliqueTriangles.nb</a> (line 92), <a href="lean.html#L98">OAMD.CliqueTriangles.D</a> (line 98), <a href="lean.html#L101">OAMD.CliqueTriangles.Tr</a> (line 101)</td>
 </tr>
 <tr>
-<td>Fact (F): common neighbours of two non-adjacent vertices number at most ω</td>
+<td>Fact (F): common neighbours of two distinct non-adjacent vertices number at most ω</td>
 <td><a href="lean.html#L128">OAMD.CliqueTriangles.codeg</a> (line 128)</td>
 </tr>
 <tr>
-<td>Step 1: a largest subset of S without edges has a ≥ √(m/ω) vertices, in the form m ≤ a²ω</td>
+<td>Step 1: there is a subset of S without edges of size a with m ≤ a²ω</td>
 <td><a href="lean.html#L139">OAMD.CliqueTriangles.exists_indep</a> (line 139)</td>
 </tr>
 <tr>
@@ -85,11 +85,11 @@
 <td><a href="lean.html#L687">OAMD.CliqueTriangles.triangles_pow_le</a> (line 687), <a href="audit.html#L65">audit_triangles_pow</a> (Audit, line 65)</td>
 </tr>
 <tr>
-<td>Definitions of ε, τ and κ (Section 1)</td>
+<td>Definitions of ε, τ and κ for n ≥ 3 (Section 1)</td>
 <td><a href="lean.html#L702">OAMD.CliqueTriangles.eps</a> (line 702), <a href="lean.html#L706">OAMD.CliqueTriangles.tau</a> (line 706), <a href="lean.html#L710">OAMD.CliqueTriangles.kap</a> (line 710)</td>
 </tr>
 <tr>
-<td><strong>Theorem 1 for densities</strong>, τ ≤ 27 κ^(3/4) ε n/(n−2)</td>
+<td><strong>Theorem 1 for densities</strong>, n ≥ 3, τ ≤ 27 κ^(3/4) ε n/(n−2)</td>
 <td><a href="lean.html#L730">OAMD.CliqueTriangles.density_le</a> (line 730), <a href="audit.html#L72">audit_densities</a> (Audit, line 72)</td>
 </tr>
 <tr>
@@ -97,7 +97,7 @@
 <td><a href="lean.html#L757">OAMD.CliqueTriangles.admissible</a> (line 757), <a href="audit.html#L72">audit_densities</a> (Audit, line 72)</td>
 </tr>
 <tr>
-<td><strong>Corollary 3</strong>: a clique with at least t^(4/3) / (81 n^(1/3)) vertices</td>
+<td><strong>Corollary 3</strong> for E &gt; 0 and t = 3T/E, a clique with at least t^(4/3) / (81 n^(1/3)) vertices</td>
 <td><a href="lean.html#L768">OAMD.CliqueTriangles.clique_ge</a> (line 768), <a href="audit.html#L83">audit_clique</a> (Audit, line 83)</td>
 </tr>
 </tbody>
@@ -108,7 +108,7 @@
 is T, and <code>G.<wbr>cliqueNum</code> is ω. The powers 3/4, 1/4, 4/3 and 1/3 are real powers.</li>
 <li><code>NoInducedC4</code> says: whenever a, b, c, d form a four-cycle with a ≠ c and b ≠ d, then a and c are adjacent or b and d are adjacent.</li>
 <li>The steps of the proof use whole-number counts. <code>D G S</code> is the sum of the degrees inside S, which is 2e(S), and <code>Tr G S</code> counts ordered triangles, which is 6t(S).
-So Lemma 1 appears with the constant 3 and Lemma 3 with the constant 36. Lean proves the link to edges and triangles only for the whole vertex set.</li>
+So Lemma 1 appears with the constant 3 and Lemma 3 with the constant 36. For the whole vertex set Lean proves D = 2E and 6T ≤ Tr. The inequality suffices for the proof.</li>
 <li>The densities need n ≥ 3. Corollary 3 needs at least one edge.</li>
 <li><code>Audit.<wbr>lean</code> spells out four-cycles, cliques, the clique number, triangles and densities without the definitions of this study, and derives its statements from the
 theorems above.</li>
@@ -119,7 +119,7 @@ theorems above.</li>
 <li>The upper end 4/5 in Corollary 2. It is Corollary 3 of OAMD-2026-0015.</li>
 <li>The comparisons at the end of Section 2 and the worked example in Section 3. The program <code>tests/check.<wbr>py</code> checks their numbers.</li>
 <li>Section 5, on why the proof stops at 3/4.</li>
-<li>The remarks in Section 6: the short derivation from the theorem of Gyárfás, Hubenko and Solymosi, the one for bounded clique number from the theorem of Fox and coauthors, the constant 5 that follows from Holmsen’s theorem, and the better constants found by separate AI sessions.</li>
+<li>The remarks in Section 6: the short derivation from the theorem of Gyárfás, Hubenko and Solymosi, the order bound for each fixed clique bound from the edge estimates of Fox and coauthors and of Loh and coauthors, the constant 5 that follows from Holmsen’s theorem, and the better constants found by separate AI sessions.</li>
 <li>Credit and the text itself.</li>
 </ul>
 </article>

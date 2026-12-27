@@ -68,7 +68,7 @@ theorem audit_triangles_pow {V : Type} [Fintype V] (G : SimpleGraph V) (h4 : NoI
   rw [cliqueNumber_eq hw, triangles, triangles_eq]
   exact OAMD.CliqueTriangles.triangles_pow_le G (translate h4)
 
-/-- Theorem 1 for densities, with `κ = w / n`, `ε = E / C(n,2)` and `τ = T / C(n,3)`. -/
+/-- Theorem 1 for densities, for `n ≥ 3` with `κ = w / n`, `ε = E / C(n,2)` and `τ = T / C(n,3)`. -/
 theorem audit_densities {V : Type} [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
     (n w : ℕ) (hn : n = Fintype.card V) (hn3 : 3 ≤ n) (hw : CliqueNumber G w) (κ ε τ : ℝ)
     (hκ : κ = (w : ℝ) / n) (hε : ε = (edges G : ℝ) / (n.choose 2 : ℕ))
@@ -79,7 +79,7 @@ theorem audit_densities {V : Type} [Fintype V] (G : SimpleGraph V) (h4 : NoInduc
   exact ⟨OAMD.CliqueTriangles.density_le G (translate h4) hn3,
     OAMD.CliqueTriangles.admissible G (translate h4) hn3⟩
 
-/-- Corollary 3: without induced four-cycles, a clique of size `≥ t^(4/3) / (81 n^(1/3))` for `t = 3T/E`. -/
+/-- Corollary 3: without induced four-cycles and with `E > 0`, a clique of size `≥ t^(4/3) / (81 n^(1/3))` for `t = 3T/E`. -/
 theorem audit_clique {V : Type} [Fintype V] (G : SimpleGraph V) (h4 : NoInducedC4 G)
     (hE : 0 < edges G) :
     ∃ s : Finset V, Clique G s ∧
