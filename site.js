@@ -1,7 +1,8 @@
 // OAMD website. Everything here is an extra: each page can be read in full without JavaScript.
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-const fold = (text) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ø/g, "o").replace(/ł/g, "l").replace(/ß/g, "ss");
+// Normalize punctuation on both sides so pasted titles and OAMD identifiers match.
+const fold = (text) => text.toLowerCase().normalize("NFD").replace(/[-‐‑‒–—]/g, " ").replace(/[‘’]/g, "'").replace(/[\u0300-\u036f]/g, "").replace(/ø/g, "o").replace(/ł/g, "l").replace(/ß/g, "ss");
 
 // The words of a search. "matrix" also finds "matrices", "graphs" also finds "graph".
 const terms = (text) => fold(text).split(/\s+/).filter(Boolean).map((word) => {
