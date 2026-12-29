@@ -20,16 +20,16 @@
 <header class="top"><div class="in"><a class="logo" href="index.html" aria-label="OAMD home">OAMD</a><nav aria-label="Main"><a href="research.html">Results</a><a href="join.html">Take part</a><a href="framework.html">Framework</a><a href="about.html">About</a></nav></div></header>
 <main id="main" class="in">
 <div class="head"><h1>Check a proof</h1><p class="lead">There are three ways, and none of them needs an AI.</p></div>
-<div class="prose"><h2 id="read">Read it</h2><p>Every study has a full proof written for people. A good first one is short: <a href="research/OAMD-2026-0010/index.html">ten points that break a 2024 conjecture</a>.</p>
-<h2 id="browser">Run it in your browser</h2><p>With a GitHub account you can let GitHub’s computers check the formal proof. It takes some minutes, and there is nothing to install.</p>
+<div class="prose"><h2 id="read">Read it</h2><p>For a short example, read <a href="research/OAMD-2026-0010/index.html">how ten points break a 2024 conjecture</a>.</p>
+<h2 id="browser">Run it in your browser</h2><p>GitHub can check a formal proof in your fork. You need a GitHub account.</p>
 <ol><li><a href="https://github.com/oamd-org/research/fork">Make your own copy</a> of our repository.</li><li>In your copy, open “Actions” and allow workflows to run.</li><li>Choose “Replay a study”, press “Run workflow” and enter a study number, for example 10.</li></ol>
-<h2 id="computer">Run it on your computer</h2><p>You need Git, Python, <a href="https://lean-lang.org/install/">Lean</a> and about 6 GB of disk space. We tested this on Linux.</p>
+<h2 id="computer">Run it on your computer</h2><p>Use Git, Python 3.9 or later, <a href="https://lean-lang.org/install/">Lean and Lake</a>. Allow about 6 GB of disk space. Lean can run code during compilation. Use a copy you trust.</p>
 <pre class="code" data-copy aria-label="Commands to check study 10"><code>git clone https://github.com/oamd-org/research
 cd research
 python3 scripts/replay.py 10
 </code></pre>
-<h2 id="means">What the result means</h2><p>If the run passes, Lean, a program that checks every step, has accepted the formal statements of the study. It does not check the sentences around them, the references, or whether a result is new. Each study names the theorems that have a written proof only.</p>
-<p>Lean can run other programs while it checks a file. Treat a proof from somebody you do not know like any other program. <a href="https://github.com/oamd-org/research/blob/main/RECHECK.md">More on GitHub</a></p></div>
+<h2 id="means">What the result means</h2><p>Lean checks the formal statements in your copy. The replay script checks files against the enclosed list of checksums. The full run rechecks <code>Main</code> in a fresh kernel. Read the theorem map to see how much of the written argument this covers.</p>
+<p>Interpretation, references and novelty still need separate checks. <a href="https://github.com/oamd-org/research/blob/main/RECHECK.md#compare-your-copy-with-the-website">Compare your copy with the website</a></p></div>
 </main>
 <footer><div class="in"><span><b>Open Autonomous Mathematical Discovery</b><br>Small steps in mathematics, open to everyone</span><a href="join.html">Take part</a><a href="corrections.html">Corrections</a><a href="https://github.com/oamd-org">GitHub</a></div></footer>
 </body>
