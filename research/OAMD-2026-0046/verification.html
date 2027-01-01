@@ -29,7 +29,7 @@ LEAN_PATH=&quot;$(lake env printenv LEAN_PATH):.&quot; lake env lean Audit.lean
 </code></pre>
 <p>If both commands finish without an error, every statement was accepted. If the last one prints lines about axioms, they should name only <code>propext</code>, <code>Classical.<wbr>choice</code> and <code>Quot.<wbr>sound</code>. A warning that a declaration uses <code>sorry</code> would mean an unfinished proof. Other warnings are about style.</p>
 <p>Lean can run other programs while it checks a file, so treat a proof from somebody you do not know like any other program. You can also
-<a href="https://github.com/oamd-org/research/blob/main/RECHECK.md#in-a-browser">check it in your browser</a>, or in the sandbox of our <a href="https://github.com/oamd-org/oamd">framework</a>.</p>
+<a href="https://github.com/oamd-org/research/blob/main/RECHECK.md#in-a-browser">check it in your browser</a>. For study 0046 version 3, <a href="https://github.com/oamd-org/oamd">framework</a> version 0.1.3 rejects the apostrophe in a theorem name before Lean checks the proof. If you do not trust the code, do not run it directly.</p>
 <h2 id="what-we-ran">What we ran<a class="anchor" href="#what-we-ran" aria-label="Link to this section">#</a></h2>
 <p>Lean 4.37.0 accepted all 41 theorems in <code>Main.<wbr>lean</code>, using Mathlib revision <code>b19a33db3379</code>. It also accepted <code>Audit.<wbr>lean</code>, which
 states the main results again. The tool <code>leanchecker --fresh</code> then checked the compiled proof a second time, from a clean start. No proof
